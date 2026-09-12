@@ -1,0 +1,155 @@
+:root{--agrowoo-ink:#10261c;--agrowoo-green:#075c3f;--agrowoo-lime:#73d430;--agrowoo-mist:#f6f7f6;--agrowoo-white:#fff;--agrowoo-text-sm:16px;--agrowoo-text-md:18px;--agrowoo-text-lg:20px;--agrowoo-text-xl:24px;--agrowoo-text-xxl:28px}
+
+body :not(i){font-family:'Manrope',Arial,sans-serif!important}
+body p,body a,body button,body input,body select,body textarea,body label,body small,body strong,body span:not([class*='fa-']),body li{font-size:var(--agrowoo-text-sm)!important}
+body p{line-height:1.55}
+body a,body button{min-height:48px}
+body a:not(.reference-controls__button){display:inline-flex;align-items:center}
+body button,body input,body select,body textarea{font-size:var(--agrowoo-text-sm)!important}
+body input,body select,body textarea{min-height:48px}
+.agrowoo-bootstrap-section.container-fluid{max-width:none}.agrowoo-bootstrap-section.container-fluid:not(.service-label-strip-73):not(.category-shelf-75):not(.honey-benefits-78):not(.tech-statement-80):not(.innovation-panel-81):not(.solution-panel-82):not(.offer-cards-84):not(.season-tips-87):not(.faq-showcase-88):not(.commitment-story-89):not(.impact-checklist-90):not(.newsletter-band-92):not(.drone-offers-93):not(.produce-hero-94):not(.service-awards-95):not(.projects-grid-96):not(.latest-blog-97){padding-right:0!important;padding-left:0!important}
+.agrowoo-bootstrap-grid.row{--bs-gutter-x:30px;--bs-gutter-y:30px}
+.newsletter-band-92 input,.footer-section-2__form input{min-height:48px!important}
+@media(max-width:650px){.newsletter-band-92{padding-bottom:112px}.newsletter-band-92>.reference-controls{top:auto;right:16px;bottom:18px;transform:none}}
+body button{padding-inline:20px}
+.reference-controls__button{min-width:48px!important;min-height:48px!important}
+.dronex-72__cta,.commitment-story-89__copy,.commitment-story-89 .agrowoo-bootstrap-col,.impact-checklist-90__item{font-size:16px!important}
+.stars,.dronex-72__highlight{font-size:20px!important}
+.fresh-box-64{color:var(--agrowoo-ink)!important}
+.fresh-box-64 button{border-color:var(--agrowoo-green)!important;color:var(--agrowoo-green)!important}
+.fresh-box-64 .fresh-box-64__primary{border-color:var(--agrowoo-green)!important;background:var(--agrowoo-green)!important;color:var(--agrowoo-white)!important}
+.fresh-box-64__product{background:var(--agrowoo-mist)!important}
+.fresh-box-64__visit{background:var(--agrowoo-white)!important}
+.fresh-box-64__eyebrow,.fresh-box-64__product h2,.fresh-box-64__visit h2,.fresh-box-64__product h3,.fresh-box-64__product>p,.fresh-box-64__include p,.fresh-box-64__visit>p,.fresh-box-64__event p{color:var(--agrowoo-ink)!important}
+.fresh-box-64__include i{background:var(--agrowoo-lime)!important;color:var(--agrowoo-ink)!important}
+.fresh-box-64__include strong,.fresh-box-64__event strong{color:var(--agrowoo-green)!important}
+.impact-map-67{box-sizing:border-box!important;width:100%!important;max-width:none!important;margin:0!important;padding-inline:max(16px,calc((100vw - 1400px)/2))!important}
+.dronex-72{box-sizing:border-box!important;width:100%!important;max-width:none!important;margin:0!important;padding-inline:max(16px,calc((100vw - 1244px)/2))!important}
+@media(max-width:900px){.dronex-72{margin:0!important;padding-inline:16px!important}}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--agrowoo-lime);outline-offset:3px}
+a:hover,button:hover{filter:brightness(.96)}
+
+html,body{overflow-x:clip}
+main>section{max-width:100%!important;overflow-x:clip}
+main>section img{max-width:100%}
+
+body .air-agriculture nav a,
+.popular-services__grid h3,
+.remarkable-position__tiles h3,
+.top-picks__grid h3,
+.crop-traits__cards h2,
+.farming-experts__grid h3,
+.smart-tools__condition-panel h3,
+.shop-showcase-54__products h3,
+.category-shelf-75__copy h3,
+.assurance-row-77 h3,
+.organic-values-79 h3,
+.newsletter-band-92__policy,
+.newsletter-band-92__status,
+.footer-section-2__column h3{font-size:16px!important}
+
+.smart-benefit img.smart-benefit__icon{display:block;width:88px;height:88px;margin-bottom:-7px;object-fit:contain;object-position:left center}
+@media(max-width:510px){.smart-benefit img.smart-benefit__icon{margin-bottom:-18px}}
+.soil-quote__copy>img.soil-quote__icon{display:block;width:80px;height:64px;margin-inline:auto;object-fit:contain}
+.service-awards-95__award>img.service-awards-95__award-icon{display:block;width:96px;height:96px;object-fit:contain}
+
+/* Hover/focus contrast: retain source shapes while using the Agrowoo color pairings. */
+.primary-nav__item:hover>a,.primary-nav__item:focus-within>a,.primary-nav__item.is-open>a{color:#fff!important;-webkit-text-fill-color:#fff}
+.health-story__intro a{color:var(--agrowoo-ink)!important;background:var(--agrowoo-lime)!important}
+.health-story__intro a:hover,.health-story__intro a:focus-visible{color:var(--agrowoo-white)!important;background:var(--agrowoo-green)!important}
+.produce-catalog__tabs>button.is-active{color:var(--agrowoo-green)!important}
+.produce-catalog__tabs>button:hover,.produce-catalog__tabs>button:focus-visible{color:var(--agrowoo-white)!important;background:var(--agrowoo-green)!important}
+.produce-catalog__tabs span button{border-color:var(--agrowoo-green)!important;color:var(--agrowoo-green)!important}
+.produce-catalog__tabs span button:hover,.produce-catalog__tabs span button:focus-visible{color:var(--agrowoo-white)!important;background:var(--agrowoo-green)!important}
+.fresh-picks__intro a,.service-gallery__intro a{color:var(--agrowoo-ink)!important;background:var(--agrowoo-lime)!important}
+.fresh-picks__intro a:hover,.fresh-picks__intro a:focus-visible,.service-gallery__intro a:hover,.service-gallery__intro a:focus-visible{color:var(--agrowoo-white)!important;background:var(--agrowoo-green)!important}
+.service-gallery__intro a i{color:var(--agrowoo-green)!important}
+
+.contact-split-91__select{position:relative;display:block;min-width:0}
+.contact-split-91__select select{appearance:none;padding-right:48px!important;cursor:pointer}
+.contact-split-91__select i{position:absolute;top:50%;right:17px;pointer-events:none;color:var(--agrowoo-green);font-size:14px;transform:translateY(-50%)}
+.contact-split-91__select:focus-within i{color:var(--agrowoo-lime)}
+
+body .brand-mark,body .brand-mark span,.footer-section-1__brand-mark,.footer-section-2__brand a{font-size:32px!important}
+.brand-mark img,.footer-section-1__brand-mark img,.footer-section-2__brand a img{display:block;width:48px;height:48px;flex:0 0 48px;object-fit:contain}
+.footer-section-1__brand-mark img,.footer-section-2__brand a img{filter:invert(1)}
+.hero-section-2__brand{font-size:32px!important}
+.hero-section-2__brand img{display:block;width:48px;height:48px;flex:0 0 48px;object-fit:contain;filter:invert(1)}
+.brand-mark:hover,.footer-section-1__brand-mark:hover,.footer-section-2__brand a:hover{filter:none!important}
+@media(max-width:1200px){.site-header .explore-button{display:none!important}}
+@media(max-width:820px){body .brand-mark,body .brand-mark span{font-size:24px!important}.brand-mark img{width:30px;height:30px;flex-basis:30px}}
+
+.soil-quote,.farm-process,.resilient-platform,.agri-services,.trust-farmers,.farmer-testimonial,.smart-tools,.upcoming-event-58,.agrid-benefits-60,.smart-solution-70,.service-awards-95,.projects-grid-96,.latest-blog-97,.farm-solutions-99,.support-faq-100,.world-services-101,.fresh-features-107,.selling-partners-108{background:var(--agrowoo-mist)!important;color:var(--agrowoo-ink)!important}
+.support-grid,.remarkable-position,.market-categories,.impact-map-67,.assurance-bar-76,.assurance-row-77,.organic-values-79,.newsletter-band-92{background:var(--pale-green)!important;color:var(--agrowoo-ink)!important}
+.weekly-sale-53,.farm-revolution-62{background:var(--agrowoo-lime)!important;color:var(--agrowoo-ink)!important}
+
+.harvest-split-74{width:100%!important;margin-inline:0!important}
+.footer-section-1{width:100%;max-width:none;margin-inline:0;padding-inline:max(51px,calc((100vw - 1023px)/2))}
+.footer-section-2{width:100%;max-width:none;margin-inline:0;padding-inline:max(55px,calc((100vw - 1015px)/2))}
+@media(min-width:901px){.crop-traits{width:100%!important;margin-inline:0!important;box-shadow:none!important}}
+@media(max-width:590px){.footer-section-1{padding-inline:24px}.footer-section-2{padding-inline:20px}}
+@media(max-width:510px){.solutions-carousel__all,.newsletter-band-92__form button{min-height:48px!important}}
+
+.footer-section-1__links a,.footer-section-2__column a{display:flex!important}
+
+/* Section 18 keeps its source card geometry while Simplebar owns the internal horizontal scroll. */
+.solutions-carousel__rail[data-simplebar]{display:block!important;overflow:hidden!important;margin-top:68px;padding:0!important;scroll-snap-type:none!important}
+.solutions-carousel__rail[data-simplebar] .simplebar-content{display:flex;gap:24px;width:max-content;padding:0 max(64px,calc((100vw - 1272px)/2)) 14px}
+.solutions-carousel__rail[data-simplebar] .simplebar-track.simplebar-horizontal{right:max(64px,calc((100vw - 1272px)/2));bottom:1px;left:max(64px,calc((100vw - 1272px)/2));height:8px;background:rgba(7,92,63,.12);border-radius:999px;pointer-events:auto}
+.solutions-carousel__rail[data-simplebar] .simplebar-track.simplebar-horizontal .simplebar-scrollbar:before{top:1px;bottom:1px;background:var(--agrowoo-green);opacity:.62}
+.solutions-carousel__rail[data-simplebar] .simplebar-track.simplebar-horizontal .simplebar-scrollbar.simplebar-visible:before{opacity:.9}
+@media(max-width:1320px){.solutions-carousel__rail[data-simplebar] .simplebar-content{padding-inline:clamp(32px,5vw,64px)}.solutions-carousel__rail[data-simplebar] .simplebar-track.simplebar-horizontal{right:clamp(32px,5vw,64px);left:clamp(32px,5vw,64px)}}
+@media(max-width:820px){.solutions-carousel__rail[data-simplebar]{margin-top:48px}.solutions-carousel__rail[data-simplebar] .simplebar-content{gap:24px}}
+@media(max-width:510px){.solutions-carousel__rail[data-simplebar]{margin-top:38px}.solutions-carousel__rail[data-simplebar] .simplebar-content{gap:16px;padding-inline:20px}.solutions-carousel__rail[data-simplebar] .simplebar-track.simplebar-horizontal{right:20px;left:20px}}
+
+/* Remaining internal scrollers use the same visible Simplebar treatment. */
+.agritech-story__tabs-scroll[data-simplebar]{margin-top:-16px;overflow:hidden!important}
+.agritech-story__tabs-scroll[data-simplebar] .simplebar-content{width:max-content;padding-bottom:14px}
+.agritech-story__tabs-scroll[data-simplebar] .agritech-story__tabs{margin-top:0}
+.green-products__cards-scroll[data-simplebar]{display:block!important;width:100%;overflow:hidden!important}
+.green-products__cards-scroll[data-simplebar] .simplebar-content{width:100%;padding-bottom:14px}
+.agritech-story__tabs-scroll[data-simplebar] .simplebar-track.simplebar-horizontal,.green-products__cards-scroll[data-simplebar] .simplebar-track.simplebar-horizontal{right:0;bottom:1px;left:0;height:8px;background:rgba(7,92,63,.12);border-radius:999px;pointer-events:auto}
+.agritech-story__tabs-scroll[data-simplebar] .simplebar-track.simplebar-horizontal .simplebar-scrollbar:before,.green-products__cards-scroll[data-simplebar] .simplebar-track.simplebar-horizontal .simplebar-scrollbar:before{top:1px;bottom:1px;background:var(--agrowoo-green);opacity:.62}
+@media(max-width:820px){.agritech-story__tabs-scroll[data-simplebar]{margin-top:48px}.green-products__cards-scroll[data-simplebar] .simplebar-content{width:max-content}.green-products__cards-scroll[data-simplebar] .green-products__cards{display:flex;width:max-content;gap:22px}.green-products__cards-scroll[data-simplebar] .green-products__cards article{width:300px;height:430px;min-width:300px;min-height:430px;flex:0 0 300px}}
+@media(max-width:510px){.agritech-story__tabs-scroll[data-simplebar]{margin-top:48px}.agritech-story__tabs-scroll[data-simplebar] .agritech-story__tabs{gap:15px}.green-products__cards-scroll[data-simplebar] .green-products__cards{gap:22px}}
+
+.site-header{position:relative;z-index:99990;transition:transform .24s ease,box-shadow .24s ease,background .24s ease}
+.site-header.is-sticky{position:fixed;top:0;right:10px;left:10px;width:auto;max-width:1480px;margin:0 auto;padding:8px 14px;background:rgba(255,255,255,.98);box-shadow:0 12px 32px rgba(16,38,28,.16);animation:agrowoo-header-in .24s ease both}
+.site-header.is-sticky.is-hiding{animation:agrowoo-header-out .2s ease both}
+@keyframes agrowoo-header-in{from{transform:translateY(-110%)}to{transform:translateY(0)}}
+@keyframes agrowoo-header-out{from{transform:translateY(0)}to{transform:translateY(-110%)}}
+
+.primary-nav{gap:8px}
+.primary-nav>a,.primary-nav__item{min-height:48px;border-radius:999px;background:var(--agrowoo-mist)}
+.primary-nav>a{display:inline-flex!important;align-items:center;padding:0 18px!important}
+.primary-nav__item{position:relative;display:flex;align-items:stretch}
+.primary-nav__item>a{display:inline-flex!important;align-items:center;padding:0 8px 0 18px!important;border-radius:999px 0 0 999px!important;background:transparent!important}
+.primary-nav__toggle{display:grid;min-width:38px;min-height:48px;place-items:center;padding:0 11px!important;border:0;border-radius:0 999px 999px 0;background:transparent;color:var(--agrowoo-ink);cursor:pointer}
+.primary-nav__toggle i{font-size:14px;transition:transform .18s ease}
+.primary-nav__item:hover>.primary-nav__toggle i,.primary-nav__item:focus-within>.primary-nav__toggle i,.primary-nav__item.is-open>.primary-nav__toggle i{transform:rotate(180deg)}
+.primary-nav__item:hover,.primary-nav__item:focus-within,.primary-nav__item.is-open,.primary-nav__item:hover>a,.primary-nav__item:focus-within>a,.primary-nav__item.is-open>a{background:var(--agrowoo-green)!important;color:var(--agrowoo-white)!important}
+.primary-nav__item:hover>.primary-nav__toggle,.primary-nav__item:focus-within>.primary-nav__toggle,.primary-nav__item.is-open>.primary-nav__toggle{color:var(--agrowoo-white)}
+.primary-nav__submenu{position:absolute;top:calc(100% + 10px);left:0;display:grid;min-width:220px;padding:8px;border:1px solid rgba(16,38,28,.1);border-radius:16px;background:var(--agrowoo-white);box-shadow:0 16px 36px rgba(16,38,28,.16);opacity:0;visibility:hidden;transform:translateY(-6px);transition:opacity .18s ease,visibility .18s ease,transform .18s ease}
+.primary-nav__submenu a{display:flex!important;align-items:center;min-height:48px!important;padding:8px 13px!important;border-radius:10px!important;background:transparent!important;color:var(--agrowoo-ink)!important}
+.primary-nav__submenu a:hover,.primary-nav__submenu a:focus-visible{background:var(--agrowoo-mist)!important;color:var(--agrowoo-green)!important}
+.primary-nav__item:hover>.primary-nav__submenu,.primary-nav__item:focus-within>.primary-nav__submenu,.primary-nav__item.is-open>.primary-nav__submenu{opacity:1;visibility:visible;transform:translateY(0)}
+.search-button,.nav-menu-button{display:grid;width:48px;height:48px;min-height:48px;place-items:center;padding:0!important;border-radius:50%}
+.nav-menu-button{display:none;border:0;background:var(--agrowoo-mist);color:var(--agrowoo-ink);cursor:pointer}
+
+@media(max-width:820px){
+  .site-header{grid-template-columns:1fr auto}
+  .primary-nav{position:absolute;top:calc(100% + 10px);right:0;left:0;display:none;gap:8px;padding:12px;border:1px solid rgba(16,38,28,.1);border-radius:18px;background:rgba(255,255,255,.99);box-shadow:0 16px 36px rgba(16,38,28,.16)}
+  .primary-nav.is-open{display:grid}
+  .primary-nav>a,.primary-nav__item{width:100%;min-height:48px}
+  .primary-nav>a{justify-content:flex-start;border-radius:12px!important}
+  .primary-nav__item{display:grid;grid-template-columns:1fr 48px;border-radius:12px}
+  .primary-nav__item>a{border-radius:12px 0 0 12px!important}
+  .primary-nav__toggle{width:48px;min-width:48px;border-radius:0 12px 12px 0}
+  .primary-nav__submenu{position:static;grid-column:1/-1;display:none;min-width:0;margin:0 8px 8px;padding:4px;border:0;border-radius:10px;background:rgba(246,247,246,.82);box-shadow:none;opacity:1;visibility:visible;transform:none}
+  .primary-nav__item:hover>.primary-nav__submenu,.primary-nav__item:focus-within>.primary-nav__submenu{display:none}
+  .primary-nav__item.is-open>.primary-nav__submenu{display:grid}
+  .primary-nav__submenu a{min-height:48px!important}
+  .nav-menu-button{display:grid}
+  .header-actions{gap:8px}
+  .explore-button{display:none!important}
+}

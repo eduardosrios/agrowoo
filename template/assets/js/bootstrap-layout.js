@@ -1,0 +1,101 @@
+(function () {
+  'use strict';
+
+  var surfaces = document.querySelectorAll('main > section, footer.footer-section-1, footer.footer-section-2');
+  if (!surfaces.length) return;
+
+  var skipped = '.reference-controls,.simplebar-wrapper,.simplebar-mask,.simplebar-offset,.simplebar-content-wrapper,.simplebar-content';
+  var groups = [];
+
+  function columnClasses(count) {
+    if (count === 2) return ['col-12', 'col-md-6'];
+    if (count === 3) return ['col-12', 'col-md-6', 'col-xl-4'];
+    if (count === 4) return ['col-12', 'col-sm-6', 'col-xl-3'];
+    return ['col-12', 'col-sm-6', 'col-xl-3'];
+  }
+
+  function isLayoutGroup(node) {
+    if (node.matches(skipped) || node.closest(skipped)) return false;
+    if (node.children.length < 2 || getComputedStyle(node).display !== 'grid') return false;
+    return Array.prototype.some.call(node.children, function (child) {
+      return /^(ARTICLE|ASIDE|DIV|FIGURE|LI)$/.test(child.tagName) && !child.matches(skipped);
+    });
+  }
+
+  Array.prototype.forEach.call(surfaces, function (section) {
+    section.classList.add('container-fluid', 'agrowoo-bootstrap-section');
+    if (!section.classList.contains('service-label-strip-73') && !section.classList.contains('category-shelf-75') && !section.classList.contains('honey-benefits-78') && !section.classList.contains('tech-statement-80') && !section.classList.contains('innovation-panel-81') && !section.classList.contains('solution-panel-82') && !section.classList.contains('offer-cards-84') && !section.classList.contains('season-tips-87') && !section.classList.contains('faq-showcase-88') && !section.classList.contains('commitment-story-89') && !section.classList.contains('impact-checklist-90') && !section.classList.contains('newsletter-band-92') && !section.classList.contains('drone-offers-93') && !section.classList.contains('produce-hero-94') && !section.classList.contains('service-awards-95') && !section.classList.contains('projects-grid-96') && !section.classList.contains('latest-blog-97')) {
+      section.classList.add('px-0');
+    }
+    Array.prototype.forEach.call(section.querySelectorAll('*'), function (node) {
+      if (!isLayoutGroup(node)) return;
+      groups.push({
+        node: node,
+        children: Array.prototype.filter.call(node.children, function (child) {
+          return !child.matches(skipped);
+        }),
+        columns: []
+      });
+    });
+  });
+
+  var geometryProperties = ['width', 'max-width', 'margin-top', 'margin-right', 'margin-bottom', 'margin-left', 'padding-left', 'padding-right'];
+
+  function geometry(node) {
+    var style = getComputedStyle(node);
+    return geometryProperties.reduce(function (values, property) {
+      values[property] = style.getPropertyValue(property);
+      return values;
+    }, {});
+  }
+
+  function copyGeometry(node, values) {
+    geometryProperties.forEach(function (property) {
+      node.style.setProperty(property, values[property], 'important');
+    });
+  }
+
+  function clearBootstrapGeometry(group) {
+    group.node.classList.remove('row', 'g-4', 'd-grid', 'agrowoo-bootstrap-grid');
+    ['width', 'max-width', 'margin-top', 'margin-right', 'margin-bottom', 'margin-left', 'padding-left', 'padding-right'].forEach(function (property) {
+      group.node.style.removeProperty(property);
+    });
+    group.children.forEach(function (child, index) {
+      group.columns[index].forEach(function (className) { child.classList.remove(className); });
+      child.classList.remove('agrowoo-bootstrap-col');
+      ['width', 'max-width', 'margin-top', 'padding-left', 'padding-right', 'flex'].forEach(function (property) {
+        child.style.removeProperty(property);
+      });
+    });
+  }
+
+  function applyBootstrapLayout() {
+    groups.forEach(function (group) {
+      if (group.columns.length) clearBootstrapGeometry(group);
+      var groupStyle = geometry(group.node);
+      var childStyles = group.children.map(function (child) { return geometry(child); });
+      group.columns = group.children.map(function () { return columnClasses(group.children.length); });
+
+      group.node.classList.add('row', 'g-4', 'd-grid', 'agrowoo-bootstrap-grid');
+      copyGeometry(group.node, groupStyle);
+      group.children.forEach(function (child, index) {
+        group.columns[index].forEach(function (className) { child.classList.add(className); });
+        child.classList.add('agrowoo-bootstrap-col');
+        copyGeometry(child, childStyles[index]);
+        child.style.setProperty('flex', '0 0 auto', 'important');
+      });
+    });
+  }
+
+  var pending = false;
+  window.addEventListener('resize', function () {
+    if (pending) return;
+    pending = true;
+    window.requestAnimationFrame(function () {
+      pending = false;
+      applyBootstrapLayout();
+    });
+  }, { passive: true });
+
+  applyBootstrapLayout();
+}());
