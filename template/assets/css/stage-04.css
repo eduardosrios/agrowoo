@@ -81,6 +81,8 @@ html body main .brand-mark:not(#stage-four-never),html body main .brand-mark spa
 @media(max-width:820px){body .brand-mark,body .brand-mark span,html body main .brand-mark:not(#stage-four-never),html body main .brand-mark span:not(#stage-four-never){font-size:24px!important}.brand-mark img{width:30px;height:30px;flex-basis:30px}}
 
 .soil-quote,.farm-process,.resilient-platform,.agri-services,.trust-farmers,.farmer-testimonial,.smart-tools,.upcoming-event-58,.agrid-benefits-60,.smart-solution-70,.service-awards-95,.projects-grid-96,.latest-blog-97,.farm-solutions-99,.support-faq-100,.world-services-101,.fresh-features-107,.selling-partners-108{background:var(--agrowoo-mist)!important;color:var(--agrowoo-ink)!important}
+.soil-quote>img{height:155px;bottom:-26px}
+.soil-quote__author{position:relative;z-index:1}
 .support-grid,.remarkable-position,.market-categories,.impact-map-67,.assurance-bar-76,.assurance-row-77,.organic-values-79,.newsletter-band-92{background:var(--pale-green)!important;color:var(--agrowoo-ink)!important}
 .weekly-sale-53,.farm-revolution-62{background:var(--agrowoo-lime)!important;color:var(--agrowoo-ink)!important}
 
