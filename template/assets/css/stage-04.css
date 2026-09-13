@@ -94,6 +94,9 @@ html body main .brand-mark:not(#stage-four-never),html body main .brand-mark spa
 @media(max-width:510px){.solutions-carousel__all,.newsletter-band-92__form button{min-height:48px!important}}
 
 .footer-section-1__links a,.footer-section-2__column a{display:flex!important}
+.footer-section-1__social a i,.footer-section-2__social a i{font-family:"Font Awesome 7 Brands"!important;font-weight:400!important;font-style:normal}
+.footer-section-1__social a:nth-child(1) i::before{content:"\f39e"}.footer-section-1__social a:nth-child(2) i::before{content:"\e61f"}.footer-section-1__social a:nth-child(3) i::before{content:"\f0e1"}.footer-section-1__social a:nth-child(4) i::before{content:"\f16d"}
+.footer-section-2__social a:nth-child(1) i::before{content:"\f39e"}.footer-section-2__social a:nth-child(2) i::before{content:"\f0e1"}.footer-section-2__social a:nth-child(3) i::before{content:"\f16d"}
 
 /* Section 18 keeps its source card geometry while Simplebar owns the internal horizontal scroll. */
 .solutions-carousel__rail[data-simplebar]{display:block!important;overflow:hidden!important;margin-top:68px;padding:0!important;scroll-snap-type:none!important}
