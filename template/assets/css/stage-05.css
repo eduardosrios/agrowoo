@@ -1,0 +1,49 @@
+/* Stage 05 motion layer: existing elements only, with an identical static fallback. */
+@media (prefers-reduced-motion: no-preference) {
+  html.stage-five-motion .stage-five-reveal {
+    opacity: 0;
+    transform: translateY(28px);
+    transition: opacity 520ms ease, transform 620ms cubic-bezier(.2,.75,.25,1);
+  }
+
+  html.stage-five-motion .stage-five-reveal.is-revealed {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .fields-carousel-152__track.is-shifting,
+  .product-carousel-186.is-shifting .product-carousel-186__track {
+    opacity: .62;
+    transform: translateX(-6px) scale(.992);
+    transition: opacity 170ms ease, transform 170ms ease;
+  }
+
+  .pastoral-hero-187__hero.is-changing .pastoral-hero-187__hero-content {
+    opacity: .3;
+    transform: translateY(10px);
+    transition: opacity 140ms ease, transform 140ms ease;
+  }
+
+  .pastoral-hero-187__hero-content {
+    transition: opacity 220ms ease, transform 220ms ease;
+  }
+
+  .impact-map-67__marker {
+    animation: stage-five-map-pulse 3.8s ease-in-out infinite;
+  }
+
+  .impact-map-67__marker:nth-child(3n) { animation-delay: .7s; }
+  .impact-map-67__marker:nth-child(4n) { animation-delay: 1.3s; }
+}
+
+.product-carousel-186__arrow:focus-visible,
+.fields-carousel-152__controls button:focus-visible,
+.pastoral-hero-187__arrows button:focus-visible {
+  outline: 3px solid var(--agrowoo-lime);
+  outline-offset: 4px;
+}
+
+@keyframes stage-five-map-pulse {
+  0%, 100% { opacity: .55; transform: translate(-50%, -50%) scale(1); }
+  50% { opacity: 1; transform: translate(-50%, -50%) scale(1.24); }
+}
