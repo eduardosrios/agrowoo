@@ -4,7 +4,7 @@
   var reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   function addRevealMotion() {
-    if (reducedMotion || !('IntersectionObserver' in window)) return;
+    if (reducedMotion) return;
     var targets = document.querySelectorAll([
       '.hero-section', '.hero-section-2', '.impact-map-67', '.dronex-72',
       '.fields-carousel-152', '.product-carousel-186', '.partner-story-193',
@@ -12,15 +12,10 @@
     ].join(','));
     if (!targets.length) return;
     document.documentElement.classList.add('stage-five-motion');
-    targets.forEach(function (target) { target.classList.add('stage-five-reveal'); });
-    var observer = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (!entry.isIntersecting) return;
-        entry.target.classList.add('is-revealed');
-        observer.unobserve(entry.target);
-      });
-    }, { threshold: 0.12 });
-    targets.forEach(function (target) { observer.observe(target); });
+    targets.forEach(function (target) {
+      target.classList.add('stage-five-reveal');
+      window.requestAnimationFrame(function () { target.classList.add('is-revealed'); });
+    });
   }
 
   function rotateFields() {
