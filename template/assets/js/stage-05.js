@@ -47,6 +47,41 @@
     controls[1].addEventListener('click', function () { shift('next'); });
   }
 
+  function rotateExistingRails() {
+    [
+      { root: '.category-rail-116', rail: '.category-rail-116__grid', item: '.category-rail-116__item', controls: '.category-rail-116__controls button' },
+      { root: '.best-seller-118', rail: '.best-seller-118__grid', item: '.best-seller-118__item', controls: '.best-seller-118__controls button' },
+      { root: '.brand-rail-119', rail: '.brand-rail-119__logos', item: '.brand-rail-119__logo', controls: '.brand-rail-119__controls button' },
+      { root: '.projects-carousel-138', rail: '.projects-carousel-138__grid', item: '.projects-carousel-138__card', controls: '.projects-carousel-138__controls button' },
+      { root: '.agri-gallery-144', rail: '.agri-gallery-144__gallery', item: '.agri-gallery-144__tile', controls: '.agri-gallery-144__controls button' },
+      { root: '.insights-carousel-154', rail: '.insights-carousel-154__track', item: '.insights-carousel-154__card', controls: '.insights-carousel-154__controls button' },
+      { root: '.farm-market-165', rail: '.farm-market-165__cards', item: '.farm-market-165__card', controls: '.farm-market-165__arrow' }
+    ].forEach(function (config) {
+      var root = document.querySelector(config.root);
+      if (!root) return;
+      var rail = root.querySelector(config.rail);
+      var controls = root.querySelectorAll(config.controls);
+      if (!rail || controls.length < 2 || rail.querySelectorAll(config.item).length < 2) return;
+      var locked = false;
+      rail.classList.add('stage-five-rail');
+      function shift(direction) {
+        if (locked) return;
+        locked = true;
+        rail.classList.add('is-shifting');
+        window.setTimeout(function () {
+          if (direction === 'next') rail.appendChild(rail.querySelector(config.item));
+          else rail.insertBefore(rail.querySelectorAll(config.item)[rail.querySelectorAll(config.item).length - 1], rail.querySelector(config.item));
+          window.requestAnimationFrame(function () {
+            rail.classList.remove('is-shifting');
+            locked = false;
+          });
+        }, reducedMotion ? 0 : 170);
+      }
+      controls[0].addEventListener('click', function () { shift('previous'); });
+      controls[1].addEventListener('click', function () { shift('next'); });
+    });
+  }
+
   function rotateProducts() {
     var root = document.querySelector('.product-carousel-186');
     if (!root) return;
@@ -154,6 +189,7 @@
   document.addEventListener('DOMContentLoaded', function () {
     addRevealMotion();
     rotateFields();
+    rotateExistingRails();
     rotateProducts();
     rotatePastoralHero();
     animateDronexMetrics();

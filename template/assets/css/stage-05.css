@@ -12,6 +12,7 @@
   }
 
   .fields-carousel-152__track.is-shifting,
+  .stage-five-rail.is-shifting,
   .product-carousel-186.is-shifting .product-carousel-186__track {
     opacity: .62;
     transform: translateX(-6px) scale(.992);
@@ -34,6 +35,10 @@
 
   .impact-map-67__marker:nth-child(3n) { animation-delay: .7s; }
   .impact-map-67__marker:nth-child(4n) { animation-delay: 1.3s; }
+}
+
+.stage-five-rail {
+  transition: opacity 170ms ease, transform 170ms ease;
 }
 
 .product-carousel-186__arrow:focus-visible,
