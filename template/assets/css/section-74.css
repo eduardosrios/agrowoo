@@ -25,7 +25,7 @@
   margin: 0;
   color: #ffffff;
   font: 700 clamp(26px, 4.3vw, 54px)/1 'Manrope', sans-serif;
-  letter-spacing: clamp(7px, 1.8vw, 22px);
+  letter-spacing: clamp(16px, 1.8vw, 22px);
   text-transform: uppercase;
   transform: translateX(-45%);
 }
