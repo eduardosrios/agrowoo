@@ -55,6 +55,7 @@
       { root: '.projects-carousel-138', rail: '.projects-carousel-138__grid', item: '.projects-carousel-138__card', controls: '.projects-carousel-138__controls button' },
       { root: '.agri-gallery-144', rail: '.agri-gallery-144__gallery', item: '.agri-gallery-144__tile', controls: '.agri-gallery-144__controls button' },
       { root: '.insights-carousel-154', rail: '.insights-carousel-154__track', item: '.insights-carousel-154__card', controls: '.insights-carousel-154__controls button' },
+      { root: '.produce-catalog', rail: '.produce-catalog__grid', item: '.produce-catalog__grid > article', controls: '.produce-catalog__tabs span button' },
       { root: '.farm-market-165', rail: '.farm-market-165__cards', item: '.farm-market-165__card', controls: '.farm-market-165__arrow' }
     ].forEach(function (config) {
       var root = document.querySelector(config.root);
