@@ -121,6 +121,7 @@ body .brand-mark,body .brand-mark span,.footer-section-2__brand a{font-size:32px
 
 .primary-nav{gap:8px}
 .primary-nav>a,.primary-nav__item{min-height:48px;border-radius:999px;background:var(--agrowoo-mist)}
+.primary-nav>a,.primary-nav__item>a{white-space:nowrap}
 .primary-nav>a{display:inline-flex!important;align-items:center;padding:0 18px!important}
 .primary-nav__item{position:relative;display:flex;align-items:stretch}
 .primary-nav__item>a{display:inline-flex!important;align-items:center;padding:0 8px 0 18px!important;border-radius:999px 0 0 999px!important;background:transparent!important}
