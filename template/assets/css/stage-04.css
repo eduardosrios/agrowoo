@@ -153,3 +153,4 @@ body .brand-mark,body .brand-mark span,.footer-section-2__brand a{font-size:32px
   .header-actions{gap:8px}
   .explore-button{display:none!important}
 }
+body :where(p,a,span,strong,small,b,label,li,blockquote,summary,button,input,select,textarea,option){font-family:Manrope,Arial,sans-serif!important;font-size:16px!important;line-height:1.5}body :where(button,input,select,textarea){min-height:48px}body :where(a,button,input,select,textarea):focus-visible{outline:3px solid #c8f359;outline-offset:3px}
