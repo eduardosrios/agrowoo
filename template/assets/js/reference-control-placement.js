@@ -26,6 +26,8 @@
     var width = controlBox.width;
     var height = controlBox.height;
     var inset = 16;
+    var viewportInset = window.innerWidth <= 700 ? 8 : inset;
+    var viewportMaxX = Math.max(viewportInset, document.documentElement.clientWidth - width - viewportInset);
     var maxX = Math.max(inset, parentBox.width - width - inset);
     var maxY = Math.max(inset, parentBox.height - height - inset);
     var actions = Array.prototype.slice.call(parent.querySelectorAll('a, button, input, select, textarea, summary'))
@@ -35,7 +37,7 @@
 
     function add(x, y) {
       var candidate = {
-        left: parentBox.left + Math.max(inset, Math.min(maxX, x)),
+        left: Math.max(viewportInset, Math.min(viewportMaxX, parentBox.left + Math.max(inset, Math.min(maxX, x)))),
         top: parentBox.top + Math.max(inset, Math.min(maxY, y))
       };
       candidate.right = candidate.left + width;
