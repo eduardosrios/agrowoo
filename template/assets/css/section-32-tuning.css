@@ -1,0 +1,5 @@
+.remarkable-position::after { inset-inline: 6%; }
+.remarkable-position__eyebrow { margin-top: 27px; margin-bottom: 46px; }
+.remarkable-position__copy { max-width: 760px; }
+.remarkable-position__intro a { margin-top: 87px; }
+.remarkable-position__tiles { grid-template-columns: repeat(3, 340px); }

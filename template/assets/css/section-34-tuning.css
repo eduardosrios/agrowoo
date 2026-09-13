@@ -1,0 +1,8 @@
+.top-picks header { position: relative; }
+.top-picks header > i { margin-right: auto; margin-left: auto; }
+.top-picks header::before,
+.top-picks header::after { position: absolute; top: 52px; width: 330px; border-top: 1px solid #ffffff; content: ""; }
+.top-picks header::before { left: calc(50% - 600px); }
+.top-picks header::after { right: calc(50% - 600px); }
+.top-picks__grid { margin-top: 66px; }
+@media (max-width: 820px) { .top-picks header::before, .top-picks header::after { display: none; } }

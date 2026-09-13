@@ -1,0 +1,14 @@
+.farm-tradition__inner { grid-template-columns: 340px 1fr; gap: 106px; }
+.farm-tradition__copy { padding-top: 18px; }
+.farm-tradition__copy h2 { margin-bottom: 24px; font-size: 33px; }
+.farm-tradition__copy > p:not(.farm-tradition__eyebrow) { font-size: 14px; }
+.farm-tradition__copy ul { gap: 13px; margin-bottom: 30px; }
+.farm-tradition__stats { top: 257px; bottom: auto; height: 156px; }
+.farm-tradition__stats i { font-size: 34px; }
+.farm-tradition__stats strong { font-size: 30px; }
+.farm-tradition__stats span { font-size: 11px; }
+@media (max-width: 820px) {
+  .farm-tradition__inner { grid-template-columns: 1fr; gap: 45px; }
+  .farm-tradition__copy { padding-top: 0; }
+  .farm-tradition__stats { top: auto; height: auto; }
+}
