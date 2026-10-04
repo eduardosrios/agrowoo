@@ -30,7 +30,10 @@
     var viewportMaxX = Math.max(viewportInset, document.documentElement.clientWidth - width - viewportInset);
     var maxX = Math.max(inset, parentBox.width - width - inset);
     var maxY = Math.max(inset, parentBox.height - height - inset);
-    var actions = Array.prototype.slice.call(parent.querySelectorAll('a, button, input, select, textarea, summary'))
+    var protectedSelector = parent.classList.contains('section-repair')
+      ? 'a, button, input, select, textarea, summary, h2, h3, p, label, .garden-stats-147__metric, .brand-rail-119__logo'
+      : 'a, button, input, select, textarea, summary';
+    var actions = Array.prototype.slice.call(parent.querySelectorAll(protectedSelector))
       .filter(function (node) { return !node.closest('.reference-controls') && visible(node); })
       .map(function (node) { return node.getBoundingClientRect(); });
     var candidates = [];
