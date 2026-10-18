@@ -1,0 +1,73 @@
+.reference-controls--grouped { display: grid !important; }
+.reference-controls--grouped > .reference-controls__button {
+  position: static !important;
+  inset: auto !important;
+  transform: none !important;
+  display: grid !important;
+  place-items: center !important;
+  box-sizing: border-box !important;
+  width: var(--comparison-control-size) !important;
+  height: var(--comparison-control-size) !important;
+  min-width: var(--comparison-control-size) !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border-radius: 50% !important;
+  font-size: var(--comparison-control-font) !important;
+}
+.reference-controls--grouped > :nth-child(1) { grid-column: 1; grid-row: 1; }
+.reference-controls--grouped > :nth-child(2) { grid-column: 2; grid-row: 1; }
+.reference-controls--grouped > :nth-child(3) { grid-column: 1; grid-row: 2; }
+.reference-controls--grouped > :nth-child(4) { grid-column: 2; grid-row: 2; }
+
+/* Category-link colours must not leak into its two reference links. */
+.category-shelf-75 > .reference-controls--grouped > a.reference-controls__button {
+  color: #fff !important;
+  border-color: #fff !important;
+}
+
+/* Separate class prevents newsletter/product button rules affecting the badge. */
+.reference-controls--grouped > .reference-controls__equivalence {
+  grid-column: 3;
+  grid-row: 1 / 3;
+  align-self: center;
+  display: grid;
+  place-items: center;
+  box-sizing: border-box;
+  width: var(--comparison-control-size);
+  height: var(--comparison-control-size);
+  min-width: var(--comparison-control-size);
+  margin: 0;
+  padding: 0;
+  border: 4px solid #fff;
+  border-radius: 50%;
+  background: #ffdf00;
+  color: #171707;
+  opacity: 1;
+  font: 800 16px/1 'Manrope', Arial, sans-serif;
+  letter-spacing: 0;
+  text-align: center;
+  white-space: nowrap;
+}
+
+@media (max-width: 700px) {
+  .reference-controls--grouped > .reference-controls__equivalence {
+    border-width: 3px;
+    font-size: 14px;
+  }
+}
+
+/* This shallow strip needs one compact row above its existing email form. */
+.reference-controls--compact > .reference-controls__button,
+.reference-controls--compact > .reference-controls__equivalence {
+  width: 36px !important;
+  height: 36px !important;
+  min-width: 36px !important;
+  padding: 0 !important;
+  border-width: 3px !important;
+  border-radius: 50% !important;
+  font-size: 12px !important;
+}
+.reference-controls--compact > :nth-child(n) {
+  grid-row: 1;
+  grid-column: auto;
+}

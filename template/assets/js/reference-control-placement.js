@@ -11,7 +11,7 @@
     return a.left < b.right && a.right > b.left && a.top < b.bottom && a.bottom > b.top;
   }
 
-  function place(controls) {
+  function place(controls, compactAttempt) {
     var parent = controls.parentElement;
     if (!parent || !visible(parent)) return;
 
@@ -26,16 +26,19 @@
     var width = controlBox.width;
     var height = controlBox.height;
     var inset = 16;
+    // Its tablet-height strip has only a shallow clear band above the title.
+    if (parent.classList.contains('newsletter-strip-120') &&
+        controls.classList.contains('reference-controls--compact') && parentBox.height < 120) inset = 4;
     var viewportInset = window.innerWidth <= 700 ? 8 : inset;
     var viewportMaxX = Math.max(viewportInset, document.documentElement.clientWidth - width - viewportInset);
     var maxX = Math.max(inset, parentBox.width - width - inset);
     var maxY = Math.max(inset, parentBox.height - height - inset);
-    var protectedSelector = parent.classList.contains('section-repair')
-      ? 'a, button, input, select, textarea, summary, h2, h3, p, label, .garden-stats-147__metric, .brand-rail-119__logo'
+    var protectedSelector = parent.classList.contains('section-repair') || controls.classList.contains('reference-controls--grouped')
+      ? 'a, button, input, select, textarea, summary, h1, h2, h3, p, label, .garden-stats-147__metric, .brand-rail-119__logo'
       : 'a, button, input, select, textarea, summary';
     var actions = Array.prototype.slice.call(parent.querySelectorAll(protectedSelector))
       .filter(function (node) { return !node.closest('.reference-controls') && visible(node); })
-      .map(function (node) { return node.getBoundingClientRect(); });
+      .map(function (node) { return { box: node.getBoundingClientRect(), weight: node.matches('a, button, input, select, textarea, summary') ? 1000 : 1 }; });
     var candidates = [];
 
     function add(x, y) {
@@ -66,7 +69,7 @@
     var lowest = Infinity;
     candidates.some(function (candidate) {
       var collisions = actions.reduce(function (count, action) {
-        return count + (overlaps(candidate, action) ? 1 : 0);
+        return count + (overlaps(candidate, action.box) ? action.weight : 0);
       }, 0);
       if (collisions < lowest) {
         lowest = collisions;
@@ -75,17 +78,40 @@
       return collisions === 0;
     });
 
+    if (lowest > 0 && controls.classList.contains('reference-controls--grouped') &&
+        !controls.classList.contains('reference-controls--compact') && !compactAttempt) {
+      controls.classList.add('reference-controls--compact');
+      controls.style.setProperty('--comparison-control-size', '36px');
+      controls.style.setProperty('--comparison-control-font', '12px');
+      controls.style.setProperty('grid-template-columns', 'repeat(5,36px)', 'important');
+      controls.style.setProperty('grid-template-rows', '36px', 'important');
+      Array.prototype.forEach.call(controls.children, function (button) {
+        ['width', 'height', 'min-width', 'min-height'].forEach(function (property) { button.style.setProperty(property, '36px', 'important'); });
+        if (button.classList.contains('reference-controls__button')) button.style.setProperty('font-size', '12px', 'important');
+      });
+      return place(controls, true);
+    }
+
+    if (lowest >= 1000 && controls.classList.contains('reference-controls--compact') && compactAttempt !== 2) {
+      // A narrow gap between links can fit the small two-row arrangement.
+      controls.classList.remove('reference-controls--compact');
+      controls.style.setProperty('grid-template-columns', 'repeat(3,36px)', 'important');
+      controls.style.setProperty('grid-template-rows', 'repeat(2,36px)', 'important');
+      return place(controls, 2);
+    }
+
     controls.style.top = Math.round(best.top - parentBox.top) + 'px';
     controls.style.left = Math.round(best.left - parentBox.left) + 'px';
     controls.dataset.controlPlacement = lowest === 0 ? 'clear' : 'least-overlap';
   }
 
   function placeAll() {
-    Array.prototype.forEach.call(document.querySelectorAll('.reference-controls'), place);
+    Array.prototype.forEach.call(document.querySelectorAll('.reference-controls'), function (controls) { place(controls, false); });
   }
 
   function schedule() {
-    window.requestAnimationFrame(placeAll);
+    // Layout adapters also run on resize. Measure after their frame has settled.
+    window.requestAnimationFrame(function () { window.requestAnimationFrame(placeAll); });
   }
 
   if (document.readyState === 'complete') {
