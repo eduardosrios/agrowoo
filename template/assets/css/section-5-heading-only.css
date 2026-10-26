@@ -1,0 +1,3 @@
+/* Preserve the platform heading without the removed surrounding content. */
+#resilient-platform { padding: 24px 7.5% 26px; }
+#resilient-platform h2 { margin: 0 auto; }
