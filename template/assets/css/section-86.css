@@ -5,3 +5,18 @@
 @media (min-width:821px){body .services-carousel-86__card p{margin-top:9px;margin-bottom:22px}body .services-carousel-86__card a{margin-top:-29px}}
 @media (min-width:821px){body .services-carousel-86__track{align-items:flex-start}body .services-carousel-86__card:first-child a,body .services-carousel-86__card:nth-child(3) a{display:none}}
 @media (min-width:821px){body .services-carousel-86__card{box-sizing:border-box;min-height:0;height:469px}body .services-carousel-86__card:nth-child(2){height:494px}}
+
+/* Preserve this carousel's own surfaces and image shape on desktop. */
+@media (min-width:821px){
+  html body main .services-carousel-86 { overflow:clip; background:#ebf3e6; color:#000; }
+  html body main .services-carousel-86 h2,
+  html body main .services-carousel-86__card h3,
+  html body main .services-carousel-86__card p { color:#000; }
+  html body main .services-carousel-86 h2 { width:calc(100% - 44px); font-weight:600; letter-spacing:0; }
+  html body main .services-carousel-86__card h3 { font-weight:600; letter-spacing:-.3px; }
+  html body main .services-carousel-86 .services-carousel-86__card p:not(#stage-four-never) { font-size:14.8px!important; line-height:23px!important; }
+  html body main .services-carousel-86__card { background:#fff; }
+  html body main .services-carousel-86__card:nth-child(2) img { clip-path:shape(from 24px 0, hline to calc(100% - 24px), curve to 100% 24px with 100% 0, vline to calc(100% - 29px), curve to calc(100% - 24px) calc(100% - 9px) with 100% calc(100% - 5px), line to 20px 78%, curve to 0 calc(78% - 20px) with 0 78%, vline to 24px, curve to 24px 0 with 0 0, close); }
+  html body main .services-carousel-86__card:nth-child(2) a { display:grid; flex:none; width:53px; height:53px; min-height:53px; margin-top:-27px; position:relative; background:#075c4e; color:#fff; }
+  html body main .services-carousel-86__card:nth-child(2) a i { transform:rotate(-45deg); font-size:23px; }
+}
