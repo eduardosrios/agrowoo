@@ -1,0 +1,26 @@
+/* Official text font. Manrope provides native weights through 800, not 900. */
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400..800&display=swap');
+
+:root {
+  --font-body: 'Manrope', sans-serif;
+  --font-display: 'Manrope', sans-serif;
+  --bs-font-sans-serif: 'Manrope', sans-serif;
+  --bs-font-monospace: 'Manrope', sans-serif;
+  --bs-body-font-family: 'Manrope', sans-serif;
+}
+
+html,
+body,
+button,
+input,
+select,
+textarea,
+option,
+optgroup,
+code,
+kbd,
+pre,
+samp,
+svg text {
+  font-family: 'Manrope', sans-serif;
+}

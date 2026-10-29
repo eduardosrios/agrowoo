@@ -2,7 +2,7 @@
 html body main .restored-section { box-sizing: border-box; height: auto; overflow: visible; }
 html body main .restored-section :is(article, figure, div) { min-width: 0; }
 html body main .restored-section :is(p,a,span,strong,small,b,label,button):not(#restored-type) {
-  font-family: Manrope, Arial, sans-serif !important;
+  font-family: 'Manrope', sans-serif !important;
 }
 
 #eco-transition { padding: 0 0 28px; background: #fff; }
@@ -48,8 +48,8 @@ html body main #resilient-platform .resilient-platform__next p { margin: 31px 0 
 
 #agri-services { padding: 170px 9.375% 152px; background: #f8f7f2; }
 html body main #agri-services .agri-services__heading p { font-size: 30px !important; line-height: 1 !important; }
-html body main #agri-services .agri-services__heading h2 { font-family: 'Amatic SC', sans-serif !important; font-size: clamp(42px,4vw,90px); line-height: 1.1; font-weight: 700; }
-html body main #agri-services .agri-services__heading em { font-family: 'Amatic SC', sans-serif !important; }
+html body main #agri-services .agri-services__heading h2 { font-family: 'Manrope', sans-serif !important; font-size: clamp(42px,4vw,90px); line-height: 1.1; font-weight: 700; }
+html body main #agri-services .agri-services__heading em { font-family: 'Manrope', sans-serif !important; }
 #agri-services .agri-services__cards { max-width: none; gap: 42px; margin-top: 85px; }
 #agri-services .agri-services__cards article { padding-top: 0; }
 #agri-services .agri-services__label { min-height: 162px; margin: 0 62px -92px; padding: 38px 20px; box-shadow: none; }
@@ -67,7 +67,7 @@ html body main #agri-services .agri-services__label small { font-size: clamp(16p
 #service-gallery .service-gallery__partners { padding: 269px 21px 267px 0; }
 html body main #service-gallery .service-gallery__partners > p { font-size: 19px !important; letter-spacing: 2px; font-weight: 700; }
 #service-gallery .service-gallery__partners > div { margin-top: 70px; }
-html body main #service-gallery .service-gallery__partners span { font-family: Georgia,serif !important; font-size: 39px !important; }
+html body main #service-gallery .service-gallery__partners span { font-family: 'Manrope', sans-serif !important; font-size: 39px !important; }
 .service-gallery__partners span i { font-size: .8em; }
 #service-gallery .service-gallery__intro { grid-template-columns: 45% 1fr; gap: 20px; padding: 0 21px 105px 0; }
 #service-gallery .service-gallery__intro h2 { font-size: clamp(38px,3.63vw,63px); line-height: 1.5; letter-spacing: -.7px; }
@@ -93,9 +93,9 @@ html body main #service-gallery .service-gallery__cards p { font-size: 20px !imp
 
 #fresh-products { padding: 122px 8% 122px; background: #fff; color: #0c0c0c; }
 .fresh-products__heading { text-align: center; }
-html body main #fresh-products .fresh-products__heading p { display: inline-block; margin: 0; padding: 5px 12px; border-radius: 30px; background: #f2f2f2; font-family: monospace !important; font-size: 15px !important; }
-.fresh-products__heading h2 { margin: 15px 0 36px; font: 400 clamp(38px,4.45vw,68px)/1.15 Georgia,serif; }
-html body main #fresh-products .fresh-products__heading h2 { font-family: Georgia,serif !important; }
+html body main #fresh-products .fresh-products__heading p { display: inline-block; margin: 0; padding: 5px 12px; border-radius: 30px; background: #f2f2f2; font-family: 'Manrope', sans-serif !important; font-size: 15px !important; }
+.fresh-products__heading h2 { margin: 15px 0 36px; font: 400 clamp(38px,4.45vw,68px)/1.15 'Manrope', sans-serif; }
+html body main #fresh-products .fresh-products__heading h2 { font-family: 'Manrope', sans-serif !important; }
 .fresh-products__filters { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; margin-bottom: 40px; }
 html body main #fresh-products .fresh-products__filters button { display: inline-flex; align-items: center; justify-content: center; gap: 12px; min-height: 44px !important; padding: 10px 16px; border: 0; border-radius: 8px; color: #111; background: #f2f2f2; font-size: 16px !important; }
 .fresh-products__filters button[aria-pressed="true"] { background: #f2d500 !important; }

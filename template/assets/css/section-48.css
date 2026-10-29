@@ -1,6 +1,6 @@
 
 /* Section-local geometry and typography; excluded from automatic grid conversion. */
-html body main #garden-process.section-repair.garden-process { height:calc(var(--repair-unit) * 1633) !important; overflow:hidden !important; background:#ffffff !important; color:#075c3f !important; font-family:Arial,Helvetica,sans-serif !important; }
+html body main #garden-process.section-repair.garden-process { height:calc(var(--repair-unit) * 1633) !important; overflow:hidden !important; background:#ffffff !important; color:#075c3f !important; font-family:'Manrope', sans-serif !important; }
 html body main #garden-process.section-repair .garden-process__tail { position:relative !important; height:calc(var(--repair-unit) * 610) !important; overflow:hidden !important; background:#ffffff !important; border-radius:0 0 50% 50%/0 0 3% 3% !important; }
 html body main #garden-process.section-repair .garden-process__benefits { position:absolute !important; top:calc(var(--repair-unit) * 95) !important; left:calc(var(--repair-unit) * 117) !important; width:calc(var(--repair-unit) * 500) !important; }
 html body main #garden-process.section-repair .garden-process__benefits article { display:grid !important; grid-template-columns:calc(var(--repair-unit) * 58) 1fr !important; gap:calc(var(--repair-unit) * 18) !important; margin-bottom:calc(var(--repair-unit) * 51) !important; }

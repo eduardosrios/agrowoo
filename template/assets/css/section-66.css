@@ -1,5 +1,5 @@
 
-.produce-experts-66{height:1092px;background:#ffffff;color:#075c3f;font-family:"DM Sans",Arial,sans-serif}
+.produce-experts-66{height:1092px;background:#ffffff;color:#075c3f;font-family:'Manrope', sans-serif}
 .produce-experts-66__process{display:grid;grid-template-columns:repeat(3,310px);gap:17px;width:964px;height:317px;margin:0 auto;padding-top:2px}
 .produce-experts-66__process article{height:200px;padding:26px 29px;background:#ffffff;position:relative}
 .produce-experts-66__process b{position:absolute;top:25px;right:28px;font-size:33px;font-weight:400;line-height:1}
@@ -8,8 +8,8 @@
 .produce-experts-66__canvas{height:664px;padding:111px calc((100% - 964px)/2) 0;background:#ffffff}
 .produce-experts-66__heading{display:flex;align-items:start;justify-content:space-between;height:142px;border-bottom:1px solid #c8f359}
 .produce-experts-66__heading h2{margin:0;font-size:46px;line-height:1.14;font-weight:600;letter-spacing:-1.9px}
-.produce-experts-66__heading em{font-family:"Playfair Display",Georgia,serif;font-weight:500}
-.produce-experts-66__heading button{width:118px;height:118px;margin-top:-8px;border:1px solid #c8f359;border-radius:50%;background:transparent;color:#075c3f;font:500 14px "DM Sans",Arial,sans-serif}
+.produce-experts-66__heading em{font-family:'Manrope', sans-serif;font-weight:500}
+.produce-experts-66__heading button{width:118px;height:118px;margin-top:-8px;border:1px solid #c8f359;border-radius:50%;background:transparent;color:#075c3f;font:500 14px 'Manrope', sans-serif}
 .produce-experts-66__team{display:grid;grid-template-columns:repeat(5,180px);gap:16px;margin-top:59px}
 .produce-experts-66__team article{display:flex;align-items:center;justify-content:center;height:233px;border:1px solid #c8f359;background:#ffffff;font-size:18px}
 .produce-experts-66__team article.is-selected{display:grid;grid-template-rows:177px 55px;padding:0;border:none;overflow:hidden;background:#075c3f}
