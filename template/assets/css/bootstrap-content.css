@@ -1,0 +1,52 @@
+/* Nested Bootstrap rows own layout. Rules here preserve intrinsic card artwork. */
+.hero-layout .grower-card { height:100%; }
+.hero-layout .hero-copy-card { min-height:377px; }
+.hero-layout .hero-mini-grid { min-height:243px; }
+.hero-mini-grid > .row > div > article { min-height:243px; }
+
+:is(#eco-transition,#eco-transition-2b) .eco-transition__stats > .row > div > article { width:100%; }
+#eco-transition-2b .eco-transition-2b__circles > .row > div > .eco-stat { width:calc(100% + 20px); }
+#eco-transition-2b .eco-transition-2b__circles > .row > div:nth-child(2) > .eco-stat { margin-left:-10px; }
+#eco-transition-2b .eco-transition-2b__circles > .row > div:nth-child(3) > .eco-stat { margin-left:-20px; }
+
+/* Full-width section artwork is independent of its native content container. */
+html body main #garden-process.section-repair.garden-process .garden-process__tail {
+  width:100vw !important; height:auto !important; min-height:0 !important;
+  margin-inline:calc(50% - 50vw); padding-block:72px;
+}
+html body main #garden-process.section-repair.garden-process :is(.garden-process__tail-heading,.garden-process__tail-intro,.garden-process__benefits,.garden-process__feature-grid) {
+  position:relative !important; inset:auto !important; width:auto !important; height:auto !important; margin:0 !important;
+}
+html body main #garden-process.section-repair.garden-process .garden-process__benefits article { margin:0 !important; }
+html body main #garden-process.section-repair.garden-process .garden-process__feature-grid > .row > div > * {
+  width:100%; min-height:220px; object-fit:cover;
+}
+html body main #garden-process.section-repair.garden-process .garden-process__feature-grid > .row > div > img { height:260px; }
+html body main #garden-process.section-repair.garden-process .garden-process__feature-grid { overflow:visible !important; }
+html body main #garden-process.section-repair.garden-process .garden-process__round-link[role="img"] { left:calc(50% - 65px) !important; top:auto !important; bottom:70px !important; }
+
+/* The photo remains circular; its Bootstrap column owns only its slot. */
+.farm-solutions-149__visual { max-width:100%; }
+html body main #newsletter-band-92 .newsletter-band-92__card { height:auto !important; }
+
+/* Essential exception: accordion columns animate, native gutters stay untouched. */
+@media(min-width:768px) {
+  #innovation-rail-190 .innovation-rail-190__column {
+    flex:0 0 calc(var(--innovation-collapsed-width) + var(--bs-gutter-x)); min-width:0;
+    transition:flex-basis .65s cubic-bezier(.22,1,.36,1);
+  }
+  #innovation-rail-190 .innovation-rail-190__column.is-active {
+    flex-basis:calc(100% - 3 * (var(--innovation-collapsed-width) + var(--bs-gutter-x)));
+  }
+}
+@media(max-width:991.98px) {
+  #eco-transition-2b .eco-transition-2b__circles > .row > div:nth-child(n) > .eco-stat { width:min(300px,100%); margin-inline:auto; }
+  #eco-transition-2b .eco-transition-2b__circles > .row > div + div > .eco-stat { margin-top:-30px; }
+}
+@media(max-width:700px) {
+  .hero-layout .hero-copy-card { min-height:345px; }
+  .hero-layout .hero-mini-grid,.hero-mini-grid > .row > div > article { min-height:210px; }
+}
+@media(prefers-reduced-motion:reduce) {
+  #innovation-rail-190 .innovation-rail-190__column { transition-duration:.12s; transition-timing-function:linear; }
+}
