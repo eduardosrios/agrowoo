@@ -8,3 +8,19 @@
 @media (min-width:801px){.fresh-products__previous article{padding-top:26px}.fresh-products__previous p{font-size:16px}.fresh-products__grid p{font-size:16px}}
 
 @media (min-width:801px){.fresh-products__previous article{padding-left:15px;padding-right:15px}.fresh-products__previous p{white-space:nowrap}.fresh-products__grid article{padding-left:15px;padding-right:15px}.fresh-products__grid p{white-space:nowrap}}
+
+#fresh-products .fresh-products__footer { text-align:center; }
+html body main #fresh-products .fresh-products__more {
+  display:inline-block;
+  margin:calc(100vw / 887 * 20) 0 0;
+  padding:calc(100vw / 887 * 12) calc(100vw / 887 * 21);
+  border:0;
+  border-radius:4px;
+  background:#4f7e37;
+  color:#fff;
+  font-family:'Manrope', sans-serif;
+  font-size:calc(100vw / 887 * 11)!important;
+  font-weight:700;
+  line-height:1.5;
+  text-decoration:none;
+}
