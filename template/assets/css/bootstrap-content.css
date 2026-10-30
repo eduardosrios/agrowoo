@@ -15,7 +15,15 @@
   max-width:min(190px,calc(100% - var(--bs-gutter-x,24px)));
 }
 
+#eco-transition-2b .eco-transition__stats {
+  width:100%;
+  max-width:none;
+  margin-inline:0;
+}
+
 html body main #eco-transition-2b .eco-transition__next {
+  left:auto;
+  right:-24px;
   border-radius:4px;
   box-shadow:5px 5px 10px rgba(0,0,0,0.1);
 }
@@ -26,13 +34,10 @@ html body main #eco-transition-2b .eco-transition__next {
 }
 
 @media (min-width: 992px) {
-  /* The stats padding supplies one full Bootstrap gutter after the last circle. */
-  html body main #eco-transition-2b .eco-transition__next {
-    left:100%;
-    right:auto;
-  }
+  /* Reserve the arrow's inner half, plus one Bootstrap gutter after the circle. */
   #eco-transition-2b .eco-transition__stats {
     padding:var(--bs-gutter-y) var(--bs-gutter-x);
+    padding-right:calc(var(--bs-gutter-x) + 24px);
   }
   #eco-transition-2b .eco-transition__stats > .row {
     align-items:stretch !important;
@@ -57,6 +62,13 @@ html body main #eco-transition-2b .eco-transition__next {
   }
   #eco-transition-2b .eco-transition-2b__circles > .row > div:nth-child(2) > .template-column__inner > .eco-stat { margin-left:-18px; }
   #eco-transition-2b .eco-transition-2b__circles > .row > div:nth-child(3) > .template-column__inner > .eco-stat { margin-left:-36px; }
+}
+
+/* On fluid phones, keep the overlapping arrow within the viewport gutter. */
+@media (max-width: 575.98px) {
+  html body main #eco-transition-2b .eco-transition__next {
+    right:calc(var(--bs-gutter-x) / -2);
+  }
 }
 
 /* Full-width section artwork is independent of its native content container. */
