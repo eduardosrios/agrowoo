@@ -28,9 +28,9 @@ html body main #eco-transition-2b .eco-transition__next {
   box-shadow:5px 5px 10px rgba(0,0,0,0.1);
 }
 
-/* Add 30px above and below the paired slide copy, retaining the 112px overlap. */
+/* Equal slide spacing, including the extra 25px per side; retain the 112px overlap. */
 #eco-transition-2b .eco-transition-2b__slideshow .carousel-item {
-  padding-block:258px 146px;
+  padding-block:283px 171px;
 }
 
 @media (min-width: 992px) {
