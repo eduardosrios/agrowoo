@@ -71,6 +71,34 @@ html body main #eco-transition-2b .eco-transition__next {
   }
 }
 
+/* Section 163 card copy and tags share the native Bootstrap gutter rhythm. */
+html body main #smart-solutions-163 .smart-solutions-163__cards .smart-solutions-163__column .smart-solutions-163__card {
+  display:flex;
+  flex-direction:column;
+  height:auto;
+  min-height:0;
+  padding:var(--bs-gutter-y,24px) var(--bs-gutter-x,24px);
+  gap:var(--bs-gutter-y,24px);
+}
+html body main #smart-solutions-163 .smart-solutions-163__cards .smart-solutions-163__column .smart-solutions-163__card > :is(h3,p,div) {
+  position:relative;
+  inset:auto;
+  flex-shrink:0;
+  margin:0;
+}
+html body main #smart-solutions-163 .smart-solutions-163__cards .smart-solutions-163__column .smart-solutions-163__card > p {
+  display:-webkit-box;
+  -webkit-box-orient:vertical;
+  -webkit-line-clamp:2;
+  line-clamp:2;
+  max-width:none;
+  overflow:hidden;
+}
+html body main #smart-solutions-163 .smart-solutions-163__cards .smart-solutions-163__column .smart-solutions-163__card > div {
+  flex-wrap:wrap;
+  gap:var(--bs-gutter-y,24px) var(--bs-gutter-x,24px);
+}
+
 /* Full-width section artwork is independent of its native content container. */
 html body main #garden-process.section-repair.garden-process .garden-process__tail {
   width:100vw !important; height:auto !important; min-height:0 !important;
