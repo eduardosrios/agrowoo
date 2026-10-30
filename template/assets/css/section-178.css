@@ -14,6 +14,11 @@ html body main #design-process-178.section-repair.design-process-178 .design-pro
   background: #fff !important;
   box-shadow: 0 0 30px rgba(0,0,0,0.1), 15px 15px 20px rgba(0,0,0,0.1);
 }
+html body main #design-process-178.section-repair .design-process-178__icon--badge::after {
+  position:absolute; inset:calc(-10% - var(--repair-unit) * 16); z-index:-2;
+  background:url('../images/8648586.svg') center / contain no-repeat; content:'';
+  filter:drop-shadow(0 0 15px rgba(0,0,0,0.1)) drop-shadow(15px 15px 10px rgba(0,0,0,0.1));
+}
 html body main #design-process-178.section-repair .design-process-178__image {
   display:block; width:1em; height:1em; object-fit:contain; filter:brightness(0) invert(1);
 }
