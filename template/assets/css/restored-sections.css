@@ -56,6 +56,22 @@ html body main #agri-services .agri-services__heading em { font-family: 'Manrope
 #agri-services .agri-services__label h3 { font-size: clamp(22px,1.52vw,35px); letter-spacing: -1px; }
 html body main #agri-services .agri-services__label small { font-size: clamp(16px,1.2vw,27px) !important; }
 #agri-services .agri-services__cards figure { height: 19.4vw; min-height: 280px; }
+#agri-services .agri-services__cards figure { position: relative; }
+#agri-services .agri-services__cards figure::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  width: 72%;
+  aspect-ratio: 2 / 1;
+  box-sizing: border-box;
+  border: 12px solid #fff;
+  border-bottom: 0;
+  border-radius: 50% 50% 0 0 / 100% 100% 0 0;
+  background: transparent;
+  transform: translateX(-50%);
+  pointer-events: none;
+}
 #agri-services .agri-services__label--gold { background: #ffdc1c; }
 #agri-services .agri-services__cards article > i { width: 116px; height: 116px; bottom: -58px; background: #035A21; border-color: #ffdc1c; }
 
