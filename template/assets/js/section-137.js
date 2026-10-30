@@ -40,7 +40,7 @@
     }
   }
 
-  var initial = entries.find(function (entry) { return entry.item.classList.contains('is-open'); });
+  var initial = entries[0];
   entries.forEach(function (entry) {
     setOpen(entry, entry === initial);
     entry.button.addEventListener('click', function () {
