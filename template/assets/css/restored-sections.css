@@ -12,7 +12,7 @@ html body main #eco-transition .eco-transition__intro :is(p,a,span,small) { font
 .eco-transition__intro > p a { color: #117035; text-decoration: underline; }
 .eco-transition__services { display: inline-flex; justify-content: center; align-items: center; gap: 16px; margin-top: 10px; padding: 16px 24px; border-radius: 3px; background: #117035; color: #fff; text-decoration: none; }
 .eco-transition__phone { display: flex; align-items: center; gap: 10px; margin-top: 10px; color: #153b28; text-decoration: none; }
-.eco-transition__phone > i { display: grid; place-items: center; width: 48px; height: 48px; border: 5px solid #fff; outline: 1px solid #dce5df; border-radius: 50%; background: #153b28; color: #fff; }
+.eco-transition__phone > i { display: grid; place-items: center; width: 48px; height: 48px; border: 5px solid #fff; outline: 1px solid #C8F359; border-radius: 50%; background: #153b28; color: #fff; }
 .eco-transition__phone small { display: block; }
 #eco-transition .eco-transition__stats { width: 76%; max-width: none; grid-template-columns: 1.385fr repeat(3, 1fr); margin-bottom: -112px; border-radius: 12px; }
 #eco-transition .eco-mission, #eco-transition .eco-stat { min-height: 276px; padding: 34px 42px; }
@@ -27,14 +27,14 @@ html body main #eco-transition .eco-mission__controls button { width: 36px; heig
 #eco-transition .eco-transition__copy { max-width: 780px; padding: 204px 18px 110px; }
 #eco-transition .eco-transition__copy h2 { font-size: 54px; line-height: 1.1; letter-spacing: -1.5px; }
 html body main #eco-transition .eco-transition__copy p { font-size: 14px !important; margin-top: 20px; }
-.eco-transition__play { display: grid; place-items: center; width: 94px; height: 94px; margin: 50px auto 0; border-radius: 50%; background: #035A21; color: #fff; outline: 1px dashed #d6dcb9; outline-offset: 20px; text-decoration: none; }
+.eco-transition__play { display: grid; place-items: center; width: 94px; height: 94px; margin: 50px auto 0; border-radius: 50%; background: #035A21; color: #fff; outline: 1px dashed #C8F359; outline-offset: 20px; text-decoration: none; }
 html body main #eco-transition .eco-transition__play { display: grid !important; }
 
 #resilient-platform { padding: 17px 7.5% 10px; background: #f5f7fa; }
 #resilient-platform .resilient-platform__cards { padding-top: 0; max-width: none; gap: 23px; }
 #resilient-platform .resilient-platform__cards article { min-height: 326px; padding: 30px 32px 40px; }
 #resilient-platform .resilient-platform__cards h3 { font-size: 22px; line-height: 1.45; letter-spacing: -.7px; }
-html body main #resilient-platform .resilient-platform__cards small { font-size: 13px !important; line-height: 1 !important; padding: 5px 12px; background: #f4fbdd; color: #151515; }
+html body main #resilient-platform .resilient-platform__cards small { font-size: 13px !important; line-height: 1 !important; padding: 5px 12px; background: #C8F359; color: #151515; }
 html body main #resilient-platform .resilient-platform__featured p { font-size: 16px !important; line-height: 1.5 !important; }
 #resilient-platform h2 { margin: 112px auto 55px; font-size: 52px; line-height: 1.15; letter-spacing: -1.6px; }
 #resilient-platform h2 em { padding: 4px 13px; border-radius: 2px; letter-spacing: 0.005em; background: #035a21; }
@@ -72,12 +72,12 @@ html body main #agri-services .agri-services__label small { font-size: clamp(16p
   transform: translateX(-50%);
   pointer-events: none;
 }
-#agri-services .agri-services__label--gold { background: #ffdc1c; }
-#agri-services .agri-services__cards article > i { width: 116px; height: 116px; bottom: -58px; background: #035A21; border-color: #ffdc1c; }
+#agri-services .agri-services__label--gold { background: #C8F359; }
+#agri-services .agri-services__cards article > i { width: 116px; height: 116px; bottom: -58px; background: #035A21; border-color: #C8F359; }
 
 #service-gallery { padding: 7px 0 28px; background: #f8f8f8; }
 .service-gallery__values { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 26px; padding: 0 21px 0 0; }
-.service-gallery__values article { min-height: 276px; padding: 34px 30px; border-radius: 28px; background: #e1e7dc; }
+.service-gallery__values article { min-height: 276px; padding: 34px 30px; border-radius: 28px; background: #C8F359; }
 .service-gallery__values h3 { margin: 0; font-size: 26px; line-height: 1.5; font-weight: 700; }
 .service-gallery__values i { display: block; margin: 40px 15px 0 auto; width: fit-content; color: #035A21; font-size: 60px; }
 #service-gallery .service-gallery__partners { padding: 269px 21px 267px 0; }
@@ -89,7 +89,7 @@ html body main #service-gallery .service-gallery__partners span { font-family: '
 #service-gallery .service-gallery__intro h2 { font-size: clamp(38px,3.63vw,63px); line-height: 1.5; letter-spacing: -.7px; }
 #service-gallery .service-gallery__intro > div:last-child { gap: 45px; padding-bottom: 15px; }
 html body main #service-gallery .service-gallery__intro p { font-size: 20px !important; line-height: 1.9 !important; }
-#service-gallery .service-gallery__intro > div:first-child > p { color: #83ab35; text-transform: none; }
+#service-gallery .service-gallery__intro > div:first-child > p { color: #C8F359; text-transform: none; }
 #service-gallery .service-gallery__intro a { background: #035A21; padding: 12px 24px; }
 #service-gallery .service-gallery__cards { gap: 26px; padding: 0 21px 0 0; }
 #service-gallery .service-gallery__cards article { height: 528px; border-radius: 26px; }
@@ -114,7 +114,7 @@ html body main #fresh-products .fresh-products__heading p { display: inline-bloc
 html body main #fresh-products .fresh-products__heading h2 { font-family: 'Manrope', sans-serif !important; }
 .fresh-products__filters { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; margin-bottom: 40px; }
 html body main #fresh-products .fresh-products__filters button { display: inline-flex; align-items: center; justify-content: center; gap: 12px; min-height: 44px !important; padding: 10px 16px; border: 0; border-radius: 8px; color: #111; background: #f2f2f2; font-size: 16px !important; }
-.fresh-products__filters button[aria-pressed="true"] { background: #f2d500 !important; }
+.fresh-products__filters button[aria-pressed="true"] { background: #C8F359 !important; }
 .fresh-products__search { max-width: 520px; margin: 0 auto 24px; }
 .fresh-products__search input { width: 100%; padding: 10px 14px; border: 1px solid #d8dae3; border-radius: 8px; }
 #fresh-products .fresh-products__grid { grid-template-columns: repeat(4,minmax(0,1fr)); gap: 32px 20px; margin: 0; }
@@ -141,7 +141,7 @@ html body main #agrid-benefits-60 .agrid-benefits-60__intro p { max-width: 320px
 #agrid-benefits-60 .agrid-benefits-60__field { width: 100%; height: 590px; border-radius: 24px; margin: 0; }
 #agrid-benefits-60 .agrid-benefits-60__pillars { width: 100%; gap: 32px; margin-top: 37px; }
 #agrid-benefits-60 .agrid-benefits-60__pillars article span { background: #e7e9e8; }
-#agrid-benefits-60 .agrid-benefits-60__pillars article.is-active span { background: #b9ee3c; }
+#agrid-benefits-60 .agrid-benefits-60__pillars article.is-active span { background: #C8F359; }
 #agrid-benefits-60 .agrid-benefits-60__pillars h3 { margin: 0; font-size: 22px; font-weight: 700; }
 html body main #agrid-benefits-60 .agrid-benefits-60__pillars p { margin-top: 16px; font-size: 16px !important; line-height: 1.25 !important; }
 
@@ -151,7 +151,7 @@ html body main #agrid-benefits-60 .agrid-benefits-60__pillars p { margin-top: 16
 #organic-deal-68 .organic-deal-68__title { padding: 26px 0 36px; }
 #organic-deal-68 .organic-deal-68__product { width: 72.92%; height: auto; min-height: 435px; grid-template-columns: 47% 53%; margin: auto; border: 3px solid #035A21; }
 #organic-deal-68 .organic-deal-68__product figure img { width: 310px; max-width: 90%; height: 280px; }
-#organic-deal-68 .organic-deal-68__discount { top: 69px; left: 17.4%; background: #ffb000; }
+#organic-deal-68 .organic-deal-68__discount { top: 69px; left: 17.4%; background: #C8F359; }
 #organic-deal-68 .organic-deal-68__count { top: auto; bottom: 0; left: -20px; width: 82px; padding: 22px 0 33px; background: #035A21; }
 #organic-deal-68 .organic-deal-68__count > div + div { margin-top: 20px; }
 html body main #organic-deal-68 .organic-deal-68__count b { font-size: 31px !important; line-height: 1 !important; }
@@ -165,7 +165,7 @@ html body main #organic-deal-68 .organic-deal-68__copy > p:not(.organic-deal-68_
 
 #organic-stories-71 { padding: 50px 0 120px; background: #f8f8f8; }
 .organic-stories-71__heading { text-align: center; }
-html body main #organic-stories-71 .organic-stories-71__heading p { margin: 0; font-size: 19px !important; letter-spacing: 2px; color: #83ab35; font-weight: 700; }
+html body main #organic-stories-71 .organic-stories-71__heading p { margin: 0; font-size: 19px !important; letter-spacing: 2px; color: #C8F359; font-weight: 700; }
 .organic-stories-71__heading h2 { margin: 25px 0 135px; font-size: 63px; line-height: 1.55; font-weight: 700; }
 #organic-stories-71 .organic-stories-71__programs { height: auto; gap: 26px; padding: 0 40px; align-items: start; }
 #organic-stories-71 .organic-stories-71__program { height: 661px; border-radius: 26px; }
@@ -176,7 +176,7 @@ html body main #organic-stories-71 .organic-stories-71__program p { max-width: 2
 .organic-stories-71__program a { position: absolute; right: 0; bottom: 38px; display: grid; place-items: center; width: 42px; height: 42px; border-radius: 50%; background: #eee; color: #222; text-decoration: none; }
 #organic-stories-71 .organic-stories-71__team { grid-template-columns: 47% 1fr; gap: 36px; margin-top: 265px; padding: 0 20px 0 0; }
 #organic-stories-71 .organic-stories-71__portraits img { height: 247px; border-radius: 26px; }
-#organic-stories-71 .organic-stories-71__quote { height: auto; min-height: 517px; padding: 58px 42px; background: #e1e7dc; }
+#organic-stories-71 .organic-stories-71__quote { height: auto; min-height: 517px; padding: 58px 42px; background: #C8F359; }
 #organic-stories-71 .organic-stories-71__quote .stars { font-size: 21px; color: #035A21; letter-spacing: 6px; }
 html body main #organic-stories-71 .organic-stories-71__quote p { margin: 90px 0 65px; color: #747b70; font-size: 29px !important; line-height: 1.38 !important; }
 html body main #organic-stories-71 .organic-stories-71__quote strong { font-size: 25px !important; }
