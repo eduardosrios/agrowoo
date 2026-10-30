@@ -37,7 +37,7 @@ html body main #eco-transition .eco-transition__play { display: grid !important;
 html body main #resilient-platform .resilient-platform__cards small { font-size: 13px !important; line-height: 1 !important; padding: 5px 12px; background: #f4fbdd; color: #151515; }
 html body main #resilient-platform .resilient-platform__featured p { font-size: 16px !important; line-height: 1.5 !important; }
 #resilient-platform h2 { margin: 112px auto 55px; font-size: 52px; line-height: 1.15; letter-spacing: -1.6px; }
-#resilient-platform h2 em { border-radius: 50px; padding: 1px 17px 4px; }
+#resilient-platform h2 em { padding: 4px 13px; border-radius: 2px; letter-spacing: 0.005em; background: #035a21; }
 #resilient-platform .resilient-platform__next { max-width: none; grid-template-columns: 527fr 583fr; gap: 80px; }
 #resilient-platform .resilient-platform__next figure { height: 552px; border-radius: 10px; }
 #resilient-platform .resilient-platform__next h3 { max-width: none; font-size: 38px; line-height: 1.25; letter-spacing: -1px; }
