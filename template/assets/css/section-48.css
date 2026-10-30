@@ -1,5 +1,22 @@
 
 /* Section-local geometry and typography; excluded from automatic grid conversion. */
+html body main #garden-process.section-repair.garden-process .garden-process__feature-grid.garden-process__image-cluster {
+  position:relative!important;
+  overflow:visible!important;
+}
+html body main #garden-process.section-repair.garden-process .garden-process__feature-grid.garden-process__image-cluster > .row > div > .template-column__inner > img {
+  height:auto!important;
+  min-height:0!important;
+  aspect-ratio:1;
+  border-radius:50%!important;
+}
+html body main #garden-process.section-repair.garden-process .garden-process__image-cluster .garden-process__round-link[role="img"] {
+  left:50%!important;
+  top:50%!important;
+  bottom:auto!important;
+  z-index:1;
+  transform:translate(-50%,-50%)!important;
+}
 html body main #garden-process.section-repair.garden-process { height:calc(var(--repair-unit) * 1633) !important; overflow:hidden !important; background:#ffffff !important; color:#035A21 !important; font-family:'Manrope', sans-serif !important; }
 html body main #garden-process.section-repair .garden-process__tail { position:relative !important; height:calc(var(--repair-unit) * 610) !important; overflow:hidden !important; background:#ffffff !important; border-radius:0 0 50% 50%/0 0 3% 3% !important; }
 html body main #garden-process.section-repair .garden-process__benefits { position:absolute !important; top:calc(var(--repair-unit) * 95) !important; left:calc(var(--repair-unit) * 117) !important; width:calc(var(--repair-unit) * 500) !important; }
