@@ -34,6 +34,34 @@ html body main #offer-cards-84.section-repair .offer-cards-84__card i { font-siz
 html body main #offer-cards-84.section-repair .offer-cards-84__footnote { margin:calc(var(--repair-unit) * 54) 0 0 !important; font-size:calc(var(--repair-unit) * 16) !important; line-height:1.3 !important; }
 }
 
+/* The final offer keeps its card outline, with a centered outlined label. */
+html body main #offer-cards-84.section-repair .offer-cards-84__mini-card.offer-cards-84__mini-card--more-products {
+  display:grid !important;
+  grid-template-columns:minmax(0,1fr);
+  place-items:center;
+  padding:16px;
+  background:#fff !important;
+}
+html body main #offer-cards-84.section-repair .offer-cards-84__more-circle {
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  width:min(120px,100%);
+  min-width:0;
+  aspect-ratio:1;
+  padding:12px;
+  border:1px solid #035A21;
+  border-radius:50%;
+  color:inherit;
+  font:600 17px/1.2 'Manrope',sans-serif;
+  text-align:center;
+}
+@media(min-width:992px) {
+  html body main #offer-cards-84.section-repair .offer-cards-84__mini-grid > .col-6 {
+    height:calc(50% - var(--bs-gutter-y));
+  }
+}
+
 /* Four square offers occupy the former third-card column. */
 html body main #offer-cards-84.section-repair .offer-cards-84__mini-grid { display:grid !important; grid-template-columns:repeat(2,minmax(0,1fr)) !important; gap:calc(var(--repair-unit) * 12) !important; align-self:start !important; }
 html body main #offer-cards-84.section-repair .offer-cards-84__mini-card { position:relative !important; display:block !important; aspect-ratio:1 !important; overflow:hidden !important; border:1px solid #82936b !important; border-radius:calc(var(--repair-unit) * 12) !important; background:#f5f4ef !important; color:#1a2016 !important; text-decoration:none !important; }
