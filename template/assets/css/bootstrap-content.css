@@ -71,6 +71,31 @@ html body main #eco-transition-2b .eco-transition__next {
   }
 }
 
+/* Section 47: one Bootstrap gutter around artwork, copy, and the add control. */
+html body main #fresh-products .fresh-products__grid article {
+  min-height:0;
+  height:auto;
+  padding:var(--bs-gutter-y,24px) var(--bs-gutter-x,24px);
+}
+html body main #fresh-products .fresh-products__image {
+  height:auto;
+}
+html body main #fresh-products .fresh-products__image img {
+  width:100%;
+  transform:none;
+}
+html body main #fresh-products .fresh-products__grid h2 {
+  margin-top:var(--bs-gutter-y,24px);
+}
+html body main #fresh-products .fresh-products__grid b {
+  margin-top:auto;
+  padding-top:16px;
+}
+html body main #fresh-products .fresh-products__grid button {
+  right:var(--bs-gutter-x,24px);
+  bottom:var(--bs-gutter-y,24px);
+}
+
 /* Section 163 card copy and tags share the native Bootstrap gutter rhythm. */
 html body main #smart-solutions-163 .smart-solutions-163__cards .smart-solutions-163__column .smart-solutions-163__card {
   display:flex;
