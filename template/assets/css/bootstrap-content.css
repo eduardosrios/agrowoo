@@ -137,6 +137,19 @@ html body main #garden-process.section-repair.garden-process .garden-process__fe
   width:100%; min-height:220px; object-fit:cover;
 }
 html body main #garden-process.section-repair.garden-process .garden-process__feature-grid > .row > div > .template-column__inner > img { height:260px; }
+html body main #garden-process.section-repair.garden-process .garden-process__feature-grid.garden-process__image-cluster > .row > div > .template-column__inner > img {
+  border-radius:0 !important;
+  -webkit-mask-image:url('../images/8648586.svg');
+  mask-image:url('../images/8648586.svg');
+  -webkit-mask-repeat:no-repeat;
+  mask-repeat:no-repeat;
+  -webkit-mask-position:center;
+  mask-position:center;
+  /* Offset the supplied SVG's transparent canvas inset, keeping photo scale. */
+  -webkit-mask-size:119.5% 119.5%;
+  mask-size:119.5% 119.5%;
+  mask-mode:alpha;
+}
 html body main #garden-process.section-repair.garden-process .garden-process__feature-grid { overflow:visible !important; }
 html body main #garden-process.section-repair.garden-process .garden-process__round-link[role="img"] { left:calc(50% - 65px) !important; top:auto !important; bottom:70px !important; }
 
