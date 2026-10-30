@@ -10,6 +10,11 @@
 #eco-transition-2b .eco-transition-2b__circles > .row > div:nth-child(2) > .template-column__inner > .eco-stat { margin-left:-34px; }
 #eco-transition-2b .eco-transition-2b__circles > .row > div:nth-child(3) > .template-column__inner > .eco-stat { margin-left:-68px; }
 
+/* Larger readable copy must remain clear of the overlapping circle beside it. */
+#eco-transition-2b .eco-stat p {
+  max-width:min(190px,calc(100% - var(--bs-gutter-x,24px)));
+}
+
 html body main #eco-transition-2b .eco-transition__next {
   border-radius:4px;
   box-shadow:5px 5px 10px rgba(0,0,0,0.1);

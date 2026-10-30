@@ -19,7 +19,7 @@ html body main #fresh-products .fresh-products__more {
   background:#4f7e37;
   color:#fff;
   font-family:'Manrope', sans-serif;
-  font-size:calc(100vw / 887 * 11)!important;
+  font-size:max(16px, calc(100vw / 887 * 11))!important;
   font-weight:700;
   line-height:1.5;
   text-decoration:none;

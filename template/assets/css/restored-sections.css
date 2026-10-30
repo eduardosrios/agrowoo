@@ -8,7 +8,7 @@ html body main .restored-section :is(p,a,span,strong,small,b,label,button):not(#
 #eco-transition { padding: 0 0 28px; background: #fff; }
 .eco-transition__intro { display: grid; grid-template-columns: 1fr auto auto; align-items: start; gap: 18px; width: 76%; min-height: 154px; margin: auto; padding-top: 10px; }
 .eco-transition__intro > p { max-width: 380px; margin: 0; color: #153b28; }
-html body main #eco-transition .eco-transition__intro :is(p,a,span,small) { font-size: 12px !important; line-height: 1.5 !important; }
+html body main #eco-transition .eco-transition__intro :is(p,a,span,small) { font-size: 16px !important; line-height: 1.5 !important; }
 .eco-transition__intro > p a { color: #117035; text-decoration: underline; }
 .eco-transition__services { display: inline-flex; justify-content: center; align-items: center; gap: 16px; margin-top: 10px; padding: 16px 24px; border-radius: 3px; background: #117035; color: #fff; text-decoration: none; }
 .eco-transition__phone { display: flex; align-items: center; gap: 10px; margin-top: 10px; color: #153b28; text-decoration: none; }
@@ -19,14 +19,14 @@ html body main #eco-transition .eco-transition__intro :is(p,a,span,small) { font
 #eco-transition .eco-mission { background: #efd311; color: #082d17; }
 #eco-transition .eco-stat { background: #035A21; border-radius: 12px; }
 html body main #eco-transition .eco-stat strong { font-size: 48px !important; line-height: 1 !important; letter-spacing: -1px; font-weight: 400; }
-html body main #eco-transition :is(.eco-mission p,.eco-stat p) { font-size: 14px !important; line-height: 1.5 !important; }
+html body main #eco-transition :is(.eco-mission p,.eco-stat p) { font-size: 16px !important; line-height: 1.5 !important; }
 #eco-transition .eco-stat i { color: #efd311; }
 #eco-transition .eco-mission__controls { margin-top: 28px; }
 html body main #eco-transition .eco-mission__controls button { width: 36px; height: 36px; min-height: 36px !important; }
 #eco-transition .eco-transition__hero { min-height: 697px; }
 #eco-transition .eco-transition__copy { max-width: 780px; padding: 204px 18px 110px; }
 #eco-transition .eco-transition__copy h2 { font-size: 54px; line-height: 1.1; letter-spacing: -1.5px; }
-html body main #eco-transition .eco-transition__copy p { font-size: 14px !important; margin-top: 20px; }
+html body main #eco-transition .eco-transition__copy p { font-size: 16px !important; margin-top: 20px; }
 .eco-transition__play { display: grid; place-items: center; width: 94px; height: 94px; margin: 50px auto 0; border-radius: 50%; background: #035A21; color: #fff; outline: 1px dashed #C8F359; outline-offset: 20px; text-decoration: none; }
 html body main #eco-transition .eco-transition__play { display: grid !important; }
 
@@ -34,7 +34,7 @@ html body main #eco-transition .eco-transition__play { display: grid !important;
 #resilient-platform .resilient-platform__cards { padding-top: 0; max-width: none; gap: 23px; }
 #resilient-platform .resilient-platform__cards article { min-height: 326px; padding: 30px 32px 40px; }
 #resilient-platform .resilient-platform__cards h3 { font-size: 22px; line-height: 1.45; letter-spacing: -.7px; }
-html body main #resilient-platform .resilient-platform__cards small { font-size: 13px !important; line-height: 1 !important; padding: 5px 12px; background: #C8F359; color: #151515; }
+html body main #resilient-platform .resilient-platform__cards small { font-size: 16px !important; line-height: 1 !important; padding: 5px 12px; background: #C8F359; color: #151515; }
 html body main #resilient-platform .resilient-platform__featured p { font-size: 16px !important; line-height: 1.5 !important; }
 #resilient-platform h2 { margin: 112px auto 55px; font-size: 52px; line-height: 1.15; letter-spacing: -1.6px; }
 #resilient-platform h2 em { padding: 4px 13px; border-radius: 2px; letter-spacing: 0.005em; background: #035a21; }
@@ -48,13 +48,13 @@ html body main #resilient-platform .resilient-platform__next p { margin: 31px 0 
 
 #agri-services { padding: 170px 9.375% 152px; background: #f8f7f2; }
 html body main #agri-services .agri-services__heading p { font-size: 30px !important; line-height: 1 !important; }
-html body main #agri-services .agri-services__heading h2 { font-family: 'Manrope', sans-serif !important; font-size: clamp(42px,4vw,90px); line-height: 1.1; font-weight: 700; }
+html body main #agri-services .agri-services__heading h2 { font-family: 'Manrope', sans-serif !important; font-size: max(16px, clamp(42px,4vw,90px)); line-height: 1.1; font-weight: 700; }
 html body main #agri-services .agri-services__heading em { font-family: 'Manrope', sans-serif !important; }
 #agri-services .agri-services__cards { max-width: none; gap: 42px; margin-top: 85px; }
 #agri-services .agri-services__cards article { padding-top: 0; }
 #agri-services .agri-services__label { min-height: 162px; margin: 0 62px -92px; padding: 38px 20px; box-shadow: none; }
-#agri-services .agri-services__label h3 { font-size: clamp(22px,1.52vw,35px); letter-spacing: -1px; }
-html body main #agri-services .agri-services__label small { font-size: clamp(16px,1.2vw,27px) !important; }
+#agri-services .agri-services__label h3 { font-size: max(16px, clamp(22px,1.52vw,35px)); letter-spacing: -1px; }
+html body main #agri-services .agri-services__label small { font-size: max(16px, clamp(16px,1.2vw,27px)) !important; }
 #agri-services .agri-services__cards figure { height: 19.4vw; min-height: 280px; }
 #agri-services .agri-services__cards figure { position: relative; }
 #agri-services .agri-services__cards figure::after {
@@ -86,7 +86,7 @@ html body main #service-gallery .service-gallery__partners > p { font-size: 19px
 html body main #service-gallery .service-gallery__partners span { font-family: 'Manrope', sans-serif !important; font-size: 39px !important; }
 .service-gallery__partners span i { font-size: .8em; }
 #service-gallery .service-gallery__intro { grid-template-columns: 45% 1fr; gap: 20px; padding: 0 21px 105px 0; }
-#service-gallery .service-gallery__intro h2 { font-size: clamp(38px,3.63vw,63px); line-height: 1.5; letter-spacing: -.7px; }
+#service-gallery .service-gallery__intro h2 { font-size: max(16px, clamp(38px,3.63vw,63px)); line-height: 1.5; letter-spacing: -.7px; }
 #service-gallery .service-gallery__intro > div:last-child { gap: 45px; padding-bottom: 15px; }
 html body main #service-gallery .service-gallery__intro p { font-size: 20px !important; line-height: 1.9 !important; }
 #service-gallery .service-gallery__intro > div:first-child > p { color: #C8F359; text-transform: none; }
@@ -103,14 +103,14 @@ html body main #service-gallery .service-gallery__cards p { font-size: 20px !imp
 #popular-services .popular-services__grid { grid-template-columns: repeat(3,232px); gap: 18px; }
 #popular-services .popular-services__grid article { height: 234px; padding: 16px 7px 7px; }
 #popular-services .popular-services__grid article > i { display: block; margin: 0 14px 8px; }
-#popular-services .popular-services__grid h3 { display: block; margin: 0 14px; font-size: 14px; }
+#popular-services .popular-services__grid h3 { display: block; margin: 0 14px; font-size: 16px; }
 #popular-services .popular-services__grid img { height: 136px; margin-top: 13px; }
 #popular-services .popular-services__grid a { top: 66px; right: 21px; }
 
 #fresh-products { padding: 122px 8% 122px; background: #fff; color: #0c0c0c; }
 .fresh-products__heading { text-align: center; }
-html body main #fresh-products .fresh-products__heading p { display: inline-block; margin: 0; padding: 5px 12px; border-radius: 30px; background: #f2f2f2; font-family: 'Manrope', sans-serif !important; font-size: 15px !important; }
-.fresh-products__heading h2 { margin: 15px 0 36px; font: 400 clamp(38px,4.45vw,68px)/1.15 'Manrope', sans-serif; }
+html body main #fresh-products .fresh-products__heading p { display: inline-block; margin: 0; padding: 5px 12px; border-radius: 30px; background: #f2f2f2; font-family: 'Manrope', sans-serif !important; font-size: 16px !important; }
+.fresh-products__heading h2 { margin: 15px 0 36px; font: 400 max(16px, clamp(38px,4.45vw,68px))/1.15 'Manrope', sans-serif; }
 html body main #fresh-products .fresh-products__heading h2 { font-family: 'Manrope', sans-serif !important; }
 .fresh-products__filters { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; margin-bottom: 40px; }
 html body main #fresh-products .fresh-products__filters button { display: inline-flex; align-items: center; justify-content: center; gap: 12px; min-height: 44px !important; padding: 10px 16px; border: 0; border-radius: 8px; color: #111; background: #f2f2f2; font-size: 16px !important; }
@@ -122,9 +122,9 @@ html body main #fresh-products .fresh-products__filters button { display: inline
 #fresh-products .fresh-products__image { height: 347px; flex-shrink: 0; }
 #fresh-products .fresh-products__image img { width: 90%; height: 170px; border-radius: 0; transform: none; object-fit: cover; }
 #fresh-products .fresh-products__grid h2 { margin: 11px 0 6px; font-size: 24px; line-height: 1.25; font-weight: 400; letter-spacing: -.8px; }
-html body main #fresh-products .fresh-products__grid p { font-size: 15px !important; line-height: 1.5 !important; white-space: normal; color: #666; }
+html body main #fresh-products .fresh-products__grid p { font-size: 16px !important; line-height: 1.5 !important; white-space: normal; color: #666; }
 html body main #fresh-products .fresh-products__grid b { font-size: 29px !important; line-height: 1 !important; margin-top: 16px; padding-right: 32px; }
-html body main #fresh-products .fresh-products__grid small { font-size: 14px !important; font-weight: 400; }
+html body main #fresh-products .fresh-products__grid small { font-size: 16px !important; font-weight: 400; }
 html body main #fresh-products .fresh-products__grid button { width: 25px; height: 25px; min-height: 25px !important; right: 19px; bottom: 29px; font-size: 12px !important; padding: 0; }
 #fresh-products .fresh-products__grid [hidden] { display: none; }
 .fresh-products__empty { text-align: center; }
@@ -155,12 +155,12 @@ html body main #agrid-benefits-60 .agrid-benefits-60__pillars p { margin-top: 16
 #organic-deal-68 .organic-deal-68__count { top: auto; bottom: 0; left: -20px; width: 82px; padding: 22px 0 33px; background: #035A21; }
 #organic-deal-68 .organic-deal-68__count > div + div { margin-top: 20px; }
 html body main #organic-deal-68 .organic-deal-68__count b { font-size: 31px !important; line-height: 1 !important; }
-html body main #organic-deal-68 .organic-deal-68__count span { font-size: 13px !important; line-height: 1.5 !important; }
+html body main #organic-deal-68 .organic-deal-68__count span { font-size: 16px !important; line-height: 1.5 !important; }
 #organic-deal-68 .organic-deal-68__copy { padding: 51px 26px 50px; }
 html body main #organic-deal-68 .organic-deal-68__copy .organic-deal-68__price { margin-bottom: 22px; font-size: 19px !important; }
 .organic-deal-68__price del { color: #999 !important; }
 html body main #organic-deal-68 .organic-deal-68__price span { color: #035A21; font-size: 19px !important; }
-html body main #organic-deal-68 .organic-deal-68__copy > p:not(.organic-deal-68__price) { font-size: 15px !important; line-height: 2 !important; color: #777; }
+html body main #organic-deal-68 .organic-deal-68__copy > p:not(.organic-deal-68__price) { font-size: 16px !important; line-height: 2 !important; color: #777; }
 .organic-deal-68__cart { display: inline-flex; align-items: center; justify-content: center; margin-top: 18px; padding: 12px 34px; min-height: 50px; border: 0; border-radius: 30px; color: #fff; background: #035A21; }
 
 #organic-stories-71 { padding: 50px 0 120px; background: #f8f8f8; }
@@ -183,7 +183,7 @@ html body main #organic-stories-71 .organic-stories-71__quote strong { font-size
 html body main #organic-stories-71 .organic-stories-71__quote span { font-size: 20px !important; color: #747b70; }
 
 #harvest-split-74 { width: min(100%,1125px); min-height: 0; height: auto; aspect-ratio: 417 / 201; }
-#harvest-split-74 h2 { top: 13%; font-size: clamp(26px,8.6vw,96px); letter-spacing: clamp(7px,2.8vw,31px); transform: translateX(-47%); }
+#harvest-split-74 h2 { top: 13%; font-size: max(16px, clamp(26px,8.6vw,96px)); letter-spacing: clamp(7px,2.8vw,31px); transform: translateX(-47%); }
 
 @media (max-width: 1200px) {
   #eco-transition .eco-mission, #eco-transition .eco-stat { padding-inline: 30px; }
@@ -283,7 +283,7 @@ html body main #organic-stories-71 .organic-stories-71__quote span { font-size: 
   #agrid-benefits-60 .agrid-benefits-60__field { height: 350px; }
   #agrid-benefits-60 .agrid-benefits-60__pillars { grid-template-columns: 1fr; }
   #organic-deal-68 .organic-deal-68__gallery { grid-template-columns: repeat(2,minmax(0,1fr)); grid-template-rows: repeat(3,190px); }
-  html body main #organic-deal-68 .organic-deal-68__tile label { height: auto; min-height: 44px; padding: 8px 6px; font-size: 14px !important; line-height: 1.35 !important; white-space: normal; }
+  html body main #organic-deal-68 .organic-deal-68__tile label { height: auto; min-height: 44px; padding: 8px 6px; font-size: 16px !important; line-height: 1.35 !important; white-space: normal; }
   #organic-deal-68 .organic-deal-68__product { grid-template-columns: 1fr; }
   #organic-deal-68 .organic-deal-68__product figure { height: 280px; margin-left: 45px; }
   #organic-deal-68 .organic-deal-68__count { top: 12px; bottom: auto; width: 64px; }
