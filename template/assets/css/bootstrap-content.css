@@ -10,6 +10,35 @@
 #eco-transition-2b .eco-transition-2b__circles > .row > div:nth-child(2) > .template-column__inner > .eco-stat { margin-left:-34px; }
 #eco-transition-2b .eco-transition-2b__circles > .row > div:nth-child(3) > .template-column__inner > .eco-stat { margin-left:-68px; }
 
+@media (min-width: 992px) {
+  #eco-transition-2b .eco-transition__stats {
+    padding:var(--bs-gutter-y) var(--bs-gutter-x);
+  }
+  #eco-transition-2b .eco-transition__stats > .row {
+    align-items:stretch !important;
+  }
+  #eco-transition-2b .eco-transition__stats > .row > div:first-child > .template-column__inner {
+    height:100%;
+  }
+  #eco-transition-2b .eco-mission {
+    display:flex;
+    flex-direction:column;
+    height:100%;
+    padding:var(--bs-gutter-y) var(--bs-gutter-x);
+    background:#fff;
+  }
+  #eco-transition-2b .eco-mission__controls {
+    margin-top:auto;
+    padding-top:28px;
+  }
+  /* Fill the column while retaining the existing 30px circle overlaps. */
+  #eco-transition-2b .eco-transition-2b__circles > .row > div > .template-column__inner > .eco-stat {
+    width:calc(100% + var(--bs-gutter-x) * 1.5);
+  }
+  #eco-transition-2b .eco-transition-2b__circles > .row > div:nth-child(2) > .template-column__inner > .eco-stat { margin-left:-18px; }
+  #eco-transition-2b .eco-transition-2b__circles > .row > div:nth-child(3) > .template-column__inner > .eco-stat { margin-left:-36px; }
+}
+
 /* Full-width section artwork is independent of its native content container. */
 html body main #garden-process.section-repair.garden-process .garden-process__tail {
   width:100vw !important; height:auto !important; min-height:0 !important;
