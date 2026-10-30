@@ -17,7 +17,7 @@ html body main #eco-transition .eco-transition__intro :is(p,a,span,small) { font
 #eco-transition .eco-transition__stats { width: 76%; max-width: none; grid-template-columns: 1.385fr repeat(3, 1fr); margin-bottom: -112px; border-radius: 12px; }
 #eco-transition .eco-mission, #eco-transition .eco-stat { min-height: 276px; padding: 34px 42px; }
 #eco-transition .eco-mission { background: #efd311; color: #082d17; }
-#eco-transition .eco-stat { background: #062d17; border-radius: 12px; }
+#eco-transition .eco-stat { background: #035A21; border-radius: 12px; }
 html body main #eco-transition .eco-stat strong { font-size: 48px !important; line-height: 1 !important; letter-spacing: -1px; font-weight: 400; }
 html body main #eco-transition :is(.eco-mission p,.eco-stat p) { font-size: 14px !important; line-height: 1.5 !important; }
 #eco-transition .eco-stat i { color: #efd311; }
@@ -27,7 +27,7 @@ html body main #eco-transition .eco-mission__controls button { width: 36px; heig
 #eco-transition .eco-transition__copy { max-width: 780px; padding: 204px 18px 110px; }
 #eco-transition .eco-transition__copy h2 { font-size: 54px; line-height: 1.1; letter-spacing: -1.5px; }
 html body main #eco-transition .eco-transition__copy p { font-size: 14px !important; margin-top: 20px; }
-.eco-transition__play { display: grid; place-items: center; width: 94px; height: 94px; margin: 50px auto 0; border-radius: 50%; background: #526532; color: #fff; outline: 1px dashed #d6dcb9; outline-offset: 20px; text-decoration: none; }
+.eco-transition__play { display: grid; place-items: center; width: 94px; height: 94px; margin: 50px auto 0; border-radius: 50%; background: #035A21; color: #fff; outline: 1px dashed #d6dcb9; outline-offset: 20px; text-decoration: none; }
 html body main #eco-transition .eco-transition__play { display: grid !important; }
 
 #resilient-platform { padding: 17px 7.5% 10px; background: #f5f7fa; }
@@ -57,13 +57,13 @@ html body main #agri-services .agri-services__heading em { font-family: 'Manrope
 html body main #agri-services .agri-services__label small { font-size: clamp(16px,1.2vw,27px) !important; }
 #agri-services .agri-services__cards figure { height: 19.4vw; min-height: 280px; }
 #agri-services .agri-services__label--gold { background: #ffdc1c; }
-#agri-services .agri-services__cards article > i { width: 116px; height: 116px; bottom: -58px; background: #10732c; border-color: #ffdc1c; }
+#agri-services .agri-services__cards article > i { width: 116px; height: 116px; bottom: -58px; background: #035A21; border-color: #ffdc1c; }
 
 #service-gallery { padding: 7px 0 28px; background: #f8f8f8; }
 .service-gallery__values { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 26px; padding: 0 21px 0 0; }
 .service-gallery__values article { min-height: 276px; padding: 34px 30px; border-radius: 28px; background: #e1e7dc; }
 .service-gallery__values h3 { margin: 0; font-size: 26px; line-height: 1.5; font-weight: 700; }
-.service-gallery__values i { display: block; margin: 40px 15px 0 auto; width: fit-content; color: #80b608; font-size: 60px; }
+.service-gallery__values i { display: block; margin: 40px 15px 0 auto; width: fit-content; color: #035A21; font-size: 60px; }
 #service-gallery .service-gallery__partners { padding: 269px 21px 267px 0; }
 html body main #service-gallery .service-gallery__partners > p { font-size: 19px !important; letter-spacing: 2px; font-weight: 700; }
 #service-gallery .service-gallery__partners > div { margin-top: 70px; }
@@ -74,7 +74,7 @@ html body main #service-gallery .service-gallery__partners span { font-family: '
 #service-gallery .service-gallery__intro > div:last-child { gap: 45px; padding-bottom: 15px; }
 html body main #service-gallery .service-gallery__intro p { font-size: 20px !important; line-height: 1.9 !important; }
 #service-gallery .service-gallery__intro > div:first-child > p { color: #83ab35; text-transform: none; }
-#service-gallery .service-gallery__intro a { background: #80b608; padding: 12px 24px; }
+#service-gallery .service-gallery__intro a { background: #035A21; padding: 12px 24px; }
 #service-gallery .service-gallery__cards { gap: 26px; padding: 0 21px 0 0; }
 #service-gallery .service-gallery__cards article { height: 528px; border-radius: 26px; }
 #service-gallery .service-gallery__cards article > div { right: 42px; left: 42px; bottom: 24px; }
@@ -133,19 +133,19 @@ html body main #agrid-benefits-60 .agrid-benefits-60__pillars p { margin-top: 16
 #organic-deal-68 .organic-deal-68__gallery { width: 77.08%; height: auto; grid-template-columns: repeat(3,minmax(0,1fr)); grid-template-rows: repeat(2,218px); position: relative; }
 #organic-deal-68 .organic-deal-68__tile label { font-size: 18px; }
 #organic-deal-68 .organic-deal-68__title { padding: 26px 0 36px; }
-#organic-deal-68 .organic-deal-68__product { width: 72.92%; height: auto; min-height: 435px; grid-template-columns: 47% 53%; margin: auto; border: 3px solid #80b608; }
+#organic-deal-68 .organic-deal-68__product { width: 72.92%; height: auto; min-height: 435px; grid-template-columns: 47% 53%; margin: auto; border: 3px solid #035A21; }
 #organic-deal-68 .organic-deal-68__product figure img { width: 310px; max-width: 90%; height: 280px; }
 #organic-deal-68 .organic-deal-68__discount { top: 69px; left: 17.4%; background: #ffb000; }
-#organic-deal-68 .organic-deal-68__count { top: auto; bottom: 0; left: -20px; width: 82px; padding: 22px 0 33px; background: #80b608; }
+#organic-deal-68 .organic-deal-68__count { top: auto; bottom: 0; left: -20px; width: 82px; padding: 22px 0 33px; background: #035A21; }
 #organic-deal-68 .organic-deal-68__count > div + div { margin-top: 20px; }
 html body main #organic-deal-68 .organic-deal-68__count b { font-size: 31px !important; line-height: 1 !important; }
 html body main #organic-deal-68 .organic-deal-68__count span { font-size: 13px !important; line-height: 1.5 !important; }
 #organic-deal-68 .organic-deal-68__copy { padding: 51px 26px 50px; }
 html body main #organic-deal-68 .organic-deal-68__copy .organic-deal-68__price { margin-bottom: 22px; font-size: 19px !important; }
 .organic-deal-68__price del { color: #999 !important; }
-html body main #organic-deal-68 .organic-deal-68__price span { color: #80b608; font-size: 19px !important; }
+html body main #organic-deal-68 .organic-deal-68__price span { color: #035A21; font-size: 19px !important; }
 html body main #organic-deal-68 .organic-deal-68__copy > p:not(.organic-deal-68__price) { font-size: 15px !important; line-height: 2 !important; color: #777; }
-.organic-deal-68__cart { display: inline-flex; align-items: center; justify-content: center; margin-top: 18px; padding: 12px 34px; min-height: 50px; border: 0; border-radius: 30px; color: #fff; background: #80b608; }
+.organic-deal-68__cart { display: inline-flex; align-items: center; justify-content: center; margin-top: 18px; padding: 12px 34px; min-height: 50px; border: 0; border-radius: 30px; color: #fff; background: #035A21; }
 
 #organic-stories-71 { padding: 50px 0 120px; background: #f8f8f8; }
 .organic-stories-71__heading { text-align: center; }
@@ -161,7 +161,7 @@ html body main #organic-stories-71 .organic-stories-71__program p { max-width: 2
 #organic-stories-71 .organic-stories-71__team { grid-template-columns: 47% 1fr; gap: 36px; margin-top: 265px; padding: 0 20px 0 0; }
 #organic-stories-71 .organic-stories-71__portraits img { height: 247px; border-radius: 26px; }
 #organic-stories-71 .organic-stories-71__quote { height: auto; min-height: 517px; padding: 58px 42px; background: #e1e7dc; }
-#organic-stories-71 .organic-stories-71__quote .stars { font-size: 21px; color: #80b608; letter-spacing: 6px; }
+#organic-stories-71 .organic-stories-71__quote .stars { font-size: 21px; color: #035A21; letter-spacing: 6px; }
 html body main #organic-stories-71 .organic-stories-71__quote p { margin: 90px 0 65px; color: #747b70; font-size: 29px !important; line-height: 1.38 !important; }
 html body main #organic-stories-71 .organic-stories-71__quote strong { font-size: 25px !important; }
 html body main #organic-stories-71 .organic-stories-71__quote span { font-size: 20px !important; color: #747b70; }
