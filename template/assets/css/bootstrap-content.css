@@ -10,7 +10,17 @@
 #eco-transition-2b .eco-transition-2b__circles > .row > div:nth-child(2) > .template-column__inner > .eco-stat { margin-left:-34px; }
 #eco-transition-2b .eco-transition-2b__circles > .row > div:nth-child(3) > .template-column__inner > .eco-stat { margin-left:-68px; }
 
+html body main #eco-transition-2b .eco-transition__next {
+  border-radius:4px;
+  box-shadow:5px 5px 10px rgba(0,0,0,0.1);
+}
+
 @media (min-width: 992px) {
+  /* The stats padding supplies one full Bootstrap gutter after the last circle. */
+  html body main #eco-transition-2b .eco-transition__next {
+    left:100%;
+    right:auto;
+  }
   #eco-transition-2b .eco-transition__stats {
     padding:var(--bs-gutter-y) var(--bs-gutter-x);
   }
