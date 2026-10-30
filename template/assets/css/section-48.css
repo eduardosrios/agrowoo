@@ -18,11 +18,12 @@ html body main #garden-process.section-repair.garden-process .garden-process__im
   transform:translate(-50%,-50%)!important;
 }
 @media(min-width:992px) {
+  /* Move each circle outward 15px along the existing 45-degree diagonal. */
   html body main #garden-process.section-repair.garden-process .garden-process__image-cluster > .row > div:first-child > .template-column__inner > img {
-    transform:translate(calc(-14.64466094% - var(--bs-gutter-x) / 2),calc(14.64466094% + var(--bs-gutter-y) / 2));
+    transform:translate(calc(-14.64466094% - var(--bs-gutter-x) / 2 + 10.606602px),calc(14.64466094% + var(--bs-gutter-y) / 2 - 10.606602px));
   }
   html body main #garden-process.section-repair.garden-process .garden-process__image-cluster > .row > div:last-child > .template-column__inner > img {
-    transform:translate(calc(14.64466094% + var(--bs-gutter-x) / 2),calc(-14.64466094% - var(--bs-gutter-y) / 2));
+    transform:translate(calc(14.64466094% + var(--bs-gutter-x) / 2 - 10.606602px),calc(-14.64466094% - var(--bs-gutter-y) / 2 + 10.606602px));
   }
   html body main #garden-process.section-repair.garden-process .garden-process__image-cluster .garden-process__round-link[role="img"] {
     top:calc(50% + .75rem)!important;
