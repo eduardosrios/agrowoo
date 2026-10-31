@@ -32,3 +32,19 @@ html body *::before,
 html body *::after {
   letter-spacing: 0.02em !important;
 }
+
+/* Layered important declarations take precedence over legacy section rules. */
+@layer typography-rhythm {
+  body {
+    --agro-line-height: 1.8;
+  }
+
+  h1 { --agro-line-height: 1.1; }
+  h2 { --agro-line-height: 1.2; }
+  h3 { --agro-line-height: 1.3; }
+
+  body,
+  body *:not(:where(i, svg, svg *, .fa, .fas, .far, .fab, .fa-solid, .fa-regular, .fa-brands)) {
+    line-height: var(--agro-line-height, 1.8) !important;
+  }
+}
