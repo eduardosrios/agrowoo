@@ -9,7 +9,7 @@
   .farm-experience__left>a i{width:26px;height:26px;font-size:16px}
   .farm-experience__right{padding-top:0}
   .farm-experience__eyebrow{display:inline-block;transform:none;margin:0 0 25px;padding:10px 21px;border:1px solid #c8f359;border-radius:999px;color:#c8f359;font:500 16px/1 'Manrope', sans-serif}
-  .farm-experience__right h2{transform:none;margin:0 0 54px;font-size:49px;line-height:1.18;letter-spacing:-2.8px}
+  .farm-experience__right h2{transform:none;margin:0 0 54px;font-size:49px;line-height:1.18;letter-spacing:0.02em}
   .farm-experience__points{gap:41px}
   .farm-experience__points article{grid-template-columns:54px 1fr;gap:22px}
   .farm-experience__points i{width:54px;height:54px;font-size:22px}

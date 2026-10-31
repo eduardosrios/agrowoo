@@ -1,12 +1,12 @@
 
 /* Section-local geometry and typography; excluded from automatic grid conversion. */
 html body main #agri-ticker-145.section-repair.agri-ticker-145 { position:relative !important; z-index:10000 !important; box-sizing:border-box !important; max-width:none !important; overflow:hidden !important; padding:calc(var(--repair-unit) * 45) 0 calc(var(--repair-unit) * 52) !important; background:#ffffff !important; color:#10261c !important; }
-html body main #agri-ticker-145.section-repair .agri-ticker-145__line { display:flex !important; width:max-content !important; margin:0 !important; white-space:nowrap !important; font:400 max(16px, clamp(calc(var(--repair-unit) * 72),9.65vw,calc(var(--repair-unit) * 154)))/.87 'Manrope', sans-serif !important; font-size:max(16px, clamp(calc(var(--repair-unit) * 72),9.65vw,calc(var(--repair-unit) * 154))) !important; letter-spacing:-.085em !important; }
+html body main #agri-ticker-145.section-repair .agri-ticker-145__line { display:flex !important; width:max-content !important; margin:0 !important; white-space:nowrap !important; font:400 max(16px, clamp(calc(var(--repair-unit) * 72),9.65vw,calc(var(--repair-unit) * 154)))/.87 'Manrope', sans-serif !important; font-size:max(16px, clamp(calc(var(--repair-unit) * 72),9.65vw,calc(var(--repair-unit) * 154))) !important; letter-spacing:0.02em !important; }
 html body main #agri-ticker-145.section-repair .agri-ticker-145__line--top { transform:translateX(-14.9%) !important; }
 html body main #agri-ticker-145.section-repair .agri-ticker-145__line--bottom { margin-top:calc(var(--repair-unit) * 16) !important; transform:translateX(-10.5%) !important; }
 html body main #agri-ticker-145.section-repair .agri-ticker-145__mark { display:inline-grid !important; width:.73em !important; height:.73em !important; place-items:center !important; margin:0 .2em !important; font-size:max(16px, .36em) !important; vertical-align:middle !important; }
 html body main #agri-ticker-145.section-repair .agri-ticker-145__mark i { font-size:1em !important; }
 @media(max-width:700px){html body main #agri-ticker-145.section-repair.agri-ticker-145 { padding:calc(var(--repair-unit) * 30) 0 calc(var(--repair-unit) * 34) !important; }
-html body main #agri-ticker-145.section-repair .agri-ticker-145__line { letter-spacing:-.07em !important; }
+html body main #agri-ticker-145.section-repair .agri-ticker-145__line { letter-spacing:0.02em !important; }
 html body main #agri-ticker-145.section-repair .agri-ticker-145__line--bottom { margin-top:calc(var(--repair-unit) * 9) !important; }
 }

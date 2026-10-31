@@ -794,7 +794,7 @@ html body main #garden-stats-147.section-repair.garden-stats-147 .garden-stats-1
 html body main #garden-stats-147.section-repair.garden-stats-147 h2{color:#253618!important;}
 html body main #weekly-favorites-166.section-repair.weekly-favorites-166 .weekly-favorites-166__add i{font-size:calc(var(--repair-unit) * 10)!important;border-color:#786c39!important;}
 html body main #weekly-favorites-166.section-repair.weekly-favorites-166 .weekly-favorites-166__browse{background:#C8F359!important;border-color:#746543!important;box-shadow:0 calc(var(--repair-unit) * 2) 0 #746543!important;}
-html body main #recipe-rail-167.section-repair.recipe-rail-167 .recipe-rail-167__eyebrow{font-size:max(16px, calc(var(--repair-unit) * 11))!important;letter-spacing:calc(var(--repair-unit) * 1.1)!important;}
+html body main #recipe-rail-167.section-repair.recipe-rail-167 .recipe-rail-167__eyebrow{font-size:max(16px, calc(var(--repair-unit) * 11))!important;letter-spacing:0.02em !important;}
 html body main #recipe-rail-167.section-repair.recipe-rail-167 .recipe-rail-167__tag{font-size:max(16px, calc(var(--repair-unit) * 8))!important;background:#C8F359!important;border-color:#87732f!important;color:#111!important;}
 html body main #recipe-rail-167.section-repair.recipe-rail-167 .recipe-rail-167__line{background:linear-gradient(to right,#726f52 0 23%,#cfc7b1 23% 100%)!important;}
 html body main #recipe-rail-167.section-repair.recipe-rail-167 .recipe-rail-167__copy i{font-size:calc(var(--repair-unit) * 10)!important;border-color:#87732f!important;}
@@ -806,7 +806,7 @@ html body main #vision-banner-170.section-repair.vision-banner-170.vision-banner
 html body main #vision-banner-170.section-repair.vision-banner-170 .vision-banner-170__main{border-radius:calc(var(--repair-unit) * 14)!important;}
 html body main #vision-banner-170.section-repair.vision-banner-170 .vision-banner-170__main p{max-width:calc(var(--repair-unit) * 270)!important;font-weight:400!important;}
 html body main #trending-produce-171.section-repair.trending-produce-171 .trending-produce-171__details p{font-weight:400!important;color:#408556!important;}
-html body main #farming-practices-176.section-repair.farming-practices-176 .farming-practices-176__card h3{color:#555!important;letter-spacing:1px!important;}
+html body main #farming-practices-176.section-repair.farming-practices-176 .farming-practices-176__card h3{color:#555!important;letter-spacing:0.02em !important;}
 html body main #farming-practices-176.section-repair.farming-practices-176 .farming-practices-176__icon{color:#C8F359!important;}
 html body main #design-process-178.section-repair.design-process-178 .design-process-178__top{font-size:max(16px, calc(var(--repair-unit) * 12))!important;}
 html body main #design-process-178.section-repair.design-process-178 .design-process-178__top>:last-child{margin-right:42%!important;}
@@ -841,7 +841,7 @@ html body main #vision-banner-170.section-repair.vision-banner-170 .vision-banne
 html body main #pastoral-hero-187.section-repair.pastoral-hero-187 .pastoral-hero-187__arrows{flex-shrink:0!important;}
 html body main #pastoral-hero-187.section-repair.pastoral-hero-187 .pastoral-hero-187__title-row{gap:calc(var(--repair-unit) * 12)!important;align-items:center!important;}
 html body main #pastoral-hero-187.section-repair.pastoral-hero-187 .pastoral-hero-187__title-row h2{font-size:max(16px, calc(var(--repair-unit) * 28))!important;min-width:0!important;}
-html body main #future-statement-194.section-repair.future-statement-194 h2{font-size:max(16px, calc(var(--repair-unit) * 47))!important;line-height:1.2!important;letter-spacing:calc(var(--repair-unit) * -2)!important;}
+html body main #future-statement-194.section-repair.future-statement-194 h2{font-size:max(16px, calc(var(--repair-unit) * 47))!important;line-height:1.2!important;letter-spacing:0.02em !important;}
 html body main #future-statement-194.section-repair.future-statement-194 h2 .future-statement-194__tractor{position:static!important;transform:none!important;vertical-align:middle!important;}
 html body main #questions-195.section-repair.questions-195 .questions-195__answer{margin-left:0!important;margin-right:0!important;max-width:100%!important;font-size:max(16px, calc(var(--repair-unit) * 18))!important;}
 html body main #questions-195.section-repair.questions-195 .questions-195__head p{font-size:max(16px, calc(var(--repair-unit) * 18))!important;}
@@ -884,7 +884,7 @@ html body main #faq-panel-137.section-repair.faq-panel-137 .faq-panel-137__answe
 html body main #agri-gallery-144.section-repair.agri-gallery-144.agri-gallery-144{padding-bottom:calc(var(--repair-unit) * 35)!important;}
 html body main #agri-gallery-144.section-repair.agri-gallery-144 .agri-gallery-144__tile:first-child .agri-gallery-144__caption{justify-content:flex-end!important;}
 html body main #agri-gallery-144.section-repair.agri-gallery-144 .agri-gallery-144__start>span{font-weight:600!important;}
-html body main #farming-practices-176.section-repair.farming-practices-176 .farming-practices-176__card h3{font-size:max(16px, calc(var(--repair-unit) * 22))!important;letter-spacing:calc(var(--repair-unit) * 0.8)!important;}
+html body main #farming-practices-176.section-repair.farming-practices-176 .farming-practices-176__card h3{font-size:max(16px, calc(var(--repair-unit) * 22))!important;letter-spacing:0.02em !important;}
 html body main #farming-practices-176.section-repair.farming-practices-176 .farming-practices-176__card>p:not(.farming-practices-176__eyebrow){font-size:max(16px, calc(var(--repair-unit) * 13))!important;}
 html body main #contact-metrics-181.section-repair.contact-metrics-181.contact-metrics-181{padding-bottom:calc(var(--repair-unit) * 4)!important;}
 html body main #contact-metrics-181.section-repair.contact-metrics-181 .contact-metrics-181__sprig{margin-top:calc(var(--repair-unit) * 10)!important;margin-bottom:calc(var(--repair-unit) * 10)!important;}

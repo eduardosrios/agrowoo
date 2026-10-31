@@ -7,7 +7,7 @@
 .produce-experts-66__process p{margin:0;color:#10261c;font-size:16px;line-height:1.55}
 .produce-experts-66__canvas{height:664px;padding:111px calc((100% - 964px)/2) 0;background:#ffffff}
 .produce-experts-66__heading{display:flex;align-items:start;justify-content:space-between;height:142px;border-bottom:1px solid #c8f359}
-.produce-experts-66__heading h2{margin:0;font-size:46px;line-height:1.14;font-weight:600;letter-spacing:-1.9px}
+.produce-experts-66__heading h2{margin:0;font-size:46px;line-height:1.14;font-weight:600;letter-spacing:0.02em}
 .produce-experts-66__heading em{font-family:'Manrope', sans-serif;font-weight:500}
 .produce-experts-66__heading button{width:118px;height:118px;margin-top:-8px;border:1px solid #c8f359;border-radius:50%;background:transparent;color:#035A21;font:500 16px 'Manrope', sans-serif}
 .produce-experts-66__team{display:grid;grid-template-columns:repeat(5,180px);gap:16px;margin-top:59px}

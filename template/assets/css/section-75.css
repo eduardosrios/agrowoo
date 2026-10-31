@@ -1,5 +1,5 @@
 .category-shelf-75 { max-width: 1125px; margin: 0 auto; padding: 55px 32px 64px; background: #ffffff; text-align: center; }
-.category-shelf-75__eyebrow { margin: 0; color: #035A21; font:700 16px/1 'Manrope', sans-serif; letter-spacing: .08em; text-transform: uppercase; }
+.category-shelf-75__eyebrow { margin: 0; color: #035A21; font:700 16px/1 'Manrope', sans-serif; letter-spacing: 0.02em; text-transform: uppercase; }
 .category-shelf-75 h2 { margin: 10px 0 28px; color: #035A21; font: 700 max(16px, clamp(23px, 2.35vw, 31px))/1.08 'Manrope', sans-serif; }
 .category-shelf-75__grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 18px; }
 .category-shelf-75 article { position: relative; overflow: hidden; border: 1px solid #ffffff; border-radius: 13px; background: #ffffff; text-align: left; box-shadow: 0 4px 13px rgba(7,92,63,0.08); }

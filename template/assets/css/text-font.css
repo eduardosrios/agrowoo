@@ -24,3 +24,11 @@ samp,
 svg text {
   font-family: 'Manrope', sans-serif;
 }
+
+/* Site-wide tracking, including controls and SVG text. */
+html body,
+html body *,
+html body *::before,
+html body *::after {
+  letter-spacing: 0.02em !important;
+}

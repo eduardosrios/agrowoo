@@ -25,12 +25,12 @@
   margin: 0;
   color: #ffffff;
   font: 700 max(16px, clamp(26px, 4.3vw, 54px))/1 'Manrope', sans-serif;
-  letter-spacing: clamp(16px, 1.8vw, 22px);
+  letter-spacing: 0.02em;
   text-transform: uppercase;
   transform: translateX(-45%);
 }
 
 @media (max-width: 510px) {
   .harvest-split-74 { height: 48vw; min-height: 0; }
-  .harvest-split-74 h2 { top: 29%; letter-spacing: 7px; }
+  .harvest-split-74 h2 { top: 29%; letter-spacing: 0.02em; }
 }

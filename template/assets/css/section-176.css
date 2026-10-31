@@ -1,7 +1,7 @@
 
 /* Section-local geometry and typography; excluded from automatic grid conversion. */
 html body main #farming-practices-176.section-repair.farming-practices-176 { position:relative !important; z-index:10000 !important; box-sizing:border-box !important; padding:calc(var(--repair-unit) * 57) max(7%,calc(var(--repair-unit) * 30)) calc(var(--repair-unit) * 60) !important; background:#ffffff !important; color:#10261c !important; text-align:center !important; }
-html body main #farming-practices-176.section-repair .farming-practices-176__kicker { margin:0 0 calc(var(--repair-unit) * 13) !important; color:#f6f7f6 !important; font:400 max(16px, calc(var(--repair-unit) * 16))/1 'Manrope', sans-serif !important; letter-spacing:calc(var(--repair-unit) * 3) !important; }
+html body main #farming-practices-176.section-repair .farming-practices-176__kicker { margin:0 0 calc(var(--repair-unit) * 13) !important; color:#f6f7f6 !important; font:400 max(16px, calc(var(--repair-unit) * 16))/1 'Manrope', sans-serif !important; letter-spacing:0.02em !important; }
 html body main #farming-practices-176.section-repair.farming-practices-176 h2 { margin:0 !important; font:700 max(16px, calc(var(--repair-unit) * 34))/1.15 'Manrope', sans-serif !important; }
 html body main #farming-practices-176.section-repair.farming-practices-176 h2 em { color:#035A21 !important; font-style:normal !important; }
 html body main #farming-practices-176.section-repair .farming-practices-176__leaves { display:flex !important; justify-content:center !important; gap:calc(var(--repair-unit) * 9) !important; margin:calc(var(--repair-unit) * 26) 0 calc(var(--repair-unit) * 53) !important; color:#035A21 !important; font-size:max(16px, calc(var(--repair-unit) * 19)) !important; }

@@ -44,7 +44,7 @@
   color: #171707;
   opacity: 1;
   font: 800 16px/1 'Manrope', sans-serif;
-  letter-spacing: 0;
+  letter-spacing: 0.02em;
   text-align: center;
   white-space: nowrap;
 }

@@ -1,7 +1,7 @@
 
 /* Section-local geometry and typography; excluded from automatic grid conversion. */
 html body main #recipe-rail-167.section-repair.recipe-rail-167 { position:relative !important; z-index:10000 !important; box-sizing:border-box !important; padding:calc(var(--repair-unit) * 48) 2.6% calc(var(--repair-unit) * 44) !important; background:#c8f359 !important; color:#035A21 !important; }
-html body main #recipe-rail-167.section-repair .recipe-rail-167__eyebrow { margin:0 0 calc(var(--repair-unit) * 44) !important; text-align:center !important; font:400 max(16px, calc(var(--repair-unit) * 16))/1 'Manrope', sans-serif !important; letter-spacing:calc(var(--repair-unit) * 1.8) !important; }
+html body main #recipe-rail-167.section-repair .recipe-rail-167__eyebrow { margin:0 0 calc(var(--repair-unit) * 44) !important; text-align:center !important; font:400 max(16px, calc(var(--repair-unit) * 16))/1 'Manrope', sans-serif !important; letter-spacing:0.02em !important; }
 html body main #recipe-rail-167.section-repair .recipe-rail-167__grid { display:grid !important; grid-template-columns:repeat(3,1fr) !important; gap:calc(var(--repair-unit) * 21) !important; }
 html body main #recipe-rail-167.section-repair .recipe-rail-167__card { display:grid !important; grid-template-columns:50% 50% !important; height:calc(var(--repair-unit) * 250) !important; min-width:0 !important; overflow:hidden !important; border-radius:calc(var(--repair-unit) * 5) !important; background:#ffffff !important; }
 html body main #recipe-rail-167.section-repair .recipe-rail-167__photo { position:relative !important; min-height:calc(var(--repair-unit) * 250) !important; background:center/cover no-repeat !important; }

@@ -1,7 +1,7 @@
 
 /* Section-local geometry and typography; excluded from automatic grid conversion. */
 html body main #expert-testimonial-136.section-repair.expert-testimonial-136 { position:relative !important; z-index:10000 !important; box-sizing:border-box !important; max-width:none !important; min-height:calc(var(--repair-unit) * 1516) !important; padding:calc(var(--repair-unit) * 125) 0 !important; background:#ffffff !important; color:#10261c !important; overflow:hidden !important; }
-html body main #expert-testimonial-136.section-repair.expert-testimonial-136 h2 { margin:0 !important; text-align:center !important; font:600 max(16px, calc(var(--repair-unit) * 79))/1.28 'Manrope', sans-serif !important; letter-spacing:calc(var(--repair-unit) * -3) !important; }
+html body main #expert-testimonial-136.section-repair.expert-testimonial-136 h2 { margin:0 !important; text-align:center !important; font:600 max(16px, calc(var(--repair-unit) * 79))/1.28 'Manrope', sans-serif !important; letter-spacing:0.02em !important; }
 html body main #expert-testimonial-136.section-repair .expert-testimonial-136__stage { position:relative !important; width:calc(var(--repair-unit) * 1540) !important; height:calc(var(--repair-unit) * 820) !important; margin:calc(var(--repair-unit) * 110) auto 0 !important; }
 html body main #expert-testimonial-136.section-repair .expert-testimonial-136__portrait { position:absolute !important; top:0 !important; width:calc(var(--repair-unit) * 445) !important; height:calc(var(--repair-unit) * 590) !important; border-radius:calc(var(--repair-unit) * 48) !important; object-fit:cover !important; }
 html body main #expert-testimonial-136.section-repair .expert-testimonial-136__portrait--lead { left:0 !important; z-index:2 !important; }
