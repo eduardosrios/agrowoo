@@ -140,7 +140,7 @@ html body main #garden-process.section-repair.garden-process .garden-process__fe
 /* Three tangent circles: centers form an equilateral triangle. */
 html body main #garden-process.section-repair.garden-process .garden-process__feature-grid.garden-process__image-cluster > .row {
   position:relative;
-  width:calc(90% - 21.6px);
+  width:calc(81% - 19.44px);
   margin:0 auto;
   aspect-ratio:2 / 1.8660254038;
 }
