@@ -31,3 +31,9 @@ html body main #design-process-178.section-repair .design-process-178__steps { g
 html body main #design-process-178.section-repair .design-process-178__icon { width:calc(var(--repair-unit) * 95) !important; height:calc(var(--repair-unit) * 95) !important; margin-bottom:calc(var(--repair-unit) * 20) !important; font-size:calc(var(--repair-unit) * 38) !important; }
 html body main #design-process-178.section-repair .design-process-178__step h3 {  }
 }
+
+/* Smaller circular nodes; retain their centers on the connecting paths. */
+html body main #design-process-178.section-repair.design-process-178 .design-process-178__icon--ring {
+  transform:scale(.875);
+  transform-origin:center;
+}
