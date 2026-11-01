@@ -32,3 +32,16 @@
     height:72px;
   }
 }
+
+/* Keep only the category circles and labels, without a surrounding panel. */
+.category-rail-116 {
+  height:auto;
+  padding-block:24px;
+}
+.category-rail-116 .category-rail-116__inner {
+  height:auto;
+  padding:0;
+  border:0;
+  background:transparent;
+  box-shadow:none;
+}
