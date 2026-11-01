@@ -1,5 +1,28 @@
 
 /* Section-local geometry and typography; excluded from automatic grid conversion. */
+html body main #garden-process.section-repair.garden-process .garden-process__tail {
+  --garden-process-band-space:24px;
+  padding:0!important;
+}
+html body main #garden-process.section-repair.garden-process .garden-process__tail > .container {
+  padding-block:var(--garden-process-band-space);
+}
+html body main #garden-process.section-repair.garden-process .garden-process__tail > .container > .row {
+  align-items:center;
+}
+html body main #garden-process.section-repair.garden-process .garden-process__tail .garden-process__tail-heading {
+  padding:0!important;
+}
+html body main #garden-process.section-repair.garden-process .garden-process__tail .garden-process__tail-intro {
+  padding:0!important;
+  display:-webkit-box;
+  -webkit-box-orient:vertical;
+  -webkit-line-clamp:2;
+  overflow:hidden;
+}
+html body main #garden-process.section-repair.garden-process .garden-process__body {
+  padding:var(--garden-process-band-space) 0 72px;
+}
 html body main #garden-process.section-repair.garden-process .garden-process__feature-grid.garden-process__image-cluster {
   position:relative!important;
   overflow:visible!important;
