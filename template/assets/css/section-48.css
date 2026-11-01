@@ -1,7 +1,7 @@
 
 /* Section-local geometry and typography; excluded from automatic grid conversion. */
 html body main #garden-process.section-repair.garden-process .garden-process__tail {
-  --garden-process-band-space:24px;
+  --garden-process-band-space:48px;
   padding:0!important;
 }
 html body main #garden-process.section-repair.garden-process .garden-process__tail > .container {
