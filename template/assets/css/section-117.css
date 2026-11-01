@@ -9,8 +9,8 @@ html body main #produce-mosaic-117.section-repair .produce-mosaic-117__tile:nth-
 html body main #produce-mosaic-117.section-repair .produce-mosaic-117__tile:nth-child(6) { background:#10261c !important; }
 html body main #produce-mosaic-117.section-repair .produce-mosaic-117__tile img { display:block !important; width:100% !important; height:100% !important; object-fit:contain !important; mix-blend-mode:multiply !important; }
 html body main #produce-mosaic-117.section-repair .produce-mosaic-117__tile:nth-child(3) img { mix-blend-mode:normal !important; }
-html body main #produce-mosaic-117.section-repair .produce-mosaic-117__tile span { position:absolute !important; right:0 !important; bottom:0 !important; left:0 !important; display:block !important; padding:calc(var(--repair-unit) * 10) calc(var(--repair-unit) * 18) calc(var(--repair-unit) * 11) !important; background:rgba(7,92,63,0.32) !important; color:#ffffff !important; font:400 max(16px, calc(var(--repair-unit) * 19))/1 'Manrope', sans-serif !important; text-align:center !important; }
+html body main #produce-mosaic-117.section-repair .produce-mosaic-117__tile span { position:absolute !important; right:0 !important; bottom:0 !important; left:0 !important; display:block !important; padding:calc(var(--repair-unit) * 10) calc(var(--repair-unit) * 18) calc(var(--repair-unit) * 11) !important; background:rgba(7,92,63,0.32) !important; color:#ffffff !important; font-family:'Manrope', sans-serif;font-weight:400;font-style:normal;font-variant:normal; text-align:center !important; }
 @media(max-width:700px){html body main #produce-mosaic-117.section-repair.produce-mosaic-117 { height:auto !important; grid-template-columns:repeat(2,1fr) !important; }
 html body main #produce-mosaic-117.section-repair .produce-mosaic-117__tile { height:calc(var(--repair-unit) * 180) !important; }
-html body main #produce-mosaic-117.section-repair .produce-mosaic-117__tile span { font-size:max(16px, calc(var(--repair-unit) * 16)) !important; }
+html body main #produce-mosaic-117.section-repair .produce-mosaic-117__tile span {  }
 }

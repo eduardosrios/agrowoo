@@ -3,17 +3,17 @@
   .farm-experience__wrap{box-sizing:border-box;width:calc(100% - 194px);max-width:1726px;height:1368px;margin:0 auto;padding:140px 163px 88px;grid-template-columns:45.1% 48.7%;gap:6.2%;background:#035A21}
   .farm-experience__left figure{height:814px;border-radius:0 0 13px 13px}
   .farm-experience__left figure>img{border-radius:0 0 13px 13px}
-  .farm-experience__left figcaption{right:34px;bottom:32px;width:221px;padding:38px 20px;border-radius:14px;font-size:25px;line-height:1.35}
-  .farm-experience__left>p{max-width:580px;margin:76px 0 36px;font-size:18px;line-height:1.65}
-  .farm-experience__left>a{gap:14px;padding:16px 22px;font-size:17px}
+  .farm-experience__left figcaption{right:34px;bottom:32px;width:221px;padding:38px 20px;border-radius:14px;}
+  .farm-experience__left>p{max-width:580px;margin:76px 0 36px;}
+  .farm-experience__left>a{gap:14px;padding:16px 22px;}
   .farm-experience__left>a i{width:26px;height:26px;font-size:16px}
   .farm-experience__right{padding-top:0}
-  .farm-experience__eyebrow{display:inline-block;transform:none;margin:0 0 25px;padding:10px 21px;border:1px solid #c8f359;border-radius:999px;color:#c8f359;font:500 16px/1 'Manrope', sans-serif}
-  .farm-experience__right h2{transform:none;margin:0 0 54px;font-size:49px;line-height:1.18;letter-spacing:0.02em}
+  .farm-experience__eyebrow{display:inline-block;transform:none;margin:0 0 25px;padding:10px 21px;border:1px solid #c8f359;border-radius:999px;color:#c8f359;font-family:'Manrope', sans-serif;font-weight:500;font-style:normal;font-variant:normal;}
+  .farm-experience__right h2{transform:none;margin:0 0 54px;letter-spacing:0.02em}
   .farm-experience__points{gap:41px}
   .farm-experience__points article{grid-template-columns:54px 1fr;gap:22px}
   .farm-experience__points i{width:54px;height:54px;font-size:22px}
-  .farm-experience__points h3{margin:0 0 22px;font-size:23px;line-height:1.15}
-  .farm-experience__points p{font-size:18px;line-height:1.6}
+  .farm-experience__points h3{margin:0 0 22px;}
+  .farm-experience__points p{}
   .farm-experience__right>img{width:100%;height:542px;margin-top:72px;border-radius:22px}
 }

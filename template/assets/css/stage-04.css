@@ -1,14 +1,14 @@
 :root{--agrowoo-ink:#035A21;--agrowoo-green:#035A21;--agrowoo-lime:#c8f359;--agrowoo-mist:#f6f7f6;--agrowoo-white:#ffffff;--agrowoo-text-sm:16px;--agrowoo-text-md:18px;--agrowoo-text-lg:20px;--agrowoo-text-xl:24px;--agrowoo-text-xxl:28px}
 
 html body main :not(i):not(svg):not(path):not(#stage-four-never),html body footer :not(i):not(svg):not(path):not(#stage-four-never){font-family:'Manrope', sans-serif!important}
-html body main sup:not(#stage-four-never),html body footer sup:not(#stage-four-never){font-size:16px!important;line-height:1!important}
+html body main sup:not(#stage-four-never),html body footer sup:not(#stage-four-never){}
 
 body :not(i){font-family:'Manrope', sans-serif!important}
-body p,body a,body button,body input,body select,body textarea,body label,body small,body strong,body span:not([class*='fa-']),body li{font-size:max(16px, var(--agrowoo-text-sm))!important}
-body p{line-height:1.55}
+body p,body a,body button,body input,body select,body textarea,body label,body small,body strong,body span:not([class*='fa-']),body li{}
+body p{}
 body a,body button{min-height:48px}
 body a:not(.reference-controls__button){display:inline-flex;align-items:center}
-body button,body input,body select,body textarea{font-size:max(16px, var(--agrowoo-text-sm))!important}
+body button,body input,body select,body textarea{}
 body input,body select,body textarea{min-height:48px}
 .agrowoo-bootstrap-section.container-fluid{max-width:none}.agrowoo-bootstrap-section.container-fluid:not(.service-label-strip-73):not(.category-shelf-75):not(.honey-benefits-78):not(.tech-statement-80):not(.innovation-panel-81):not(.solution-panel-82):not(.offer-cards-84):not(.season-tips-87):not(.faq-showcase-88):not(.commitment-story-89):not(.impact-checklist-90):not(.newsletter-band-92):not(.drone-offers-93):not(.produce-hero-94):not(.service-awards-95):not(.projects-grid-96):not(.latest-blog-97):not(.agtech-hero-98):not(.farm-solutions-99):not(.support-faq-100):not(.world-services-101):not(.agri-process-102):not(.organic-leader-103):not(.connection-gallery-104):not(.partner-banner-105):not(.upcoming-events-106):not(.fresh-features-107):not(.selling-partners-108):not(.guest-testimonials-109):not(.poultry-services-110):not(.harvest-process-111):not(.regenerative-hero-112):not(.impact-measures-113):not(.global-impact-114):not(.cta-band-115):not(.category-rail-116):not(.produce-mosaic-117):not(.best-seller-118):not(.brand-rail-119):not(.newsletter-strip-120):not(.customer-story-121):not(.organic-hero-122):not(.offer-grid-123):not(.quality-cards-124):not(.program-grid-125):not(.testimonial-mosaic-126):not(.review-cards-127):not(.drone-tabs-128):not(.farmer-support-129):not(.performance-stats-130):not(.trusted-reviews-131):not(.mission-statement-132):not(.service-list-133):not(.technology-values-134):not(.product-gallery-135):not(.expert-testimonial-136):not(.faq-panel-137):not(.projects-carousel-138):not(.blog-mosaic-139):not(.smart-solutions-140):not(.quote-form-141):not(.insights-cards-142):not(.story-ribbon-143):not(.agri-gallery-144):not(.agri-ticker-145):not(.garden-benefits-146):not(.garden-stats-147):not(.hydro-services-148):not(.farm-solutions-149):not(.growing-impact-150):not(.fresh-produce-151):not(.fields-carousel-152):not(.mission-rail-153):not(.insights-carousel-154):not(.category-market-155):not(.garden-manifesto-156):not(.landscape-services-157):not(.egg-products-158):not(.category-orbs-159):not(.agri-partner-160):not(.field-metrics-161):not(.harvest-intro-162):not(.smart-solutions-163):not(.tractor-categories-164):not(.farm-market-165):not(.weekly-favorites-166):not(.recipe-rail-167):not(.family-produce-168):not(.organic-wordstrip-169):not(.vision-banner-170):not(.trending-produce-171):not(.deal-countdown-172):not(.featured-shop-173):not(.top-rated-174):not(.service-icons-175):not(.farming-practices-176):not(.support-partners-177):not(.design-process-178):not(.operations-cards-179):not(.trust-band-180):not(.contact-metrics-181):not(.organic-benefits-182):not(.industry-trust-183):not(.shop-options-184):not(.farming-projects-185):not(.product-carousel-186):not(.pastoral-hero-187):not(.agriculture-map-188):not(.possibilities-grid-189):not(.innovation-rail-190):not(.faq-191):not(.insights-192):not(.partner-story-193):not(.future-statement-194):not(.questions-195):not(.testimonials-196):not(.footer-section-1):not(.footer-section-2){padding-right:0!important;padding-left:0!important}
 .agrowoo-bootstrap-grid.row{--bs-gutter-x:30px;--bs-gutter-y:30px}
@@ -16,8 +16,8 @@ body input,body select,body textarea{min-height:48px}
 @media(max-width:650px){.newsletter-band-92{padding-bottom:112px}.newsletter-band-92>.reference-controls{top:auto;right:16px;bottom:18px;transform:none}}
 body button{padding-inline:20px}
 .reference-controls__button{min-width:48px!important;min-height:48px!important}
-.dronex-72__cta,.commitment-story-89__copy,.commitment-story-89 .agrowoo-bootstrap-col,.impact-checklist-90__item{font-size:16px!important}
-.stars,.dronex-72__highlight{font-size:20px!important}
+.dronex-72__cta,.commitment-story-89__copy,.commitment-story-89 .agrowoo-bootstrap-col,.impact-checklist-90__item{}
+.stars,.dronex-72__highlight{}
 .fresh-box-64{color:var(--agrowoo-ink)!important}
 .fresh-box-64 button{border-color:var(--agrowoo-green)!important;color:var(--agrowoo-green)!important}
 .fresh-box-64 .fresh-box-64__primary{border-color:var(--agrowoo-green)!important;background:var(--agrowoo-green)!important;color:var(--agrowoo-white)!important}
@@ -49,7 +49,7 @@ body .air-agriculture nav a,
 .organic-values-79 h3,
 .newsletter-band-92__policy,
 .newsletter-band-92__status,
-.footer-section-2__column h3{font-size:16px!important}
+.footer-section-2__column h3{}
 
 .smart-benefit img.smart-benefit__icon{display:block;width:88px;height:88px;margin-bottom:-7px;object-fit:contain;object-position:left center}
 @media(max-width:510px){.smart-benefit img.smart-benefit__icon{margin-bottom:-18px}}
@@ -73,15 +73,15 @@ body .air-agriculture nav a,
 .contact-split-91__select i{position:absolute;top:50%;right:17px;pointer-events:none;color:var(--agrowoo-green);font-size:16px;transform:translateY(-50%)}
 .contact-split-91__select:focus-within i{color:var(--agrowoo-lime)}
 
-body .brand-mark,body .brand-mark span,.footer-section-2__brand a{font-size:32px!important}
-html body main .brand-mark:not(#stage-four-never),html body main .brand-mark span:not(#stage-four-never),html body footer .footer-section-1__brand-mark:not(#stage-four-never),html body footer .footer-section-2__brand a:not(#stage-four-never){font-size:32px!important;line-height:1!important}
+body .brand-mark,body .brand-mark span,.footer-section-2__brand a{}
+html body main .brand-mark:not(#stage-four-never),html body main .brand-mark span:not(#stage-four-never),html body footer .footer-section-1__brand-mark:not(#stage-four-never),html body footer .footer-section-2__brand a:not(#stage-four-never){}
 .brand-mark img,.footer-section-1__brand-mark img,.footer-section-2__brand a img{display:block;width:48px;height:48px;flex:0 0 48px;object-fit:contain}
 .footer-section-1__brand-mark img,.footer-section-2__brand a img{filter:invert(1)}
-.hero-section-2__brand{font-size:32px!important}
+.hero-section-2__brand{}
 .hero-section-2__brand img{display:block;width:48px;height:48px;flex:0 0 48px;object-fit:contain;filter:invert(1)}
 .brand-mark:hover,.footer-section-1__brand-mark:hover,.footer-section-2__brand a:hover{filter:none!important}
 @media(max-width:1200px){.site-header .explore-button{display:none!important}}
-@media(max-width:820px){body .brand-mark,body .brand-mark span,html body main .brand-mark:not(#stage-four-never),html body main .brand-mark span:not(#stage-four-never){font-size:24px!important}.brand-mark img{width:30px;height:30px;flex-basis:30px}}
+@media(max-width:820px){body .brand-mark,body .brand-mark span,html body main .brand-mark:not(#stage-four-never),html body main .brand-mark span:not(#stage-four-never){}.brand-mark img{width:30px;height:30px;flex-basis:30px}}
 
 .soil-quote,.farm-process,.resilient-platform,.agri-services,.trust-farmers,.farmer-testimonial,.smart-tools,.upcoming-event-58,.agrid-benefits-60,.smart-solution-70,.service-awards-95,.projects-grid-96,.latest-blog-97,.farm-solutions-99,.support-faq-100,.world-services-101,.fresh-features-107,.selling-partners-108{background:var(--agrowoo-mist)!important;color:var(--agrowoo-ink)!important}
 .soil-quote>img{height:155px;bottom:-26px}
@@ -164,6 +164,6 @@ html body main .brand-mark:not(#stage-four-never),html body main .brand-mark spa
   .header-actions{gap:8px}
   .explore-button{display:none!important}
 }
-body :where(p,a,span,strong,small,b,label,li,blockquote,summary,button,input,select,textarea,option){font-family:'Manrope', sans-serif!important;font-size:16px!important;line-height:1.5}body :where(button,input,select,textarea){min-height:48px}body :where(a,button,input,select,textarea):focus-visible{outline:3px solid #c8f359;outline-offset:3px}
-.awards-recognition__list time{font-size:32px!important}
-.faq-panel-137__answer{font-size:20px!important}
+body :where(p,a,span,strong,small,b,label,li,blockquote,summary,button,input,select,textarea,option){font-family:'Manrope', sans-serif;}body :where(button,input,select,textarea){min-height:48px}body :where(a,button,input,select,textarea):focus-visible{outline:3px solid #c8f359;outline-offset:3px}
+.awards-recognition__list time{}
+.faq-panel-137__answer{}

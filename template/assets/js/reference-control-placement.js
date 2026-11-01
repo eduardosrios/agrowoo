@@ -82,12 +82,10 @@
         !controls.classList.contains('reference-controls--compact') && !compactAttempt) {
       controls.classList.add('reference-controls--compact');
       controls.style.setProperty('--comparison-control-size', '36px');
-      controls.style.setProperty('--comparison-control-font', '16px');
       controls.style.setProperty('grid-template-columns', 'repeat(5,36px)', 'important');
       controls.style.setProperty('grid-template-rows', '36px', 'important');
       Array.prototype.forEach.call(controls.children, function (button) {
         ['width', 'height', 'min-width', 'min-height'].forEach(function (property) { button.style.setProperty(property, '36px', 'important'); });
-        if (button.classList.contains('reference-controls__button')) button.style.setProperty('font-size', '16px', 'important');
       });
       return place(controls, true);
     }

@@ -28,7 +28,6 @@
       // Keep the four existing controls in their original two-by-two layout.
       // The fifth circle occupies a separate column without increasing height.
       controls.style.setProperty('--comparison-control-size', size + 'px');
-      controls.style.setProperty('--comparison-control-font', (compact ? 16 : window.innerWidth <= 700 ? 16 : 22) + 'px');
       var columns = compact ? 5 : 3;
       controls.style.setProperty('grid-template-columns', 'repeat(' + columns + ',' + size + 'px)', 'important');
       controls.style.setProperty('grid-template-rows', 'repeat(' + (compact ? 1 : 2) + ',' + size + 'px)', 'important');
@@ -37,7 +36,6 @@
           button.style.setProperty(property, size + 'px', 'important');
         });
         if (button.classList.contains('reference-controls__button')) {
-          button.style.setProperty('font-size', (compact ? 16 : window.innerWidth <= 700 ? 16 : 22) + 'px', 'important');
         }
       });
     });
