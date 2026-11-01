@@ -134,3 +134,18 @@ html body main #garden-process.section-repair .garden-process__steps img { heigh
 
 /* Keep curved SVG lettering at least 16px at rendered scale. */
 html body main #garden-process.section-repair.garden-process .garden-process__round-link[role="img"] { min-width:191px; min-height:191px; }
+
+/* Compact center badge; keep its circular text readable at the minimum size. */
+html body main #garden-process.section-repair.garden-process .garden-process__round-link[role="img"] {
+  width:calc(var(--repair-unit) * 124)!important;
+  height:calc(var(--repair-unit) * 124)!important;
+  min-width:181px;
+  min-height:181px;
+}
+html body main #garden-process.section-repair.garden-process .garden-process__round-link::before {
+  inset:32%;
+}
+html body main #garden-process.section-repair.garden-process .garden-process__round-text text {
+  /* 100-unit SVG viewBox: 8.9 units at 181px renders above 16px. */
+  font-size:8.9px!important;
+}
