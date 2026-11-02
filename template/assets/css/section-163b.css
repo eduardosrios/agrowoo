@@ -149,7 +149,7 @@
   line-height:1;
 }
 @media(min-width:768px) {
-  #smart-solutions-163b .smart-solutions-163b__intro > .col-12 > .template-column__inner { display:grid; grid-template-columns:100px minmax(0,1fr); column-gap:24px; }
+  #smart-solutions-163b .smart-solutions-163b__intro > .col-12 > .template-column__inner { display:grid; grid-template-columns:100px minmax(0,1fr); column-gap:72px; }
   #smart-solutions-163b .smart-solutions-163b__intro h2,
   #smart-solutions-163b .smart-solutions-163b__actions { grid-column:1 / -1; }
   #smart-solutions-163b .smart-solutions-163b__divider { margin:15.8px 0 0; }
