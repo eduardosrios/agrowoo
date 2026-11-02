@@ -139,7 +139,7 @@
 }
 @media(min-width:1200px) {
   #smart-solutions-163b .smart-solutions-163b__body { padding-top:calc(76 * var(--s163b-unit) + 32px); padding-bottom:calc(76 * var(--s163b-unit)); }
-  #smart-solutions-163b .smart-solutions-163b__intro { position:absolute; top:calc(76 * var(--s163b-unit) + 25px); right:0; left:0; z-index:1; margin-inline:0; margin-bottom:0; }
+  #smart-solutions-163b .smart-solutions-163b__intro { position:absolute; top:calc(76 * var(--s163b-unit) + 25px - 56px); right:0; left:0; z-index:1; margin-inline:0; margin-bottom:0; }
   #smart-solutions-163b .smart-solutions-163b__card { margin-top:4px; }
   #smart-solutions-163b .smart-solutions-163b__column { margin-top:0; }
   #smart-solutions-163b .smart-solutions-163b__column:nth-child(1) { margin-top:calc(3 * var(--s163b-step)); }
@@ -150,7 +150,7 @@
 }
 @media(min-width:1200px) and (max-width:1399.98px) {
   /* The 1140px container wraps the 500-weight heading to three lines. */
-  #smart-solutions-163b .smart-solutions-163b__intro { top:calc(76 * var(--s163b-unit) + 25px - 57.6px); }
+  #smart-solutions-163b .smart-solutions-163b__intro { top:calc(76 * var(--s163b-unit) + 25px - 57.6px - 10px); }
 }
 @media(max-width:1199.98px) {
   #smart-solutions-163b { --s163b-unit:1px; }
