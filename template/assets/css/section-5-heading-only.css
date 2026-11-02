@@ -1,3 +1,17 @@
 /* Preserve the platform heading without the removed surrounding content. */
 #resilient-platform { padding: 24px 7.5% 26px; }
 #resilient-platform h2 { margin: 0 auto; }
+#resilient-platform h2 em { position:relative; isolation:isolate; border-radius:50%; background:transparent; }
+#resilient-platform h2 em::before {
+  position:absolute;
+  z-index:-1;
+  inset:-8px;
+  border-radius:50%;
+  background:#035A21;
+  content:"";
+  pointer-events:none;
+}
+@media(max-width:991.98px) {
+  /* Keep the permanent section controls below the heading on narrower screens. */
+  #resilient-platform { padding-bottom:76px; }
+}
