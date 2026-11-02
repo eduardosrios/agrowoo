@@ -116,7 +116,7 @@
   min-width:0;
   min-height:54px;
   padding:8px 8px 8px 16px;
-  border:1px solid transparent;
+  border:0 solid transparent;
   border-radius:4px;
   background:#fff;
   color:#00313c;
