@@ -21,3 +21,15 @@
   font-size:36px;
   font-weight:500;
 }
+
+#smart-solutions-163 .smart-solutions-163__card > div > span {
+  border:1px solid transparent;
+}
+#smart-solutions-163 .smart-solutions-163__card > div > span:first-child {
+  background:#fff;
+}
+#smart-solutions-163 .smart-solutions-163__card > div > span:nth-child(2) {
+  background:rgba(255,255,255,.1);
+  border-color:rgba(255,255,255,.9);
+  color:#fff;
+}
