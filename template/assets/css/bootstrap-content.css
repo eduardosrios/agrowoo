@@ -101,7 +101,7 @@ html body main #smart-solutions-163 .smart-solutions-163__cards .smart-solutions
   display:flex;
   flex-direction:column;
   height:auto;
-  min-height:0;
+  min-height:520px;
   padding:var(--bs-gutter-y,24px) var(--bs-gutter-x,24px);
   gap:var(--bs-gutter-y,24px);
 }
