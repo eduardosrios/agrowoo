@@ -5,3 +5,10 @@
   border-top:10px solid #C8F359;
   border-radius:36px 4px!important;
 }
+
+/* Absolute intro rows must not extend past the Bootstrap container gutters. */
+@media(min-width:992px) {
+  #smart-solutions-163 .smart-solutions-163__intro {
+    margin-inline:0;
+  }
+}
