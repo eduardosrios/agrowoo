@@ -4,7 +4,7 @@
 }
 #smart-solutions-163b {
   --s163b-unit:min(calc(100vw / 1362),1.125px);
-  --s163b-step:144px;
+  --s163b-step:184px;
   position:relative;
   padding:0;
   background:#e9e8e4;
