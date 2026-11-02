@@ -112,6 +112,7 @@ html body main #smart-solutions-163 .smart-solutions-163__cards .smart-solutions
   margin:0;
 }
 html body main #smart-solutions-163 .smart-solutions-163__cards .smart-solutions-163__column .smart-solutions-163__card > p {
+  margin-top:auto;
   display:-webkit-box;
   -webkit-box-orient:vertical;
   -webkit-line-clamp:2;

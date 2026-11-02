@@ -36,6 +36,7 @@
     var protectedSelector = parent.classList.contains('section-repair') || controls.classList.contains('reference-controls--grouped')
       ? 'a, button, input, select, textarea, summary, h1, h2, h3, p, label, .garden-stats-147__metric, .brand-rail-119__logo'
       : 'a, button, input, select, textarea, summary';
+    if (parent.id === 'smart-solutions-163') protectedSelector += ', .smart-solutions-163__card > div';
     var actions = Array.prototype.slice.call(parent.querySelectorAll(protectedSelector))
       .filter(function (node) { return !node.closest('.reference-controls') && visible(node); })
       .map(function (node) { return { box: node.getBoundingClientRect(), weight: node.matches('a, button, input, select, textarea, summary') ? 1000 : 1 }; });
