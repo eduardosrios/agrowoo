@@ -41,6 +41,7 @@
 #smart-solutions-163b .smart-solutions-163b__divider { display:block; width:100px; height:8px; margin:0 0 var(--bs-gutter-y,24px); background:#C8F359; }
 #smart-solutions-163b .smart-solutions-163b__subtitle { max-width:calc(100% - 30px); margin:0 0 var(--bs-gutter-y,24px); font-size:22px; line-height:1.8; opacity:0.8; }
 #smart-solutions-163b .smart-solutions-163b__cta {
+  position:relative;
   display:inline-flex;
   align-items:center;
   justify-content:center;
@@ -52,6 +53,15 @@
   color:#00313c;
   font-weight:400;
   text-decoration:none;
+}
+#smart-solutions-163b .smart-solutions-163b__cta::after {
+  position:absolute;
+  inset:-16px;
+  border-radius:50%;
+  background:conic-gradient(from 30deg,#C8F359 0deg 140deg,transparent 140deg 360deg);
+  mask:radial-gradient(farthest-side,transparent calc(100% - 8px),#000 calc(100% - 8px));
+  content:'';
+  pointer-events:none;
 }
 #smart-solutions-163b .smart-solutions-163b__cards { align-items:start; }
 #smart-solutions-163b .smart-solutions-163b__column { position:relative; min-width:0; }
