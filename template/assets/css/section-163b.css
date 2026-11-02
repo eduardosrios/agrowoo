@@ -55,6 +55,8 @@
 }
 #smart-solutions-163b .smart-solutions-163b__cards { align-items:start; }
 #smart-solutions-163b .smart-solutions-163b__column { position:relative; min-width:0; }
+#smart-solutions-163b .smart-solutions-163b__circle-stack { display:flex; flex-direction:column; align-items:center; gap:28px; margin-top:28px; }
+#smart-solutions-163b .smart-solutions-163b__cta--small { flex:0 0 156px; width:156px; height:156px; gap:12px; padding:16px; }
 #smart-solutions-163b .smart-solutions-163b__card {
   position:relative;
   display:flex;
