@@ -36,7 +36,8 @@
 #smart-solutions-163b .smart-solutions-163b__body { position:relative; padding-block:40px; }
 #smart-solutions-163b .smart-solutions-163b__intro { margin-bottom:40px; }
 #smart-solutions-163b h2 { margin:0 0 var(--bs-gutter-y,24px); font-weight:400; }
-#smart-solutions-163b .smart-solutions-163b__subtitle { margin:0 0 var(--bs-gutter-y,24px); font-size:22px; line-height:1.8; opacity:0.8; }
+#smart-solutions-163b .smart-solutions-163b__divider { display:block; width:64px; height:4px; margin:0 0 var(--bs-gutter-y,24px); background:#C8F359; }
+#smart-solutions-163b .smart-solutions-163b__subtitle { max-width:calc(100% - 30px); margin:0 0 var(--bs-gutter-y,24px); font-size:22px; line-height:1.8; opacity:0.8; }
 #smart-solutions-163b .smart-solutions-163b__cta {
   display:inline-flex;
   align-items:center;
