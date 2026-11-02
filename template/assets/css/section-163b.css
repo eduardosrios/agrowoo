@@ -40,14 +40,16 @@
 #smart-solutions-163b h2 { margin:0 0 var(--bs-gutter-y,24px); font-weight:500; }
 #smart-solutions-163b .smart-solutions-163b__divider { display:block; width:100px; height:8px; margin:0 0 var(--bs-gutter-y,24px); background:#C8F359; }
 #smart-solutions-163b .smart-solutions-163b__subtitle { max-width:calc(100% - 30px); margin:0 0 var(--bs-gutter-y,24px); font-size:22px; line-height:1.8; opacity:0.8; }
+#smart-solutions-163b .smart-solutions-163b__actions { position:relative; isolation:isolate; width:242px; height:218px; }
 #smart-solutions-163b .smart-solutions-163b__cta {
   position:relative;
+  z-index:1;
   display:inline-flex;
   align-items:center;
   justify-content:center;
   gap:calc(14 * var(--s163b-unit));
-  width:180px;
-  height:180px;
+  width:156px;
+  height:156px;
   padding:24px;
   background:#035A21;
   color:#fff;
@@ -55,14 +57,13 @@
   text-decoration:none;
   font-size:18px;
 }
-#smart-solutions-163b .smart-solutions-163b__cta::after {
+#smart-solutions-163b .smart-solutions-163b__cta--shop {
   position:absolute;
-  inset:-16px;
-  border-radius:50%;
-  background:conic-gradient(from 30deg,#C8F359 0deg 140deg,transparent 140deg 360deg);
-  mask:radial-gradient(farthest-side,transparent calc(100% - 8px),#000 calc(100% - 8px));
-  content:'';
-  pointer-events:none;
+  right:0;
+  bottom:0;
+  z-index:0;
+  background:#C8F359;
+  color:#035A21;
 }
 #smart-solutions-163b .smart-solutions-163b__cards { align-items:start; }
 #smart-solutions-163b .smart-solutions-163b__column { position:relative; min-width:0; }
