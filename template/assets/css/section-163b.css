@@ -1,6 +1,7 @@
 /* Independent four-column variant; Section 163 remains unchanged. */
 @layer agrowoo-component-radius {
   html body main #smart-solutions-163b.smart-solutions-163b .smart-solutions-163b__column .smart-solutions-163b__card { border-radius:36px 4px 4px 4px!important; }
+  html body main #smart-solutions-163b.smart-solutions-163b .smart-solutions-163b__cta { border-radius:50%!important; }
 }
 #smart-solutions-163b {
   --s163b-unit:min(calc(100vw / 1362),1.125px);
@@ -42,10 +43,11 @@
 #smart-solutions-163b .smart-solutions-163b__cta {
   display:inline-flex;
   align-items:center;
+  justify-content:center;
   gap:calc(14 * var(--s163b-unit));
-  min-height:calc(48 * var(--s163b-unit));
-  padding:calc(12 * var(--s163b-unit)) calc(19 * var(--s163b-unit));
-  border-radius:4px;
+  width:200px;
+  height:200px;
+  padding:24px;
   background:#C8F359;
   color:#00313c;
   font-weight:400;
