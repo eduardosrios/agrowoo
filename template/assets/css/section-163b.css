@@ -35,7 +35,7 @@
 #smart-solutions-163b .smart-solutions-163b__metrics span { display:block; margin-top:calc(20 * var(--s163b-unit)); color:#626460; }
 #smart-solutions-163b .smart-solutions-163b__body { position:relative; padding-block:40px; }
 #smart-solutions-163b .smart-solutions-163b__intro { margin-bottom:40px; }
-#smart-solutions-163b h2 { margin:0 0 var(--bs-gutter-y,24px); font-weight:400; }
+#smart-solutions-163b h2 { margin:0 0 var(--bs-gutter-y,24px); font-weight:500; }
 #smart-solutions-163b .smart-solutions-163b__divider { display:block; width:100px; height:8px; margin:0 0 var(--bs-gutter-y,24px); background:#C8F359; }
 #smart-solutions-163b .smart-solutions-163b__subtitle { max-width:calc(100% - 30px); margin:0 0 var(--bs-gutter-y,24px); font-size:22px; line-height:1.8; opacity:0.8; }
 #smart-solutions-163b .smart-solutions-163b__cta {
@@ -124,7 +124,7 @@
 }
 @media(min-width:1200px) {
   #smart-solutions-163b .smart-solutions-163b__body { padding-top:calc(76 * var(--s163b-unit) + 32px); padding-bottom:calc(76 * var(--s163b-unit)); }
-  #smart-solutions-163b .smart-solutions-163b__intro { position:absolute; top:calc(104 * var(--s163b-unit) - 60px); right:0; left:0; z-index:1; margin-inline:0; margin-bottom:0; }
+  #smart-solutions-163b .smart-solutions-163b__intro { position:absolute; top:calc(76 * var(--s163b-unit) + 25px); right:0; left:0; z-index:1; margin-inline:0; margin-bottom:0; }
   #smart-solutions-163b .smart-solutions-163b__card { margin-top:4px; }
   #smart-solutions-163b .smart-solutions-163b__column { margin-top:0; }
   #smart-solutions-163b .smart-solutions-163b__column:nth-child(1) { margin-top:calc(3 * var(--s163b-step)); }
@@ -135,6 +135,10 @@
   #smart-solutions-163b .smart-solutions-163b__column:not(:first-child)::before { left:-16px; width:calc(100% - 34px); height:calc(var(--s163b-step) - 34px); border-left:8px solid #035A21; border-top-left-radius:42px; }
   #smart-solutions-163b .smart-solutions-163b__column:last-child::before { width:100vw; }
   #smart-solutions-163b .smart-solutions-163b__column:not(:first-child)::after { position:absolute; top:calc(var(--s163b-step) - 62px); left:-50px; box-sizing:border-box; width:42px; height:42px; border-right:8px solid #035A21; border-bottom:8px solid #035A21; border-bottom-right-radius:42px; content:''; pointer-events:none; }
+}
+@media(min-width:1200px) and (max-width:1399.98px) {
+  /* The 1140px container wraps the 500-weight heading to three lines. */
+  #smart-solutions-163b .smart-solutions-163b__intro { top:calc(76 * var(--s163b-unit) + 25px - 57.6px); }
 }
 @media(max-width:1199.98px) {
   #smart-solutions-163b { --s163b-unit:1px; }
