@@ -93,13 +93,33 @@
 }
 #smart-solutions-163b .smart-solutions-163b__card > div { display:flex; flex-wrap:wrap; gap:var(--bs-gutter-y,24px) var(--bs-gutter-x,24px); }
 #smart-solutions-163b .smart-solutions-163b__card span {
-  padding:calc(10 * var(--s163b-unit)) calc(21 * var(--s163b-unit));
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  width:100%;
+  min-width:0;
+  min-height:54px;
+  padding:8px 8px 8px 16px;
   border:1px solid transparent;
   border-radius:4px;
   background:#fff;
   color:#00313c;
   font-weight:400;
   white-space:nowrap;
+}
+#smart-solutions-163b .smart-solutions-163b__button-arrow {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  flex:0 0 32px;
+  width:32px;
+  height:32px;
+  border-radius:4px;
+  background:#C8F359;
+  color:#035A21;
+  font-size:16px;
+  line-height:1;
 }
 @media(min-width:1200px) {
   #smart-solutions-163b .smart-solutions-163b__body { padding-top:calc(76 * var(--s163b-unit) + 32px); padding-bottom:calc(76 * var(--s163b-unit)); }
