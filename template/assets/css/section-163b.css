@@ -106,7 +106,7 @@
   margin-top:auto;
   overflow:hidden;
 }
-#smart-solutions-163b .smart-solutions-163b__card > div { display:flex; flex-wrap:wrap; gap:var(--bs-gutter-y,24px) var(--bs-gutter-x,24px); }
+#smart-solutions-163b .smart-solutions-163b__card > div { display:flex; flex-wrap:wrap; gap:5px; }
 #smart-solutions-163b .smart-solutions-163b__card span {
   display:flex;
   align-items:center;
