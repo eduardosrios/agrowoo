@@ -38,6 +38,7 @@
       : 'a, button, input, select, textarea, summary';
     if (parent.id === 'smart-solutions-163') protectedSelector += ', .smart-solutions-163__card > div';
     if (parent.id === 'smart-solutions-163b') protectedSelector += ', .smart-solutions-163b__card > div, .smart-solutions-163b__metrics .template-column__inner';
+    if (parent.id === 'eco-transition-2b') protectedSelector += ', .eco-stat';
     var actions = Array.prototype.slice.call(parent.querySelectorAll(protectedSelector))
       .filter(function (node) { return !node.closest('.reference-controls') && visible(node); })
       .map(function (node) { return { box: node.getBoundingClientRect(), weight: node.matches('a, button, input, select, textarea, summary') ? 1000 : 1 }; });

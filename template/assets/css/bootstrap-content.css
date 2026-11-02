@@ -10,9 +10,14 @@
 #eco-transition-2b .eco-transition-2b__circles > .row > div:nth-child(2) > .template-column__inner > .eco-stat { margin-left:-34px; }
 #eco-transition-2b .eco-transition-2b__circles > .row > div:nth-child(3) > .template-column__inner > .eco-stat { margin-left:-68px; }
 
-/* Larger readable copy must remain clear of the overlapping circle beside it. */
+/* Compact mission artwork retains readable copy and partial circle overlaps. */
+html body main #eco-transition-2b .eco-mission h2 { font-size:36px; line-height:1.2; }
+#eco-transition-2b .eco-stat { padding:16px; }
+#eco-transition-2b .eco-stat strong { margin-top:8px; }
 #eco-transition-2b .eco-stat p {
-  max-width:min(190px,calc(100% - var(--bs-gutter-x,24px)));
+  max-width:190px;
+  margin:8px 0 0;
+  line-height:1.6;
 }
 
 #eco-transition-2b .eco-transition__stats {
@@ -56,12 +61,28 @@ html body main #eco-transition-2b .eco-transition__next {
     margin-top:auto;
     padding-top:28px;
   }
-  /* Fill the column while retaining the existing 30px circle overlaps. */
+  /* Reduce the group, not each isolated circle, to retain 30px overlaps. */
+  #eco-transition-2b .eco-transition-2b__circles {
+    display:flex;
+    align-items:center;
+    width:90%;
+    max-width:688px;
+    height:100%;
+    margin-inline:auto;
+  }
+  #eco-transition-2b .eco-transition-2b__circles > .row { flex:1; }
   #eco-transition-2b .eco-transition-2b__circles > .row > div > .template-column__inner > .eco-stat {
     width:calc(100% + var(--bs-gutter-x) * 1.5);
   }
   #eco-transition-2b .eco-transition-2b__circles > .row > div:nth-child(2) > .template-column__inner > .eco-stat { margin-left:-18px; }
   #eco-transition-2b .eco-transition-2b__circles > .row > div:nth-child(3) > .template-column__inner > .eco-stat { margin-left:-36px; }
+}
+@media (min-width:992px) and (max-width:1199.98px) {
+  #eco-transition-2b .eco-transition-2b__circles { width:95%; }
+  #eco-transition-2b .eco-stat { padding:14px; }
+  #eco-transition-2b .eco-stat i { font-size:26px; }
+  html body main #eco-transition-2b .eco-stat strong { font-size:36px; line-height:1.2; margin-top:8px; }
+  html body main #eco-transition-2b .eco-stat p { max-width:calc(100% - 36px); font-size:14px; line-height:1.5; margin-top:6px; }
 }
 
 /* On fluid phones, keep the overlapping arrow within the viewport gutter. */
@@ -189,8 +210,16 @@ html body main #newsletter-band-92 .newsletter-band-92__card { height:auto !impo
   }
 }
 @media(max-width:991.98px) {
-  #eco-transition-2b .eco-transition-2b__circles > .row > div:nth-child(n) > .template-column__inner > .eco-stat { width:min(300px,100%); margin-inline:auto; }
-  #eco-transition-2b .eco-transition-2b__circles > .row > div + div > .template-column__inner > .eco-stat { margin-top:-30px; }
+  #eco-transition-2b .eco-transition-2b__circles { width:90%; margin-inline:auto; }
+  #eco-transition-2b .eco-transition-2b__circles > .row > div:nth-child(n) > .template-column__inner > .eco-stat { width:min(260px,100%); margin-inline:auto; }
+  #eco-transition-2b .eco-transition-2b__circles > .row > div + div > .template-column__inner > .eco-stat { margin-top:-42px; }
+}
+@media(max-width:575.98px) {
+  html body main #eco-transition-2b .eco-mission h2 { font-size:30px; }
+  #eco-transition-2b .eco-stat { padding:14px; }
+  #eco-transition-2b .eco-stat i { font-size:28px; }
+  html body main #eco-transition-2b .eco-stat strong { margin-top:8px; }
+  html body main #eco-transition-2b .eco-stat p { line-height:1.5; margin-top:6px; }
 }
 @media(max-width:700px) {
   .hero-layout .hero-copy-card { min-height:345px; }
