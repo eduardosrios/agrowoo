@@ -49,10 +49,11 @@
   width:180px;
   height:180px;
   padding:24px;
-  background:#C8F359;
-  color:#00313c;
-  font-weight:400;
+  background:#035A21;
+  color:#fff;
+  font-weight:500;
   text-decoration:none;
+  font-size:18px;
 }
 #smart-solutions-163b .smart-solutions-163b__cta::after {
   position:absolute;
