@@ -16,3 +16,8 @@
 #smart-solutions-163 .smart-solutions-163__card {
   border-bottom-right-radius:4px!important;
 }
+
+#smart-solutions-163 .smart-solutions-163__card h3 {
+  font-size:36px;
+  font-weight:500;
+}
