@@ -35,7 +35,8 @@
 #smart-solutions-163b .smart-solutions-163b__metrics span { display:block; margin-top:calc(20 * var(--s163b-unit)); color:#626460; }
 #smart-solutions-163b .smart-solutions-163b__body { position:relative; padding-block:40px; }
 #smart-solutions-163b .smart-solutions-163b__intro { margin-bottom:40px; }
-#smart-solutions-163b h2 { margin:0 0 calc(52 * var(--s163b-unit)); font-weight:400; }
+#smart-solutions-163b h2 { margin:0 0 var(--bs-gutter-y,24px); font-weight:400; }
+#smart-solutions-163b .smart-solutions-163b__subtitle { margin:0 0 var(--bs-gutter-y,24px); font-size:16px; line-height:1.8; }
 #smart-solutions-163b .smart-solutions-163b__cta {
   display:inline-flex;
   align-items:center;
@@ -102,7 +103,7 @@
 }
 @media(min-width:1200px) {
   #smart-solutions-163b .smart-solutions-163b__body { padding-top:calc(76 * var(--s163b-unit) + 32px); padding-bottom:calc(76 * var(--s163b-unit)); }
-  #smart-solutions-163b .smart-solutions-163b__intro { position:absolute; top:calc(104 * var(--s163b-unit)); right:0; left:0; z-index:1; margin-inline:0; margin-bottom:0; }
+  #smart-solutions-163b .smart-solutions-163b__intro { position:absolute; top:calc(104 * var(--s163b-unit) - 60px); right:0; left:0; z-index:1; margin-inline:0; margin-bottom:0; }
   #smart-solutions-163b .smart-solutions-163b__card { margin-top:4px; }
   #smart-solutions-163b .smart-solutions-163b__column { margin-top:0; }
   #smart-solutions-163b .smart-solutions-163b__column:nth-child(1) { margin-top:calc(3 * var(--s163b-step)); }
