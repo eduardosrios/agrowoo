@@ -56,7 +56,7 @@
   flex-direction:column;
   width:100%;
   height:auto;
-  min-height:520px;
+  min-height:440px;
   padding:var(--bs-gutter-y,24px) var(--bs-gutter-x,24px);
   gap:var(--bs-gutter-y,24px);
   overflow:hidden;
@@ -100,7 +100,6 @@
   font-weight:400;
   white-space:nowrap;
 }
-#smart-solutions-163b .smart-solutions-163b__card span:nth-child(2) { background:rgba(255,255,255,.1); border-color:rgba(255,255,255,.9); color:#fff; }
 @media(min-width:1200px) {
   #smart-solutions-163b .smart-solutions-163b__body { padding-top:calc(76 * var(--s163b-unit) + 32px); padding-bottom:calc(76 * var(--s163b-unit)); }
   #smart-solutions-163b .smart-solutions-163b__intro { position:absolute; top:calc(104 * var(--s163b-unit)); right:0; left:0; z-index:1; margin-inline:0; margin-bottom:0; }
