@@ -92,6 +92,7 @@
   border-top:10px solid #C8F359;
   border-radius:36px 4px 4px 4px!important;
   background:#142e1b;
+  box-shadow:10px 10px 30px rgba(0,0,0,0.15);
 }
 #smart-solutions-163b .smart-solutions-163b__card > img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
 #smart-solutions-163b .smart-solutions-163b__card::after { position:absolute; inset:0; background:rgba(0,0,0,.4); content:''; }
