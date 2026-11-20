@@ -1337,7 +1337,7 @@ button.dw-button--round-arrow:disabled{border-color:#dce3dc;background:#ffffff;c
 .dw-button--appointment{gap:8px;padding:11px 12px;font-size:13px;}
 .dw-button--appointment > i{font-size:13px;}
 }
-*, ::before, ::after{animation:auto ease 0s 1 normal none running none!important;transition:none!important;}
+/* Motion follows the section rules below, including reduced-motion queries. */
 
 :host{font-family:"Manrope",sans-serif!important;--bs-primary:#035a21;--bs-primary-rgb:3,90,33;--bs-body-font-family:"Manrope",sans-serif}
 .imported-barber-section{position:relative;max-width:100%;isolation:isolate}
@@ -1408,3 +1408,28 @@ button.dw-button--round-arrow:disabled{border-color:#dce3dc;background:#ffffff;c
 
 @media(max-width:991px){[data-import-asset="dermatology:75:1"]{width:40px!important;height:40px!important;font-size:32.0px!important}[data-import-asset="dermatology:150:0:0"]{width:76px!important;height:76px!important;font-size:60.800000000000004px!important}[data-import-asset="dermatology:150:0:1"]{width:76px!important;height:76px!important;font-size:60.800000000000004px!important}[data-import-asset="dermatology:150:0:2"]{width:76px!important;height:76px!important;font-size:60.800000000000004px!important}[data-import-asset="dermatology:150:0:3"]{width:76px!important;height:76px!important;font-size:60.800000000000004px!important}[data-import-asset="dermatology:150:0:4"]{width:76px!important;height:76px!important;font-size:60.800000000000004px!important}[data-import-asset="dermatology:150:0:5"]{width:76px!important;height:76px!important;font-size:60.800000000000004px!important}[data-import-asset="dermatology:88:1"]{width:72px!important;height:72px!important;font-size:57.6px!important}[data-import-asset="dermatology:88:3"]{width:72px!important;height:72px!important;font-size:57.6px!important}[data-import-asset="dermatology:88:5"]{width:72px!important;height:72px!important;font-size:57.6px!important}[data-import-asset="dermatology:88:7"]{width:72px!important;height:72px!important;font-size:57.6px!important}[data-import-asset="dermatology:88:9"]{width:72px!important;height:72px!important;font-size:57.6px!important}[data-import-asset="dermatology:158:0"]{width:48px!important;height:48px!important;font-size:38.400000000000006px!important}}
 @media(max-width:575px){[data-import-asset="dermatology:75:1"]{width:40px!important;height:40px!important;font-size:32.0px!important}[data-import-asset="dermatology:150:0:0"]{width:76px!important;height:76px!important;font-size:60.800000000000004px!important}[data-import-asset="dermatology:150:0:1"]{width:76px!important;height:76px!important;font-size:60.800000000000004px!important}[data-import-asset="dermatology:150:0:2"]{width:76px!important;height:76px!important;font-size:60.800000000000004px!important}[data-import-asset="dermatology:150:0:3"]{width:76px!important;height:76px!important;font-size:60.800000000000004px!important}[data-import-asset="dermatology:150:0:4"]{width:76px!important;height:76px!important;font-size:60.800000000000004px!important}[data-import-asset="dermatology:150:0:5"]{width:76px!important;height:76px!important;font-size:60.800000000000004px!important}[data-import-asset="dermatology:88:1"]{width:72px!important;height:72px!important;font-size:57.6px!important}[data-import-asset="dermatology:88:3"]{width:72px!important;height:72px!important;font-size:57.6px!important}[data-import-asset="dermatology:88:5"]{width:72px!important;height:72px!important;font-size:57.6px!important}[data-import-asset="dermatology:88:7"]{width:72px!important;height:72px!important;font-size:57.6px!important}[data-import-asset="dermatology:88:9"]{width:72px!important;height:72px!important;font-size:57.6px!important}[data-import-asset="dermatology:158:0"]{width:27.2969px!important;height:27.2969px!important;font-size:21.83752px!important}}
+
+/* Animated states and keyframes retained from the section styles. */
+.transformation-section:not(.is-carousel-ready) .transformation-arrow{display:none;}
+.editorial-testimonial-195__identity.is-flying-active .editorial-testimonial-195__person-rating{visibility:hidden;}
+@keyframes social-gallery-158-carousel{
+0%, 15% {transform:translateX(0px)}
+20%, 35% {transform:translateX(calc(-1 * var(--gallery-step)))}
+40%, 55% {transform:translateX(calc(-2 * var(--gallery-step)))}
+60%, 75% {transform:translateX(calc(-3 * var(--gallery-step)))}
+80%, 95% {transform:translateX(calc(-4 * var(--gallery-step)))}
+100% {transform:translateX(calc(-5 * var(--gallery-step)))}
+}
+
+/* Compound hover selectors retained with their original relationships. */
+.lumiere-hero-section__circle-pair:has(> .lumiere-hero-section__circle--explore:is(:hover, :focus-visible)) .lumiere-hero-section__circle--support{z-index:1;flex-basis:var(--hero-circle-small-size);width:var(--hero-circle-small-size);height:var(--hero-circle-small-size);border-right-color:transparent;outline-color:transparent;background:#10261c;color:#ffffff;}
+.lumiere-hero-section__circle-pair:has(> .lumiere-hero-section__circle--explore:is(:hover, :focus-visible)) .lumiere-hero-section__circle--support i{opacity:0;transform:scale(0.5);}
+.lumiere-hero-section__circle-pair:has(> .lumiere-hero-section__circle--explore:is(:hover, :focus-visible)) .lumiere-hero-section__circle--explore{z-index:2;flex-basis:var(--hero-circle-size);width:var(--hero-circle-size);height:var(--hero-circle-size);border-right-color:#035a21;outline-color:#10261c;background:#ffffff;color:#10261c;}
+.lumiere-hero-section__circle-pair:has(> .lumiere-hero-section__circle--explore:is(:hover, :focus-visible)) .lumiere-hero-section__circle--explore > span{transform:translateY(-22px);}
+.lumiere-hero-section__circle-pair:has(> .lumiere-hero-section__circle--explore:is(:hover, :focus-visible)) .lumiere-hero-section__circle--explore i{opacity:1;transform:translateX(-50%) scale(1);}
+@media (max-width: 800px){
+.lumiere-hero-section__circle-pair:has(> .lumiere-hero-section__circle--explore:is(:hover, :focus-visible)) .lumiere-hero-section__circle--explore{right:min(110px, -265px + 100vw);}
+}
+#transformations .transformation-actions .transformation-arrow:not(:disabled):is(:hover, :focus-visible), #transformations .transformation-actions .transformation-cta:is(:hover, :focus-visible){border-color:#10261c!important;background:#10261c!important;color:#ffffff!important;}
+.social-gallery-section__viewport:is(:hover, :focus-within) .social-gallery-section__track{animation-play-state:paused;}
+a[class*="button"][class*="button"]:is(:hover, :focus-visible), a[class*="btn"][class*="btn"]:is(:hover, :focus-visible), a[class*="cta"][class*="cta"]:is(:hover, :focus-visible), button[class*="button"][class*="button"]:is(:hover, :focus-visible), button[class*="btn"][class*="btn"]:is(:hover, :focus-visible), button[class*="cta"][class*="cta"]:is(:hover, :focus-visible), input[type="submit"]:is(:hover, :focus-visible), input[type="reset"]:is(:hover, :focus-visible){color:#ffffff!important;background:#035a21!important;border-color:#035a21!important;}

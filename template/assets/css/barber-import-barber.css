@@ -264,6 +264,7 @@ import-body :where(select){appearance:none;background-image:linear-gradient(45de
 import-body :where(input:focus, select:focus, textarea:focus){outline:3px solid var(--barbwoo-gold);outline-offset:2px;}
 import-body select{background-image:linear-gradient(45deg, transparent 50%, currentcolor 50%), linear-gradient(135deg, currentcolor 50%, transparent 50%)!important;background-position:calc(100% - 19px) 52%, calc(100% - 13px) 52%!important;background-repeat:no-repeat!important;background-size:6px 6px, 6px 6px!important;padding-right:42px!important;}
 .barbwoo-hit-target::after{position:absolute;top:50%;left:50%;z-index:1;width:max(100%, 48px);height:max(100%, 48px);content:"";transform:translate(-50%, -50%);cursor:pointer;}
+.barbwoo-hit-target{position:relative;z-index:0;}
 .barbwoo-reference-target{position:relative;}
 .barbwoo-reference-controls{position:absolute;top:50%;right:10px;z-index:9999999;display:grid;width:max-content;grid-template-columns:repeat(2, 60px);gap:10px;transform:translateY(-50%);isolation:isolate;}
 .barbwoo-reference-controls__link, .barbwoo-reference-controls__number, .barbwoo-reference-controls__multi{display:grid;place-items:center;width:60px;min-width:60px;height:60px;min-height:60px;padding:0px;border:4px solid #ffffff;border-radius:50%;background:rgba(16,38,28,0.5);color:#ffffff;font-weight:800;text-align:center;text-decoration:none;cursor:pointer;box-shadow:rgba(16,38,28,0.22) 0px 2px 8px;font-family:"Manrope", sans-serif!important;font-size:24px!important;line-height:1.8!important;}
@@ -585,7 +586,7 @@ import-html import-body .studio-import[data-source-layout="196"] strong{color:#0
 import-html import-body .studio-import[data-source-layout="87b"] .safe-space__grid article > i.card-image-mask::after{mask:var(--benefit-badge-mask) center/contain no-repeat;}
 import-html import-body .studio-import[data-source-layout="220"] .bootstrap-column:nth-child(5) i.card-image-mask{--card-image-mask-color:#10261c;}
 import-html import-body .studio-import[data-source-layout="220"] .bootstrap-column:nth-child(5) i.card-image-mask::before{color:#10261c;}
-*, ::before, ::after{animation:auto ease 0s 1 normal none running none!important;transition:none!important;}
+/* Motion follows the section rules below, including reduced-motion queries. */
 
 :host{font-family:"Manrope",sans-serif!important;--bs-primary:#035a21;--bs-primary-rgb:3,90,33;--bs-body-font-family:"Manrope",sans-serif}
 .imported-barber-section{position:relative;max-width:100%;isolation:isolate}
@@ -656,3 +657,11 @@ import-html import-body .studio-import[data-source-layout="220"] .bootstrap-colu
 
 @media(max-width:991px){}
 @media(max-width:575px){}
+
+/* Animated states and keyframes retained from the section styles. */
+@layer barbwoo-contrast;
+.barbwoo-inner-circle :where(.barbwoo-native-column) article:where(:where(.barbwoo-native-column) > article, :where(.barbwoo-native-column) > .barbwoo-column-content > article, :where(.barbwoo-native-column) > .barbwoo-column-shell > .barbwoo-column-content > article) button.is-selected{box-shadow:#dce3dc 0px 0px 0px 3px;}
+.barbwoo-grooming-booking form button.is-booked{background:#ffffff;color:#10261c;}
+
+/* Compound hover selectors retained with their original relationships. */
+.barbwoo-inner-circle :where(.barbwoo-native-column) article:where(:where(.barbwoo-native-column) > article, :where(.barbwoo-native-column) > .barbwoo-column-content > article, :where(.barbwoo-native-column) > .barbwoo-column-shell > .barbwoo-column-content > article) button.is-selected{box-shadow:#035a21 0px 0px 0px 3px;}

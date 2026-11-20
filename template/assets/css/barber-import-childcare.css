@@ -1273,7 +1273,7 @@ import-html import-body > main > section.enrol-cta[data-reference-section="107c"
 #transformation-editorial-187 h2{margin:0px 0px 8px;color:#10261c;font-size:clamp(2.6rem, 3.6vw, 4rem);font-weight:700;line-height:1.2;letter-spacing:0.02em;}
 #transformation-editorial-187 .transformation-editorial-187__copy p{font-size:1.18rem;line-height:1.8;}
 #transformation-editorial-187 .transformation-editorial-187__arc-text textpath{font-family:"Manrope", sans-serif;font-size:22px;font-weight:600;letter-spacing:0.5em;}
-*, ::before, ::after{animation:auto ease 0s 1 normal none running none!important;transition:none!important;}
+/* Motion follows the section rules below, including reduced-motion queries. */
 .family-trust{padding:82px 5vw;background:#ffffff;}
 .family-trust > :where(.section-container) > :where(.section-row) > :where(.section-column, .bootstrap-column) > :where(.column-content) > div:not(:where(.column-content, .column-shell)){margin-top:auto;margin-bottom:auto;padding:49px;border-radius:28px;background:#035a21;color:#ffffff;}
 .family-trust header{padding:0px 18px 0px 0px;}
@@ -5535,3 +5535,27 @@ import-html import-body > main > section[data-reference-section="67b"].guiding-h
 
 @media(max-width:991px){[data-import-asset="childcare:179:4"]{width:512px!important;height:512px!important;font-size:409.6px!important}}
 @media(max-width:575px){[data-import-asset="childcare:179:4"]{width:512px!important;height:512px!important;font-size:409.6px!important}}
+
+/* Animated states and keyframes retained from the section styles. */
+[data-barber-import="childcare:114b"][data-barber-import] .body-section-114b__hover-icon,
+[data-barber-import="childcare:114c"][data-barber-import] .body-section-114c__hover-icon{background:#035a21;mask:url("../images/8648586.svg") center / 48px 48px no-repeat;}
+.transformation-editorial-187__treatments[data-active] a:first-child:not(.is-active){background:#035a21;}
+@keyframes benefit-asterisk-87b{
+100% {transform:rotate(360deg)}
+}
+@keyframes transformation-editorial-187-arc-spin{
+0% {transform:rotate(0deg)}
+100% {transform:rotate(-360deg)}
+}
+
+/* Compound hover selectors retained with their original relationships. */
+@media (min-width: 992px){
+#program-overview-89c nav a:has(~ a:is(:hover, :focus-visible)){transform:translateX(-24px);}
+#program-overview-89c nav a:is(:hover, :focus-visible) ~ a{transform:translateX(24px);}
+#program-overview-89c nav a:is(:hover, :focus-visible)::after{transform:rotate(-90deg);}
+#program-overview-89c nav a:is(:hover, :focus-visible) > i{transform:translateY(-8px);}
+}
+@media (min-width: 992px){
+section[data-reference-section="178b"] .consultation-circle:is(:hover, :focus-visible)::after{transform:rotate(-90deg);}
+section[data-reference-section="178b"] .consultation-circle:is(:hover, :focus-visible) > i{transform:translateY(-8px);}
+}
