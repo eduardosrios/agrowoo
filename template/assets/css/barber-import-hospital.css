@@ -1675,3 +1675,9 @@ main .body-section-164.reference-revised .bootstrap-row-2786 > :where(.bootstrap
 #section-158 .body-section-158-read-more:is(:hover, :focus-visible){background:#ffffff;color:#035a21;}
 #section-153 .is-carousel-ready a:is(:hover, :focus-visible)::before{opacity:0.45;}
 #section-153 .is-carousel-ready a:is(:hover, :focus-visible) .department-card-description{-webkit-line-clamp:3;max-height:5.4em;}
+
+/* Section padding must not narrow the native Bootstrap container. */
+[data-import-number="286"], [data-import-number="297"],
+[data-import-number="301"]{padding-inline:0!important;}
+[data-import-number="286"] form.row,
+[data-import-number="301"] .bootstrap-row-2862{margin-inline:0;}

@@ -1,0 +1,84 @@
+/* Bootstrap containers and gutters own the selected sections' outer geometry. */
+html body main :is(#innovation-panel-81, #service-gallery, .projects-carousel-138,
+  #fresh-products, #design-process-178, .farm-market-165, #organic-wordstrip-169,
+  #insights-192, #contact-split-91, #organic-leader-103, #newsletter-band-92),
+html body .footer-section-2 {
+  padding-inline: 0 !important;
+}
+
+html body main #service-gallery > .container {
+  padding-inline: calc(var(--bs-gutter-x) * .5) !important;
+}
+
+html body main #innovation-panel-81.section-repair.innovation-panel-81 {
+  display: block !important;
+  height: auto !important;
+}
+html body main #innovation-panel-81 .innovation-panel-81__hero {
+  width: 100% !important;
+  height: 100% !important;
+  min-height: 0 !important;
+  margin: 0 !important;
+  padding-top: min(26vw, 370px) !important;
+  display: flex !important;
+  align-items: flex-end;
+}
+html body main #innovation-panel-81 .innovation-panel-81__hero > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+html body main #innovation-panel-81.section-repair .innovation-panel-81__card {
+  position: relative !important;
+  inset: auto !important;
+  width: calc(100% - 56px) !important;
+  height: auto !important;
+  margin: 28px !important;
+  padding: 28px !important;
+}
+html body main #innovation-panel-81.section-repair .innovation-panel-81__card a {
+  width: 100% !important;
+}
+
+html body main #design-process-178.section-repair .design-process-178__board,
+html body main .farm-market-165 .farm-market-165__catalog {
+  padding-inline: 0 !important;
+}
+html body main #organic-wordstrip-169.section-repair .organic-wordstrip-169__line {
+  width: 100% !important;
+  min-width: 0 !important;
+  padding-inline: 0 !important;
+}
+html body main #contact-split-91.section-repair .contact-split-91__grid {
+  width: 100% !important;
+  max-width: none !important;
+  margin-inline: 0 !important;
+}
+html body main #organic-leader-103.section-repair.organic-leader-103.organic-leader-103 {
+  height: auto !important;
+  padding-inline: 0 !important;
+  padding-bottom: 55px !important;
+}
+html body main #organic-leader-103.section-repair.organic-leader-103 .organic-leader-103__contact {
+  position: relative !important;
+  inset: auto !important;
+  width: 100% !important;
+  transform: none !important;
+  margin-top: 50px !important;
+}
+html body main #organic-leader-103.section-repair .organic-leader-103__cta {
+  right: max(calc((100% - 1320px) / 2 + 12px), 12px) !important;
+}
+
+@media (min-width: 1200px) and (max-width: 1399.98px) {
+  html body main #organic-leader-103.section-repair .organic-leader-103__cta {
+    right: calc((100% - 1140px) / 2 + 12px) !important;
+  }
+}
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  html body main #organic-leader-103.section-repair .organic-leader-103__cta {
+    right: calc((100% - 960px) / 2 + 12px) !important;
+  }
+}

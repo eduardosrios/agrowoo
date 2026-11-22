@@ -663,5 +663,8 @@ import-html import-body .studio-import[data-source-layout="220"] .bootstrap-colu
 .barbwoo-inner-circle :where(.barbwoo-native-column) article:where(:where(.barbwoo-native-column) > article, :where(.barbwoo-native-column) > .barbwoo-column-content > article, :where(.barbwoo-native-column) > .barbwoo-column-shell > .barbwoo-column-content > article) button.is-selected{box-shadow:#dce3dc 0px 0px 0px 3px;}
 .barbwoo-grooming-booking form button.is-booked{background:#ffffff;color:#10261c;}
 
+/* Keep booking copy and fields inside the native column gutters. */
+#appointment-form[data-import-number="310"] > .container > .row > :is(aside,form){padding-inline:calc(var(--bs-gutter-x) * .5);}
+
 /* Compound hover selectors retained with their original relationships. */
 .barbwoo-inner-circle :where(.barbwoo-native-column) article:where(:where(.barbwoo-native-column) > article, :where(.barbwoo-native-column) > .barbwoo-column-content > article, :where(.barbwoo-native-column) > .barbwoo-column-shell > .barbwoo-column-content > article) button.is-selected{box-shadow:#035a21 0px 0px 0px 3px;}

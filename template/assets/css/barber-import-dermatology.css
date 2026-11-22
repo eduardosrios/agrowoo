@@ -1281,7 +1281,7 @@ import-body.primary-menu-open{overflow:hidden;}
 import-body.primary-menu-open .hero-section .reference-controls{position:fixed;top:auto;right:0.5rem;bottom:1rem;transform:none;}
 }
 .bootstrap-column-content{display:contents;}
-.perfection-pricing-section > .section-bootstrap-container{max-width:none;}
+/* The native Bootstrap breakpoint rules set this container's maximum width. */
 .featured-green-202, .partners-slate-section, .clinic-values-191, .customer-trust-212, .faq-essentials-section, .privacy-newsletter-197, .quiz-invite-208, .collection-tiles-217, .reveal-cta-section{display:block;}
 .partners-slate-section .section-bootstrap-column{display:grid;grid-template-columns:615px minmax(0px, 1fr);gap:0px;align-items:center;min-height:280px;}
 .privacy-newsletter-197 .section-bootstrap-column{min-height:calc(32.8rem);}
@@ -1432,4 +1432,10 @@ button.dw-button--round-arrow:disabled{border-color:#dce3dc;background:#ffffff;c
 }
 #transformations .transformation-actions .transformation-arrow:not(:disabled):is(:hover, :focus-visible), #transformations .transformation-actions .transformation-cta:is(:hover, :focus-visible){border-color:#10261c!important;background:#10261c!important;color:#ffffff!important;}
 .social-gallery-section__viewport:is(:hover, :focus-within) .social-gallery-section__track{animation-play-state:paused;}
+
+/* Bootstrap owns the imported sections' container width. */
+[data-import-number="251"], [data-import-number="252"],
+[data-import-number="256"], [data-import-number="257"]{padding-inline:0!important;}
+[data-import-number="257"] .aloa-legal-footer-178__row > span{width:auto;min-width:0;flex-wrap:wrap;justify-content:flex-start;gap:12px 16px;}
+[data-import-number="257"] .aloa-legal-footer-178__legal{gap:24px;flex-wrap:wrap;}
 a[class*="button"][class*="button"]:is(:hover, :focus-visible), a[class*="btn"][class*="btn"]:is(:hover, :focus-visible), a[class*="cta"][class*="cta"]:is(:hover, :focus-visible), button[class*="button"][class*="button"]:is(:hover, :focus-visible), button[class*="btn"][class*="btn"]:is(:hover, :focus-visible), button[class*="cta"][class*="cta"]:is(:hover, :focus-visible), input[type="submit"]:is(:hover, :focus-visible), input[type="reset"]:is(:hover, :focus-visible){color:#ffffff!important;background:#035a21!important;border-color:#035a21!important;}

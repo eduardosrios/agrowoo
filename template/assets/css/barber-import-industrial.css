@@ -2827,3 +2827,8 @@ button.template-action.template-action--61{align-items:center!important;justify-
 @keyframes section-152-marquee{
 100% {transform:translateX(-50%)}
 }
+
+/* Remove layout offsets that compete with Bootstrap container gutters. */
+[data-import-number="260"] .body-section-74__panel{margin-inline:0;}
+[data-import-number="263"] .body-section-118__rail{left:auto!important;width:auto!important;}
+[data-import-number="278"] .body-section-161__content{width:calc(100% + var(--bs-gutter-x));max-width:none;margin-inline:calc(var(--bs-gutter-x) * -.5);}
