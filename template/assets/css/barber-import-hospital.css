@@ -1685,6 +1685,8 @@ main .body-section-164.reference-revised .bootstrap-row-2786 > :where(.bootstrap
   [data-import-number="293"] .body-section-158-list article.row{margin-inline:0;}
   [data-import-number="293"] .body-section-158-list article.row > :first-child{padding-left:0;}
   [data-import-number="293"] .body-section-158-list article.row > .bootstrap-cell:has(button){padding-right:0;}
+  [data-import-number="293"] .body-section-158-list .bootstrap-cell:has(.body-section-158-read-more) > .column-inner{display:flex;justify-content:flex-end;}
+  [data-import-number="293"] .body-section-158-read-more{margin-right:0;}
   [data-import-number="296"]{padding-inline:0!important;}
   [data-import-number="296"] .bootstrap-row-2154 > :last-child{padding-right:calc(var(--bs-gutter-x) * .5)!important;}
   [data-import-number="296"] .bootstrap-row-2154 > :last-child > .column-inner{display:flex;justify-content:flex-end;}
