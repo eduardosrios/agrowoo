@@ -665,6 +665,13 @@ import-html import-body .studio-import[data-source-layout="220"] .bootstrap-colu
 
 /* Keep booking copy and fields inside the native column gutters. */
 #appointment-form[data-import-number="310"] > .container > .row > :is(aside,form){padding-inline:calc(var(--bs-gutter-x) * .5);}
+@media(min-width:992px){
+  #appointment-form[data-import-number="310"] > .container > .row > :is(aside,form){padding-block:0;background:none;}
+  #appointment-form[data-import-number="310"] > .container > .row > aside > .barbwoo-column-content{padding-top:2.2vw;background:linear-gradient(#10261cd9,#10261cd9),url('../images/hand-wheat-unsplash.webp') center/cover;}
+  #appointment-form[data-import-number="310"] > .container > .row > form > .barbwoo-column-content{padding-block:2.2vw;background:#fff;}
+  #tips-row[data-import-number="311"] h2{padding-block:6px;}
+  #tips-row[data-import-number="311"] article > div{right:24px;}
+}
 
 /* Compound hover selectors retained with their original relationships. */
 .barbwoo-inner-circle :where(.barbwoo-native-column) article:where(:where(.barbwoo-native-column) > article, :where(.barbwoo-native-column) > .barbwoo-column-content > article, :where(.barbwoo-native-column) > .barbwoo-column-shell > .barbwoo-column-content > article) button.is-selected{box-shadow:#035a21 0px 0px 0px 3px;}

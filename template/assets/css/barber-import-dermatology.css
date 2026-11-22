@@ -1438,4 +1438,15 @@ button.dw-button--round-arrow:disabled{border-color:#dce3dc;background:#ffffff;c
 [data-import-number="256"], [data-import-number="257"]{padding-inline:0!important;}
 [data-import-number="257"] .aloa-legal-footer-178__row > span{width:auto;min-width:0;flex-wrap:wrap;justify-content:flex-start;gap:12px 16px;}
 [data-import-number="257"] .aloa-legal-footer-178__legal{gap:24px;flex-wrap:wrap;}
+
+/* Align visible content as well as its layout boxes with the column interior. */
+@media(min-width:992px){
+  [data-import-number="256"] .section-bootstrap-column{column-gap:var(--bs-gutter-x);grid-template-columns:minmax(0,6fr) minmax(0,4fr) 184px;}
+  #quiz-invite-208[data-import-number="256"] .bootstrap-column-content > form{transform:translateY(-2.8rem);min-width:0;}
+  #quiz-invite-208[data-import-number="256"] .bootstrap-column-content > button{transform:translateY(-6.8rem);justify-self:end;margin-right:6px;}
+  [data-import-number="257"] .aloa-legal-footer-178__feature{padding-left:28px;min-width:0;}
+  [data-import-number="257"] .aloa-legal-footer-178__links{min-width:0;}
+  [data-import-number="257"] .aloa-legal-footer-178__legal > p{min-width:0;max-width:100%;white-space:normal;overflow-wrap:break-word;}
+  [data-import-number="257"] .aloa-legal-footer-178__legal > p:last-child{flex:1 1 40%;text-align:right;}
+}
 a[class*="button"][class*="button"]:is(:hover, :focus-visible), a[class*="btn"][class*="btn"]:is(:hover, :focus-visible), a[class*="cta"][class*="cta"]:is(:hover, :focus-visible), button[class*="button"][class*="button"]:is(:hover, :focus-visible), button[class*="btn"][class*="btn"]:is(:hover, :focus-visible), button[class*="cta"][class*="cta"]:is(:hover, :focus-visible), input[type="submit"]:is(:hover, :focus-visible), input[type="reset"]:is(:hover, :focus-visible){color:#ffffff!important;background:#035a21!important;border-color:#035a21!important;}

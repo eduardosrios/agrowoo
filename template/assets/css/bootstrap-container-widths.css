@@ -1,5 +1,5 @@
 /* Bootstrap containers and gutters own the selected sections' outer geometry. */
-html body main :is(#innovation-panel-81, #service-gallery, .projects-carousel-138,
+html body main :is(#innovation-panel-81, #service-gallery, .projects-carousel-138, #season-tips-87,
   #fresh-products, #design-process-178, .farm-market-165, #organic-wordstrip-169,
   #insights-192, #contact-split-91, #organic-leader-103, #newsletter-band-92),
 html body .footer-section-2 {
@@ -8,6 +8,9 @@ html body .footer-section-2 {
 
 html body main #service-gallery > .container {
   padding-inline: calc(var(--bs-gutter-x) * .5) !important;
+}
+html body main #season-tips-87.section-repair.season-tips-87 {
+  padding-inline: 0 !important;
 }
 
 html body main #innovation-panel-81.section-repair.innovation-panel-81 {
@@ -55,6 +58,11 @@ html body main #contact-split-91.section-repair .contact-split-91__grid {
   width: 100% !important;
   max-width: none !important;
   margin-inline: 0 !important;
+}
+html body main #insights-192 .insights-192__inner {
+  width: 100%;
+  max-width: none;
+  margin-inline: 0;
 }
 html body main #organic-leader-103.section-repair.organic-leader-103.organic-leader-103 {
   height: auto !important;
