@@ -111,8 +111,8 @@
           form.append(status);
         }
         status.textContent = /subscribe|newsletter/i.test(section.textContent)
-          ? 'For shop updates and grooming advice, contact hello@agrowoo.com.'
-          : 'Please call +1 (800) 123 456 789 to confirm your service and appointment time.';
+          ? 'For farm updates and growing advice, contact hello@agrowoo.com.'
+          : 'Please call +1 (800) 123 456 789 to confirm your farm service and consultation time.';
         if (section.dataset.barberImport === 'barber:133') form.querySelector('button[type="submit"]')?.classList.add('is-booked');
       });
     });
@@ -150,10 +150,10 @@
     const buttons=[...priceMenu.querySelectorAll('nav[aria-label="Service categories"] button')];
     const items=[...priceMenu.querySelectorAll('li')];
     const menus=[
-      ['First Cut & Consultation','Regular Haircut','Hair & Beard Consultation','Skin Fade','Beard Trim','Beard Design','Hot Towel Prep','Traditional Razor Shave','Cut & Beard','Signature Grooming','Scalp Care Ritual','Wash, Cut & Style','Texture & Finishing','Personal Styling','Complete Grooming Ritual'],
-      ['Beard Consultation','Short Beard Trim','Full Beard Design','Cheek Line Detail','Neckline Refresh','Beard Wash','Beard Conditioning','Traditional Lather','Hot Towel Shave','Razor Outline','Beard Oil Finish','Shape & Balance','Beard Balm Finish','Cut & Beard','Complete Shave Ritual'],
-      ['Scalp Consultation','Refreshing Hair Wash','Scalp Care Ritual','Wash & Condition','Scalp Refresh','Hair Conditioning','Texture Consultation','Scalp Massage','Wash & Style','Product Advice','Styling Cream Finish','Matte Clay Finish','Classic Pomade Finish','Texture Spray Finish','Complete Scalp Ritual'],
-      ['Complete Consultation','Signature Haircut','Skin Fade & Style','Beard Shape & Finish','Hot Towel Shave','Scalp Refresh','Wash & Condition','Cut & Beard','Grooming Gift Visit','Event Styling','Regular Maintenance','Personal Styling','Membership Visit','Signature Finish','Complete Grooming Ritual']
+      ['Soil Testing & Consultation','Crop Planning','Crop & Soil Consultation','Seed Selection','Soil Review','Nutrient Planning','Water Use Review','Drip Irrigation','Crop & Soil Care','Seasonal Farm Plan','Crop Health Review','Plant, Grow & Harvest','Quality & Harvesting','Farm Consulting','Whole-Farm Review'],
+      ['Soil Consultation','Soil Sampling','Nutrient Analysis','Soil Structure Review','Root Zone Review','Soil Conditioning','Compost Planning','Cover Crop Planning','Soil Moisture Review','Field Mapping','Organic Matter Review','Soil pH Review','Fertilizer Planning','Crop & Soil Care','Complete Soil Plan'],
+      ['Crop Consultation','Field Assessment','Crop Health Review','Planting & Nutrition','Crop Monitoring','Plant Nutrition','Pest Monitoring','Disease Monitoring','Crop Rotation','Seed Selection','Variety Planning','Field Records','Seasonal Field Review','Harvest Timing','Complete Crop Plan'],
+      ['Farm Consultation','Soil Assessment','Crop Planning','Nutrient Planning','Irrigation Review','Crop Monitoring','Planting & Nutrition','Crop & Soil Care','Grower Workshop','Harvest Planning','Seasonal Field Review','Farm Consulting','Grower Support Visit','Seasonal Review','Whole-Farm Review']
     ];
     tabs(priceMenu,buttons,index=>items.forEach((item,i)=>{
       const label=[...item.childNodes].find(node=>node.nodeType===Node.TEXT_NODE&&node.textContent.trim());
@@ -164,7 +164,7 @@
 
   const clinician=find('hospital:3');
   if(clinician){
-    const people=[['Mason Reid','Master Barber and Personal Styling Specialist','28 years'],['Olivia Grant','Classic Barbering and Beard Design Specialist','16 years'],['Ethan Brooks','Senior Barber and Shaving Specialist','21 years']];
+    const people=[['Mason Reid','Lead Agronomist and Crop Planning Specialist','28 years'],['Olivia Grant','Soil Health and Nutrition Specialist','16 years'],['Ethan Brooks','Senior Agronomist and Irrigation Specialist','21 years']];
     let current=0;
     clinician.querySelectorAll('[data-section-03-direction]').forEach(button=>button.addEventListener('click',()=>{
       current=wrap(current+(button.dataset.section03Direction==='next'?1:-1),people.length);
@@ -183,7 +183,7 @@
   const feedback=find('hospital:155');
   feedback?.querySelectorAll('.body-section-155-feedback nav button').forEach((button,i)=>button.addEventListener('click',()=>{
     feedback.querySelectorAll('.body-section-155-feedback nav button').forEach((item,j)=>item.classList.toggle('is-active',i===j));
-    feedback.querySelector('blockquote').textContent=i?'“A relaxed appointment, a careful consultation, and a haircut that is easy to style at home. The team makes every visit feel personal.”':'“Booking was easy, my barber listened carefully, and every detail of my cut and beard was considered. I left feeling fresh and confident.”';
+    feedback.querySelector('blockquote').textContent=i?'“The field review gave us a clear crop plan and practical advice we could use right away. The team supports us through every season.”':'“The team listened to our growing goals, explained our soil results, and helped us plan our next crop with confidence.”';
   }));
 
   find('barber:116')?.querySelectorAll('[data-membership-plan]').forEach(button=>button.addEventListener('click',()=>{
@@ -193,7 +193,7 @@
       const selected = item === button;
       item.classList.toggle('is-selected', selected);
       item.setAttribute('aria-pressed', String(selected));
-      item.textContent = selected ? `${item.dataset.membershipPlan} Consultation Selected` : 'Membership Consultation';
+      item.textContent = selected ? `${item.dataset.membershipPlan} Farm Consultation Selected` : 'Farm Plan Consultation';
     });
     go(booking,'#appointment-form');
   }));
@@ -784,9 +784,9 @@ document.querySelectorAll('#academic-path-176, #academic-path-176b').forEach(sec
     const images = card.querySelectorAll('img');
     const name = tabs[categoryIndex].textContent.trim();
     images[0].src = photos[photoIndex];
-    images[0].alt = `${name} example ${itemIndex + 1}, before grooming`;
+    images[0].alt = `${name} example ${itemIndex + 1}, before farm support`;
     images[1].src = photos[photoIndex];
-    images[1].alt = `${name} example ${itemIndex + 1}, after grooming`;
+    images[1].alt = `${name} example ${itemIndex + 1}, after farm support`;
     card.dataset.category = String(categoryIndex);
     card.dataset.variant = String(itemIndex % 2);
     return card;
@@ -948,15 +948,15 @@ document.querySelectorAll('#academic-path-176, #academic-path-176b').forEach(sec
   const identities = [left?.querySelector('.editorial-testimonial-195__identity'), ...peopleContainer?.querySelectorAll('.editorial-testimonial-195__identity') || []];
   if (!left || !right || !center || !rating || !mobileRating || !quote || !counter || !controls || identities.length !== 5 || identities.some(node => !node)) return;
 
-  const groomingQuotes = [
-      'My hair and beard feel sharper and easier to style thanks to Agrowoo’s thoughtful service and simple grooming advice.',
-      'The whole visit felt relaxed. My barber listened carefully and gave me a cut that works with my everyday routine.',
-      'A precise beard shape, a clean finish, and helpful product advice. I look forward to every appointment.',
-      'My daily styling feels effortless now. The team pays attention to the details that make a real difference.',
-      'Agrowoo helped me find a look that feels my own. Great conversation and careful craft, every time.'
+  const growingQuotes = [
+      'Our crops are healthier and our growing plan is clearer thanks to Agrowoo’s practical field support and soil care advice.',
+      'The team reviewed our land carefully and helped us build a crop plan suited to our soil and growing season.',
+      'Clear soil results, practical recommendations, and reliable advice. We feel better prepared for every season.',
+      'Our irrigation schedule is easier to manage now. The team pays attention to the field details that matter.',
+      'Agrowoo helped us plan our next season with confidence. Practical advice and dependable support, every time.'
     ];
 
-  const testimonials = identities.map((node,index) => ({node, name:node.querySelector('strong').textContent.trim(), rating:node.querySelector('.editorial-testimonial-195__person-rating')?.textContent.trim() || '4.9', quote:groomingQuotes[index]}));
+  const testimonials = identities.map((node,index) => ({node, name:node.querySelector('strong').textContent.trim(), rating:node.querySelector('.editorial-testimonial-195__person-rating')?.textContent.trim() || '4.9', quote:growingQuotes[index]}));
 
   testimonials.forEach(person => {
     if (person.node.querySelector('.editorial-testimonial-195__person-rating')) return;
