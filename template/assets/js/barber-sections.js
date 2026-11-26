@@ -1281,6 +1281,11 @@ const previewPhotos = ['assets/images/hero-grower.jpg','assets/images/seedling-h
     const links = [...section.querySelectorAll(".body-section-126__media a")];
     if (!initial || !links.length) return;
     const selected = links.find(function (link) { return link.classList.contains("is-active"); });
+    const backdrop = section.querySelector(".body-section-126__iso");
+    const updateInitial = function (link) {
+      if (backdrop) backdrop.textContent = link.querySelector("span").textContent.trim().charAt(0).toLocaleUpperCase();
+    };
+    updateInitial(selected || links[0]);
     if (selected) initial.alt = selected.querySelector("span").textContent.trim() + " at Agrowoo";
     const alternate = video.querySelectorAll("img")[1] || initial.cloneNode();
     initial.classList.add("body-section-126__preview", "is-current");
@@ -1303,6 +1308,7 @@ const previewPhotos = ['assets/images/hero-grower.jpg','assets/images/seedling-h
         if (item === link) item.setAttribute("aria-current", "true");
         else item.removeAttribute("aria-current");
       });
+      updateInitial(link);
       if (current.src === new URL(source, document.baseURI).href) return;
       const preload = new Image();
       preload.src = source;
