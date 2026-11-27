@@ -22,7 +22,7 @@ html body main #design-process-178.section-repair .design-process-178__icon--bad
 html body main #design-process-178.section-repair .design-process-178__image {
   display:block; width:1em; height:1em; object-fit:contain; filter:brightness(0) invert(1);
 }
-html body main #design-process-178.section-repair .design-process-178__step h3 { margin:0 !important; font-family:'Manrope', sans-serif;font-weight:700;font-style:normal;font-variant:normal; }
+html body main #design-process-178.section-repair .design-process-178__step h3 { margin:0 !important; font-family:'Manrope', sans-serif;font-weight:700;font-style:normal;font-variant:normal; font-size:clamp(18px, 1.6vw, 24px) !important; line-height:1.4 !important; overflow-wrap:normal; word-break:normal; }
 @media(max-width:850px){html body main #design-process-178.section-repair .design-process-178__steps { grid-template-columns:repeat(3,1fr) !important; row-gap:calc(var(--repair-unit) * 50) !important; margin-top:calc(var(--repair-unit) * 80) !important; }
 html body main #design-process-178.section-repair .design-process-178__step:after { display:none !important; }
 }@media(max-width:500px){html body main #design-process-178.section-repair.design-process-178 { padding:calc(var(--repair-unit) * 16) !important; }
