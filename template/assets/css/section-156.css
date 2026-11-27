@@ -1,1 +1,39 @@
 .garden-manifesto-156{position:relative;z-index:10000;box-sizing:border-box;min-height:690px;max-width:none;overflow:hidden;padding:205px 24px 145px;background:#ffffff;color:#035A21;text-align:center}.garden-manifesto-156__tag{margin:0 0 28px;color:#035A21;font-family:'Manrope', sans-serif;font-weight:600;font-style:normal;font-variant:normal;}.garden-manifesto-156__tag i{margin-right:7px}.garden-manifesto-156 h2{max-width:820px;margin:0 auto;font-family:'Manrope', sans-serif;font-weight:700;font-style:normal;font-variant:normal;letter-spacing:0.02em}.garden-manifesto-156 h2 em{color:#035A21;font-style:normal}.garden-manifesto-156__image{position:absolute;width:105px;height:105px;border-radius:15px;object-fit:cover;box-shadow:0 8px 20px rgba(7,92,63,0.098)}.garden-manifesto-156__image--one{top:59px;left:31%}.garden-manifesto-156__image--two{top:59px;right:16%}.garden-manifesto-156__image--three{top:181px;left:11%}.garden-manifesto-156__image--four{top:410px;right:7%}.garden-manifesto-156__image--five{bottom:55px;left:21%}.garden-manifesto-156__image--six{bottom:55px;right:31%}@media(max-width:650px){.garden-manifesto-156{min-height:620px;padding-top:180px}.garden-manifesto-156 h2{}.garden-manifesto-156__image{width:72px;height:72px}.garden-manifesto-156__image--one{left:25%}.garden-manifesto-156__image--two{right:9%}.garden-manifesto-156__image--three{left:5%}.garden-manifesto-156__image--four{right:3%}.garden-manifesto-156__image--five{left:10%}.garden-manifesto-156__image--six{right:20%}}
+
+/* Alternate the existing photos between the shared badge silhouette and circles. */
+.garden-manifesto-156__image--badge {
+  border-radius: 0;
+  -webkit-mask: url('../images/8648586.svg') center / contain no-repeat;
+  mask: url('../images/8648586.svg') center / contain no-repeat;
+  mask-mode: alpha;
+}
+.garden-manifesto-156__image--circle { border-radius: 50%; }
+.garden-manifesto-156 h2 { max-width: 760px; text-wrap: balance; }
+.garden-manifesto-156 { padding-bottom: 170px; }
+.garden-manifesto-156__image--five,
+.garden-manifesto-156__image--six { bottom: 40px; }
+/* Clear the text on narrower screens with three photos above and three below. */
+@media (max-width: 1199.98px) {
+  .garden-manifesto-156 { min-height: 0; padding: 205px 24px 185px; }
+  .garden-manifesto-156__image--one,
+  .garden-manifesto-156__image--two,
+  .garden-manifesto-156__image--three { top: 48px; bottom: auto; }
+  .garden-manifesto-156__image--one { left: 10%; right: auto; }
+  .garden-manifesto-156__image--two { left: calc(50% - 52.5px); right: auto; }
+  .garden-manifesto-156__image--three { left: auto; right: 10%; }
+  .garden-manifesto-156__image--four,
+  .garden-manifesto-156__image--five,
+  .garden-manifesto-156__image--six { top: auto; bottom: 40px; }
+  .garden-manifesto-156__image--four { left: 10%; right: auto; }
+  .garden-manifesto-156__image--five { left: calc(50% - 52.5px); right: auto; }
+  .garden-manifesto-156__image--six { left: auto; right: 10%; }
+}
+@media (max-width: 650px) {
+  .garden-manifesto-156 { padding: 160px 24px 144px; }
+  .garden-manifesto-156__image--one,
+  .garden-manifesto-156__image--four { left: 24px; right: auto; }
+  .garden-manifesto-156__image--two,
+  .garden-manifesto-156__image--five { left: calc(50% - 36px); right: auto; }
+  .garden-manifesto-156__image--three,
+  .garden-manifesto-156__image--six { left: auto; right: 24px; }
+}
