@@ -6,7 +6,10 @@
     box-sizing:border-box !important;
     display:inline-flex !important;
     align-items:center !important;
+    height:60px !important;
     min-height:60px !important;
+    padding:0 24px !important;
+    line-height:1.2 !important;
     min-width:0 !important;
     max-width:100% !important;
     border-radius:0 !important;
@@ -101,8 +104,10 @@
   .ag-button-input-row { grid-template-columns:minmax(0,1fr) max-content !important; }
   .ag-button-input-row > input { min-width:0 !important; max-width:100% !important; }
   .ag-button-input-row > .ag-button { width:max-content !important; min-width:max-content !important; }
+  @media(max-width:991.98px) {
+    .ag-button--text { font-size:16px !important; }
+  }
   @media(max-width:767.98px) {
-    .ag-button { height:auto !important; }
     .ag-button > :not(.ag-button__icon) { min-width:0 !important; white-space:normal !important; }
   }
   @media(max-width:600px) {
