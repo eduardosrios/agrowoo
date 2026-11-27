@@ -1,0 +1,113 @@
+/* Independent variants of section 149. Original section stays circular and level. */
+:is(#farm-solutions-149b, #farm-solutions-149d) .farm-solutions-149__eyebrow { color: #10261c; }
+#farm-solutions-149d .farm-solutions-149__visual { border-radius: 0; }
+#farm-solutions-149d .farm-solutions-149__visual img {
+  clip-path: polygon(0 0, 7% 6.25%, 0 12.5%, 7% 18.75%, 0 25%, 7% 31.25%, 0 37.5%, 7% 43.75%, 0 50%, 7% 56.25%, 0 62.5%, 7% 68.75%, 0 75%, 7% 81.25%, 0 87.5%, 7% 93.75%, 0 100%, 100% 100%, 93% 93.75%, 100% 87.5%, 93% 81.25%, 100% 75%, 93% 68.75%, 100% 62.5%, 93% 56.25%, 100% 50%, 93% 43.75%, 100% 37.5%, 93% 31.25%, 100% 25%, 93% 18.75%, 100% 12.5%, 93% 6.25%, 100% 0%);
+}
+#farm-solutions-149d .farm-solutions-149__eyebrow i,
+#farm-solutions-149d .farm-solutions-149__eyebrow i::before { color: #111111 !important; }
+@media (min-width: 1200px) {
+  #farm-solutions-149d .farm-solutions-149__body > .row {
+    position: relative;
+    --agro-149d-image-half: 200px;
+    --agro-149d-image-half-height: 200px;
+    --agro-149d-circle-size: 61px;
+    --agro-149d-circle-inset: 24px;
+    --agro-149d-tooth-depth: 28px;
+  }
+  #farm-solutions-149d .farm-solutions-149__item {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+    margin: 0;
+  }
+  #farm-solutions-149d .farm-solutions-149__item > div { grid-column: 1; left: 0; }
+  #farm-solutions-149d .farm-solutions-149__list--right .farm-solutions-149__item > div { grid-column: 1; }
+  #farm-solutions-149d .farm-solutions-149__item > i {
+    position: absolute;
+    left: calc(50% - var(--agro-149d-image-half) + var(--agro-149d-tooth-depth) + var(--agro-149d-circle-inset));
+    top: calc(50% + var(--bs-gutter-y) / 2 - var(--agro-149d-circle-size) / 2);
+  }
+  #farm-solutions-149d .farm-solutions-149__list--right .farm-solutions-149__item > i {
+    left: auto;
+    right: calc(50% - var(--agro-149d-image-half) + var(--agro-149d-tooth-depth) + var(--agro-149d-circle-inset));
+  }
+  #farm-solutions-149d .farm-solutions-149__list > .row > .col-12:first-child .farm-solutions-149__item > i {
+    top: calc(50% + var(--bs-gutter-y) / 2 - var(--agro-149d-image-half-height) + var(--agro-149d-circle-inset));
+  }
+  #farm-solutions-149d .farm-solutions-149__list > .row > .col-12:last-child .farm-solutions-149__item > i {
+    top: calc(50% + var(--bs-gutter-y) / 2 + var(--agro-149d-image-half-height) - var(--agro-149d-circle-inset) - var(--agro-149d-circle-size));
+  }
+  #farm-solutions-149d .farm-solutions-149__body > .row { --agro-149d-image-half-height: 230px; --agro-149d-tooth-depth: 16px; }
+  #farm-solutions-149d .farm-solutions-149__visual { height: 460px; }
+  #farm-solutions-149d .farm-solutions-149__visual img { clip-path: polygon(0 0%, 4% 3.125%, 0 6.25%, 4% 9.375%, 0 12.5%, 4% 15.625%, 0 18.75%, 4% 21.875%, 0 25%, 4% 28.125%, 0 31.25%, 4% 34.375%, 0 37.5%, 4% 40.625%, 0 43.75%, 4% 46.875%, 0 50%, 4% 53.125%, 0 56.25%, 4% 59.375%, 0 62.5%, 4% 65.625%, 0 68.75%, 4% 71.875%, 0 75%, 4% 78.125%, 0 81.25%, 4% 84.375%, 0 87.5%, 4% 90.625%, 0 93.75%, 4% 96.875%, 0 100%, 100% 100%, 96% 96.875%, 100% 93.75%, 96% 90.625%, 100% 87.5%, 96% 84.375%, 100% 81.25%, 96% 78.125%, 100% 75%, 96% 71.875%, 100% 68.75%, 96% 65.625%, 100% 62.5%, 96% 59.375%, 100% 56.25%, 96% 53.125%, 100% 50%, 96% 46.875%, 100% 43.75%, 96% 40.625%, 100% 37.5%, 96% 34.375%, 100% 31.25%, 96% 28.125%, 100% 25%, 96% 21.875%, 100% 18.75%, 96% 15.625%, 100% 12.5%, 96% 9.375%, 100% 6.25%, 96% 3.125%, 100% 0%); }
+  #farm-solutions-149d .farm-solutions-149__list:not(.farm-solutions-149__list--right) > .row > .col-12:nth-child(2) h3 { font-size: 44px !important; }
+}
+@media (min-width: 1200px) {
+  #farm-solutions-149d .farm-solutions-149__body { padding-bottom: 110px; }
+  #farm-solutions-149d .farm-solutions-149__list { height: 460px; }
+  #farm-solutions-149d .farm-solutions-149__item > div {
+    position: absolute;
+    left: calc(var(--bs-gutter-x) / 2);
+    top: calc(50% + var(--bs-gutter-y) / 2);
+    width: calc(50% - var(--agro-149d-image-half) - var(--bs-gutter-x) * 1.5);
+    transform: translateY(-50%);
+    transform-origin: right center;
+  }
+  #farm-solutions-149d .farm-solutions-149__item h3 { margin: 0; }
+  #farm-solutions-149d .farm-solutions-149__item p {
+    position: absolute;
+    top: calc(100% + 12px);
+    width: 100%;
+  }
+  #farm-solutions-149d .farm-solutions-149__list > .row > .col-12:first-child .farm-solutions-149__item > div {
+    top: calc(50% + var(--bs-gutter-y) / 2 - var(--agro-149d-image-half-height) + var(--agro-149d-circle-inset) + var(--agro-149d-circle-size) / 2);
+    transform: translateY(-50%) rotate(8deg);
+  }
+  #farm-solutions-149d .farm-solutions-149__list > .row > .col-12:last-child .farm-solutions-149__item > div {
+    top: calc(50% + var(--bs-gutter-y) / 2 + var(--agro-149d-image-half-height) - var(--agro-149d-circle-inset) - var(--agro-149d-circle-size) / 2);
+    transform: translateY(-50%) rotate(-8deg);
+  }
+  #farm-solutions-149d .farm-solutions-149__list--right .farm-solutions-149__item > div {
+    left: auto;
+    right: calc(var(--bs-gutter-x) / 2);
+    transform-origin: left center;
+  }
+  #farm-solutions-149d .farm-solutions-149__list--right > .row > .col-12:first-child .farm-solutions-149__item > div {
+    transform: translateY(-50%) rotate(-8deg);
+  }
+  #farm-solutions-149d .farm-solutions-149__list--right > .row > .col-12:last-child .farm-solutions-149__item > div {
+    transform: translateY(-50%) rotate(8deg);
+  }
+}
+
+#farm-solutions-149d .farm-solutions-149__item > i {
+  background: #fff;
+  color: #035a21;
+  box-shadow: 0 0 20px rgb(0 0 0 / 15%);
+}
+@media (min-width: 1200px) {
+  #farm-solutions-149b .farm-solutions-149__body { padding-block: 32px; }
+  #farm-solutions-149b .farm-solutions-149__item > div { transform-origin: right center; }
+  #farm-solutions-149b .farm-solutions-149__list > .row > .col-12:first-child .farm-solutions-149__item > div { transform: rotate(8deg); }
+  #farm-solutions-149b .farm-solutions-149__list > .row > .col-12:last-child .farm-solutions-149__item > div { transform: rotate(-8deg); }
+  #farm-solutions-149b .farm-solutions-149__list--right .farm-solutions-149__item > div { transform-origin: left center; }
+  #farm-solutions-149b .farm-solutions-149__list--right > .row > .col-12:first-child .farm-solutions-149__item > div { transform: rotate(-8deg); }
+  #farm-solutions-149b .farm-solutions-149__list--right > .row > .col-12:last-child .farm-solutions-149__item > div { transform: rotate(8deg); }
+}
+/* Preserve readable stacked content where the three-column composition no longer fits. */
+@media (max-width: 1199.98px) {
+  :is(#farm-solutions-149b, #farm-solutions-149d) .farm-solutions-149__item { margin: 0; }
+  :is(#farm-solutions-149b, #farm-solutions-149d) .farm-solutions-149__visual { max-width: 100%; height: auto; aspect-ratio: 1; }
+  :is(#farm-solutions-149b, #farm-solutions-149d) .farm-solutions-149__body > .row > :nth-child(2) { flex: 0 0 100%; width: 100%; order: -1 !important; }
+  :is(#farm-solutions-149b, #farm-solutions-149d) .farm-solutions-149__item h3 { font-size: 28px; line-height: 1.3; }
+  :is(#farm-solutions-149b, #farm-solutions-149d) .farm-solutions-149__item > div { left: 0; }
+}
+@media (min-width: 768px) and (max-width: 1199.98px) {
+  :is(#farm-solutions-149b, #farm-solutions-149d) .farm-solutions-149__body > .row > :not(:nth-child(2)) { flex: 0 0 50%; width: 50%; }
+}
+@media (max-width: 767.98px) {
+  :is(#farm-solutions-149b, #farm-solutions-149d) .farm-solutions-149__item { grid-template-columns: 61px minmax(0, 1fr); text-align: left; }
+  :is(#farm-solutions-149b, #farm-solutions-149d) .farm-solutions-149__item > i { grid-area: 1 / 1; }
+  :is(#farm-solutions-149b, #farm-solutions-149d) .farm-solutions-149__item > div { grid-area: 1 / 2; left: 0; }
+  :is(#farm-solutions-149b, #farm-solutions-149d) .farm-solutions-149__item h3 { font-size: 24px; line-height: 1.3; overflow-wrap: normal; }
+}
