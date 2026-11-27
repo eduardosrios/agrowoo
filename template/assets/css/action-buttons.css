@@ -22,10 +22,44 @@
     min-width:36px !important;
     min-height:36px !important;
     padding:0 !important;
+    margin:0 !important;
+    position:static !important;
+    inset:auto !important;
+    transform:none !important;
+    align-self:center !important;
+    border-radius:0 !important;
     line-height:1 !important;
   }
-  .ag-button--icon-tile > .ag-button__icon { border-radius:0 !important; }
-  .ag-button--icon-disc > .ag-button__icon { border-radius:50% !important; }
+  .ag-button:has(> .ag-button__icon) {
+    height:60px !important;
+    line-height:1.2 !important;
+    min-width:fit-content !important;
+    padding:0 calc(12px - var(--ag-button-edge-border,0px)) 0 24px !important;
+    gap:12px !important;
+  }
+  .ag-button--outline { --ag-button-edge-border:1px; }
+  .ag-button--outline-frame { --ag-button-edge-border:3px; }
+  .ag-button.ag-button--icon-left { padding:0 24px 0 calc(12px - var(--ag-button-edge-border,0px)) !important; }
+  .ag-button.ag-button--icons-both { padding:0 calc(12px - var(--ag-button-edge-border,0px)) !important; }
+  .ag-button:is(.ag-button--icon-tile,.ag-button--split) {
+    justify-content:space-between !important;
+  }
+  .ag-button:is(.ag-button--icon-tile,.ag-button--split) > .ag-button__icon {
+    font-size:18px !important;
+  }
+  .ag-button__icon > i {
+    display:block !important;
+    position:static !important;
+    inset:auto !important;
+    width:auto !important;
+    height:auto !important;
+    min-width:0 !important;
+    margin:0 !important;
+    padding:0 !important;
+    transform:none !important;
+    font-size:inherit !important;
+    line-height:1 !important;
+  }
   .ag-button-center { justify-content:center !important; }
   .ag-button--icons-both {
     display:grid !important;
@@ -102,10 +136,6 @@
 :where(.ag-button--text) { justify-content:center; }
 :where(.ag-button--icon-plain > .ag-button__icon) { background:transparent; }
 :where(.ag-button--icon-tile > .ag-button__icon) {
-  background:var(--ag-button-icon-background,#fff);
-  color:var(--ag-button-icon-color,#035a21);
-}
-:where(.ag-button--icon-disc > .ag-button__icon) {
   background:var(--ag-button-icon-background,#fff);
   color:var(--ag-button-icon-color,#035a21);
 }
