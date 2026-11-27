@@ -53,8 +53,7 @@
       { root: '.produce-catalog', rail: '.produce-catalog__grid', item: '.produce-catalog__grid > article', controls: '.produce-catalog__tabs span button' },
       { root: '.farm-market-165', rail: '.farm-market-165__cards', item: '.farm-market-165__card', controls: '.farm-market-165__arrow' }
     ].forEach(function (config) {
-      var root = document.querySelector(config.root);
-      if (!root) return;
+      document.querySelectorAll(config.root).forEach(function (root) {
       var rail = root.querySelector(config.rail);
       var controls = root.querySelectorAll(config.controls);
       if (!rail || controls.length < 2 || rail.querySelectorAll(config.item).length < 2) return;
@@ -75,6 +74,7 @@
       }
       controls[0].addEventListener('click', function () { shift('previous'); });
       controls[1].addEventListener('click', function () { shift('next'); });
+      });
     });
   }
 
