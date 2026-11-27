@@ -96,3 +96,58 @@ html body main #innovation-panel-81.section-repair .innovation-panel-81__badge i
   html body main #innovation-panel-81.section-repair .innovation-panel-81__stats article { width:min(100%,280px); margin-inline:auto; text-align:center; }
   html body main #innovation-panel-81.section-repair .innovation-panel-81__badge { width:200px; max-width:100%; margin-inline:auto; }
 }
+
+/* Four outlined actions inside the introductory white card. */
+html body main #innovation-panel-81.section-repair .innovation-panel-81__actions {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:12px;
+  margin-top:20px;
+}
+html body main #innovation-panel-81.section-repair.innovation-panel-81 .innovation-panel-81__card a.innovation-panel-81__action {
+  display:grid !important;
+  grid-template-columns:20px minmax(0,1fr) 12px;
+  align-items:center !important;
+  gap:10px;
+  width:100% !important;
+  min-width:0;
+  height:auto !important;
+  min-height:64px !important;
+  margin:0 !important;
+  padding:12px !important;
+  border:1px solid #035A21;
+  border-radius:4px !important;
+  background:#fff !important;
+  color:#035A21 !important;
+  font-size:15px;
+  font-weight:500 !important;
+  line-height:1.4;
+  text-align:left !important;
+  text-decoration:none !important;
+}
+html body main #innovation-panel-81.section-repair.innovation-panel-81 .innovation-panel-81__card a.innovation-panel-81__action i {
+  width:auto !important;
+  font-size:18px !important;
+  text-align:center;
+}
+html body main #innovation-panel-81.section-repair.innovation-panel-81 .innovation-panel-81__card a.innovation-panel-81__action i:last-child {
+  font-size:12px !important;
+}
+html body main #innovation-panel-81.section-repair.innovation-panel-81 .innovation-panel-81__card a.innovation-panel-81__action:hover {
+  background:#f3f8ed !important;
+}
+html body main #innovation-panel-81.section-repair.innovation-panel-81 .innovation-panel-81__card a.innovation-panel-81__action:focus-visible {
+  outline:2px solid #035A21;
+  outline-offset:3px;
+}
+@media(max-width:575.98px) {
+  html body main #innovation-panel-81.section-repair .innovation-panel-81__actions { gap:8px; }
+  html body main #innovation-panel-81.section-repair.innovation-panel-81 .innovation-panel-81__card a.innovation-panel-81__action {
+    grid-template-columns:14px minmax(0,1fr) 10px;
+    gap:6px;
+    padding:10px 8px !important;
+    font-size:13px;
+  }
+  html body main #innovation-panel-81.section-repair.innovation-panel-81 .innovation-panel-81__card a.innovation-panel-81__action i { font-size:14px !important; }
+  html body main #innovation-panel-81.section-repair.innovation-panel-81 .innovation-panel-81__card a.innovation-panel-81__action i:last-child { font-size:10px !important; }
+}
