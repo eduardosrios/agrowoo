@@ -24,3 +24,19 @@ html body main #fresh-products .fresh-products__more {
 
   text-decoration:none;
 }
+/* Bootstrap g-4 owns the spacing between filter columns. */
+html body main #fresh-products .fresh-products__filters.row {
+  gap:0;
+}
+html body main #fresh-products .fresh-products__filters button {
+  box-sizing:border-box;
+  height:60px !important;
+  min-height:60px !important;
+  min-width:60px;
+  padding:12px 20px !important;
+  line-height:1.25 !important;
+}
+html body main #fresh-products .fresh-products__filters [data-produce-search-toggle] {
+  width:60px;
+  padding:0 !important;
+}
