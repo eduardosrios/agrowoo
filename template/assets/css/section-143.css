@@ -1,1 +1,31 @@
 .story-ribbon-143{position:relative;z-index:10000;box-sizing:border-box;max-width:none;overflow:hidden;padding:52px 0 89px;background:#ffffff;color:#10261c}.story-ribbon-143__row{display:flex;gap:18px;width:max-content}.story-ribbon-143__row+ .story-ribbon-143__row{margin-top:25px;transform:translateX(-140px)}.story-ribbon-143__pill{display:flex;align-items:center;justify-content:center;height:72px;padding:0 55px;border-radius:38px;background:#ffffff;font-family:'Manrope', sans-serif;font-weight:600;font-style:normal;font-variant:normal;white-space:nowrap}.story-ribbon-143__image{width:142px;height:72px;border-radius:38px;object-fit:cover}@media(max-width:520px){.story-ribbon-143{padding:35px 0 55px}.story-ribbon-143__pill{height:58px;padding:0 35px;}.story-ribbon-143__image{width:110px;height:58px}.story-ribbon-143__row+ .story-ribbon-143__row{margin-top:16px}}
+
+/* Independent full-width lanes, matching the section 143 motion in /barber. */
+.story-ribbon-143 .story-ribbon-143__row {
+  width:100vw;
+  margin-inline:calc(50% - 50vw);
+  overflow:hidden;
+  transform:none;
+}
+.story-ribbon-143 .story-ribbon-143__track,
+.story-ribbon-143 .story-ribbon-143__group {
+  display:flex;
+  flex:0 0 auto;
+  width:max-content;
+  align-items:center;
+}
+.story-ribbon-143 .story-ribbon-143__group {
+  gap:16px;
+  padding-right:16px;
+}
+.story-ribbon-143 .story-ribbon-143__row:first-child .story-ribbon-143__group > .story-ribbon-143__image:first-child {
+  width:140px;
+}
+.story-ribbon-143 .story-ribbon-143__row[data-marquee-running="true"] .story-ribbon-143__track {
+  will-change:transform;
+}
+@media(max-width:520px) {
+  .story-ribbon-143 .story-ribbon-143__row:first-child .story-ribbon-143__group > .story-ribbon-143__image:first-child {
+    width:110px;
+  }
+}
