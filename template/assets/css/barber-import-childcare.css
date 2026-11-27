@@ -5669,3 +5669,76 @@ import-body > main > section.daily-learning[data-import-number="213"] .daily-lea
     border-left: 0;
   }
 }
+/* Section 203: shorter editorial photos, white dates and structured post details. */
+.recent-update[data-import-number="203"] figure {
+  aspect-ratio: 16 / 9;
+}
+.recent-update[data-import-number="203"] figure > img {
+  position: absolute;
+  inset: 0;
+  width: 100% !important;
+  height: 100% !important;
+  aspect-ratio: auto !important;
+  object-fit: cover;
+}
+.recent-update[data-import-number="203"] time {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  padding: 12px;
+  background: #fff !important;
+  color: #035a21 !important;
+}
+.recent-update[data-import-number="203"] time > span,
+.recent-update[data-import-number="203"] time > strong {
+  line-height: 1.25 !important;
+}
+.recent-update[data-import-number="203"] .recent-update__meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 16px;
+  margin: 16px 0 14px;
+  padding: 0 0 14px;
+  border-bottom: 1px solid #e0e8df;
+  list-style: none;
+  color: #52665b;
+  text-align: left;
+}
+.recent-update[data-import-number="203"] .recent-update__meta > li {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  font-size: 13px !important;
+  line-height: 1.4 !important;
+}
+.recent-update[data-import-number="203"] .recent-update__meta > li > i {
+  color: #035a21;
+  font-size: 14px;
+}
+.recent-update[data-import-number="203"] .recent-update__category {
+  padding: 5px 8px;
+  border: 1px solid #d9e6d0;
+  background: #edf5e4;
+  color: #035a21;
+  font-size: 12px !important;
+  font-weight: 600;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+}
+@media (max-width: 991.98px) {
+  .recent-update[data-import-number="203"] time {
+    width: 96px;
+    height: 96px;
+  }
+  .recent-update[data-import-number="203"] time > span {
+    font-size: 12px !important;
+  }
+  .recent-update[data-import-number="203"] time > strong {
+    font-size: 22px !important;
+  }
+}
