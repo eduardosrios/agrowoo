@@ -52,3 +52,125 @@ html body main #mission-mosaic-83.section-repair .mission-mosaic-83__gallery img
 html body main #mission-mosaic-83.section-repair .mission-mosaic-83__gallery img:nth-child(9) { top:calc(var(--repair-unit) * 969) !important; right:calc(var(--repair-unit) * 5) !important; bottom:auto !important; width:calc(var(--repair-unit) * 150) !important; height:calc(var(--repair-unit) * 150) !important; }
 }
 html body main #mission-mosaic-83.section-repair.mission-mosaic-83 { padding-bottom:calc(var(--repair-unit) * 550) !important; }
+
+/* Circular action geometry and states copied from section 237. */
+.mission-mosaic-83__circle-pair { --hero-circle-size: 200px; --hero-circle-small-size: calc(var(--hero-circle-size) - 30px); --hero-circle-overlap: 28px; --hero-circle-dark: #10261c; position: relative; z-index: 2; display: flex; flex: 0 0 var(--hero-circle-size); width: var(--hero-circle-size); height: calc(var(--hero-circle-size) + var(--hero-circle-small-size) - var(--hero-circle-overlap)); flex-direction: column; align-items: center; margin-top: 17rem; transform: translateY(-68px); }
+.mission-mosaic-83__circle { box-sizing: border-box; display: flex; flex: 0 0 var(--hero-circle-size); width: var(--hero-circle-size); height: var(--hero-circle-size); min-height: 0px; flex-direction: column; align-items: center; font-family: Manrope, sans-serif; text-decoration: none; transition: flex-basis 300ms, width 300ms, height 300ms, background-color 300ms, color 300ms, border-right-color 300ms, outline-color 300ms, z-index 300ms; border-radius: 50% !important; }
+.mission-mosaic-83__circle--explore { position: relative; top: -55px; right: 130px; z-index: 1; flex-basis: var(--hero-circle-small-size); width: var(--hero-circle-small-size); height: var(--hero-circle-small-size); justify-content: center; margin-top: calc(-1 * var(--hero-circle-overlap)); border: 10px solid transparent; outline: transparent solid 1px; background: rgb(16, 38, 28); color: rgb(255, 255, 255); font-size: 16px; font-weight: 600; transition: flex-basis 300ms, width 300ms, height 300ms, right 300ms, background-color 300ms, color 300ms, border-right-color 300ms, outline-color 300ms, z-index 300ms; }
+.mission-mosaic-83__circle--explore > span { max-width: calc(100% - 12px); overflow-wrap: anywhere; text-align: center; transition: transform 300ms; }
+.mission-mosaic-83__circle--support { position: relative; z-index: 2; padding-top: 42px; border-width: 10px; border-style: solid; border-color: transparent rgb(3, 90, 33) transparent transparent; border-image: none; outline: solid 1px; background: rgb(255, 255, 255); color: var(--hero-circle-dark); font-size: 16px; font-weight: 500; line-height: 28px; text-align: center; }
+.mission-mosaic-83__circle--support > span { max-width: min(110px, 100% - 26px); overflow-wrap: anywhere; }
+.mission-mosaic-83__circle--support i { display: grid; width: 46px; height: 46px; flex: 0 0 46px; place-items: center; margin-top: 23px; background: var(--hero-circle-dark); color: rgb(255, 255, 255); font-size: 18px; transition: opacity 300ms, transform 300ms; border-radius: 50% !important; }
+.mission-mosaic-83__circle--explore i { position: absolute; bottom: 24px; left: 50%; display: grid; width: 46px; height: 46px; place-items: center; background: rgb(16, 38, 28); color: rgb(255, 255, 255); font-size: 18px; opacity: 0; transform: translateX(-50%) scale(0.5); transition: opacity 300ms, transform 300ms; pointer-events: none; border-radius: 50% !important; }
+@media (prefers-reduced-motion: reduce) {.mission-mosaic-83__circle, .mission-mosaic-83__circle > span, .mission-mosaic-83__circle i { transition-duration: 300ms !important; }}
+.mission-mosaic-83__circle:focus-visible { outline: rgb(3, 90, 33) solid 3px; outline-offset: 3px; }
+.mission-mosaic-83__circle-pair:has(> .mission-mosaic-83__circle--explore:focus-visible) .mission-mosaic-83__circle--explore { outline-color: rgb(3, 90, 33); }
+@media (min-width: 801px) and (max-width: 1399.98px) {.mission-mosaic-83__circle-pair { --hero-circle-size: clamp(160px, calc(14vw + 10px), 200px); margin-right: 6rem; }
+.mission-mosaic-83__circle--support { padding-top: clamp(22px, 2.5vw, 40px); line-height: clamp(22px, 2.2vw, 28px); }
+.mission-mosaic-83__circle--support i { margin-top: clamp(10px, 1.1vw, 20px); }}
+@media (min-width: 1200px) and (max-width: 1399.98px) {.mission-mosaic-83__circle-pair { transform: translateY(-80px); }}
+@media (max-width: 800px) {.mission-mosaic-83__circle-pair { --hero-circle-size: clamp(136px, calc(39vw + 10px), 164px); margin: 2rem auto 0px; transform: none; }
+.mission-mosaic-83__circle--explore { right: min(130px, -265px + 100vw); }
+.mission-mosaic-83__circle--support { padding-top: clamp(16px, 6.6vw, 26px); font-size: 13px; line-height: 21px; }
+.mission-mosaic-83__circle--support i { margin-top: 12px; }}
+@media (max-width: 390px) {.mission-mosaic-83__circle--explore { top: -10px; }}
+@media (min-width: 801px) and (max-width: 1199.98px) {.mission-mosaic-83__circle-pair { margin: 2rem 1.3rem 0px auto; transform: none; }}
+.mission-mosaic-83__circle-pair:has(> .mission-mosaic-83__circle--explore:is(:hover, :focus-visible)) .mission-mosaic-83__circle--support { z-index: 1; flex-basis: var(--hero-circle-small-size); width: var(--hero-circle-small-size); height: var(--hero-circle-small-size); border-right-color: transparent; outline-color: transparent; background: rgb(16, 38, 28); color: rgb(255, 255, 255); }
+.mission-mosaic-83__circle-pair:has(> .mission-mosaic-83__circle--explore:is(:hover, :focus-visible)) .mission-mosaic-83__circle--support i { opacity: 0; transform: scale(0.5); }
+.mission-mosaic-83__circle-pair:has(> .mission-mosaic-83__circle--explore:is(:hover, :focus-visible)) .mission-mosaic-83__circle--explore { z-index: 2; flex-basis: var(--hero-circle-size); width: var(--hero-circle-size); height: var(--hero-circle-size); border-right-color: rgb(3, 90, 33); outline-color: rgb(16, 38, 28); background: rgb(255, 255, 255); color: rgb(16, 38, 28); }
+.mission-mosaic-83__circle-pair:has(> .mission-mosaic-83__circle--explore:is(:hover, :focus-visible)) .mission-mosaic-83__circle--explore > span { transform: translateY(-22px); }
+.mission-mosaic-83__circle-pair:has(> .mission-mosaic-83__circle--explore:is(:hover, :focus-visible)) .mission-mosaic-83__circle--explore i { opacity: 1; transform: translateX(-50%) scale(1); }
+@media (max-width: 800px) {.mission-mosaic-83__circle-pair:has(> .mission-mosaic-83__circle--explore:is(:hover, :focus-visible)) .mission-mosaic-83__circle--explore { right: min(110px, -265px + 100vw); }}
+
+/* Keep the copied 237 interaction inside the middle content column. */
+#mission-mosaic-83 .mission-mosaic-83__circle { filter: none !important; }
+#mission-mosaic-83 .mission-mosaic-83__circle--explore { line-height: 24px; }
+#mission-mosaic-83 .mission-mosaic-83__circle-pair {
+  margin: 0 0 0 130px;
+  transform: none;
+  height: calc(var(--hero-circle-size) + var(--hero-circle-small-size) - var(--hero-circle-overlap) - 55px);
+}
+@media (max-width: 800px) {
+  #mission-mosaic-83 .mission-mosaic-83__circle-pair { margin: 0 0 0 100px; }
+}
+@media (max-width: 390px) {
+  #mission-mosaic-83 .mission-mosaic-83__circle-pair {
+    margin-left: 55px;
+    height: calc(var(--hero-circle-size) + var(--hero-circle-small-size) - var(--hero-circle-overlap) - 10px);
+  }
+}
+
+/* Three content columns and an uncropped photo-badge footer. */
+html body main #mission-mosaic-83.section-repair.mission-mosaic-83.mission-mosaic-83.mission-mosaic-83 {
+  background: #ddd !important;
+  color: #111 !important;
+  padding-bottom: 64px !important;
+}
+html body main #mission-mosaic-83.section-repair.mission-mosaic-83 .mission-mosaic-83__top {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: var(--bs-gutter-x, 1.5rem) !important;
+  align-items: center;
+}
+html body main #mission-mosaic-83.section-repair.mission-mosaic-83 :is(h2, .mission-mosaic-83__tag, .mission-mosaic-83__copy p) {
+  color: #111 !important;
+}
+html body main #mission-mosaic-83.section-repair.mission-mosaic-83 h2 {
+  font-size: clamp(32px, 2.8vw, 44px) !important;
+}
+html body main #mission-mosaic-83.section-repair.mission-mosaic-83 .mission-mosaic-83__tag { border-color: #111 !important; }
+html body main #mission-mosaic-83.section-repair.mission-mosaic-83 .mission-mosaic-83__copy { padding-top: 0 !important; }
+html body main #mission-mosaic-83.section-repair.mission-mosaic-83 .mission-mosaic-83__actions {
+  display: grid;
+  place-items: center;
+}
+html body main #mission-mosaic-83.section-repair.mission-mosaic-83 .mission-mosaic-83__gallery {
+  position: relative !important;
+  height: calc(var(--repair-unit) * 561) !important;
+  width: 100vw !important;
+  margin-top: 48px;
+  margin-left: calc(50% - 50vw);
+  transform: none !important;
+}
+html body main #mission-mosaic-83.section-repair.mission-mosaic-83 .mission-mosaic-83__gallery img {
+  -webkit-mask-image: url('../images/8648586.svg');
+  mask-image: url('../images/8648586.svg');
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  mask-position: center;
+  -webkit-mask-size: contain;
+  mask-size: contain;
+  mask-mode: alpha;
+}
+html body main #mission-mosaic-83.section-repair.mission-mosaic-83 .mission-mosaic-83__gallery img:nth-child(1) { top: 0 !important; }
+html body main #mission-mosaic-83.section-repair.mission-mosaic-83 .mission-mosaic-83__gallery img:nth-child(2) { top: calc(var(--repair-unit) * 112) !important; }
+html body main #mission-mosaic-83.section-repair.mission-mosaic-83 .mission-mosaic-83__gallery img:nth-child(3) { top: calc(var(--repair-unit) * 341) !important; }
+html body main #mission-mosaic-83.section-repair.mission-mosaic-83 .mission-mosaic-83__gallery img:nth-child(4) { top: calc(var(--repair-unit) * 203) !important; }
+html body main #mission-mosaic-83.section-repair.mission-mosaic-83 .mission-mosaic-83__gallery img:nth-child(5) { top: calc(var(--repair-unit) * 38) !important; }
+html body main #mission-mosaic-83.section-repair.mission-mosaic-83 .mission-mosaic-83__gallery img:nth-child(6) { top: calc(var(--repair-unit) * 307) !important; }
+html body main #mission-mosaic-83.section-repair.mission-mosaic-83 .mission-mosaic-83__gallery img:nth-child(7) { top: calc(var(--repair-unit) * 102) !important; }
+html body main #mission-mosaic-83.section-repair.mission-mosaic-83 .mission-mosaic-83__gallery img:nth-child(8) { top: calc(var(--repair-unit) * 4) !important; }
+html body main #mission-mosaic-83.section-repair.mission-mosaic-83 .mission-mosaic-83__gallery img:nth-child(9) { top: calc(var(--repair-unit) * 360) !important; }
+@media (max-width: 1199px) {
+  html body main #mission-mosaic-83.section-repair.mission-mosaic-83 .mission-mosaic-83__top { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+  html body main #mission-mosaic-83.section-repair.mission-mosaic-83 .mission-mosaic-83__copy { grid-column: 1 / -1; }
+}
+@media (max-width: 840px) {
+  html body main #mission-mosaic-83.section-repair.mission-mosaic-83 .mission-mosaic-83__gallery {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    height: auto !important;
+    padding: 0 24px;
+  }
+  html body main #mission-mosaic-83.section-repair.mission-mosaic-83 .mission-mosaic-83__gallery img {
+    position: static !important;
+    width: 100% !important;
+    height: auto !important;
+    aspect-ratio: 1;
+  }
+}
+@media (max-width: 767px) {
+  html body main #mission-mosaic-83.section-repair.mission-mosaic-83 .mission-mosaic-83__top { grid-template-columns: minmax(0, 1fr) !important; }
+}
