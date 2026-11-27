@@ -1527,7 +1527,7 @@ import-html import-body > main > section.enrol-cta[data-reference-section="107c"
 .learner-plans header p{font-size:16px;margin:0px 0px 12px;}
 .learner-plans h2{font-family:"Manrope", sans-serif;font-size:clamp(2rem, 3.5vw, 3.2rem);font-weight:500;margin:0px 0px 59px;}
 .learner-plans__grid{margin-top:0px;margin-bottom:0px;}
-.learner-plans__grid article{border:1px solid #f6f7f6;border-radius:23px;display:flex;flex-direction:column;min-height:460px;padding:36px 29px 27px;}
+.learner-plans__grid article{border:1px solid #d2d9d4;border-radius:0px;display:flex;flex-direction:column;min-height:460px;padding:36px 29px 27px;}
 .learner-plans__grid article.learner-plans__featured{border:2px solid #c8f359;}
 .learner-plans h3{font-family:"Manrope", sans-serif;font-size:1.5rem;font-weight:500;margin:0px 0px 7px;text-align:center;}
 .learner-plans__note{font-size:16px;margin:0px;text-align:center;}
