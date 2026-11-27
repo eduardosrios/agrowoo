@@ -5559,3 +5559,74 @@ import-html import-body > main > section[data-reference-section="67b"].guiding-h
 section[data-reference-section="178b"] .consultation-circle:is(:hover, :focus-visible)::after{transform:rotate(-90deg);}
 section[data-reference-section="178b"] .consultation-circle:is(:hover, :focus-visible) > i{transform:translateY(-8px);}
 }
+
+/* Section 213: retain the original three-card proportions and Bootstrap gutters. */
+import-body > main > section.daily-learning[data-import-number="213"] .daily-learning__cards {
+  --bs-gutter-x: 1.5rem;
+  --bs-gutter-y: 1.5rem;
+}
+import-body > main > section.daily-learning[data-import-number="213"] :is(
+  .daily-learning__creative,
+  .daily-learning__creative > img,
+  .daily-learning__side > article,
+  .daily-learning__side > img
+) {
+  border-radius: 0;
+}
+import-body > main > section.daily-learning[data-import-number="213"] .daily-learning__creative {
+  background: #eaf7cd;
+}
+import-body > main > section.daily-learning[data-import-number="213"] .daily-learning__creative > a {
+  width: 84px;
+  height: 84px;
+  border-radius: 50%;
+}
+@media (min-width: 992px) {
+  import-body > main > section.daily-learning[data-import-number="213"] .daily-learning__feature-column {
+    width: calc(300% / 7);
+  }
+  import-body > main > section.daily-learning[data-import-number="213"] .daily-learning__routine-column {
+    width: calc(400% / 7);
+  }
+  import-body > main > section.daily-learning[data-import-number="213"] .daily-learning__cards > div > .column-content {
+    display: block;
+    height: 100%;
+  }
+  import-body > main > section.daily-learning[data-import-number="213"] .daily-learning__creative {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    gap: 24px;
+    padding: 24px;
+  }
+  import-body > main > section.daily-learning[data-import-number="213"] .daily-learning__creative h3 {
+    margin: 0;
+  }
+  import-body > main > section.daily-learning[data-import-number="213"] .daily-learning__creative > img {
+    flex: 1;
+    min-height: 0;
+    height: 0;
+  }
+  import-body > main > section.daily-learning[data-import-number="213"] .daily-learning__side {
+    height: 100%;
+    grid-template-rows: repeat(2, 1fr);
+    gap: 24px;
+  }
+  import-body > main > section.daily-learning[data-import-number="213"] .daily-learning__side > article {
+    padding: 24px;
+  }
+  import-body > main > section.daily-learning[data-import-number="213"] .daily-learning__side p {
+    margin-top: 24px;
+  }
+  import-body > main > section.daily-learning[data-import-number="213"] .daily-learning__side > img {
+    height: 0;
+    min-height: 100%;
+  }
+  import-body > main > section.daily-learning[data-import-number="213"] .daily-learning__creative > a {
+    top: 50%;
+    right: -12px;
+    bottom: auto;
+    z-index: 2;
+    transform: translate(50%, -50%);
+  }
+}
