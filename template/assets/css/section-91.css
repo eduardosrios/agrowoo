@@ -52,3 +52,64 @@ html body main #contact-split-91.section-repair.contact-split-91 .contact-split-
 @media (min-width:821px){html body main #contact-split-91.section-repair .contact-split-91__grid { align-items:start !important; }
 html body main #contact-split-91.section-repair .contact-split-91__aside, html body main #contact-split-91.section-repair .contact-split-91__form { height:auto !important; }
 }
+
+/* Three equal Bootstrap columns: open background, contact copy, single-column form. */
+html body main #contact-split-91.section-repair .contact-split-91__grid {
+  display: block !important;
+  max-width: none !important;
+  margin: 0 !important;
+}
+html body main #contact-split-91.section-repair .contact-split-91__aside,
+html body main #contact-split-91.section-repair .contact-split-91__form {
+  padding: 24px !important;
+}
+html body main #contact-split-91.section-repair .contact-split-91__aside > h2 {
+  font-size: clamp(26px, 2.25vw, 32px) !important;
+  line-height: 1.25 !important;
+  letter-spacing: 0 !important;
+  text-wrap: balance;
+}
+html body main #contact-split-91.section-repair .contact-split-91__form > p {
+  font-size: 16px !important;
+  line-height: 1.5 !important;
+  margin-bottom: 24px !important;
+}
+html body main #contact-split-91.section-repair.contact-split-91 .contact-split-91__details {
+  margin-top: 24px !important;
+  padding: 24px !important;
+}
+html body main #contact-split-91.section-repair .contact-split-91__detail {
+  grid-template-columns: 35px minmax(0, 1fr) !important;
+  gap: 12px !important;
+}
+html body main #contact-split-91.section-repair .contact-split-91__detail p {
+  font-size: 14px !important;
+  line-height: 1.6 !important;
+  overflow-wrap: anywhere;
+}
+html body main #contact-split-91.section-repair .contact-split-91__fields {
+  grid-template-columns: minmax(0, 1fr) !important;
+  gap: 24px !important;
+}
+html body main #contact-split-91.section-repair.contact-split-91 .contact-split-91__wide {
+  grid-column: auto !important;
+}
+html body main #contact-split-91.section-repair.contact-split-91 input,
+html body main #contact-split-91.section-repair.contact-split-91 select,
+html body main #contact-split-91.section-repair.contact-split-91 textarea {
+  min-height: 60px !important;
+}
+/* Give the permanent reference controls their own space above stacked content. */
+@media (max-width: 991.98px) {
+  html body main #contact-split-91.section-repair.contact-split-91 { padding-top: 168px !important; }
+  html body main #contact-split-91.section-repair.contact-split-91 .reference-controls {
+    top: 16px !important;
+    left: 24px !important;
+    right: auto !important;
+    bottom: auto !important;
+    transform: none !important;
+  }
+}
+@media (max-width: 700px) {
+  html body main #contact-split-91.section-repair.contact-split-91 { padding-top: 144px !important; }
+}
