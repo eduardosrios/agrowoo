@@ -85,3 +85,31 @@ h6, .h6, [data-type="h6"] { font-size: var(--type-h6); line-height: var(--type-l
 
 /* The type scale stays readable inside narrow Bootstrap columns. */
 h1, h2, h3, h4, h5, h6, p, [data-type] { overflow-wrap: anywhere; }
+
+/* Compact card typography within the specified sections. */
+#category-shelf-75 .category-shelf-75__copy h3 {
+  font-size: clamp(16px, 1.53vw, 22px);
+  line-height: 1.35;
+  letter-spacing: normal;
+  overflow-wrap: normal;
+}
+
+.farm-market-165 .farm-market-165__benefit h3 {
+  font-size: clamp(18px, 1.4vw, 20px);
+  line-height: 1.35;
+  overflow-wrap: normal;
+}
+
+.farm-market-165 .farm-market-165__copy h3,
+#offer-grid-123 .offer-grid-123__copy h3,
+#season-tips-87 .season-tips-87__body h3,
+#insights-192 .insights-192__card h3 {
+  font-size: clamp(20px, 1.67vw, 24px);
+  line-height: 1.35;
+  overflow-wrap: normal;
+}
+
+#garden-stats-147 .garden-stats-147__metric strong {
+  font-size: clamp(28px, 2.23vw, 32px);
+  line-height: 1.25;
+}
