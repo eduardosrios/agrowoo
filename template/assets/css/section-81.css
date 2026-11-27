@@ -60,11 +60,51 @@ html body main #innovation-panel-81.section-repair .innovation-panel-81__stats {
   grid-template-columns:repeat(3,minmax(0,1fr)) !important;
   gap:clamp(16px,2vw,32px) !important;
 }
-html body main #innovation-panel-81.section-repair .innovation-panel-81__stats article { min-width:0; }
+html body main #innovation-panel-81.section-repair .innovation-panel-81__stats article {
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  min-width:0;
+  text-align:center;
+}
+html body main #innovation-panel-81.section-repair .innovation-panel-81__stats article > strong,
+html body main #innovation-panel-81.section-repair .innovation-panel-81__stats article > p {
+  width:100%;
+  text-align:center;
+}
+html body main #innovation-panel-81.section-repair .innovation-panel-81__stats article > p { flex:1; }
+html body main #innovation-panel-81.section-repair .innovation-panel-81__stat-link {
+  display:grid;
+  place-items:center;
+  flex:none;
+  box-sizing:border-box;
+  width:48px;
+  height:48px;
+  margin-top:20px;
+  border:1px solid #035a21;
+  border-radius:50%;
+  background:#fff;
+  color:#035a21;
+  text-decoration:none;
+  transition:background-color .2s ease,color .2s ease;
+}
+html body main #innovation-panel-81.section-repair .innovation-panel-81__stat-link > span {
+  font-family:var(--_fa-family) !important;
+  font-weight:900 !important;
+  font-size:18px;
+  line-height:1;
+}
+html body main #innovation-panel-81.section-repair .innovation-panel-81__stat-link:hover { background:#035a21; color:#fff; }
+html body main #innovation-panel-81.section-repair .innovation-panel-81__stat-link:focus-visible { outline:2px solid #035a21; outline-offset:3px; }
+@media(prefers-reduced-motion:reduce) {
+  html body main #innovation-panel-81.section-repair .innovation-panel-81__stat-link { transition:none; }
+}
 html body main #innovation-panel-81.section-repair .innovation-panel-81__content > p,
 html body main #innovation-panel-81.section-repair .innovation-panel-81__stats p { color:#8a929f !important; }
 html body main #innovation-panel-81.section-repair .innovation-panel-81__badge {
   position:relative;
+  flex:none;
+  min-height:0;
   width:100%;
   aspect-ratio:1;
 }
