@@ -33,3 +33,51 @@ html body main #newsletter-band-92.section-repair .newsletter-band-92__card { po
 }
 @media (min-width:821px){html body main #newsletter-band-92.section-repair .newsletter-band-92__policy { position:relative !important; top:calc(var(--repair-unit) * -19) !important; }
 }
+
+/* Keep the lime frame outside the shared 60px action. */
+html body main #newsletter-band-92.section-repair.newsletter-band-92 form[data-newsletter-band] {
+  container:newsletter-signup / inline-size;
+}
+html body main #newsletter-band-92.section-repair.newsletter-band-92 .newsletter-band-92__form.ag-button-input-row {
+  padding:8px !important;
+  gap:0 !important;
+  border-radius:8px !important;
+  background:#C8F359 !important;
+  align-items:center !important;
+}
+html body main #newsletter-band-92.section-repair.newsletter-band-92 .newsletter-band-92__form > input[type="email"] {
+  height:60px !important;
+  min-height:60px !important;
+  padding-inline:max(8px,calc(var(--repair-unit) * 17 - 8px)) !important;
+  border-radius:0 !important;
+  background:transparent !important;
+}
+html body main #newsletter-band-92.section-repair.newsletter-band-92 .newsletter-band-92__form > .ag-button {
+  border:0 !important;
+  background:#77a03f !important;
+  justify-content:space-between !important;
+}
+html body main #newsletter-band-92.section-repair.newsletter-band-92 form > .newsletter-band-92__policy {
+  position:static !important;
+  top:auto !important;
+  margin:12px 0 0 !important;
+}
+html body main #newsletter-band-92.section-repair.newsletter-band-92 form > .newsletter-band-92__status:empty { display:none !important; }
+@layer agrowoo-action-buttons {
+  @container newsletter-signup (max-width:360px) {
+    #newsletter-band-92 .newsletter-band-92__form.ag-button-input-row {
+      grid-template-columns:minmax(0,1fr) !important;
+    }
+    #newsletter-band-92 .newsletter-band-92__form > .ag-button { width:100% !important; }
+  }
+}
+@media(min-width:821px) {
+  html body main #newsletter-band-92.section-repair.newsletter-band-92:has(form[data-newsletter-band]) {
+    height:auto !important;
+    padding-bottom:calc(var(--repair-unit) * 72) !important;
+  }
+  html body main #newsletter-band-92.section-repair.newsletter-band-92 .newsletter-band-92__card:has(form[data-newsletter-band]) {
+    height:auto !important;
+    min-height:calc(var(--repair-unit) * 127) !important;
+  }
+}
