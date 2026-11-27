@@ -39,3 +39,12 @@ html body main #organic-leader-103.section-repair .organic-leader-103__contact-i
 html body main #organic-leader-103.section-repair .organic-leader-103__contact-item address {  }
 
 }
+
+/* Contact strip follows Bootstrap g-4 spacing at every viewport. */
+html body main #organic-leader-103.section-repair.organic-leader-103 .organic-leader-103__contact {
+  display: block !important;
+  padding: 1.5rem !important;
+}
+html body main #organic-leader-103.section-repair.organic-leader-103 .organic-leader-103__contact-item {
+  gap: 1.5rem !important;
+}
