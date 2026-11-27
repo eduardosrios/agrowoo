@@ -5630,3 +5630,42 @@ import-body > main > section.daily-learning[data-import-number="213"] .daily-lea
     transform: translate(50%, -50%);
   }
 }
+.parent-testimonials[data-import-number="201"] .parent-testimonials__card {
+  border-radius: 0 !important;
+}
+.parent-testimonials[data-import-number="201"] .parent-testimonials__person {
+  gap: 24px !important;
+  min-width: 0;
+}
+.parent-testimonials[data-import-number="201"] .parent-testimonials__person > img {
+  flex-shrink: 0;
+}
+.parent-testimonials[data-import-number="201"] .parent-testimonials__person > span {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+}
+.parent-testimonials[data-import-number="201"] .parent-testimonials__person strong,
+.parent-testimonials[data-import-number="201"] .parent-testimonials__person small {
+  margin: 0 !important;
+  line-height: 1.4 !important;
+}
+.parent-testimonials[data-import-number="201"] footer {
+  flex-wrap: wrap;
+}
+.parent-testimonials[data-import-number="201"] footer > b {
+  display: flex;
+  padding-left: 24px;
+}
+.parent-testimonials[data-import-number="201"] .parent-testimonials__logo {
+  display: block;
+  width: 112px;
+  height: 46px;
+  object-fit: contain;
+}
+@media (max-width: 700px) {
+  .parent-testimonials[data-import-number="201"] footer > b {
+    padding-left: 0;
+    border-left: 0;
+  }
+}
