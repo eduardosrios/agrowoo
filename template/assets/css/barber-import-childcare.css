@@ -1146,7 +1146,7 @@ section:is([data-reference-section="155"], [data-reference-section="155b"]) .par
 @media (min-width: 992px){
 section:is([data-reference-section="231"], [data-reference-section="231d"]) .learning-mosaic__track > .col > .column-content{display:block;position:relative;}
 section:is([data-reference-section="231"], [data-reference-section="231d"]) .learning-mosaic__track > .col > .column-content::after{position:absolute;right:16px;bottom:16px;width:48px;height:48px;border-radius:50%;background:radial-gradient(circle at 28% 105%, #c8f359 0%, #035a21 20%, #035a21 35%, #035a21 55%, #035a21 70%, #035a21 85%, #035a21 100%);pointer-events:none;content:"";}
-section:is([data-reference-section="231"], [data-reference-section="231d"]) .learning-mosaic__track > .col > .column-content::before{position:absolute;z-index:1;right:28px;bottom:28px;width:24px;height:24px;background:#ffffff;mask:url("../images/8648586.svg") center center / contain no-repeat;pointer-events:none;content:"";}
+section:is([data-reference-section="231"], [data-reference-section="231d"]) .learning-mosaic__track > .col > .column-content::before{position:absolute;z-index:1;right:28px;bottom:28px;width:24px;height:24px;background:url("../images/instagram-outline.png") center center / contain no-repeat;filter:invert(1);pointer-events:none;content:"";}
 section[data-reference-section="231d"] .learning-mosaic__track > .col > .column-content::before, section[data-reference-section="231d"] .learning-mosaic__track > .col > .column-content::after{inset:50% auto auto 50%;transform:translate(-50%, -50%);}
 }
 @media (min-width: 992px){
@@ -1156,7 +1156,7 @@ section:is([data-reference-section="231b"], [data-reference-section="231c"]) .le
 section:is([data-reference-section="231b"], [data-reference-section="231c"]) .learning-mosaic__track{will-change:transform;}
 section:is([data-reference-section="231b"], [data-reference-section="231c"]) .learning-mosaic__track :is(img,i:where(.imported-asset-icon)){display:block;width:100%;height:auto;aspect-ratio:1.16 / 1;object-fit:cover;border-radius:12px;}
 section:is([data-reference-section="231b"], [data-reference-section="231c"]) .learning-mosaic__instagram{position:absolute;z-index:2;top:calc(50% + 0.75rem);left:50%;transform:translate(-50%, -50%);display:block;width:112px;height:112px;border-radius:50%;background:radial-gradient(circle at 28% 105%, #c8f359 0%, #035a21 20%, #035a21 35%, #035a21 55%, #035a21 70%, #035a21 85%, #035a21 100%);}
-section:is([data-reference-section="231b"], [data-reference-section="231c"]) .learning-mosaic__instagram::before{position:absolute;inset:28px;background:#ffffff;mask:url("../images/8648586.svg") center center / contain no-repeat;content:"";}
+section:is([data-reference-section="231b"], [data-reference-section="231c"]) .learning-mosaic__instagram::before{position:absolute;inset:28px;background:url("../images/instagram-outline.png") center center / contain no-repeat;filter:invert(1);content:"";}
 section:is([data-reference-section="231b"], [data-reference-section="231c"]) .learning-mosaic__controls{padding-top:24px;}
 section:is([data-reference-section="231b"], [data-reference-section="231c"]) .learning-mosaic__controls button{width:48px;height:48px;border:0px;background:#ffffff;color:#10261c;font-size:20px;}
 section:is([data-reference-section="231b"], [data-reference-section="231c"]) :is(.learning-mosaic__controls button, .learning-mosaic__instagram):focus-visible{outline:#10261c solid 3px;outline-offset:4px;}
