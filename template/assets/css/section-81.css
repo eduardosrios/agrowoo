@@ -287,3 +287,87 @@ html body main #innovation-panel-81.section-repair.innovation-panel-81 .innovati
 @media(prefers-reduced-motion:reduce) {
   html body main #innovation-panel-81.section-repair.innovation-panel-81 .innovation-panel-81__arrows button { transition:none; }
 }
+/* Linked image and story carousel: foreground image conceals horizontal copy motion. */
+html body main #innovation-panel-81.section-repair.innovation-panel-81 {
+  overflow: clip !important;
+}
+html body main #innovation-panel-81.section-repair.innovation-panel-81 > .container > .row {
+  isolation: isolate;
+}
+html body main #innovation-panel-81.section-repair.innovation-panel-81 > .container > .row > :first-child {
+  position: relative;
+  z-index: 2;
+}
+html body main #innovation-panel-81.section-repair.innovation-panel-81 > .container > .row > :last-child {
+  position: relative;
+  z-index: 1;
+  min-width: 0;
+}
+html body main #innovation-panel-81.section-repair.innovation-panel-81 .innovation-panel-81__hero {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: stretch !important;
+  box-sizing: border-box;
+  height: auto !important;
+  min-height: max(560px, calc(var(--repair-unit) * 1270)) !important;
+  padding: 258px 28px 28px !important;
+  background: #10261c;
+}
+html body main #innovation-panel-81.section-repair.innovation-panel-81 .innovation-panel-81__images {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+html body main #innovation-panel-81.section-repair.innovation-panel-81 .innovation-panel-81__image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(.83);
+  visibility: hidden;
+  pointer-events: none;
+}
+html body main #innovation-panel-81.section-repair.innovation-panel-81 .innovation-panel-81__image:is(.is-active, .is-entering) {
+  visibility: visible;
+}
+html body main #innovation-panel-81.section-repair.innovation-panel-81 .innovation-panel-81__card {
+  position: relative !important;
+  z-index: 2;
+  inset: auto !important;
+  width: 100% !important;
+  margin: 0 !important;
+}
+html body main #innovation-panel-81.section-repair.innovation-panel-81 .innovation-panel-81__arrows {
+  position: absolute !important;
+  z-index: 3;
+  top: 24px !important;
+  right: 24px !important;
+  bottom: auto !important;
+  left: auto !important;
+}
+html body main #innovation-panel-81.section-repair.innovation-panel-81 .innovation-panel-81__content-stage {
+  position: relative;
+  display: grid;
+  min-width: 0;
+}
+html body main #innovation-panel-81.section-repair.innovation-panel-81 .innovation-panel-81__content {
+  grid-area: 1 / 1;
+  min-width: 0;
+  margin-top: 0 !important;
+  padding-top: 0 !important;
+  visibility: hidden;
+  pointer-events: none;
+}
+html body main #innovation-panel-81.section-repair.innovation-panel-81 .innovation-panel-81__content:is(.is-active, .is-entering) {
+  visibility: visible;
+}
+html body main #innovation-panel-81.section-repair.innovation-panel-81 .innovation-panel-81__content.is-active {
+  pointer-events: auto;
+}
+@media (max-width: 991.98px) {
+  html body main #innovation-panel-81.section-repair.innovation-panel-81 .innovation-panel-81__hero {
+    min-height: 560px !important;
+  }
+}
