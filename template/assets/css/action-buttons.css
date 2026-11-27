@@ -1,0 +1,115 @@
+/* Reusable horizontal actions. Add ag-button plus one surface and one content
+   variant. Existing section palettes, hover colors, labels and destinations stay
+   authoritative; custom properties also support new standalone buttons. */
+@layer agrowoo-action-buttons {
+  .ag-button {
+    box-sizing:border-box !important;
+    display:inline-flex !important;
+    align-items:center !important;
+    min-height:60px !important;
+    min-width:0 !important;
+    max-width:100% !important;
+    border-radius:0 !important;
+    white-space:normal !important;
+  }
+  .ag-button__icon {
+    box-sizing:border-box !important;
+    display:inline-grid !important;
+    place-items:center !important;
+    flex:0 0 36px !important;
+    height:36px !important;
+    width:36px !important;
+    min-width:36px !important;
+    min-height:36px !important;
+    padding:0 !important;
+    line-height:1 !important;
+  }
+  .ag-button--icon-tile > .ag-button__icon { border-radius:0 !important; }
+  .ag-button--icon-disc > .ag-button__icon { border-radius:50% !important; }
+  .ag-button-center { justify-content:center !important; }
+  .ag-button--icons-both {
+    display:grid !important;
+    grid-template-columns:36px minmax(0,1fr) 36px !important;
+  }
+  .ag-button--split > .ag-button__icon {
+    align-self:center !important;
+    border-left-width:0 !important;
+  }
+  .ag-button--split { position:relative; }
+  .ag-button--split::after {
+    content:'' !important;
+    display:block !important;
+    position:absolute !important;
+    inset-block:0 !important;
+    right:48px !important;
+    width:0 !important;
+    border-left:1px solid currentColor !important;
+    pointer-events:none;
+  }
+  .ag-button-group {
+    display:grid !important;
+    grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr)) !important;
+    gap:12px !important;
+  }
+  .ag-button-row { flex-wrap:wrap !important; }
+  .ag-button-row > :has(.ag-button) {
+    flex:0 1 auto !important;
+    width:auto !important;
+    max-width:100% !important;
+    min-width:0 !important;
+  }
+  .ag-button-slot {
+    flex:1 0 160px !important;
+    width:auto !important;
+    max-width:100% !important;
+    min-width:0 !important;
+  }
+  .ag-button-input-row { grid-template-columns:minmax(0,1fr) max-content !important; }
+  .ag-button-input-row > input { min-width:0 !important; max-width:100% !important; }
+  .ag-button-input-row > .ag-button { width:max-content !important; min-width:max-content !important; }
+  @media(max-width:767.98px) {
+    .ag-button { height:auto !important; }
+    .ag-button > :not(.ag-button__icon) { min-width:0 !important; white-space:normal !important; }
+  }
+  @media(max-width:600px) {
+    .ag-button-input-row { grid-template-columns:minmax(0,1fr) !important; }
+    .ag-button-input-row > .ag-button { width:100% !important; }
+  }
+}
+@layer agrowoo-action-buttons {
+:where(.ag-button) {
+  --ag-button-background:#035a21;
+  --ag-button-color:#fff;
+  --ag-button-border:transparent;
+  justify-content:center;
+  gap:12px;
+  max-width:100%;
+  padding:10px 24px;
+  border:0 solid var(--ag-button-border);
+  background:var(--ag-button-background);
+  color:var(--ag-button-color);
+  text-decoration:none;
+  vertical-align:middle;
+  cursor:pointer;
+}
+:where(.ag-button--filled) { background:var(--ag-button-background); }
+:where(.ag-button--outline) {
+  --ag-button-background:transparent;
+  --ag-button-color:#035a21;
+  --ag-button-border:currentColor;
+  border-width:1px;
+}
+:where(.ag-button--text) { justify-content:center; }
+:where(.ag-button--icon-plain > .ag-button__icon) { background:transparent; }
+:where(.ag-button--icon-tile > .ag-button__icon) {
+  background:var(--ag-button-icon-background,#fff);
+  color:var(--ag-button-icon-color,#035a21);
+}
+:where(.ag-button--icon-disc > .ag-button__icon) {
+  background:var(--ag-button-icon-background,#fff);
+  color:var(--ag-button-icon-color,#035a21);
+}
+:where(.ag-button__icon) { font-size:18px; }
+:where(.ag-button__icon > i) { font-size:inherit; }
+:where(.ag-button:focus-visible) { outline:2px solid currentColor; outline-offset:3px; }
+}
