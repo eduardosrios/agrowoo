@@ -1059,7 +1059,7 @@ import-body > main > section[data-reference-section="143"] .course-data-cell{dis
 import-body > main > section[data-reference-section="143"] .row > :first-child > .course-data-cell{padding-left:0px;border:0px;}
 import-html import-body > main > section.quiz-promo[data-reference-section="100"]{background:transparent;}
 import-body > main > section.quiz-promo[data-reference-section="100"] > .section-container{position:relative;isolation:isolate;}
-import-body > main > section.quiz-promo[data-reference-section="100"] .quiz-promo__frame{position:relative;border-radius:20px;background:#035a21;}
+import-body > main > section.quiz-promo[data-reference-section="100"] .quiz-promo__frame{position:relative;border-radius:20px;background:#eee;}
 import-body > main > section.quiz-promo[data-reference-section="100"] .quiz-promo__photo, import-body > main > section.quiz-promo[data-reference-section="100"] article{flex:0 0 calc(100% + 12px);width:calc(100% + 12px)!important;}
 import-body > main > section.quiz-promo[data-reference-section="100"] article{margin-left:-12px;}
 import-body > main > section.quiz-promo[data-reference-section="100"] .quiz-promo__frame > .quiz-promo__badges{position:absolute;z-index:2;inset:0px;background:transparent;pointer-events:none;}
