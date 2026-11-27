@@ -89,3 +89,18 @@ html body main #fresh-products .fresh-products__grid article > button:focus-visi
 @media(prefers-reduced-motion:reduce) {
   html body main #fresh-products .fresh-products__grid article > button { transition:none; }
 }
+/* Compact filters and a consistent Bootstrap g-4 inset below product prices. */
+html body main #fresh-products .fresh-products__filters.row {
+  --bs-gutter-x: 0;
+  --bs-gutter-y: 0;
+  gap: 4px;
+}
+html body main #fresh-products .fresh-products__grid article {
+  padding-bottom: 1.5rem !important;
+}
+html body main #fresh-products .fresh-products__grid article > b {
+  margin-bottom: 0 !important;
+}
+html body main #fresh-products .fresh-products__grid article > button {
+  bottom: 1.5rem !important;
+}
