@@ -152,6 +152,27 @@ html body main #innovation-panel-81.section-repair.innovation-panel-81 .innovati
   html body main #innovation-panel-81.section-repair.innovation-panel-81 .innovation-panel-81__card a.innovation-panel-81__action i:last-child { font-size:10px !important; }
 }
 
+/* Keep the introductory copy compact and let its content set the card height. */
+html body main #innovation-panel-81.section-repair.innovation-panel-81 .innovation-panel-81__card {
+  height:auto !important;
+  min-height:0 !important;
+}
+html body main #innovation-panel-81.section-repair.innovation-panel-81 .innovation-panel-81__card > p {
+  margin:12px 0 0 !important;
+  line-height:1.5 !important;
+}
+html body main #innovation-panel-81.section-repair.innovation-panel-81 .innovation-panel-81__actions {
+  margin-top:16px;
+}
+@media(max-width:575.98px) {
+  html body main #innovation-panel-81.section-repair.innovation-panel-81 .innovation-panel-81__card > h2 {
+    font-size:clamp(28px,8.7vw,34px) !important;
+    line-height:1.2 !important;
+    word-break:normal !important;
+    overflow-wrap:normal !important;
+  }
+}
+
 /* Joined vertical navigation, using the original variable-length arrow geometry. */
 @layer agrowoo-component-radius {
   html body main #innovation-panel-81.section-repair.innovation-panel-81 .innovation-panel-81__arrows button {
