@@ -78,7 +78,14 @@ html body main #agri-services .agri-services__label small {  }
 #service-gallery { padding: 7px 0 28px; background: #f8f8f8; }
 .service-gallery__values { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 26px; padding: 0 21px 0 0; }
 .service-gallery__values article { min-height: 276px; padding: 34px 30px; border-radius: 28px; background: #C8F359; }
-.service-gallery__values h3 { margin: 0;   font-weight: 700; }
+html body main #service-gallery .service-gallery__values h3 {
+  margin: 0;
+  font-size: clamp(20px, 1.6vw, 24px) !important;
+  font-weight: 700;
+  line-height: 1.35 !important;
+  word-break: normal !important;
+  overflow-wrap: normal !important;
+}
 .service-gallery__values i { display: block; margin: 40px 15px 0 auto; width: fit-content; color: #035A21; font-size: 60px; }
 #service-gallery .service-gallery__partners { padding: 269px 21px 267px 0; }
 html body main #service-gallery .service-gallery__partners > p {  letter-spacing: 0.02em; font-weight: 700; }
