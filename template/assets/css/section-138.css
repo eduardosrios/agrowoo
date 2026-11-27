@@ -1,1 +1,71 @@
 .projects-carousel-138{position:relative;z-index:10000;box-sizing:border-box;max-width:none;padding:86px 115px 44px;background:linear-gradient(#ffffff 52%,#c8f359 52%);color:#035A21}.projects-carousel-138__top{display:grid;grid-template-columns:1.3fr 1fr;gap:130px}.projects-carousel-138__tag{display:inline-block;margin:0 0 29px;padding:10px 17px;border:1px solid #035A21;border-radius:30px;color:#035A21;font-family:'Manrope', sans-serif;font-weight:600;font-style:normal;font-variant:normal;}.projects-carousel-138 h2{margin:0;font-family:'Manrope', sans-serif;font-weight:600;font-style:normal;font-variant:normal;letter-spacing:0.02em}.projects-carousel-138__top>p{max-width:510px;margin:44px 0 0;color:#10261c;font-family:'Manrope', sans-serif;font-weight:400;font-style:normal;font-variant:normal;}.projects-carousel-138__grid{display:grid;grid-template-columns:repeat(4,1fr);gap:26px;margin-top:87px}.projects-carousel-138__card{position:relative;min-height:460px;overflow:hidden;border-radius:12px}.projects-carousel-138__card::after{position:absolute;inset:0;content:'';background:linear-gradient(transparent 45%,rgba(7,92,63,0.8))}.projects-carousel-138__card img{width:100%;height:100%;object-fit:cover}.projects-carousel-138__card h3{position:absolute;z-index:1;right:28px;bottom:38px;left:28px;margin:0;color:#ffffff;font-family:'Manrope', sans-serif;font-weight:600;font-style:normal;font-variant:normal;}.projects-carousel-138__controls{display:flex;gap:14px;margin:44px 35px 0}.projects-carousel-138__controls button{display:grid;width:52px;height:52px;place-items:center;border:1px solid #035A21;border-radius:50%;background:#ffffff;color:#035A21;}.projects-carousel-138__controls button:last-child{background:#035A21;color:#c8f359}@media(max-width:900px){.projects-carousel-138{padding:65px 30px}.projects-carousel-138__top{grid-template-columns:1fr;gap:0}.projects-carousel-138__top>p{margin-top:35px}.projects-carousel-138__grid{grid-template-columns:repeat(2,1fr)}}@media(max-width:520px){.projects-carousel-138{padding:50px 24px}.projects-carousel-138 h2{}.projects-carousel-138__grid{grid-template-columns:1fr}.projects-carousel-138__card{min-height:390px}}
+/* Compact project titles and the joined, variable-width carousel controls. */
+html body main .projects-carousel-138 .projects-carousel-138__card h3 {
+  font-size:clamp(20px,1.6vw,24px) !important;
+  line-height:1.35 !important;
+  word-break:normal !important;
+  overflow-wrap:normal !important;
+}
+@layer agrowoo-component-radius {
+  html body main .projects-carousel-138 .projects-carousel-138__controls button { border-radius:0 !important; }
+}
+html body main .projects-carousel-138 .projects-carousel-138__controls {
+  gap:0;
+  width:210px;
+}
+html body main .projects-carousel-138 .projects-carousel-138__controls button {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  flex:none;
+  box-sizing:border-box;
+  width:60px;
+  height:60px;
+  min-height:60px;
+  padding:0;
+  border:1px solid #035a21;
+  border-radius:0;
+  background:transparent;
+  color:#035a21;
+  box-shadow:none;
+  cursor:pointer;
+  transition:width .36s cubic-bezier(.22,1,.36,1),background-color .25s ease,color .25s ease;
+}
+html body main .projects-carousel-138 .projects-carousel-138__controls button:last-child {
+  width:150px;
+  background:#035a21;
+  color:#fff;
+}
+html body main .projects-carousel-138 .projects-carousel-138__nav-arrow {
+  display:block;
+  flex:none;
+  width:max(28px,calc(100% - 48px));
+  height:26px;
+  overflow:visible;
+  fill:none;
+  stroke:currentColor;
+  stroke-width:2px;
+  stroke-linecap:butt;
+  stroke-linejoin:miter;
+}
+html body main .projects-carousel-138 .projects-carousel-138__nav-arrow path { fill:none; }
+html body main .projects-carousel-138 .projects-carousel-138__controls button:first-child .projects-carousel-138__nav-arrow { transform:scaleX(-1); }
+html body main .projects-carousel-138 .projects-carousel-138__controls:has(button:first-child:is(:hover,:focus-visible)):not(:has(button:last-child:hover)) button:first-child {
+  width:150px;
+  background:#035a21;
+  color:#fff;
+}
+html body main .projects-carousel-138 .projects-carousel-138__controls:has(button:first-child:is(:hover,:focus-visible)):not(:has(button:last-child:hover)) button:last-child {
+  width:60px;
+  background:transparent;
+  color:#035a21;
+}
+html body main .projects-carousel-138 .projects-carousel-138__controls button:focus-visible {
+  position:relative;
+  z-index:1;
+  outline:2px solid #035a21;
+  outline-offset:3px;
+}
+@media(prefers-reduced-motion:reduce) {
+  html body main .projects-carousel-138 .projects-carousel-138__controls button { transition:none; }
+}
