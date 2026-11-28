@@ -1,4 +1,4 @@
-/* Section 252: Bootstrap g-4 spacing and the typography rhythm of section 176. */
+/* Section 252: flush mosaic tiles, g-4 text insets and readable typography. */
 #results-mosaic-176[data-import-number="252"] {
   --mosaic-space: 1.5rem;
 }
@@ -19,7 +19,7 @@
 
 #results-mosaic-176[data-import-number="252"] .results-mosaic-176__grid {
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: var(--bs-gutter-y, var(--mosaic-space)) var(--bs-gutter-x, var(--mosaic-space));
+  gap: 0;
   width: 100%;
   margin: 0;
 }
