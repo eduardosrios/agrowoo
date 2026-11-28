@@ -3981,6 +3981,7 @@ import-body > main > section.consultation-callout[data-reference-section="177"] 
 .family-trust[data-reference-section="154"] h2{margin:0px 0px 20px;color:#ffffff;font-weight:800;line-height:var(--text-leading);letter-spacing:0.02em;font-size:clamp(25px, 2.6vw, 40px)!important;}
 .family-trust[data-reference-section="154"] p{max-width:360px;margin:0px;color:#f6f7f6;font-size:16px!important;}
 .family-trust[data-reference-section="154"] article{min-height:164px;padding:32px 24px;border-radius:16px;background:rgba(255,255,255,0.15);}
+import-body > main > section.family-trust[data-import-number="225"] :is(.family-trust-panel,article){border-radius:0;}
 .family-trust[data-reference-section="154"] strong{display:block;margin-bottom:4px;color:#ffffff;font-weight:800;letter-spacing:0.02em;font-size:clamp(32px, 3.25vw, 50px)!important;}
 .family-trust[data-reference-section="154"] article span{display:block;color:#ffffff;white-space:nowrap;font-size:16px!important;}
 .recent-update[data-reference-section="170"] header small{display:inline-block;padding:6px 9px;background:#ffffff;box-shadow:rgba(16,38,28,0.024) 0px 0px 20px;color:#035a21;font-size:16px!important;}
