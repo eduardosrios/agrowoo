@@ -1,0 +1,31 @@
+/* Supplied service logo images, independent of icon-font glyphs and masks. */
+#section-173[data-import-number="297"] .ag-service-image {
+  display:block;
+  flex:0 0 auto;
+  width:45px;
+  height:36px;
+  object-fit:contain;
+}
+#section-173[data-import-number="297"] .ag-service-image--responsive {
+  width:50px;
+  height:40px;
+}
+#section-164[data-import-number="298"] .ag-service-image {
+  display:block;
+  flex:0 0 50px;
+  width:50px;
+  height:50px;
+  object-fit:contain;
+}
+@media (max-width:767.98px) {
+  #section-173[data-import-number="297"] .ag-service-image--responsive {
+    width:35px;
+    height:28px;
+  }
+}
+@media (max-width:480px) {
+  #section-173[data-import-number="297"] .ag-service-image--responsive {
+    width:28.75px;
+    height:23px;
+  }
+}
