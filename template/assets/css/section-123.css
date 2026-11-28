@@ -1,6 +1,6 @@
 
 /* Section-local geometry and typography; excluded from automatic grid conversion. */
-html body main #offer-grid-123.section-repair.offer-grid-123 { position:relative !important; z-index:10000 !important; box-sizing:border-box !important; max-width:none !important; padding:calc(var(--repair-unit) * 56) 0 calc(var(--repair-unit) * 42) !important; background:#ffffff !important; color:#10261c !important; }
+html body main #offer-grid-123.section-repair.offer-grid-123 { position:relative !important; z-index:10000 !important; box-sizing:border-box !important; max-width:none !important; padding:calc(var(--repair-unit) * 56) 0 calc(var(--repair-unit) * 42) !important; background:#ffffff !important; color:#035a21 !important; }
 html body main #offer-grid-123.section-repair .offer-grid-123__top { display:grid !important; grid-template-columns:1fr 1fr !important; gap:calc(var(--repair-unit) * 70) !important; padding:0 0 calc(var(--repair-unit) * 110) !important; }
 html body main #offer-grid-123.section-repair .offer-grid-123__eyebrow { margin:0 0 calc(var(--repair-unit) * 27) !important; color:#035A21 !important; font-family:'Manrope', sans-serif;font-weight:700;font-style:normal;font-variant:normal; letter-spacing:0.02em; }
 html body main #offer-grid-123.section-repair.offer-grid-123 h2 { margin:0 !important; font-family:'Manrope', sans-serif;font-weight:700;font-style:normal;font-variant:normal; letter-spacing:0.02em; }
@@ -11,8 +11,8 @@ html body main #offer-grid-123.section-repair .offer-grid-123__card img { displa
 html body main #offer-grid-123.section-repair .offer-grid-123__copy { box-sizing:border-box !important; padding:calc(var(--repair-unit) * 40) calc(var(--repair-unit) * 30) !important; }
 html body main #offer-grid-123.section-repair .offer-grid-123__copy h3 { margin:0 !important; font-family:'Manrope', sans-serif;font-weight:700;font-style:normal;font-variant:normal; letter-spacing:0.02em; }
 html body main #offer-grid-123.section-repair .offer-grid-123__copy h3 span { margin-right:calc(var(--repair-unit) * 16) !important; color:#035A21 !important; }
-html body main #offer-grid-123.section-repair .offer-grid-123__copy p { position:static !important; right:calc(var(--repair-unit) * 30) !important; bottom:calc(var(--repair-unit) * 98) !important; left:calc(var(--repair-unit) * 30) !important; margin:0 !important; color:#10261c !important; font-family:'Manrope', sans-serif;font-weight:400;font-style:normal;font-variant:normal; }
-html body main #offer-grid-123.section-repair .offer-grid-123__copy a { position:static !important; bottom:calc(var(--repair-unit) * 38) !important; color:#10261c !important; font-family:'Manrope', sans-serif;font-weight:400;font-style:normal;font-variant:normal; text-decoration:none !important; }
+html body main #offer-grid-123.section-repair .offer-grid-123__copy p { position:static !important; right:calc(var(--repair-unit) * 30) !important; bottom:calc(var(--repair-unit) * 98) !important; left:calc(var(--repair-unit) * 30) !important; margin:0 !important; color:#035a21 !important; font-family:'Manrope', sans-serif;font-weight:400;font-style:normal;font-variant:normal; }
+html body main #offer-grid-123.section-repair .offer-grid-123__copy a { position:static !important; bottom:calc(var(--repair-unit) * 38) !important; color:#035a21 !important; font-family:'Manrope', sans-serif;font-weight:400;font-style:normal;font-variant:normal; text-decoration:none !important; }
 html body main #offer-grid-123.section-repair .offer-grid-123__copy a i { margin-left:calc(var(--repair-unit) * 10) !important; }
 @media(max-width:850px){html body main #offer-grid-123.section-repair.offer-grid-123 { padding:calc(var(--repair-unit) * 50) calc(var(--repair-unit) * 25) !important; }
 html body main #offer-grid-123.section-repair .offer-grid-123__top { grid-template-columns:1fr !important; padding-bottom:calc(var(--repair-unit) * 60) !important; }
@@ -28,7 +28,7 @@ html body main #offer-grid-123.section-repair .offer-grid-123__card img { positi
 /* White surface; dimensions and icon spacing use the shared action component. */
 html body main #offer-grid-123.section-repair.offer-grid-123 .offer-grid-123__copy > .ag-button {
   --ag-button-background:#fff;
-  --ag-button-color:#10261c;
+  --ag-button-color:#035a21;
   align-self:flex-start;
   width:auto !important;
   background:var(--ag-button-background) !important;

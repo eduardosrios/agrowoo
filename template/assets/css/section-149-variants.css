@@ -1,5 +1,5 @@
 /* Independent variants of section 149. Original section stays circular and level. */
-:is(#farm-solutions-149b, #farm-solutions-149d) .farm-solutions-149__eyebrow { color: #10261c; }
+:is(#farm-solutions-149b, #farm-solutions-149d) .farm-solutions-149__eyebrow { color: #035a21; }
 #farm-solutions-149d .farm-solutions-149__visual { border-radius: 0; }
 #farm-solutions-149d .farm-solutions-149__visual img {
   clip-path: polygon(0 0, 7% 6.25%, 0 12.5%, 7% 18.75%, 0 25%, 7% 31.25%, 0 37.5%, 7% 43.75%, 0 50%, 7% 56.25%, 0 62.5%, 7% 68.75%, 0 75%, 7% 81.25%, 0 87.5%, 7% 93.75%, 0 100%, 100% 100%, 93% 93.75%, 100% 87.5%, 93% 81.25%, 100% 75%, 93% 68.75%, 100% 62.5%, 93% 56.25%, 100% 50%, 93% 43.75%, 100% 37.5%, 93% 31.25%, 100% 25%, 93% 18.75%, 100% 12.5%, 93% 6.25%, 100% 0%);

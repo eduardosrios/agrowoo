@@ -1,0 +1,33 @@
+/* Secondary accents keep layered green surfaces and image details distinct. */
+:root,:host{--agro-primary:#035a21;--agro-lime:#c8f359;--agro-on-lime:#035a21;}
+
+/* Dark photographic hero: lime separates the offer, product marker and actions. */
+.lumiere-hero-section .lumiere-hero-section__circle--explore{background:var(--agro-lime);color:var(--agro-on-lime);}
+.lumiere-hero-section .lumiere-hero-section__circle--support{border-right-color:var(--agro-lime);}
+.lumiere-hero-section .lumiere-hero-section__circle-pair:has(> .lumiere-hero-section__circle--explore:is(:hover,:focus-visible)) .lumiere-hero-section__circle--support{background:var(--agro-lime);color:var(--agro-on-lime);}
+.lumiere-hero-section .lumiere-hero-section__circle-pair:has(> .lumiere-hero-section__circle--explore:is(:hover,:focus-visible)) .lumiere-hero-section__circle--explore{border-right-color:var(--agro-lime);}
+.lumiere-hero-section footer .lumiere-hero-section__trending--discount,
+.lumiere-hero-section .lumiere-hero-section__bolt{background:var(--agro-lime);color:var(--agro-on-lime);text-shadow:none;}
+.lumiere-hero-section :is(.dw-button--hero-shop,.dw-button--hero-highlight){background:var(--agro-lime)!important;color:var(--agro-on-lime)!important;}
+.lumiere-hero-section :is(.dw-button--hero-shop,.dw-button--hero-highlight) > .ag-button__icon{background:#fff;color:var(--agro-primary);}
+
+/* Price drawer, offset banner edges and expertise image accents. */
+.featured-green-202b .featured-green-202b__currency{background:var(--agro-lime);color:var(--agro-on-lime);}
+.featured-green-202b .featured-green-202b__panel-content{border-left-color:var(--agro-lime);}
+.featured-green-202b .featured-green-202b__panel.is-active::after{background:var(--agro-lime);}
+.diniz-profile .diniz-profile__cta::before,
+.diniz-profile .diniz-profile__cta::after{background:var(--agro-lime);}
+.dermatology-expertise-section .dermatology-expertise-wrap{border-top-color:var(--agro-lime);}
+.dermatology-expertise-section .dermatology-expertise-subtitle::before,
+.dermatology-expertise-section .dermatology-expertise-cards > article:first-child::before{background:var(--agro-lime);}
+.editorial-testimonial-195 .editorial-testimonial-195__rating{background:var(--agro-lime);}
+
+/* Compact markers and filled actions nested inside existing green surfaces. */
+.field-card .field-point,
+.beauty-services-section .beauty-services-section__offer-count,
+.perfection-pricing-panel figure .perfection-pricing-cta .perfection-pricing-cta__filled,
+[data-import-number="254"] .ag-button--filled,
+.body-section-74 .body-section-74__explore,
+.imported-barber-section .body-section-158__button{background:var(--agro-lime);color:var(--agro-on-lime);}
+.imported-barber-section :is(.body-section-76__carousel-prev,.body-section-76__carousel-next){background:var(--agro-lime);color:var(--agro-on-lime);}
+.imported-barber-section .body-section-140__cta{color:var(--agro-lime);}

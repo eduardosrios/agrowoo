@@ -6,7 +6,7 @@
   .farm-process__intro>div{padding-top:6px}
   .farm-process__intro p:first-child{margin:0;color:#035A21;font-family:'Manrope', sans-serif;font-weight:700;font-style:normal;font-variant:normal;letter-spacing:0.02em}
   .farm-process h2{margin:18px 0 28px;font-family:'Manrope', sans-serif;font-weight:600;font-style:normal;font-variant:normal;letter-spacing:0.02em}
-  .farm-process__intro>div>p:not(:first-child){max-width:530px;margin:0;color:#10261c;font-family:'Manrope', sans-serif;font-weight:400;font-style:normal;font-variant:normal;}
+  .farm-process__intro>div>p:not(:first-child){max-width:530px;margin:0;color:#035a21;font-family:'Manrope', sans-serif;font-weight:400;font-style:normal;font-variant:normal;}
   .farm-process__intro strong{display:flex;align-items:flex-start;margin-top:40px;color:#035A21;font-family:'Manrope', sans-serif;font-weight:700;font-style:normal;font-variant:normal;}
   .farm-process__intro strong>i{display:grid;width:94px;height:94px;margin-right:28px;place-items:center;border-radius:50%;background:#ffffff;color:#035A21;font-size:31px}.farm-process__intro strong>b{margin-top:4px;font-family:'Manrope', sans-serif;font-weight:700;font-style:normal;font-variant:normal;}.farm-process__intro strong span{display:block;max-width:92px;margin:47px 0 0 14px;color:#035A21;font-family:'Manrope', sans-serif;font-weight:700;font-style:normal;font-variant:normal;}
   .farm-process__steps{box-sizing:border-box;width:calc(100% - 72px);max-width:none;margin:-180px auto 0;gap:28px}

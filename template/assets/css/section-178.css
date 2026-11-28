@@ -1,6 +1,6 @@
 
 /* Section-local geometry and typography; excluded from automatic grid conversion. */
-html body main #design-process-178.section-repair.design-process-178 { position:relative !important; z-index:10000 !important; box-sizing:border-box !important; padding:calc(var(--repair-unit) * 30) !important; background:#ffffff !important; color:#10261c !important; }
+html body main #design-process-178.section-repair.design-process-178 { position:relative !important; z-index:10000 !important; box-sizing:border-box !important; padding:calc(var(--repair-unit) * 30) !important; background:#ffffff !important; color:#035a21 !important; }
 html body main #design-process-178.section-repair .design-process-178__board { min-height:0 !important; padding:calc(var(--repair-unit) * 100) 4.4% !important; border-radius:calc(var(--repair-unit) * 12) !important; background:#ffffff !important; }
 html body main #design-process-178.section-repair .design-process-178__top { display:flex !important; justify-content:space-between !important; padding:0 calc(var(--repair-unit) * 13) calc(var(--repair-unit) * 13) !important; border-bottom:1px solid #f6f7f6 !important; font-family:'Manrope', sans-serif;font-weight:700;font-style:normal;font-variant:normal; }
 html body main #design-process-178.section-repair .design-process-178__steps { display:grid !important; grid-template-columns:repeat(5,1fr) !important; gap:calc(var(--repair-unit) * 40) !important;  }
