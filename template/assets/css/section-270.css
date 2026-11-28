@@ -1,0 +1,24 @@
+/* Service image assets and comfortably sized detail toggles. */
+#new-moving-services[data-import-number="270"] .body-section-138__icon > img {
+  width: 65px;
+  height: 65px;
+  object-fit: contain;
+  transform: none;
+}
+
+#new-moving-services[data-import-number="270"] .body-section-138__cards article {
+  padding-bottom: calc(44px + 24px + 32 * var(--section-unit));
+}
+
+#new-moving-services[data-import-number="270"] .new-service-toggle {
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* Override dimensions in the imported button layer itself. */
+@layer portable-buttons {
+  #new-moving-services[data-import-number="270"] .new-service-toggle {
+    width: 44px !important;
+    height: 44px !important;
+  }
+}
