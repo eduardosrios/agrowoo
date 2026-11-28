@@ -5701,6 +5701,10 @@ import-body > main > section.daily-learning[data-import-number="213"] .daily-lea
     transform: translate(50%, -50%);
   }
 }
+.parent-testimonials[data-import-number="201"] .parent-testimonials__rail > .bootstrap-column {
+  display: flex;
+  align-items: stretch;
+}
 .parent-testimonials[data-import-number="201"] .parent-testimonials__card {
   border-radius: 0 !important;
 }
