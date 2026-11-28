@@ -17,6 +17,35 @@
   let busy = false;
   let animations = [];
 
+  const desktopLayout = window.matchMedia('(min-width: 992px)');
+  const hero = section.querySelector('.innovation-panel-81__hero');
+  const card = section.querySelector('.innovation-panel-81__card');
+  const cardTitle = card.querySelector('h2');
+  const stage = section.querySelector('.innovation-panel-81__content-stage');
+
+  function alignDesktopLayout() {
+    if (!desktopLayout.matches) return;
+    panels.forEach(panel => {
+      const heading = panel.querySelector('h2');
+      // The short navigation button is centered 24 + 30px below the image top.
+      const offset = Math.max(0, 54 - parseFloat(getComputedStyle(heading).lineHeight) / 2);
+      panel.style.setProperty('--innovation-title-offset', `${offset}px`);
+    });
+    const badge = panels[index].querySelector('.innovation-panel-81__badge');
+    const badgeBox = badge.getBoundingClientRect();
+    const titleBox = cardTitle.getBoundingClientRect();
+    const cardBox = card.getBoundingClientRect();
+    const cardOffset = Math.max(0, badgeBox.top + badgeBox.height / 2
+      - hero.getBoundingClientRect().top - (titleBox.top - cardBox.top) - titleBox.height / 2);
+    hero.style.setProperty('--innovation-card-offset', `${cardOffset}px`);
+  }
+
+  const layoutObserver = new ResizeObserver(alignDesktopLayout);
+  layoutObserver.observe(stage);
+  layoutObserver.observe(card);
+  desktopLayout.addEventListener('change', alignDesktopLayout);
+  document.fonts.ready.then(alignDesktopLayout);
+
   function activate(next) {
     panels.forEach((panel, position) => {
       const active = position === next;
@@ -31,6 +60,7 @@
     index = next;
     section.dataset.innovationSlide = panels[next].dataset.innovationPanel;
     section.setAttribute('aria-labelledby', panels[next].querySelector('h2').id);
+    alignDesktopLayout();
   }
 
   async function advance() {

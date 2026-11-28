@@ -374,3 +374,18 @@ html body main #innovation-panel-81.section-repair.innovation-panel-81 .innovati
     min-height: 560px !important;
   }
 }
+
+/* Align the desktop copy with the navigation and the badge icon centers. */
+@media (min-width: 992px) {
+  html body main #innovation-panel-81.section-repair.innovation-panel-81 .innovation-panel-81__content {
+    padding-top:var(--innovation-title-offset, 25.2px) !important;
+  }
+  html body main #innovation-panel-81.section-repair.innovation-panel-81 .innovation-panel-81__stats {
+    margin-top:24px !important;
+  }
+  html body main #innovation-panel-81.section-repair.innovation-panel-81 .innovation-panel-81__hero {
+    justify-content:flex-start;
+    min-height:0 !important;
+    padding-top:var(--innovation-card-offset, 278px) !important;
+  }
+}
