@@ -1,0 +1,117 @@
+/* Each consultation form follows its own field and panel treatment. */
+[data-import-number="285"],
+[data-import-number="287"] { background:#fff; }
+
+[data-import-number="285"] header p { color:#035a21; }
+
+#section-109[data-import-number="285"] .body-section-109-form label {
+  height:60px;
+  min-height:60px;
+  border:0;
+  color:#035a21;
+}
+
+#section-109[data-import-number="285"] .body-section-109-form :is(input,select) {
+  box-sizing:border-box;
+  height:60px;
+  padding:0 36px 0 0;
+  border:0;
+  border-bottom:1px solid #035a21;
+  border-radius:0;
+  background:#fff;
+  color:#035a21;
+  font-weight:500;
+}
+
+#section-109[data-import-number="285"] .body-section-109-form select {
+  opacity:1;
+  appearance:none;
+  background-image:none;
+  padding-right:42px;
+}
+
+#section-109[data-import-number="285"] .body-section-109-form label::after {
+  content:none;
+}
+
+#section-109[data-import-number="285"] .body-section-109-form label:has(select)::after {
+  content:"";
+  top:50%;
+  right:12px;
+  bottom:auto;
+  width:9px;
+  height:9px;
+  border-right:2px solid #035a21;
+  border-bottom:2px solid #035a21;
+  transform:translateY(-70%) rotate(45deg);
+}
+
+#section-109[data-import-number="285"] input::placeholder {
+  color:#035a21;
+  opacity:1;
+}
+
+#section-130[data-import-number="286"] form {
+  padding:45px 12px;
+  border-radius:0;
+}
+
+#section-130[data-import-number="286"] :is(input,select) {
+  height:60px;
+  border-radius:0;
+  font-size:16px;
+  font-weight:500;
+}
+
+#section-130[data-import-number="286"] form label:has(select)::after {
+  top:auto;
+  bottom:30px;
+  height:16px;
+  line-height:1;
+  transform:translateY(50%);
+}
+
+#section-165[data-import-number="287"] :is(input,select) {
+  color:#035a21;
+  font-weight:500;
+}
+
+:is([data-import-number="286"],[data-import-number="287"]) input[type="date"] {
+  min-width:0;
+  padding-right:16px;
+}
+
+:is([data-import-number="285"],[data-import-number="286"],[data-import-number="287"]) :is(input,select):focus-visible {
+  outline:3px solid #c8f359;
+  outline-offset:2px;
+}
+
+@media (max-width:1100px) {
+  #section-130[data-import-number="286"] form { padding:30px; }
+}
+
+@media (min-width:576px) and (max-width:991px) {
+  #section-109[data-import-number="285"] form > .bootstrap-cell,
+  #section-165[data-import-number="287"] form .row > .bootstrap-cell {
+    flex:0 0 auto;
+    width:50%;
+  }
+}
+
+@media (max-width:700px) {
+  #section-130[data-import-number="286"] form { padding:25px 20px; }
+  #section-130[data-import-number="286"] :is(input,select) { height:55px; }
+  #section-130[data-import-number="286"] input[type="date"] { padding-inline:10px; }
+}
+
+@media (max-width:767px) {
+  #section-130[data-import-number="286"] { padding-bottom:83px; }
+  #section-130[data-import-number="286"] .import-reference-controls {
+    top:auto!important;
+    bottom:10px!important;
+  }
+}
+
+@media (max-width:359px) {
+  #section-130[data-import-number="286"] form > .bootstrap-cell { width:100%; }
+}
