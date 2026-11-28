@@ -1,0 +1,33 @@
+/* Section 306: compact image marks and outlined actions in the pricing gallery. */
+#plan-gallery[data-import-number="306"] article .barbwoo-plan-gallery__icon {
+  width: 72px;
+  height: 72px;
+  object-fit: contain;
+  filter: brightness(0) invert(1);
+}
+
+#plan-gallery[data-import-number="306"] header p,
+#plan-gallery[data-import-number="306"] article > p {
+  color: #c8f359 !important;
+}
+
+#plan-gallery[data-import-number="306"] .barbwoo-native-column:last-child article {
+  background: #024619 !important;
+}
+
+#plan-gallery[data-import-number="306"] article > a {
+  position: relative;
+}
+
+#plan-gallery[data-import-number="306"] article > a > i {
+  color: #c8f359;
+}
+
+/* Match the source's quiet list markers without adding bright plus controls. */
+#plan-gallery[data-import-number="306"] article li > i {
+  color: #035a21 !important;
+}
+
+#plan-gallery[data-import-number="306"] .barbwoo-native-column:last-child article li > i {
+  color: #024619 !important;
+}
