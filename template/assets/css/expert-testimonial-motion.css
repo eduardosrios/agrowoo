@@ -1,0 +1,135 @@
+/* Synchronized tracks retain the individual portrait and author-card variants. */
+@media (min-width: 1001px) {
+  html body main :is(#expert-testimonial-136, #expert-testimonial-136b, #expert-testimonial-136c).section-repair.expert-testimonial-136[data-testimonial-index] .expert-testimonial-136__stage {
+    display: block !important;
+    height: var(--testimonial-height, calc(var(--repair-unit) * 830)) !important;
+  }
+  .expert-testimonial-136[data-testimonial-index] .expert-testimonial-136__main-window {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    border-radius: 4px;
+    z-index: 2;
+  }
+  .expert-testimonial-136[data-testimonial-index] .expert-testimonial-136__main-track {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    transform: translateX(-100%);
+  }
+  .expert-testimonial-136[data-testimonial-index] .expert-testimonial-136__slide {
+    position: relative;
+    display: grid;
+    grid-template-columns: 640fr 890fr;
+    flex: 0 0 100%;
+    height: 100%;
+  }
+  html body main :is(#expert-testimonial-136, #expert-testimonial-136b, #expert-testimonial-136c).section-repair.expert-testimonial-136[data-testimonial-index] .expert-testimonial-136__portrait--lead {
+    position: relative !important;
+    width: 100% !important;
+    height: 100% !important;
+    min-height: 0;
+  }
+  html body main :is(#expert-testimonial-136, #expert-testimonial-136b, #expert-testimonial-136c).section-repair.expert-testimonial-136[data-testimonial-index] .expert-testimonial-136__quote {
+    position: relative !important;
+    left: 0 !important;
+    width: 100% !important;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 0;
+  }
+  html body main :is(#expert-testimonial-136, #expert-testimonial-136b, #expert-testimonial-136c).section-repair.expert-testimonial-136[data-testimonial-index] .expert-testimonial-136__quote > :is(i, strong, .expert-testimonial-136__author) {
+    margin: 0 !important;
+  }
+  html body main :is(#expert-testimonial-136, #expert-testimonial-136b, #expert-testimonial-136c).section-repair.expert-testimonial-136[data-testimonial-index] .expert-testimonial-136__quote > p {
+    margin: 24px 0 !important;
+  }
+  html body main :is(#expert-testimonial-136, #expert-testimonial-136b, #expert-testimonial-136c).section-repair.expert-testimonial-136[data-testimonial-index] .expert-testimonial-136__quote > span {
+    margin: 8px 0 0 !important;
+  }
+  .expert-testimonial-136[data-testimonial-index] .expert-testimonial-136__side-window {
+    position: absolute;
+    top: 0;
+    width: calc(var(--repair-unit) * 817);
+    height: 100%;
+    overflow: hidden;
+    pointer-events: auto;
+  }
+  .expert-testimonial-136[data-testimonial-index] .expert-testimonial-136__side-window--previous { left: calc(var(--repair-unit) * -190); }
+  .expert-testimonial-136[data-testimonial-index] .expert-testimonial-136__side-window--next { right: calc(var(--repair-unit) * -190); }
+  .expert-testimonial-136[data-testimonial-index] .expert-testimonial-136__side-track {
+    display: flex;
+    gap: calc(var(--repair-unit) * 57);
+    width: 100%;
+    height: 100%;
+    transform: translateX(calc(var(--repair-unit) * -437));
+  }
+  .expert-testimonial-136[data-testimonial-index] .expert-testimonial-136__thumb {
+    position: relative;
+    flex: 0 0 calc(var(--repair-unit) * 380);
+    width: calc(var(--repair-unit) * 380);
+    height: 100%;
+    padding: 0;
+    border: 0;
+    border-radius: 4px;
+    background: transparent;
+    color: #111;
+    text-align: left;
+    cursor: pointer;
+    overflow: hidden;
+  }
+  html body main :is(#expert-testimonial-136, #expert-testimonial-136b, #expert-testimonial-136c).section-repair.expert-testimonial-136[data-testimonial-index] .expert-testimonial-136__rail button.expert-testimonial-136__thumb img {
+    position: static !important;
+    inset: auto !important;
+    display: block;
+    width: 100% !important;
+    height: 100% !important;
+    transform: none;
+  }
+  .expert-testimonial-136[data-testimonial-index] .expert-testimonial-136__thumb-arrow {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    display: grid;
+    place-items: center;
+    width: 60px;
+    height: 60px;
+    background: #035a21;
+    color: #fff;
+    transform: translate(-50%, -50%);
+    transition: background-color 180ms ease, color 180ms ease;
+    pointer-events: none;
+  }
+  .expert-testimonial-136[data-testimonial-index] .expert-testimonial-136__thumb-arrow i,
+  .expert-testimonial-136[data-testimonial-index] .expert-testimonial-136__thumb-arrow i::before {
+    color: inherit !important;
+    font-size: 20px;
+  }
+  .expert-testimonial-136[data-testimonial-index] .expert-testimonial-136__thumb:is(:hover, :focus-visible) .expert-testimonial-136__thumb-arrow {
+    background: #fff;
+    color: #035a21;
+  }
+  html body main #expert-testimonial-136b.section-repair.expert-testimonial-136[data-testimonial-index] .expert-testimonial-136__rail {
+    top: calc(50% - var(--repair-unit) * 190) !important;
+    height: calc(var(--repair-unit) * 380) !important;
+  }
+  html body main #expert-testimonial-136b.section-repair.expert-testimonial-136[data-testimonial-index] .expert-testimonial-136__thumb img {
+    border-radius: 50% !important;
+  }
+  html body main #expert-testimonial-136c.section-repair.expert-testimonial-136[data-testimonial-index] .expert-testimonial-136__rail {
+    top: 0 !important;
+    height: 100% !important;
+  }
+  html body main #expert-testimonial-136c.section-repair.expert-testimonial-136[data-testimonial-index] .expert-testimonial-136__person {
+    position: static;
+    width: 100%;
+    margin: 0;
+  }
+  html body main #expert-testimonial-136c.section-repair.expert-testimonial-136[data-testimonial-index] .expert-testimonial-136__rail button.expert-testimonial-136__thumb img {
+    height: calc(var(--repair-unit) * 482) !important;
+  }
+  #expert-testimonial-136c[data-testimonial-index] .expert-testimonial-136__thumb { height: max-content; }
+  #expert-testimonial-136c[data-testimonial-index] .expert-testimonial-136__thumb-arrow { top: calc(var(--repair-unit) * 241); }
+}
