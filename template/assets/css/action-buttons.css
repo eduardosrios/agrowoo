@@ -38,7 +38,7 @@
     line-height:1.2 !important;
     min-width:fit-content !important;
     padding:0 calc(12px - var(--ag-button-edge-border,0px)) 0 24px !important;
-    gap:12px !important;
+    gap:24px !important;
   }
   .ag-button--outline { --ag-button-edge-border:1px; }
   .ag-button--outline-frame { --ag-button-edge-border:3px; }
