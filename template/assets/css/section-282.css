@@ -1,0 +1,82 @@
+/* Featured agronomists: full-card slides and the original three-card stage. */
+#section-3[data-import-number="282"] .section-3-control {
+  display: grid;
+  place-items: center;
+  flex: 0 0 60px;
+  width: 60px;
+  height: 60px;
+  min-height: 60px;
+  padding: 0;
+}
+#section-3[data-import-number="282"] .section-3-control:is(:hover, :focus-visible) {
+  background: #c8f359;
+  color: #035a21;
+}
+#section-3[data-import-number="282"] :is(.body-section-03-main-card, .body-section-03-side-card) > .column-inner {
+  background: #fff;
+}
+#section-3[data-import-number="282"] :is(.body-section-03-main-card, .body-section-03-side-card) {
+  background: #fff;
+}
+#section-3[data-import-number="282"] :is(.body-section-03-main-card, .body-section-03-side-card) > .column-inner > img {
+  border-left-color: #c8f359;
+}
+#section-3[data-import-number="282"] .hospmed-btn {
+  padding: 0 16px 0 24px;
+  gap: 28px;
+  border-radius: 0;
+  line-height: 1.8;
+}
+@layer shared-action-buttons {
+  #section-3[data-import-number="282"] .hospmed-btn {
+    height: 60px !important;
+    min-height: 60px !important;
+  }
+}
+#section-3[data-import-number="282"] .body-section-03-all-link {
+  padding: 0 15px 0 23px;
+}
+#section-3[data-import-number="282"] .hospmed-btn__icon {
+  flex: 0 0 32px;
+  width: 32px;
+  height: 32px;
+  min-width: 32px;
+  min-height: 32px;
+  border-radius: 0;
+}
+#section-3[data-import-number="282"] .body-section-03-main-copy > span {
+  max-width: 208px;
+}
+#section-3[data-import-number="282"] .body-section-03-stage > article.is-sliding {
+  clip-path: inset(-90px 12px 0);
+}
+#section-3[data-import-number="282"] .body-section-03-stage > article.is-sliding > .column-inner {
+  pointer-events: none;
+  will-change: transform;
+}
+#section-3[data-import-number="282"] .body-section-03-stage > article > .body-section-03-outgoing {
+  position: absolute;
+  inset: 0 12px;
+  width: auto;
+  height: 100%;
+}
+#section-3[data-import-number="282"] .body-section-03-side-card[role="button"] {
+  cursor: pointer;
+}
+#section-3[data-import-number="282"] .body-section-03-side-card[role="button"]:focus-visible {
+  outline: 2px solid #035a21;
+  outline-offset: 4px;
+}
+@media (max-width: 991.98px) {
+  #section-3[data-import-number="282"] .body-section-03-main-copy > span {
+    max-width: 138px;
+  }
+}
+@media (max-width: 360px) {
+  @layer shared-action-buttons {
+    #section-3[data-import-number="282"] .body-section-03-main-copy .hospmed-btn {
+      padding-inline: 8px !important;
+      gap: 8px !important;
+    }
+  }
+}

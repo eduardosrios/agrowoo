@@ -165,16 +165,6 @@
     }));
   }
 
-  const clinician=find('hospital:3');
-  if(clinician){
-    const people=[['Mason Reid','Lead Agronomist and Crop Planning Specialist','28 years'],['Olivia Grant','Soil Health and Nutrition Specialist','16 years'],['Ethan Brooks','Senior Agronomist and Irrigation Specialist','21 years']];
-    let current=0;
-    clinician.querySelectorAll('[data-section-03-direction]').forEach(button=>button.addEventListener('click',()=>{
-      current=wrap(current+(button.dataset.section03Direction==='next'?1:-1),people.length);
-      ['#section-3-title','#section-3-role','#section-3-years'].forEach((selector,i)=>{const node=clinician.querySelector(selector);if(node)node.textContent=people[current][i];});
-    }));
-  }
-
   // Preserve the source carousels' card structures and cycle their existing content.
   [['industrial:123','.body-section-123__hero'],['industrial:123:b','.body-section-123__hero']].forEach(([key,selector])=>{
     const section=find(key);const track=section?.querySelector(selector);
