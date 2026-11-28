@@ -1,0 +1,13 @@
+/* Keep Bootstrap g-4 gutters; card headings use the heading line-height. */
+#steel-services[data-import-number="263"] .body-section-118__rail {
+  --bs-gutter-x: 1.5rem;
+  --bs-gutter-y: 1.5rem;
+}
+
+#steel-services[data-import-number="263"] .body-section-118__card-content {
+  gap: var(--bs-gutter-y);
+}
+
+#steel-services[data-import-number="263"] .body-section-118__card-content h3 {
+  line-height: 1.3;
+}
