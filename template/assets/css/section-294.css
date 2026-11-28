@@ -1,0 +1,28 @@
+/* Match Bootstrap g-4 spacing inside the speciality cards and their header. */
+#section-79[data-import-number="294"] {
+  padding-block:24px;
+}
+#section-79[data-import-number="294"] header.row {
+  margin-bottom:24px;
+}
+#section-79[data-import-number="294"] header .bootstrap-col-1989 > span {
+  margin-bottom:24px;
+}
+#section-79[data-import-number="294"] .body-section-79-cards article {
+  min-height:0;
+  gap:24px;
+  padding:24px;
+}
+#section-79[data-import-number="294"] .body-section-79-cards :is(i,h6,p) {
+  margin:0;
+}
+@layer text-rhythm {
+  #section-79[data-import-number="294"] .body-section-79-cards h6 {
+    line-height:1.3 !important;
+  }
+}
+@media (max-width:359.98px) {
+  #section-79[data-import-number="294"] .body-section-79-cards > .bootstrap-cell {
+    width:100%;
+  }
+}
