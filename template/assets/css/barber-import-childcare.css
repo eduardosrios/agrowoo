@@ -5529,26 +5529,32 @@ import-html import-body > main > section[data-reference-section="67b"].guiding-h
 .program-directory__icon::before{content:"\f06c"}
 
 /* Service directory: Agrowoo palette and compact card headings. */
-.program-directory[data-import-number="218"] .program-directory__grid .program-directory__card{
+.program-directory:is([data-import-number="218"],[data-import-number="218b"]) .program-directory__grid .program-directory__card{
   --directory-accent:#035a21;
   border-color:#d2d9d4;
   background:#ffffff;
   color:#10261c;
 }
-.program-directory[data-import-number="218"] .program-directory__grid :is(.program-directory__card--cream,.program-directory__card--mint,.program-directory__card--lilac){background:#eaf7cd;}
-.program-directory[data-import-number="218"] .program-directory__card ul{color:#10261c;}
+.program-directory:is([data-import-number="218"],[data-import-number="218b"]) .program-directory__grid :is(.program-directory__card--cream,.program-directory__card--mint,.program-directory__card--lilac){background:#eaf7cd;}
+.program-directory:is([data-import-number="218"],[data-import-number="218b"]) .program-directory__card ul{color:#10261c;}
 @media (min-width:992px){
-  .program-directory[data-import-number="218"] .program-directory__icon{
+  .program-directory:is([data-import-number="218"],[data-import-number="218b"]) .program-directory__icon{
     display:grid;
     place-items:center;
     color:#035a21;
   }
-  .program-directory[data-import-number="218"] .program-directory__icon::before{font-size:40px!important;line-height:1;}
-  .program-directory[data-import-number="218"] .program-directory__card li{display:flex;align-items:center;}
-  .program-directory[data-import-number="218"] .program-directory__card li::before{flex:0 0 32px;font-size:32px;line-height:1;color:#035a21;}
+  .program-directory:is([data-import-number="218"],[data-import-number="218b"]) .program-directory__icon::before{font-size:40px!important;line-height:1;}
+  .program-directory:is([data-import-number="218"],[data-import-number="218b"]) .program-directory__card li{display:flex;align-items:center;}
+  .program-directory:is([data-import-number="218"],[data-import-number="218b"]) .program-directory__card li::before{flex:0 0 32px;font-size:32px;line-height:1;color:#035a21;}
 }
 @media (min-width:1200px){
-  .program-directory[data-import-number="218"] .program-directory__grid > .col-xl-4{flex:0 0 auto;width:33.333333%;}
+  .program-directory:is([data-import-number="218"],[data-import-number="218b"]) .program-directory__grid > .col-xl-4{flex:0 0 auto;width:33.333333%;}
+}
+@media (min-width:992px){
+  .program-directory[data-import-number="218b"] .program-directory__card ul{display:block;}
+  .program-directory[data-import-number="218b"] .program-directory__card li{position:relative;display:block;padding:12px 0 12px 36px;border-bottom:1px dashed #035a21;font-size:18px!important;font-weight:600;line-height:1.8;}
+  .program-directory[data-import-number="218b"] .program-directory__card li:last-child{border-bottom:0;}
+  .program-directory[data-import-number="218b"] .program-directory__card li::before{position:absolute;left:0;top:18px;display:grid;width:24px;height:24px;margin:0;place-items:center;border-radius:50%;background:#c8f359;color:#035a21;content:"✓"!important;font:600 16px/26px "Manrope",sans-serif!important;}
 }
 .import-reference-controls{position:absolute!important;z-index:50!important;right:2px!important;top:50%!important;transform:translateY(-50%)!important;display:grid!important;grid-template-columns:repeat(2,32px)!important;grid-template-rows:repeat(2,32px)!important;gap:4px!important;line-height:1!important}
 .import-reference-controls .reference-controls__button{display:flex!important;align-items:center!important;justify-content:center!important;box-sizing:border-box!important;width:32px!important;height:32px!important;min-width:0!important;min-height:0!important;margin:0!important;padding:0!important;border:1px solid #10261c!important;border-radius:50%!important;background:#fff!important;color:#10261c!important;font:700 12px/1 "Manrope",sans-serif!important;text-decoration:none!important;cursor:pointer!important;box-shadow:0 2px 8px #10261c26!important;letter-spacing:0!important;text-transform:none!important}
