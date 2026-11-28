@@ -1,57 +1,57 @@
 
 /* Section-local geometry and typography; excluded from automatic grid conversion. */
-html body main #mission-mosaic-83.section-repair.mission-mosaic-83 { position:relative !important; isolation:isolate !important; max-width:calc(var(--repair-unit) * 1125) !important; min-height:calc(var(--repair-unit) * 790) !important; margin:0 auto !important; overflow:hidden !important; padding:calc(var(--repair-unit) * 64) calc(var(--repair-unit) * 62) 0 !important; background:#c8f359 !important; color:#ffffff !important; }
-html body main #mission-mosaic-83.section-repair .mission-mosaic-83__top { position:relative !important; z-index:2 !important; display:grid !important; grid-template-columns:1.05fr .95fr !important; gap:calc(var(--repair-unit) * 100) !important; }
-html body main #mission-mosaic-83.section-repair .mission-mosaic-83__tag { display:inline-flex !important; margin:0 0 calc(var(--repair-unit) * 34) !important; padding:calc(var(--repair-unit) * 8) calc(var(--repair-unit) * 15) !important; border:1px solid rgba(255,255,255,0.9) !important; border-radius:calc(var(--repair-unit) * 9) !important; color:#ffffff !important; font-family:'Manrope', sans-serif;font-weight:500;font-style:normal;font-variant:normal; }
-html body main #mission-mosaic-83.section-repair.mission-mosaic-83 h2 { max-width:100% !important; margin:0 !important; font-family:'Manrope', sans-serif;font-weight:600;font-style:normal;font-variant:normal; letter-spacing:0.02em; }
-html body main #mission-mosaic-83.section-repair .mission-mosaic-83__copy { padding-top:calc(var(--repair-unit) * 65) !important; }
-html body main #mission-mosaic-83.section-repair .mission-mosaic-83__copy p { max-width:100% !important; margin:0 !important; font-family:'Manrope', sans-serif;font-weight:400;font-style:normal;font-variant:normal; }
-html body main #mission-mosaic-83.section-repair .mission-mosaic-83__copy a { display:inline-flex !important; align-items:center !important; gap:calc(var(--repair-unit) * 11) !important; margin-top:calc(var(--repair-unit) * 39) !important; padding:calc(var(--repair-unit) * 20) calc(var(--repair-unit) * 32) !important; border-radius:calc(var(--repair-unit) * 17) !important; color:#035A21 !important; background:#c8f359 !important; font-family:'Manrope', sans-serif;font-weight:700;font-style:normal;font-variant:normal; text-decoration:none !important; }
-html body main #mission-mosaic-83.section-repair .mission-mosaic-83__copy a i { font-size:calc(var(--repair-unit) * 16) !important; }
-html body main #mission-mosaic-83.section-repair .mission-mosaic-83__statement { position:absolute !important; z-index:0 !important; bottom:calc(var(--repair-unit) * 275) !important; left:50% !important; width:max-content !important; transform:translateX(-50%) !important; color:rgba(7,92,63,0.35) !important; font-family:'Manrope', sans-serif;font-weight:700;font-style:normal;font-variant:normal; letter-spacing:0.02em; white-space:nowrap !important; }
-html body main #mission-mosaic-83.section-repair .mission-mosaic-83__gallery { position:absolute !important; z-index:1 !important; right:0 !important; bottom:0 !important; left:0 !important; height:calc(var(--repair-unit) * 360) !important; }
-html body main #mission-mosaic-83.section-repair .mission-mosaic-83__gallery img { position:absolute !important; display:block !important; object-fit:cover !important; border-radius:50% !important; }
-html body main #mission-mosaic-83.section-repair .mission-mosaic-83__gallery img:nth-child(1) { bottom:calc(var(--repair-unit) * 112) !important; left:calc(var(--repair-unit) * -22) !important; width:calc(var(--repair-unit) * 190) !important; height:calc(var(--repair-unit) * 190) !important; }
-html body main #mission-mosaic-83.section-repair .mission-mosaic-83__gallery img:nth-child(2) { bottom:calc(var(--repair-unit) * 144) !important; left:calc(var(--repair-unit) * 238) !important; width:calc(var(--repair-unit) * 82) !important; height:calc(var(--repair-unit) * 82) !important; }
-html body main #mission-mosaic-83.section-repair .mission-mosaic-83__gallery img:nth-child(3) { bottom:calc(var(--repair-unit) * -25) !important; left:calc(var(--repair-unit) * 340) !important; width:calc(var(--repair-unit) * 120) !important; height:calc(var(--repair-unit) * 120) !important; }
-html body main #mission-mosaic-83.section-repair .mission-mosaic-83__gallery img:nth-child(4) { bottom:calc(var(--repair-unit) * -53) !important; left:calc(var(--repair-unit) * 405) !important; width:calc(var(--repair-unit) * 205) !important; height:calc(var(--repair-unit) * 205) !important; }
-html body main #mission-mosaic-83.section-repair .mission-mosaic-83__gallery img:nth-child(5) { bottom:calc(var(--repair-unit) * 146) !important; left:calc(var(--repair-unit) * 520) !important; width:calc(var(--repair-unit) * 116) !important; height:calc(var(--repair-unit) * 116) !important; }
-html body main #mission-mosaic-83.section-repair .mission-mosaic-83__gallery img:nth-child(6) { right:calc(var(--repair-unit) * 293) !important; bottom:calc(var(--repair-unit) * -84) !important; width:calc(var(--repair-unit) * 180) !important; height:calc(var(--repair-unit) * 180) !important; }
-html body main #mission-mosaic-83.section-repair .mission-mosaic-83__gallery img:nth-child(7) { right:calc(var(--repair-unit) * 122) !important; bottom:calc(var(--repair-unit) * 4) !important; width:calc(var(--repair-unit) * 260) !important; height:calc(var(--repair-unit) * 260) !important; }
-html body main #mission-mosaic-83.section-repair .mission-mosaic-83__gallery img:nth-child(8) { right:calc(var(--repair-unit) * 18) !important; bottom:calc(var(--repair-unit) * 135) !important; width:calc(var(--repair-unit) * 166) !important; height:calc(var(--repair-unit) * 166) !important; }
-html body main #mission-mosaic-83.section-repair .mission-mosaic-83__gallery img:nth-child(9) { right:calc(var(--repair-unit) * -14) !important; bottom:calc(var(--repair-unit) * -77) !important; width:calc(var(--repair-unit) * 113) !important; height:calc(var(--repair-unit) * 113) !important; }
-@media(max-width:840px){html body main #mission-mosaic-83.section-repair.mission-mosaic-83 { min-height:calc(var(--repair-unit) * 820) !important; padding:calc(var(--repair-unit) * 50) calc(var(--repair-unit) * 36) 0 !important; }
-html body main #mission-mosaic-83.section-repair .mission-mosaic-83__top { gap:calc(var(--repair-unit) * 50) !important; }
-html body main #mission-mosaic-83.section-repair .mission-mosaic-83__statement { bottom:calc(var(--repair-unit) * 300) !important;  }
-html body main #mission-mosaic-83.section-repair .mission-mosaic-83__gallery { transform:scale(.84) !important; transform-origin:bottom center !important; width:119% !important; }
-}@media(max-width:620px){html body main #mission-mosaic-83.section-repair.mission-mosaic-83 { min-height:calc(var(--repair-unit) * 830) !important; padding:calc(var(--repair-unit) * 40) calc(var(--repair-unit) * 22) 0 !important; }
-html body main #mission-mosaic-83.section-repair .mission-mosaic-83__top { grid-template-columns:1fr !important; gap:calc(var(--repair-unit) * 15) !important; }
-html body main #mission-mosaic-83.section-repair .mission-mosaic-83__copy { padding-top:0 !important; }
-html body main #mission-mosaic-83.section-repair .mission-mosaic-83__copy p {  }
-html body main #mission-mosaic-83.section-repair .mission-mosaic-83__copy a { margin-top:calc(var(--repair-unit) * 22) !important; padding:calc(var(--repair-unit) * 16) calc(var(--repair-unit) * 25) !important; }
-html body main #mission-mosaic-83.section-repair .mission-mosaic-83__statement { bottom:calc(var(--repair-unit) * 320) !important;  letter-spacing:0.02em; }
-html body main #mission-mosaic-83.section-repair .mission-mosaic-83__gallery { transform:scale(.62) !important; transform-origin:bottom center !important; width:161% !important; }
+html body main :is(#mission-mosaic-83, #mission-mosaic-83b).section-repair.mission-mosaic-83 { position:relative !important; isolation:isolate !important; max-width:calc(var(--repair-unit) * 1125) !important; min-height:calc(var(--repair-unit) * 790) !important; margin:0 auto !important; overflow:hidden !important; padding:calc(var(--repair-unit) * 64) calc(var(--repair-unit) * 62) 0 !important; background:#c8f359 !important; color:#ffffff !important; }
+html body main :is(#mission-mosaic-83, #mission-mosaic-83b).section-repair .mission-mosaic-83__top { position:relative !important; z-index:2 !important; display:grid !important; grid-template-columns:1.05fr .95fr !important; gap:calc(var(--repair-unit) * 100) !important; }
+html body main :is(#mission-mosaic-83, #mission-mosaic-83b).section-repair .mission-mosaic-83__tag { display:inline-flex !important; margin:0 0 calc(var(--repair-unit) * 34) !important; padding:calc(var(--repair-unit) * 8) calc(var(--repair-unit) * 15) !important; border:1px solid rgba(255,255,255,0.9) !important; border-radius:calc(var(--repair-unit) * 9) !important; color:#ffffff !important; font-family:'Manrope', sans-serif;font-weight:500;font-style:normal;font-variant:normal; }
+html body main :is(#mission-mosaic-83, #mission-mosaic-83b).section-repair.mission-mosaic-83 h2 { max-width:100% !important; margin:0 !important; font-family:'Manrope', sans-serif;font-weight:600;font-style:normal;font-variant:normal; letter-spacing:0.02em; }
+html body main :is(#mission-mosaic-83, #mission-mosaic-83b).section-repair .mission-mosaic-83__copy { padding-top:calc(var(--repair-unit) * 65) !important; }
+html body main :is(#mission-mosaic-83, #mission-mosaic-83b).section-repair .mission-mosaic-83__copy p { max-width:100% !important; margin:0 !important; font-family:'Manrope', sans-serif;font-weight:400;font-style:normal;font-variant:normal; }
+html body main :is(#mission-mosaic-83, #mission-mosaic-83b).section-repair .mission-mosaic-83__copy a { display:inline-flex !important; align-items:center !important; gap:calc(var(--repair-unit) * 11) !important; margin-top:calc(var(--repair-unit) * 39) !important; padding:calc(var(--repair-unit) * 20) calc(var(--repair-unit) * 32) !important; border-radius:calc(var(--repair-unit) * 17) !important; color:#035A21 !important; background:#c8f359 !important; font-family:'Manrope', sans-serif;font-weight:700;font-style:normal;font-variant:normal; text-decoration:none !important; }
+html body main :is(#mission-mosaic-83, #mission-mosaic-83b).section-repair .mission-mosaic-83__copy a i { font-size:calc(var(--repair-unit) * 16) !important; }
+html body main :is(#mission-mosaic-83, #mission-mosaic-83b).section-repair .mission-mosaic-83__statement { position:absolute !important; z-index:0 !important; bottom:calc(var(--repair-unit) * 275) !important; left:50% !important; width:max-content !important; transform:translateX(-50%) !important; color:rgba(7,92,63,0.35) !important; font-family:'Manrope', sans-serif;font-weight:700;font-style:normal;font-variant:normal; letter-spacing:0.02em; white-space:nowrap !important; }
+html body main :is(#mission-mosaic-83, #mission-mosaic-83b).section-repair .mission-mosaic-83__gallery { position:absolute !important; z-index:1 !important; right:0 !important; bottom:0 !important; left:0 !important; height:calc(var(--repair-unit) * 360) !important; }
+html body main :is(#mission-mosaic-83, #mission-mosaic-83b).section-repair .mission-mosaic-83__gallery img { position:absolute !important; display:block !important; object-fit:cover !important; border-radius:50% !important; }
+html body main :is(#mission-mosaic-83, #mission-mosaic-83b).section-repair .mission-mosaic-83__gallery img:nth-child(1) { bottom:calc(var(--repair-unit) * 112) !important; left:calc(var(--repair-unit) * -22) !important; width:calc(var(--repair-unit) * 190) !important; height:calc(var(--repair-unit) * 190) !important; }
+html body main :is(#mission-mosaic-83, #mission-mosaic-83b).section-repair .mission-mosaic-83__gallery img:nth-child(2) { bottom:calc(var(--repair-unit) * 144) !important; left:calc(var(--repair-unit) * 238) !important; width:calc(var(--repair-unit) * 82) !important; height:calc(var(--repair-unit) * 82) !important; }
+html body main :is(#mission-mosaic-83, #mission-mosaic-83b).section-repair .mission-mosaic-83__gallery img:nth-child(3) { bottom:calc(var(--repair-unit) * -25) !important; left:calc(var(--repair-unit) * 340) !important; width:calc(var(--repair-unit) * 120) !important; height:calc(var(--repair-unit) * 120) !important; }
+html body main :is(#mission-mosaic-83, #mission-mosaic-83b).section-repair .mission-mosaic-83__gallery img:nth-child(4) { bottom:calc(var(--repair-unit) * -53) !important; left:calc(var(--repair-unit) * 405) !important; width:calc(var(--repair-unit) * 205) !important; height:calc(var(--repair-unit) * 205) !important; }
+html body main :is(#mission-mosaic-83, #mission-mosaic-83b).section-repair .mission-mosaic-83__gallery img:nth-child(5) { bottom:calc(var(--repair-unit) * 146) !important; left:calc(var(--repair-unit) * 520) !important; width:calc(var(--repair-unit) * 116) !important; height:calc(var(--repair-unit) * 116) !important; }
+html body main :is(#mission-mosaic-83, #mission-mosaic-83b).section-repair .mission-mosaic-83__gallery img:nth-child(6) { right:calc(var(--repair-unit) * 293) !important; bottom:calc(var(--repair-unit) * -84) !important; width:calc(var(--repair-unit) * 180) !important; height:calc(var(--repair-unit) * 180) !important; }
+html body main :is(#mission-mosaic-83, #mission-mosaic-83b).section-repair .mission-mosaic-83__gallery img:nth-child(7) { right:calc(var(--repair-unit) * 122) !important; bottom:calc(var(--repair-unit) * 4) !important; width:calc(var(--repair-unit) * 260) !important; height:calc(var(--repair-unit) * 260) !important; }
+html body main :is(#mission-mosaic-83, #mission-mosaic-83b).section-repair .mission-mosaic-83__gallery img:nth-child(8) { right:calc(var(--repair-unit) * 18) !important; bottom:calc(var(--repair-unit) * 135) !important; width:calc(var(--repair-unit) * 166) !important; height:calc(var(--repair-unit) * 166) !important; }
+html body main :is(#mission-mosaic-83, #mission-mosaic-83b).section-repair .mission-mosaic-83__gallery img:nth-child(9) { right:calc(var(--repair-unit) * -14) !important; bottom:calc(var(--repair-unit) * -77) !important; width:calc(var(--repair-unit) * 113) !important; height:calc(var(--repair-unit) * 113) !important; }
+@media(max-width:840px){html body main :is(#mission-mosaic-83, #mission-mosaic-83b).section-repair.mission-mosaic-83 { min-height:calc(var(--repair-unit) * 820) !important; padding:calc(var(--repair-unit) * 50) calc(var(--repair-unit) * 36) 0 !important; }
+html body main :is(#mission-mosaic-83, #mission-mosaic-83b).section-repair .mission-mosaic-83__top { gap:calc(var(--repair-unit) * 50) !important; }
+html body main :is(#mission-mosaic-83, #mission-mosaic-83b).section-repair .mission-mosaic-83__statement { bottom:calc(var(--repair-unit) * 300) !important;  }
+html body main :is(#mission-mosaic-83, #mission-mosaic-83b).section-repair .mission-mosaic-83__gallery { transform:scale(.84) !important; transform-origin:bottom center !important; width:119% !important; }
+}@media(max-width:620px){html body main :is(#mission-mosaic-83, #mission-mosaic-83b).section-repair.mission-mosaic-83 { min-height:calc(var(--repair-unit) * 830) !important; padding:calc(var(--repair-unit) * 40) calc(var(--repair-unit) * 22) 0 !important; }
+html body main :is(#mission-mosaic-83, #mission-mosaic-83b).section-repair .mission-mosaic-83__top { grid-template-columns:1fr !important; gap:calc(var(--repair-unit) * 15) !important; }
+html body main :is(#mission-mosaic-83, #mission-mosaic-83b).section-repair .mission-mosaic-83__copy { padding-top:0 !important; }
+html body main :is(#mission-mosaic-83, #mission-mosaic-83b).section-repair .mission-mosaic-83__copy p {  }
+html body main :is(#mission-mosaic-83, #mission-mosaic-83b).section-repair .mission-mosaic-83__copy a { margin-top:calc(var(--repair-unit) * 22) !important; padding:calc(var(--repair-unit) * 16) calc(var(--repair-unit) * 25) !important; }
+html body main :is(#mission-mosaic-83, #mission-mosaic-83b).section-repair .mission-mosaic-83__statement { bottom:calc(var(--repair-unit) * 320) !important;  letter-spacing:0.02em; }
+html body main :is(#mission-mosaic-83, #mission-mosaic-83b).section-repair .mission-mosaic-83__gallery { transform:scale(.62) !important; transform-origin:bottom center !important; width:161% !important; }
 }
-@media (min-width:841px){html body main #mission-mosaic-83.section-repair.mission-mosaic-83 { box-sizing:border-box !important; max-width:none !important; min-height:0 !important; height:auto !important; margin:0 !important; padding:calc(var(--repair-unit) * 99) 0 0 !important; background:#c8f359 !important; }
-html body main #mission-mosaic-83.section-repair .mission-mosaic-83__top { width:calc(var(--repair-unit) * 1168) !important; margin:0 auto !important; grid-template-columns:calc(var(--repair-unit) * 570) calc(var(--repair-unit) * 500) !important; gap:calc(var(--repair-unit) * 99) !important; }
-html body main #mission-mosaic-83.section-repair .mission-mosaic-83__tag { margin:0 0 calc(var(--repair-unit) * 34) !important; padding:calc(var(--repair-unit) * 8) calc(var(--repair-unit) * 15) !important;   }
-html body main #mission-mosaic-83.section-repair.mission-mosaic-83 h2 { max-width:100% !important; font-family:'Manrope', sans-serif;font-weight:600;font-style:normal;font-variant:normal; letter-spacing:0.02em; }
-html body main #mission-mosaic-83.section-repair .mission-mosaic-83__copy { padding-top:calc(var(--repair-unit) * 67) !important; }
-html body main #mission-mosaic-83.section-repair .mission-mosaic-83__copy p { max-width:100% !important;   }
-html body main #mission-mosaic-83.section-repair .mission-mosaic-83__copy a { margin-top:calc(var(--repair-unit) * 39) !important; padding:calc(var(--repair-unit) * 20) calc(var(--repair-unit) * 32) !important;   }
-html body main #mission-mosaic-83.section-repair .mission-mosaic-83__statement { bottom:calc(var(--repair-unit) * 431) !important;   letter-spacing:0.02em; }
-html body main #mission-mosaic-83.section-repair .mission-mosaic-83__gallery { top:auto !important; right:0 !important; bottom:0 !important; left:0 !important; height:calc(var(--repair-unit) * 1091) !important; }
-html body main #mission-mosaic-83.section-repair .mission-mosaic-83__gallery img:nth-child(1) { top:calc(var(--repair-unit) * 609) !important; bottom:auto !important; left:calc(var(--repair-unit) * -5) !important; width:calc(var(--repair-unit) * 359) !important; height:calc(var(--repair-unit) * 359) !important; }
-html body main #mission-mosaic-83.section-repair .mission-mosaic-83__gallery img:nth-child(2) { top:calc(var(--repair-unit) * 721) !important; bottom:auto !important; left:calc(var(--repair-unit) * 410) !important; width:calc(var(--repair-unit) * 149) !important; height:calc(var(--repair-unit) * 149) !important; }
-html body main #mission-mosaic-83.section-repair .mission-mosaic-83__gallery img:nth-child(3) { top:calc(var(--repair-unit) * 950) !important; bottom:auto !important; left:calc(var(--repair-unit) * 260) !important; width:calc(var(--repair-unit) * 200) !important; height:calc(var(--repair-unit) * 200) !important; }
-html body main #mission-mosaic-83.section-repair .mission-mosaic-83__gallery img:nth-child(4) { top:calc(var(--repair-unit) * 812) !important; bottom:auto !important; left:calc(var(--repair-unit) * 533) !important; width:calc(var(--repair-unit) * 350) !important; height:calc(var(--repair-unit) * 350) !important; }
-html body main #mission-mosaic-83.section-repair .mission-mosaic-83__gallery img:nth-child(5) { top:calc(var(--repair-unit) * 647) !important; bottom:auto !important; left:calc(var(--repair-unit) * 840) !important; width:calc(var(--repair-unit) * 220) !important; height:calc(var(--repair-unit) * 220) !important; }
-html body main #mission-mosaic-83.section-repair .mission-mosaic-83__gallery img:nth-child(6) { top:calc(var(--repair-unit) * 916) !important; right:calc(var(--repair-unit) * 804) !important; bottom:auto !important; width:calc(var(--repair-unit) * 150) !important; height:calc(var(--repair-unit) * 150) !important; }
-html body main #mission-mosaic-83.section-repair .mission-mosaic-83__gallery img:nth-child(7) { top:calc(var(--repair-unit) * 711) !important; right:calc(var(--repair-unit) * 334) !important; bottom:auto !important; width:calc(var(--repair-unit) * 459) !important; height:calc(var(--repair-unit) * 459) !important; }
-html body main #mission-mosaic-83.section-repair .mission-mosaic-83__gallery img:nth-child(8) { top:calc(var(--repair-unit) * 613) !important; right:calc(var(--repair-unit) * -19) !important; bottom:auto !important; width:calc(var(--repair-unit) * 292) !important; height:calc(var(--repair-unit) * 292) !important; }
-html body main #mission-mosaic-83.section-repair .mission-mosaic-83__gallery img:nth-child(9) { top:calc(var(--repair-unit) * 969) !important; right:calc(var(--repair-unit) * 5) !important; bottom:auto !important; width:calc(var(--repair-unit) * 150) !important; height:calc(var(--repair-unit) * 150) !important; }
+@media (min-width:841px){html body main :is(#mission-mosaic-83, #mission-mosaic-83b).section-repair.mission-mosaic-83 { box-sizing:border-box !important; max-width:none !important; min-height:0 !important; height:auto !important; margin:0 !important; padding:calc(var(--repair-unit) * 99) 0 0 !important; background:#c8f359 !important; }
+html body main :is(#mission-mosaic-83, #mission-mosaic-83b).section-repair .mission-mosaic-83__top { width:calc(var(--repair-unit) * 1168) !important; margin:0 auto !important; grid-template-columns:calc(var(--repair-unit) * 570) calc(var(--repair-unit) * 500) !important; gap:calc(var(--repair-unit) * 99) !important; }
+html body main :is(#mission-mosaic-83, #mission-mosaic-83b).section-repair .mission-mosaic-83__tag { margin:0 0 calc(var(--repair-unit) * 34) !important; padding:calc(var(--repair-unit) * 8) calc(var(--repair-unit) * 15) !important;   }
+html body main :is(#mission-mosaic-83, #mission-mosaic-83b).section-repair.mission-mosaic-83 h2 { max-width:100% !important; font-family:'Manrope', sans-serif;font-weight:600;font-style:normal;font-variant:normal; letter-spacing:0.02em; }
+html body main :is(#mission-mosaic-83, #mission-mosaic-83b).section-repair .mission-mosaic-83__copy { padding-top:calc(var(--repair-unit) * 67) !important; }
+html body main :is(#mission-mosaic-83, #mission-mosaic-83b).section-repair .mission-mosaic-83__copy p { max-width:100% !important;   }
+html body main :is(#mission-mosaic-83, #mission-mosaic-83b).section-repair .mission-mosaic-83__copy a { margin-top:calc(var(--repair-unit) * 39) !important; padding:calc(var(--repair-unit) * 20) calc(var(--repair-unit) * 32) !important;   }
+html body main :is(#mission-mosaic-83, #mission-mosaic-83b).section-repair .mission-mosaic-83__statement { bottom:calc(var(--repair-unit) * 431) !important;   letter-spacing:0.02em; }
+html body main :is(#mission-mosaic-83, #mission-mosaic-83b).section-repair .mission-mosaic-83__gallery { top:auto !important; right:0 !important; bottom:0 !important; left:0 !important; height:calc(var(--repair-unit) * 1091) !important; }
+html body main :is(#mission-mosaic-83, #mission-mosaic-83b).section-repair .mission-mosaic-83__gallery img:nth-child(1) { top:calc(var(--repair-unit) * 609) !important; bottom:auto !important; left:calc(var(--repair-unit) * -5) !important; width:calc(var(--repair-unit) * 359) !important; height:calc(var(--repair-unit) * 359) !important; }
+html body main :is(#mission-mosaic-83, #mission-mosaic-83b).section-repair .mission-mosaic-83__gallery img:nth-child(2) { top:calc(var(--repair-unit) * 721) !important; bottom:auto !important; left:calc(var(--repair-unit) * 410) !important; width:calc(var(--repair-unit) * 149) !important; height:calc(var(--repair-unit) * 149) !important; }
+html body main :is(#mission-mosaic-83, #mission-mosaic-83b).section-repair .mission-mosaic-83__gallery img:nth-child(3) { top:calc(var(--repair-unit) * 950) !important; bottom:auto !important; left:calc(var(--repair-unit) * 260) !important; width:calc(var(--repair-unit) * 200) !important; height:calc(var(--repair-unit) * 200) !important; }
+html body main :is(#mission-mosaic-83, #mission-mosaic-83b).section-repair .mission-mosaic-83__gallery img:nth-child(4) { top:calc(var(--repair-unit) * 812) !important; bottom:auto !important; left:calc(var(--repair-unit) * 533) !important; width:calc(var(--repair-unit) * 350) !important; height:calc(var(--repair-unit) * 350) !important; }
+html body main :is(#mission-mosaic-83, #mission-mosaic-83b).section-repair .mission-mosaic-83__gallery img:nth-child(5) { top:calc(var(--repair-unit) * 647) !important; bottom:auto !important; left:calc(var(--repair-unit) * 840) !important; width:calc(var(--repair-unit) * 220) !important; height:calc(var(--repair-unit) * 220) !important; }
+html body main :is(#mission-mosaic-83, #mission-mosaic-83b).section-repair .mission-mosaic-83__gallery img:nth-child(6) { top:calc(var(--repair-unit) * 916) !important; right:calc(var(--repair-unit) * 804) !important; bottom:auto !important; width:calc(var(--repair-unit) * 150) !important; height:calc(var(--repair-unit) * 150) !important; }
+html body main :is(#mission-mosaic-83, #mission-mosaic-83b).section-repair .mission-mosaic-83__gallery img:nth-child(7) { top:calc(var(--repair-unit) * 711) !important; right:calc(var(--repair-unit) * 334) !important; bottom:auto !important; width:calc(var(--repair-unit) * 459) !important; height:calc(var(--repair-unit) * 459) !important; }
+html body main :is(#mission-mosaic-83, #mission-mosaic-83b).section-repair .mission-mosaic-83__gallery img:nth-child(8) { top:calc(var(--repair-unit) * 613) !important; right:calc(var(--repair-unit) * -19) !important; bottom:auto !important; width:calc(var(--repair-unit) * 292) !important; height:calc(var(--repair-unit) * 292) !important; }
+html body main :is(#mission-mosaic-83, #mission-mosaic-83b).section-repair .mission-mosaic-83__gallery img:nth-child(9) { top:calc(var(--repair-unit) * 969) !important; right:calc(var(--repair-unit) * 5) !important; bottom:auto !important; width:calc(var(--repair-unit) * 150) !important; height:calc(var(--repair-unit) * 150) !important; }
 }
-html body main #mission-mosaic-83.section-repair.mission-mosaic-83 { padding-bottom:calc(var(--repair-unit) * 550) !important; }
+html body main :is(#mission-mosaic-83, #mission-mosaic-83b).section-repair.mission-mosaic-83 { padding-bottom:calc(var(--repair-unit) * 550) !important; }
 
 /* Circular action geometry and states copied from section 237. */
 .mission-mosaic-83__circle-pair { --hero-circle-size: 200px; --hero-circle-small-size: calc(var(--hero-circle-size) - 30px); --hero-circle-overlap: 28px; --hero-circle-dark: #035a21; position: relative; z-index: 2; display: flex; flex: 0 0 var(--hero-circle-size); width: var(--hero-circle-size); height: calc(var(--hero-circle-size) + var(--hero-circle-small-size) - var(--hero-circle-overlap)); flex-direction: column; align-items: center; margin-top: 17rem; transform: translateY(-68px); }
@@ -83,48 +83,48 @@ html body main #mission-mosaic-83.section-repair.mission-mosaic-83 { padding-bot
 @media (max-width: 800px) {.mission-mosaic-83__circle-pair:has(> .mission-mosaic-83__circle--explore:is(:hover, :focus-visible)) .mission-mosaic-83__circle--explore { right: min(110px, -265px + 100vw); }}
 
 /* Keep the copied 237 interaction inside the middle content column. */
-#mission-mosaic-83 .mission-mosaic-83__circle { filter: none !important; }
-#mission-mosaic-83 .mission-mosaic-83__circle--explore { line-height: 24px; }
-#mission-mosaic-83 .mission-mosaic-83__circle-pair {
+:is(#mission-mosaic-83, #mission-mosaic-83b) .mission-mosaic-83__circle { filter: none !important; }
+:is(#mission-mosaic-83, #mission-mosaic-83b) .mission-mosaic-83__circle--explore { line-height: 24px; }
+:is(#mission-mosaic-83, #mission-mosaic-83b) .mission-mosaic-83__circle-pair {
   margin: 0 0 0 130px;
   transform: none;
   height: calc(var(--hero-circle-size) + var(--hero-circle-small-size) - var(--hero-circle-overlap) - 55px);
 }
 @media (max-width: 800px) {
-  #mission-mosaic-83 .mission-mosaic-83__circle-pair { margin: 0 0 0 100px; }
+  :is(#mission-mosaic-83, #mission-mosaic-83b) .mission-mosaic-83__circle-pair { margin: 0 0 0 100px; }
 }
 @media (max-width: 390px) {
-  #mission-mosaic-83 .mission-mosaic-83__circle-pair {
+  :is(#mission-mosaic-83, #mission-mosaic-83b) .mission-mosaic-83__circle-pair {
     margin-left: 55px;
     height: calc(var(--hero-circle-size) + var(--hero-circle-small-size) - var(--hero-circle-overlap) - 10px);
   }
 }
 
 /* Three content columns and an uncropped photo-badge footer. */
-html body main #mission-mosaic-83.section-repair.mission-mosaic-83.mission-mosaic-83.mission-mosaic-83 {
+html body main :is(#mission-mosaic-83, #mission-mosaic-83b).section-repair.mission-mosaic-83.mission-mosaic-83.mission-mosaic-83 {
   background: #ddd !important;
   color: #111 !important;
   padding-bottom: 64px !important;
 }
-html body main #mission-mosaic-83.section-repair.mission-mosaic-83 .mission-mosaic-83__top {
+html body main :is(#mission-mosaic-83, #mission-mosaic-83b).section-repair.mission-mosaic-83 .mission-mosaic-83__top {
   display: grid !important;
   grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
   gap: var(--bs-gutter-x, 1.5rem) !important;
   align-items: center;
 }
-html body main #mission-mosaic-83.section-repair.mission-mosaic-83 :is(h2, .mission-mosaic-83__tag, .mission-mosaic-83__copy p) {
+html body main :is(#mission-mosaic-83, #mission-mosaic-83b).section-repair.mission-mosaic-83 :is(h2, .mission-mosaic-83__tag, .mission-mosaic-83__copy p) {
   color: #111 !important;
 }
-html body main #mission-mosaic-83.section-repair.mission-mosaic-83 h2 {
+html body main :is(#mission-mosaic-83, #mission-mosaic-83b).section-repair.mission-mosaic-83 h2 {
   font-size: clamp(32px, 2.8vw, 44px) !important;
 }
-html body main #mission-mosaic-83.section-repair.mission-mosaic-83 .mission-mosaic-83__tag { border-color: #111 !important; }
-html body main #mission-mosaic-83.section-repair.mission-mosaic-83 .mission-mosaic-83__copy { padding-top: 0 !important; }
-html body main #mission-mosaic-83.section-repair.mission-mosaic-83 .mission-mosaic-83__actions {
+html body main :is(#mission-mosaic-83, #mission-mosaic-83b).section-repair.mission-mosaic-83 .mission-mosaic-83__tag { border-color: #111 !important; }
+html body main :is(#mission-mosaic-83, #mission-mosaic-83b).section-repair.mission-mosaic-83 .mission-mosaic-83__copy { padding-top: 0 !important; }
+html body main :is(#mission-mosaic-83, #mission-mosaic-83b).section-repair.mission-mosaic-83 .mission-mosaic-83__actions {
   display: grid;
   place-items: center;
 }
-html body main #mission-mosaic-83.section-repair.mission-mosaic-83 .mission-mosaic-83__gallery {
+html body main :is(#mission-mosaic-83, #mission-mosaic-83b).section-repair.mission-mosaic-83 .mission-mosaic-83__gallery {
   position: relative !important;
   height: calc(var(--repair-unit) * 561) !important;
   width: 100vw !important;
@@ -132,7 +132,7 @@ html body main #mission-mosaic-83.section-repair.mission-mosaic-83 .mission-mosa
   margin-left: calc(50% - 50vw);
   transform: none !important;
 }
-html body main #mission-mosaic-83.section-repair.mission-mosaic-83 .mission-mosaic-83__gallery img {
+html body main :is(#mission-mosaic-83, #mission-mosaic-83b).section-repair.mission-mosaic-83 .mission-mosaic-83__gallery img {
   -webkit-mask-image: url('../images/8648586.svg');
   mask-image: url('../images/8648586.svg');
   -webkit-mask-repeat: no-repeat;
@@ -143,28 +143,28 @@ html body main #mission-mosaic-83.section-repair.mission-mosaic-83 .mission-mosa
   mask-size: contain;
   mask-mode: alpha;
 }
-html body main #mission-mosaic-83.section-repair.mission-mosaic-83 .mission-mosaic-83__gallery img:nth-child(1) { top: 0 !important; }
-html body main #mission-mosaic-83.section-repair.mission-mosaic-83 .mission-mosaic-83__gallery img:nth-child(2) { top: calc(var(--repair-unit) * 112) !important; }
-html body main #mission-mosaic-83.section-repair.mission-mosaic-83 .mission-mosaic-83__gallery img:nth-child(3) { top: calc(var(--repair-unit) * 341) !important; }
-html body main #mission-mosaic-83.section-repair.mission-mosaic-83 .mission-mosaic-83__gallery img:nth-child(4) { top: calc(var(--repair-unit) * 203) !important; }
-html body main #mission-mosaic-83.section-repair.mission-mosaic-83 .mission-mosaic-83__gallery img:nth-child(5) { top: calc(var(--repair-unit) * 38) !important; }
-html body main #mission-mosaic-83.section-repair.mission-mosaic-83 .mission-mosaic-83__gallery img:nth-child(6) { top: calc(var(--repair-unit) * 307) !important; }
-html body main #mission-mosaic-83.section-repair.mission-mosaic-83 .mission-mosaic-83__gallery img:nth-child(7) { top: calc(var(--repair-unit) * 102) !important; }
-html body main #mission-mosaic-83.section-repair.mission-mosaic-83 .mission-mosaic-83__gallery img:nth-child(8) { top: calc(var(--repair-unit) * 4) !important; }
-html body main #mission-mosaic-83.section-repair.mission-mosaic-83 .mission-mosaic-83__gallery img:nth-child(9) { top: calc(var(--repair-unit) * 360) !important; }
+html body main :is(#mission-mosaic-83, #mission-mosaic-83b).section-repair.mission-mosaic-83 .mission-mosaic-83__gallery img:nth-child(1) { top: 0 !important; }
+html body main :is(#mission-mosaic-83, #mission-mosaic-83b).section-repair.mission-mosaic-83 .mission-mosaic-83__gallery img:nth-child(2) { top: calc(var(--repair-unit) * 112) !important; }
+html body main :is(#mission-mosaic-83, #mission-mosaic-83b).section-repair.mission-mosaic-83 .mission-mosaic-83__gallery img:nth-child(3) { top: calc(var(--repair-unit) * 341) !important; }
+html body main :is(#mission-mosaic-83, #mission-mosaic-83b).section-repair.mission-mosaic-83 .mission-mosaic-83__gallery img:nth-child(4) { top: calc(var(--repair-unit) * 203) !important; }
+html body main :is(#mission-mosaic-83, #mission-mosaic-83b).section-repair.mission-mosaic-83 .mission-mosaic-83__gallery img:nth-child(5) { top: calc(var(--repair-unit) * 38) !important; }
+html body main :is(#mission-mosaic-83, #mission-mosaic-83b).section-repair.mission-mosaic-83 .mission-mosaic-83__gallery img:nth-child(6) { top: calc(var(--repair-unit) * 307) !important; }
+html body main :is(#mission-mosaic-83, #mission-mosaic-83b).section-repair.mission-mosaic-83 .mission-mosaic-83__gallery img:nth-child(7) { top: calc(var(--repair-unit) * 102) !important; }
+html body main :is(#mission-mosaic-83, #mission-mosaic-83b).section-repair.mission-mosaic-83 .mission-mosaic-83__gallery img:nth-child(8) { top: calc(var(--repair-unit) * 4) !important; }
+html body main :is(#mission-mosaic-83, #mission-mosaic-83b).section-repair.mission-mosaic-83 .mission-mosaic-83__gallery img:nth-child(9) { top: calc(var(--repair-unit) * 360) !important; }
 @media (max-width: 1199px) {
-  html body main #mission-mosaic-83.section-repair.mission-mosaic-83 .mission-mosaic-83__top { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
-  html body main #mission-mosaic-83.section-repair.mission-mosaic-83 .mission-mosaic-83__copy { grid-column: 1 / -1; }
+  html body main :is(#mission-mosaic-83, #mission-mosaic-83b).section-repair.mission-mosaic-83 .mission-mosaic-83__top { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+  html body main :is(#mission-mosaic-83, #mission-mosaic-83b).section-repair.mission-mosaic-83 .mission-mosaic-83__copy { grid-column: 1 / -1; }
 }
 @media (max-width: 840px) {
-  html body main #mission-mosaic-83.section-repair.mission-mosaic-83 .mission-mosaic-83__gallery {
+  html body main :is(#mission-mosaic-83, #mission-mosaic-83b).section-repair.mission-mosaic-83 .mission-mosaic-83__gallery {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 24px;
     height: auto !important;
     padding: 0 24px;
   }
-  html body main #mission-mosaic-83.section-repair.mission-mosaic-83 .mission-mosaic-83__gallery img {
+  html body main :is(#mission-mosaic-83, #mission-mosaic-83b).section-repair.mission-mosaic-83 .mission-mosaic-83__gallery img {
     position: static !important;
     width: 100% !important;
     height: auto !important;
@@ -172,5 +172,27 @@ html body main #mission-mosaic-83.section-repair.mission-mosaic-83 .mission-mosa
   }
 }
 @media (max-width: 767px) {
-  html body main #mission-mosaic-83.section-repair.mission-mosaic-83 .mission-mosaic-83__top { grid-template-columns: minmax(0, 1fr) !important; }
+  html body main :is(#mission-mosaic-83, #mission-mosaic-83b).section-repair.mission-mosaic-83 .mission-mosaic-83__top { grid-template-columns: minmax(0, 1fr) !important; }
+}
+
+/* Keep both mission variants compact; lift the badge gallery below the circles. */
+html body main :is(#mission-mosaic-83, #mission-mosaic-83b).section-repair.mission-mosaic-83 .mission-mosaic-83__gallery {
+  margin-top: 0;
+}
+
+/* Each repeated group keeps the original staggered badge composition. */
+html body main #mission-mosaic-83b.section-repair.mission-mosaic-83 .mission-mosaic-83__gallery {
+  overflow: hidden;
+}
+html body main #mission-mosaic-83b.section-repair.mission-mosaic-83 .mission-mosaic-83__marquee-track {
+  position: relative;
+  display: flex;
+  width: max-content;
+  height: 100%;
+}
+html body main #mission-mosaic-83b.section-repair.mission-mosaic-83 .mission-mosaic-83__marquee-group {
+  position: relative;
+  flex: 0 0 100vw;
+  width: 100vw;
+  height: 100%;
 }
