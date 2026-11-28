@@ -34,3 +34,14 @@ html body main #season-tips-87.section-repair .season-tips-87__browse { display:
 }
 html body main #season-tips-87.section-repair .season-tips-87__body { margin:200px 16px 18px; }
 html body main #season-tips-87.section-repair .season-tips-87__browse { max-width:100%; text-align:center; }
+
+/* Bootstrap g-4 rhythm inside the article panels. */
+html body main #season-tips-87.section-repair.season-tips-87 .season-tips-87__body {
+  margin:200px 24px 24px;
+  padding:24px !important;
+}
+
+html body main #season-tips-87.section-repair.season-tips-87 .season-tips-87__body p,
+html body main #season-tips-87.section-repair.season-tips-87 .season-tips-87__body a {
+  margin-top:24px !important;
+}
