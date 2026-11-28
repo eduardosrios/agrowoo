@@ -35,17 +35,32 @@
   cursor: pointer;
 }
 
-#manufacturing-solutions-b[data-import-number="264b"] .section-264b__circle::after {
+#manufacturing-solutions-b[data-import-number="264b"] .section-264b__circle::before {
   position: absolute;
   inset: -24px;
+  border-radius: inherit;
+  content: "";
+}
+
+#manufacturing-solutions-b[data-import-number="264b"] .section-264b__circle::after {
+  content: none;
+}
+
+#manufacturing-solutions-b[data-import-number="264b"] .section-264b__circle > .section-264b__arc {
+  position: absolute;
+  inset: -24px;
+  box-sizing: border-box;
   border: 12px solid transparent;
   border-bottom-color: #c8f359;
   border-radius: inherit;
-  transform: rotate(0deg);
-  transition: transform 500ms;
-  /* The visible outer arc must trigger the button's hover as well. */
-  pointer-events: auto;
-  content: "";
+  transform: translateZ(0) rotate(0deg);
+  transform-origin: center;
+  transition: transform 700ms cubic-bezier(.4, 0, .2, 1);
+  /* Preserve this explicitly requested motion over the imported global reset. */
+  transition-duration: 700ms !important;
+  will-change: transform;
+  backface-visibility: hidden;
+  pointer-events: none;
 }
 
 #manufacturing-solutions-b[data-import-number="264b"] .section-264b__circle > span {
@@ -67,10 +82,11 @@
   font-size: 20px;
   transform: translateY(0);
   transition: transform 500ms;
+  transition-duration: 500ms !important;
 }
 
-#manufacturing-solutions-b[data-import-number="264b"] .section-264b__circle:is(:hover, :focus-visible)::after {
-  transform: rotate(-90deg);
+#manufacturing-solutions-b[data-import-number="264b"] .section-264b__circle:is(:hover, :focus-visible) > .section-264b__arc {
+  transform: translateZ(0) rotate(-90deg);
 }
 
 #manufacturing-solutions-b[data-import-number="264b"] .section-264b__circle:is(:hover, :focus-visible) > i {
