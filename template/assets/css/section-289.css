@@ -1,0 +1,17 @@
+/* Larger Shorts controls retain the circular photo layout and captions. */
+#section-126b[data-import-number="289"] .body-section-126-videos .fa-youtube-shorts {
+  display:grid;
+  place-items:center;
+  width:60px;
+  height:60px;
+  border-radius:50%;
+  background:#fff;
+  color:#035a21;
+  font-size:28px;
+  font-weight:400;
+  line-height:1;
+}
+
+#section-126b[data-import-number="289"] .body-section-126-copy > .hospmed-btn {
+  color:var(--hospmed-button-color);
+}
