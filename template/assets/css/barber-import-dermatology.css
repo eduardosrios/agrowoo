@@ -122,7 +122,7 @@ a{color:inherit;text-decoration:none;}
 .diniz-profile__cta::after{right:0px;bottom:-8px;}
 }
 .diniz-profile__cta h2{margin:0px;font-family:"Manrope", sans-serif;font-size:40px;font-weight:400;letter-spacing:0px;line-height:0.94;}
-.diniz-profile__cta a{display:inline-flex;min-width:281px;min-height:56px;align-items:center;justify-content:center;gap:15px;border-radius:999px;background:#ffffff;color:#035a21;font:700 16px / 1 Manrope, sans-serif;text-decoration:none;white-space:nowrap;}
+.diniz-profile__cta a{--ag-button-icon-background:#035a21;--ag-button-icon-color:#ffffff;background:#ffffff;color:#035a21;font:700 16px / 1 Manrope, sans-serif;}
 .diniz-profile__cta a:hover, .diniz-profile__cta a:focus-visible{color:#035a21;}
 @media (max-width: 767.98px){
 .diniz-profile__cta{flex-wrap:wrap;padding:32px;}
