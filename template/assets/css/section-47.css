@@ -93,7 +93,7 @@ html body main #fresh-products .fresh-products__grid article > button:focus-visi
 html body main #fresh-products .fresh-products__filters.row {
   --bs-gutter-x: 0;
   --bs-gutter-y: 0;
-  gap: 4px;
+  gap: 6px;
 }
 html body main #fresh-products .fresh-products__grid article {
   padding-bottom: 1.5rem !important;
