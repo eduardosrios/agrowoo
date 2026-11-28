@@ -802,12 +802,12 @@ a{color:inherit;text-decoration:none;}
 .bestsellers-section .bestsellers-category{display:flex;min-width:0px;min-height:140px;flex-direction:column;align-items:flex-start;justify-content:space-between;gap:var(--bs-gutter-x, 1.5rem);padding:var(--bs-gutter-x, 1.5rem);border-left:1px solid #035a21;background:#ffffff;color:#035a21;}
 .bestsellers-section .bestsellers-category:first-child{border-left:0px;}
 .bestsellers-section .bestsellers-category--all{justify-content:space-between;background:#035a21;}
-.bestsellers-section .bestsellers-category::before{content:"";display:block;width:46px;height:46px;flex:0 0 46px;background:url("../images/8648586.svg") center center / contain no-repeat;}
-.bestsellers-section .bestsellers-category--all::before{background-image:url("../images/garden-plant-unsplash.webp");}
+.bestsellers-section .bestsellers-category::before{content:"";display:block;width:46px;height:46px;flex:0 0 46px;background:url("../images/category-care-image.webp") center center / contain no-repeat;}
+.bestsellers-section .bestsellers-category--all::before{background-image:url("../images/category-all-image.webp");}
 .bestsellers-section .bestsellers-category > i{display:none;}
 .bestsellers-section .bestsellers-category > span{font-size:16px;font-weight:500;line-height:1.3;}
 .bestsellers-section .bestsellers-category--more{align-items:center;justify-content:center;}
-.bestsellers-section .bestsellers-category--more::before{background-image:url("../images/garden-plant-unsplash.webp");}
+.bestsellers-section .bestsellers-category--more::before{background-image:url("../images/category-more-image.webp");}
 .bestsellers-section .bestsellers-category--more > i{display:none;}
 .bestsellers-section .bestsellers-categories + .bestsellers-track{margin-top:-25px;margin-right:0px;margin-left:-18px;width:calc(100% + 18px);}
 @media (max-width: 700px){
@@ -1371,9 +1371,9 @@ button.dw-button--round-arrow:disabled{border-color:#dce3dc;background:#ffffff;c
 [data-barber-import="childcare:192"] .service-ribbon__items > :is(:nth-child(1),:nth-child(4),:nth-child(5)) i{color:#fff!important}
 [data-barber-import="dermatology:150:1"] .bestsellers-category.is-active span{color:#fff!important}
 [data-barber-import="dermatology:150:1"] .bestsellers-category--all span{color:#fff!important}
-[data-barber-import="dermatology:150:1"] .bestsellers-category::before{font:900 40px/1 "Font Awesome 7 Free"!important;content:"\f06c"!important;background:none!important;color:#035a21!important;display:block!important;width:46px!important;height:46px!important}
-[data-barber-import="dermatology:150:1"] .bestsellers-category--all::before{color:#fff!important}
-[data-barber-import="dermatology:150:1"] .bestsellers-category--more::before{content:"\f067"!important}
+
+[data-barber-import="dermatology:150:1"] .bestsellers-category--all::before{filter:invert(1);}
+
 [data-barber-import="dermatology:88"] .imported-asset-icon{color:#fff!important;filter:none!important}
 [data-barber-import="dermatology:80"] :is(.beauty-services-section__offer-count,.beauty-services-section__offer-old-price){color:#fff!important}
 [data-barber-import="dermatology:137"] .is-active i{color:#c8f359!important}
