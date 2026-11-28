@@ -1,8 +1,8 @@
 (() => {
   'use strict';
 
-  const section = document.getElementById('innovation-panel-81');
-  if (!section || section.dataset.innovationReady) return;
+  document.querySelectorAll('.innovation-panel-81').forEach(section => {
+  if (section.dataset.innovationReady) return;
   const panels = [...section.querySelectorAll('[data-innovation-panel]')];
   const images = new Map([...section.querySelectorAll('[data-innovation-image]')]
     .map(image => [image.dataset.innovationImage, image]));
@@ -130,4 +130,5 @@
   });
   reducedMotion.addEventListener('change', () => animations.forEach(animation => animation.finish()));
   activate(0);
+  });
 })();
