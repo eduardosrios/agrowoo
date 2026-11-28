@@ -18,9 +18,6 @@
   gap:16px;
   padding-right:16px;
 }
-.story-ribbon-143 .story-ribbon-143__row:first-child .story-ribbon-143__group > .story-ribbon-143__image:first-child {
-  width:140px;
-}
 .story-ribbon-143 .story-ribbon-143__row[data-marquee-running="true"] .story-ribbon-143__track {
   will-change:transform;
 }
