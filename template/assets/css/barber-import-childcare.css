@@ -5818,3 +5818,21 @@ import-body > main > section[data-import-number="201"] .parent-testimonials__sta
   font-size:24px;
   gap:24px;
 }
+/* Right-inset article dates and neutral text on light section surfaces. */
+import-html import-body > main > section[data-import-number="203"][data-import-number] time {
+  left:auto;
+  right:24px;
+  color:#111 !important;
+}
+import-html import-body > main > section[data-import-number="203"][data-import-number] time > :is(span, strong) {
+  color:#111 !important;
+}
+import-body > main > section:is([data-import-number="203"], [data-import-number="204"], [data-import-number="205"], [data-import-number="207"]) {
+  color:#111 !important;
+}
+import-html import-body > main > section[data-import-number]:is([data-import-number="203"], [data-import-number="204"], [data-import-number="207"]) :is(.section-pretitle, h2),
+import-html import-body > main > section[data-import-number="203"][data-import-number] :is(h3, .recent-update__category),
+import-html import-body > main > section[data-import-number="204"][data-import-number] :is(h3, p),
+import-html import-body > main > section[data-import-number="207"][data-import-number] header p {
+  color:#111 !important;
+}
