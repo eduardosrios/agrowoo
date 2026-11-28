@@ -68,14 +68,12 @@
   transition: transform 500ms;
 }
 
-@media (min-width: 992px) {
-  #manufacturing-solutions-b[data-import-number="264b"] .section-264b__circle:is(:hover, :focus-visible)::after {
-    transform: rotate(-90deg);
-  }
+#manufacturing-solutions-b[data-import-number="264b"] .section-264b__circle:is(:hover, :focus-visible)::after {
+  transform: rotate(-90deg);
+}
 
-  #manufacturing-solutions-b[data-import-number="264b"] .section-264b__circle:is(:hover, :focus-visible) > i {
-    transform: translateY(-8px);
-  }
+#manufacturing-solutions-b[data-import-number="264b"] .section-264b__circle:is(:hover, :focus-visible) > i {
+  transform: translateY(-8px);
 }
 
 @media (max-width: 991.98px) {
