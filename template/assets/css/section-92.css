@@ -35,11 +35,15 @@ html body main #newsletter-band-92.section-repair .newsletter-band-92__card { po
 }
 
 /* Keep the lime frame outside the shared 60px action. */
+html body main #newsletter-band-92.section-repair.newsletter-band-92 .newsletter-band-92__card > .row > :first-child p {
+  max-width:calc(100% - 24px);
+  margin-top:24px !important;
+}
 html body main #newsletter-band-92.section-repair.newsletter-band-92 form[data-newsletter-band] {
   container:newsletter-signup / inline-size;
 }
 html body main #newsletter-band-92.section-repair.newsletter-band-92 .newsletter-band-92__form.ag-button-input-row {
-  padding:8px !important;
+  padding:24px !important;
   gap:0 !important;
   border-radius:8px !important;
   background:#C8F359 !important;
@@ -60,7 +64,7 @@ html body main #newsletter-band-92.section-repair.newsletter-band-92 .newsletter
 html body main #newsletter-band-92.section-repair.newsletter-band-92 form > .newsletter-band-92__policy {
   position:static !important;
   top:auto !important;
-  margin:12px 0 0 !important;
+  margin:24px 0 0 !important;
 }
 html body main #newsletter-band-92.section-repair.newsletter-band-92 form > .newsletter-band-92__status:empty { display:none !important; }
 @layer agrowoo-action-buttons {
