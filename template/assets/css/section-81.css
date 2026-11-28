@@ -389,3 +389,10 @@ html body main :is(#innovation-panel-81, #innovation-panel-81b).section-repair.i
     padding-top:var(--innovation-card-offset, 278px) !important;
   }
 }
+
+/* Square image panel and caption corners in section 81. */
+@layer agrowoo-component-radius {
+  html body main #innovation-panel-81.section-repair.innovation-panel-81 :is(.innovation-panel-81__hero, .innovation-panel-81__card) {
+    border-radius:0 !important;
+  }
+}
