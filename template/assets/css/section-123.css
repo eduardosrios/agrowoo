@@ -35,3 +35,17 @@ html body main #offer-grid-123.section-repair.offer-grid-123 .offer-grid-123__co
   color:var(--ag-button-color) !important;
   font-weight:700 !important;
 }
+
+/* Keep portrait cards while reducing their desktop height. */
+@media (min-width: 821px) {
+  html body main #offer-grid-123.section-repair.offer-grid-123 .offer-grid-123__grid {
+    grid-auto-rows: auto !important;
+  }
+
+  html body main #offer-grid-123.section-repair.offer-grid-123 .offer-grid-123__card {
+    width: 100% !important;
+    height: auto !important;
+    min-height: 350px !important;
+    aspect-ratio: 4 / 5;
+  }
+}
