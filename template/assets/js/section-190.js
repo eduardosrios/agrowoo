@@ -6,14 +6,20 @@
   var cards = Array.prototype.slice.call(root.querySelectorAll('.innovation-rail-190__card'));
   var buttons = cards.map(function (card) { return card.querySelector('.innovation-rail-190__icon-circle'); });
   var hoverMode = window.matchMedia('(min-width:992px) and (hover:hover) and (pointer:fine)');
+  var selectedCard;
+  root.querySelector('.innovation-rail-190__cards').style.setProperty('--innovation-collapsed-count', cards.length - 1);
 
   function openCard(card) {
+    if (card === selectedCard) return;
+    selectedCard = card;
     cards.forEach(function (item) {
       var active = item === card;
       item.classList.toggle('is-active', active);
       item.closest('.innovation-rail-190__column').classList.toggle('is-active', active);
       item.querySelector('.innovation-rail-190__icon-circle').setAttribute('aria-expanded', String(active));
-      item.querySelector('.innovation-rail-190__lead-copy').hidden = !active;
+      var panel = item.querySelector('.innovation-rail-190__lead-copy');
+      panel.inert = !active;
+      panel.setAttribute('aria-hidden', String(!active));
     });
     root.dispatchEvent(new Event('agrowoo:accordion-change', { bubbles: true }));
   }

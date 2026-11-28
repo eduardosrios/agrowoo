@@ -12,7 +12,12 @@
 /* Photo accordion: readable labels, one selected feature, native 24px gutters. */
 #innovation-rail-190.innovation-rail-190 { min-height:0; }
 #innovation-rail-190.innovation-rail-190 .innovation-rail-190__frame { margin-top:40px; }
-#innovation-rail-190.innovation-rail-190 .innovation-rail-190__cards { --innovation-collapsed-width:148px; }
+#innovation-rail-190.innovation-rail-190 .innovation-rail-190__cards {
+  --innovation-collapsed-width:108px;
+  --innovation-collapsed-count:4;
+  --bs-gutter-x:24px;
+  --bs-gutter-y:24px;
+}
 #innovation-rail-190.innovation-rail-190 .innovation-rail-190__card {
   min-width:0;
   min-height:480px;
@@ -25,8 +30,8 @@
 }
 #innovation-rail-190.innovation-rail-190 .innovation-rail-190__icon-circle {
   position:absolute; z-index:3; top:24px; right:24px;
-  display:grid; place-items:center; width:56px; height:56px;
-  margin:0; padding:0; border:0; border-radius:50%;
+  display:grid; place-items:center; width:60px; height:60px;
+  margin:0; padding:0; border:0; border-radius:0;
   background:#fff; color:#035a21; cursor:pointer;
   transition:background-color .25s ease;
 }
@@ -36,11 +41,22 @@
 #innovation-rail-190.innovation-rail-190 .innovation-rail-190__icon-circle:focus-visible { outline:3px solid #fff; outline-offset:5px; }
 #innovation-rail-190.innovation-rail-190 .innovation-rail-190__card:focus-within { outline:2px solid #c8f359; outline-offset:3px; }
 #innovation-rail-190.innovation-rail-190 .innovation-rail-190__lead-copy {
-  display:none;
-  inset:auto 32px 32px;
+  display:block;
+  inset:auto 24px 24px;
   max-width:560px;
+  opacity:0;
+  visibility:hidden;
+  pointer-events:none;
+  transform:translateY(12px);
+  transition:opacity .18s ease,transform .3s ease,visibility 0s linear .18s;
 }
-#innovation-rail-190.innovation-rail-190 .is-active .innovation-rail-190__lead-copy { display:block; animation:innovation-190-reveal .35s ease both; }
+#innovation-rail-190.innovation-rail-190 .is-active .innovation-rail-190__lead-copy {
+  opacity:1;
+  visibility:visible;
+  pointer-events:auto;
+  transform:translateY(0);
+  transition:opacity .3s ease .18s,transform .4s ease .18s,visibility 0s;
+}
 #innovation-rail-190.innovation-rail-190 .innovation-rail-190__lead-copy h3 {
   margin:0 0 16px;
   font-size:clamp(26px,2.25vw,34px) !important;
@@ -58,7 +74,7 @@
 #innovation-rail-190.innovation-rail-190 .innovation-rail-190__lead-copy a i { background:#035a21; color:#fff; }
 #innovation-rail-190.innovation-rail-190 .innovation-rail-190__lead-copy a:hover { background:#fff; }
 #innovation-rail-190.innovation-rail-190 .innovation-rail-190__vertical {
-  inset:auto 20px 28px;
+  inset:112px 24px 24px;
   display:block;
   padding:0;
   writing-mode:horizontal-tb;
@@ -67,25 +83,32 @@
   font-weight:700;
   overflow-wrap:normal;
   word-break:normal;
+  opacity:1;
+  visibility:visible;
+  transition:opacity .2s ease .22s,visibility 0s;
 }
-#innovation-rail-190.innovation-rail-190 .is-active .innovation-rail-190__vertical { display:none; }
-@keyframes innovation-190-reveal {
-  from { opacity:0; transform:translateY(8px); }
-  to { opacity:1; transform:translateY(0); }
+#innovation-rail-190.innovation-rail-190 .is-active .innovation-rail-190__vertical {
+  opacity:0;
+  visibility:hidden;
+  transition:opacity .15s ease,visibility 0s linear .15s;
 }
 @media(min-width:992px) {
+  #innovation-rail-190.innovation-rail-190 .innovation-rail-190__cards { flex-wrap:nowrap; }
   #innovation-rail-190.innovation-rail-190 .innovation-rail-190__column {
     flex:0 0 calc(var(--innovation-collapsed-width) + var(--bs-gutter-x));
     min-width:0;
-    transition:flex-basis .45s cubic-bezier(.22,1,.36,1);
+    transition:flex-basis .6s cubic-bezier(.22,1,.36,1);
   }
   #innovation-rail-190.innovation-rail-190 .innovation-rail-190__column.is-active {
-    flex-basis:calc(100% - 3 * (var(--innovation-collapsed-width) + var(--bs-gutter-x)));
+    flex-basis:calc(100% - var(--innovation-collapsed-count) * (var(--innovation-collapsed-width) + var(--bs-gutter-x)));
   }
-}
-@media(min-width:992px) and (max-width:1199.98px) {
-  #innovation-rail-190.innovation-rail-190 .innovation-rail-190__cards { --innovation-collapsed-width:124px; }
-  #innovation-rail-190.innovation-rail-190 .innovation-rail-190__vertical { inset-inline:16px; font-size:15px !important; }
+  #innovation-rail-190.innovation-rail-190 .innovation-rail-190__vertical {
+    display:flex;
+    align-items:center;
+    justify-content:flex-end;
+    writing-mode:vertical-rl;
+    white-space:nowrap;
+  }
 }
 @media(max-width:991.98px) {
   #innovation-rail-190.innovation-rail-190 .innovation-rail-190__column,
@@ -103,5 +126,8 @@
   #innovation-rail-190.innovation-rail-190 .innovation-rail-190__column,
   #innovation-rail-190.innovation-rail-190 .innovation-rail-190__card,
   #innovation-rail-190.innovation-rail-190 .innovation-rail-190__icon-circle { transition:none; }
-  #innovation-rail-190.innovation-rail-190 .innovation-rail-190__lead-copy { animation:none; }
+  #innovation-rail-190.innovation-rail-190 .innovation-rail-190__lead-copy,
+  #innovation-rail-190.innovation-rail-190 .innovation-rail-190__vertical { transition:none; transform:none; }
 }
+
+.innovation-rail-190__card--harvest { background-image:url('../images/hand-wheat-unsplash.webp'); }
