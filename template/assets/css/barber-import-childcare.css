@@ -434,6 +434,7 @@ import-body > main > section.monthly-stars[data-reference-section="101"] .monthl
 }
 .blue-statistics{position:relative;padding:84px 5vw 34px;background:#035a21;color:#035a21;}
 .blue-statistics-card{position:relative;z-index:1;margin-top:48px;margin-bottom:0px;padding:26px 20px;border-radius:20px;background:#ffffff;}
+.blue-statistics[data-import-number="224"] .blue-statistics-card{border-radius:0;}
 .blue-statistics-card article{display:grid;padding:0px 22px;place-items:center;border-right:1px solid #ffffff;text-align:center;}
 .blue-statistics-card article:is(:last-child:not(:where(.section-column, .bootstrap-column) > :where(.column-content) > *), :where(.section-column, .bootstrap-column):last-child > :where(.column-content) > *){border-right:0px;}
 .blue-statistics-card i{display:grid;width:47px;height:47px;margin-bottom:14px;place-content:center;border-radius:50%;background:#035a21;color:#ffffff;font-size:1.4rem;}
