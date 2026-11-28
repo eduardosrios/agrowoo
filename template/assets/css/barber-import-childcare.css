@@ -5813,3 +5813,8 @@ import-body > main > section.daily-learning[data-import-number="213"] .daily-lea
     font-size: 22px !important;
   }
 }
+/* Compact rating icons with Bootstrap g-4 spacing. */
+import-body > main > section[data-import-number="201"] .parent-testimonials__stars {
+  font-size:24px;
+  gap:24px;
+}
