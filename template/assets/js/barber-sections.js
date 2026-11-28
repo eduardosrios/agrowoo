@@ -1580,7 +1580,6 @@ initStageFiveMotion();
   // Card-rail entry animation.
   initializeMotion('hospital', document => {
 [
- ['#section-100','header button','.body-section-100-gallery'],
  ['#section-138','.body-section-138-departments > button','.body-section-138-departments > div']
 ].forEach(([selector,controls,railSelector]) => {
  const section=document.querySelector(selector), rail=section.querySelector(railSelector);
