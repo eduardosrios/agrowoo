@@ -11,3 +11,9 @@
 #steel-services[data-import-number="263"] .body-section-118__card-content h3 {
   line-height: 1.3;
 }
+
+@media (min-width: 1200px) {
+  #steel-services[data-import-number="263"] .body-section-118__rail {
+    margin-top: calc(-.5 * var(--service-card-height, calc(377 * var(--reference-unit))) - var(--bs-gutter-y));
+  }
+}
