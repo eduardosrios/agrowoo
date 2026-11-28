@@ -285,7 +285,10 @@ html body main #innovation-panel-81.section-repair.innovation-panel-81 .innovati
   outline-offset:3px;
 }
 @media(prefers-reduced-motion:reduce) {
-  html body main #innovation-panel-81.section-repair.innovation-panel-81 .innovation-panel-81__arrows button { transition:none; }
+  /* Preserve the requested user-triggered height interpolation in both modes. */
+  html body main #innovation-panel-81.section-repair.innovation-panel-81 .innovation-panel-81__arrows button {
+    transition:height .36s cubic-bezier(.22,1,.36,1);
+  }
 }
 /* Linked image and story carousel: foreground image conceals horizontal copy motion. */
 html body main #innovation-panel-81.section-repair.innovation-panel-81 {
