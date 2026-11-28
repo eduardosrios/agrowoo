@@ -5491,6 +5491,36 @@ import-html import-body > main > section[data-reference-section="67b"].guiding-h
 [data-barber-import^="childcare:155"] .parent-progress__label::before{background:#c8f359!important}
 [data-barber-import="childcare:196"] .treat-offer__copy strong{color:#c8f359!important}
 [data-barber-import="childcare:196"] .treat-offer__timer b{border-color:#fff!important}
+/* Section 234: centered promotion and countdown layout. */
+import-html import-body > main > section.treat-offer[data-import-number="234"]{height:auto;padding:47px 0 30px!important;}
+import-html import-body > main > section.treat-offer[data-import-number="234"] > .wrapper:has(.treat-offer__button){position:relative!important;height:380px!important;}
+import-html import-body > main > section.treat-offer[data-import-number="234"] > .wrapper > .section-row{margin-top:0;}
+import-html import-body > main > section.treat-offer[data-import-number="234"] > .wrapper > .section-row > .section-column > .column-content > img,
+import-html import-body > main > section.treat-offer[data-import-number="234"] .treat-offer__overlay{top:0!important;left:12px!important;width:calc(100% - 24px)!important;height:100%!important;}
+import-html import-body > main > section.treat-offer[data-import-number="234"] .treat-offer__copy{top:50%!important;left:48px!important;width:calc(38% - 72px)!important;transform:translateY(-50%);gap:24px;}
+import-html import-body > main > section.treat-offer[data-import-number="234"] .treat-offer__copy > :is(p,strong,span){margin:0;line-height:1.4!important;}
+import-html import-body > main > section.treat-offer[data-import-number="234"] .treat-offer__copy strong{line-height:1.2!important;text-decoration:none;}
+import-html import-body > main > section.treat-offer[data-import-number="234"] .treat-offer__timer{top:50%!important;left:calc(38% + 24px)!important;right:48px;transform:translateY(-50%);justify-content:center;gap:24px;}
+import-html import-body > main > section.treat-offer[data-import-number="234"] .treat-offer__timer b{width:clamp(116px,9.2vw,132px);height:clamp(116px,9.2vw,132px);border:5px solid #fff;flex-shrink:0;}
+import-html import-body > main > section.treat-offer[data-import-number="234"] > .wrapper::after{content:"";position:absolute;top:48px;bottom:48px;left:38%;width:7px;transform:translateX(-50%);pointer-events:none;background-image:linear-gradient(45deg,transparent calc(50% - .5px),#c8f359 calc(50% - .5px) calc(50% + .5px),transparent calc(50% + .5px)),linear-gradient(135deg,transparent calc(50% - .5px),#c8f359 calc(50% - .5px) calc(50% + .5px),transparent calc(50% + .5px));background-size:7px 14px;background-position:0 -3.5px,0 3.5px;background-repeat:repeat-y;}
+import-html import-body > main > section.treat-offer[data-import-number="234"] > .wrapper > .treat-offer__button{position:absolute;left:50%;bottom:0;z-index:3;transform:translate(-50%,50%);margin:0;width:max-content!important;min-width:max-content!important;white-space:nowrap;}
+@media(max-width:991.98px){
+import-html import-body > main > section.treat-offer[data-import-number="234"]{padding-inline:5.5vw!important;padding-bottom:60px!important;}
+import-html import-body > main > section.treat-offer[data-import-number="234"] > .wrapper:has(.treat-offer__button){height:560px!important;}
+import-html import-body > main > section.treat-offer[data-import-number="234"] .treat-offer__copy{top:36px!important;left:36px!important;right:36px;width:auto!important;transform:none;}
+import-html import-body > main > section.treat-offer[data-import-number="234"] .treat-offer__timer{top:auto!important;bottom:64px;left:36px!important;right:36px;transform:none;gap:16px;}
+import-html import-body > main > section.treat-offer[data-import-number="234"] .treat-offer__timer b{width:clamp(52px,12vw,108px);height:clamp(52px,12vw,108px);font-size:clamp(22px,5vw,36px)!important;}
+import-html import-body > main > section.treat-offer[data-import-number="234"] .treat-offer__timer span{font-size:16px!important;}
+import-html import-body > main > section.treat-offer[data-import-number="234"] > .wrapper::after{content:none;}
+}
+@media(max-width:575.98px){
+import-html import-body > main > section.treat-offer[data-import-number="234"] .treat-offer__copy{left:24px!important;right:24px;gap:24px;}
+import-html import-body > main > section.treat-offer[data-import-number="234"] .treat-offer__copy p{font-size:25px!important;}
+import-html import-body > main > section.treat-offer[data-import-number="234"] .treat-offer__copy strong{font-size:48px!important;}
+import-html import-body > main > section.treat-offer[data-import-number="234"] .treat-offer__timer{left:24px!important;right:24px;gap:8px;}
+import-html import-body > main > section.treat-offer[data-import-number="234"] .treat-offer__timer b{border-width:3px;}
+import-html import-body > main > section.treat-offer[data-import-number="234"] .treat-offer__timer span{font-size:13px!important;}
+}
 [data-barber-import="childcare:177"] .import-reference-controls{top:8px!important;transform:none!important}
 [data-barber-import="dermatology:101"] h2{color:#fff!important}
 [data-barber-import="industrial:135"] h2 span{color:#c8f359!important}
