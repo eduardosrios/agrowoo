@@ -1,0 +1,65 @@
+/* Joined carousel arrows: the active side expands while its neighbor contracts. */
+@layer agrowoo-carousel-navigation {
+  .ag-carousel-navigation {
+    display:flex;
+    justify-content:center;
+    gap:0;
+    flex:0 0 210px;
+    width:210px;
+    height:60px;
+  }
+  .ag-carousel-navigation > button {
+    box-sizing:border-box;
+    display:inline-flex !important;
+    align-items:center;
+    justify-content:center;
+    flex:none !important;
+    width:60px !important;
+    height:60px !important;
+    min-height:60px !important;
+    padding:0 !important;
+    border:1px solid #035a21 !important;
+    border-radius:0 !important;
+    background:#fff !important;
+    color:#035a21 !important;
+    box-shadow:none;
+    cursor:pointer;
+    transition:width .36s cubic-bezier(.22,1,.36,1),background-color .25s ease,color .25s ease;
+  }
+  .ag-carousel-navigation > button:last-child {
+    width:150px !important;
+    background:#035a21 !important;
+    color:#fff !important;
+  }
+  .ag-carousel-navigation__arrow {
+    display:block;
+    flex:none;
+    width:max(28px,calc(100% - 48px));
+    height:26px;
+    overflow:visible;
+    fill:none;
+    stroke:currentColor;
+    stroke-width:2px;
+    stroke-linecap:butt;
+    stroke-linejoin:miter;
+  }
+  .ag-carousel-navigation__arrow path {fill:none;}
+  .ag-carousel-navigation > button:first-child .ag-carousel-navigation__arrow {transform:scaleX(-1);}
+  .ag-carousel-navigation:has(button:first-child:is(:hover,:focus-visible)):not(:has(button:last-child:hover)) > button:first-child {
+    width:150px !important;
+    background:#035a21 !important;
+    color:#fff !important;
+  }
+  .ag-carousel-navigation:has(button:first-child:is(:hover,:focus-visible)):not(:has(button:last-child:hover)) > button:last-child {
+    width:60px !important;
+    background:#fff !important;
+    color:#035a21 !important;
+  }
+  .ag-carousel-navigation > button:disabled {cursor:default;}
+  .ag-carousel-navigation > button:focus-visible {outline:2px solid #035a21;outline-offset:3px;}
+  @media(prefers-reduced-motion:reduce) {
+    .ag-carousel-navigation > button {transition:none;}
+  }
+}
+[data-import-number="244"] .transformation-actions {flex-wrap:wrap;gap:24px;}
+[data-import-number="244"] .transformation-cta {font-weight:600;}
