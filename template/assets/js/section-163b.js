@@ -17,17 +17,13 @@
     var bounds = svg.getBoundingClientRect();
     if (!bounds.width || !bounds.height) return;
     var boxes = columns.map(function (column) { return column.getBoundingClientRect(); });
-    // Keep the old line centers; a 41px centerline arc gives a 42px outer radius.
-    var radius = 41;
+    // Keep the line offsets with square corners at each step.
     var y = boxes[0].top - bounds.top - 24;
     var d = 'M 0 ' + y;
     for (var i = 1; i < boxes.length; i += 1) {
       var x = boxes[i].left - bounds.left - 12;
       var nextY = boxes[i].top - bounds.top - 24;
-      d += ' H ' + (x - radius) +
-        ' A ' + radius + ' ' + radius + ' 0 0 0 ' + x + ' ' + (y - radius) +
-        ' V ' + (nextY + radius) +
-        ' A ' + radius + ' ' + radius + ' 0 0 1 ' + (x + radius) + ' ' + nextY;
+      d += ' H ' + x + ' V ' + nextY;
       y = nextY;
     }
     d += ' H ' + bounds.width;
