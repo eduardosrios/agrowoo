@@ -1091,7 +1091,7 @@ section[data-reference-section="178b"] fieldset label:focus-within{outline:#035a
 section[data-reference-section="178b"] fieldset label > i{display:none;}
 section[data-reference-section="178b"] fieldset label:has(input:checked) > i{display:inline-block;color:#ffffff;font-size:18px;}
 import-html import-body > main > section[data-reference-section="178b"] .consultation-circle{position:relative;box-sizing:border-box;display:flex;flex-direction:column;align-items:center;justify-content:center;width:210px;height:210px;max-width:100%;margin-inline:auto;padding:24px;gap:12px;border:0px;border-radius:50%;background:linear-gradient(90deg, #035a21, #035a21);color:#ffffff;font-size:16px;font-weight:500;line-height:1.8;text-align:center;}
-section[data-reference-section="178b"] .consultation-circle::after{position:absolute;inset:-24px;border-width:12px;border-style:solid;border-color:transparent transparent #035a21;border-image:none;border-radius:inherit;transform:rotate(0deg);transition:transform 500ms;pointer-events:none;content:"";}
+section[data-reference-section="178b"] .consultation-circle::after{position:absolute;inset:-24px;border-width:12px;border-style:solid;border-color:transparent transparent #c8f359;border-image:none;border-radius:inherit;transform:rotate(0deg);transition:transform 500ms,border-bottom-color 500ms;pointer-events:none;content:"";}
 section[data-reference-section="178b"] .consultation-circle > span{display:block;line-height:1.8;overflow-wrap:anywhere;}
 section[data-reference-section="178b"] .consultation-circle > i{order:-1;display:grid;width:56px;height:56px;flex:0 0 56px;place-items:center;border-radius:50%;background:#ffffff;color:#035a21;font-size:20px;transform:translateY(0px);transition:transform 500ms;}
 }
@@ -5627,7 +5627,7 @@ section[data-import-number="236"] .consultation-callout__showcases > span{border
 #program-overview-89c nav a:is(:hover, :focus-visible) > i{transform:translateY(-8px);}
 }
 @media (min-width: 992px){
-section[data-reference-section="178b"] .consultation-circle:is(:hover, :focus-visible)::after{transform:rotate(-90deg);}
+section[data-reference-section="178b"] .consultation-circle:is(:hover, :focus-visible)::after{border-bottom-color:#035a21;transform:rotate(-90deg);}
 section[data-reference-section="178b"] .consultation-circle:is(:hover, :focus-visible) > i{transform:translateY(-8px);}
 }
 
