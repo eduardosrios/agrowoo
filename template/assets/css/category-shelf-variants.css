@@ -1,0 +1,54 @@
+/* Category badge imagery and the raised-badge variant. */
+html body main :is(#category-shelf-75, #category-shelf-75b) .category-shelf-75__badge > img {
+  position: static;
+  inset: auto;
+  width: 50%;
+  height: 50%;
+  object-fit: contain;
+  object-position: center;
+}
+
+html body main :is(#category-shelf-75, #category-shelf-75b) .category-shelf-75__copy h3 {
+  font-size: clamp(16px, 1.528vw, 22px);
+  line-height: 1.35;
+  white-space: nowrap;
+}
+
+html body main :is(#category-shelf-75, #category-shelf-75b) .category-shelf-75__copy {
+  padding-right: 20px;
+}
+
+html body main :is(#category-shelf-75, #category-shelf-75b) .category-shelf-75__copy > span {
+  white-space: normal;
+  line-height: 1.6;
+}
+
+html body main #category-shelf-75 .category-shelf-75__copy > span {
+  padding-right: 36px;
+}
+
+html body main #category-shelf-75 .category-shelf-75__link {
+  top: auto;
+  bottom: 20px;
+  transform: none;
+}
+
+html body main #category-shelf-75b article {
+  overflow: visible;
+}
+
+html body main #category-shelf-75b figure > img {
+  border-radius: inherit;
+}
+
+html body main #category-shelf-75b .category-shelf-75__badge {
+  top: -1px;
+  bottom: auto;
+  transform: translateY(-50%);
+}
+
+@media (min-width: 821px) {
+  html body main #category-shelf-75b.category-shelf-75 h2 {
+    margin-bottom: calc(32px + 16 * var(--category-unit));
+  }
+}
