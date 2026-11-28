@@ -1473,8 +1473,8 @@ import-html import-body > main > section.enrol-cta[data-reference-section="107c"
 .teach-grid{background:#035a21;color:#ffffff;padding:58px 4vw;}
 .teach-grid h2{font-size:clamp(2.3rem, 4.8vw, 4.4rem);margin:0px 0px 43px;text-align:center;}
 .teach-grid > :where(.section-container) > :where(.section-row) > :where(.section-column, .bootstrap-column) > :where(.column-content) > div:not(:where(.column-content, .column-shell)){margin-top:0px;margin-bottom:0px;}
-.teach-grid article{align-items:center;background:#ffffff;border-radius:28px;color:#10261c;display:flex;flex-direction:column;justify-content:center;min-height:186px;padding:22px;text-align:center;}
-.teach-grid i{align-items:center;border-radius:14px;color:#ffffff;display:flex;font-size:2rem;height:70px;justify-content:center;margin-bottom:22px;width:70px;}
+.teach-grid article{align-items:center;background:#ffffff;border-radius:0;color:#10261c;display:flex;flex-direction:column;justify-content:center;min-height:186px;padding:22px;text-align:center;}
+.teach-grid i{align-items:center;border-radius:0;color:#ffffff;display:flex;font-size:2rem;height:70px;justify-content:center;margin-bottom:22px;width:70px;}
 .teach-grid article:is(:nth-child(1):not(:where(.section-column, .bootstrap-column) > :where(.column-content) > *), :where(.section-column, .bootstrap-column):nth-child(1) > :where(.column-content) > *) i{background:#035a21;}
 .teach-grid article:is(:nth-child(2):not(:where(.section-column, .bootstrap-column) > :where(.column-content) > *), :where(.section-column, .bootstrap-column):nth-child(2) > :where(.column-content) > *) i{background:#c8f359;}
 .teach-grid article:is(:nth-child(3):not(:where(.section-column, .bootstrap-column) > :where(.column-content) > *), :where(.section-column, .bootstrap-column):nth-child(3) > :where(.column-content) > *) i{background:#035a21;}
@@ -1484,7 +1484,7 @@ import-html import-body > main > section.enrol-cta[data-reference-section="107c"
 .teach-grid h3{font-size:1rem;margin:0px;}
 @media (max-width: 500px){
 .teach-grid{padding:52px 20px;}
-.teach-grid article{border-radius:20px;min-height:145px;}
+.teach-grid article{border-radius:0;min-height:145px;}
 .teach-grid i{height:58px;margin-bottom:15px;width:58px;}
 }
 .schedule-cta{background:linear-gradient(#ffffff 0px, #ffffff 48%, #ffffff 48%);padding:65px 20px 82px;text-align:center;}
@@ -4812,8 +4812,8 @@ import-body > main > section[data-reference-section="219"][data-reference-sectio
 import-body > main > section[data-reference-section="219"][data-reference-section] .tour-card__portrait--six{right:8%;bottom:16%;}
 import-body > main > section[data-reference-section="220"][data-reference-section]{padding:25px 4.5% 54px;text-align:center;background:#035a21!important;color:#ffffff!important;}
 import-body > main > section[data-reference-section="220"][data-reference-section] h2{margin:0px 0px 45px;letter-spacing:0.02em;color:#ffffff;font:800 46px/var(--text-leading) "Manrope", sans-serif!important;}
-import-body > main > section[data-reference-section="220"][data-reference-section] article{padding:32px 10px 36px;background:#ffffff;border-radius:25px;color:#10261c;}
-import-body > main > section[data-reference-section="220"][data-reference-section] article > i{display:grid;place-items:center;width:70px;height:70px;margin:0px auto 22px;border-radius:14px;background:#035a21;color:#ffffff;font-size:34px!important;}
+import-body > main > section[data-reference-section="220"][data-reference-section] article{padding:32px 10px 36px;background:#ffffff;border-radius:0;color:#10261c;}
+import-body > main > section[data-reference-section="220"][data-reference-section] article > i{display:grid;place-items:center;width:70px;height:70px;margin:0px auto 22px;border-radius:0;background:#035a21;color:#ffffff;font-size:34px!important;}
 import-body > main > section[data-reference-section="220"][data-reference-section] article:is(:nth-child(2):not(:where(.section-column, .bootstrap-column) > :where(.column-content) > *), :where(.section-column, .bootstrap-column):nth-child(2) > :where(.column-content) > *) > i{background:#035a21;}
 import-body > main > section[data-reference-section="220"][data-reference-section] article:is(:nth-child(3):not(:where(.section-column, .bootstrap-column) > :where(.column-content) > *), :where(.section-column, .bootstrap-column):nth-child(3) > :where(.column-content) > *) > i{background:#035a21;}
 import-body > main > section[data-reference-section="220"][data-reference-section] article:is(:nth-child(4):not(:where(.section-column, .bootstrap-column) > :where(.column-content) > *), :where(.section-column, .bootstrap-column):nth-child(4) > :where(.column-content) > *) > i{background:#035a21;}
