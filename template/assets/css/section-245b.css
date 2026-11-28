@@ -1,8 +1,8 @@
 /* Larger category circles with the spaced quarter-arc interaction. */
-#shop-category-245b.shop-category-section {
+:is(#shop-category-245b,#shop-category-245c).shop-category-section {
   padding-bottom:65px;
 }
-#shop-category-245b .section-bootstrap-card-row {
+:is(#shop-category-245b,#shop-category-245c) .section-bootstrap-card-row {
   display:grid;
   grid-template-columns:repeat(6,168px);
   gap:48px;
@@ -12,13 +12,13 @@
   padding:24px;
   margin:0 auto;
 }
-#shop-category-245b .section-bootstrap-card-row > a {
+:is(#shop-category-245b,#shop-category-245c) .section-bootstrap-card-row > a {
   width:168px;
   padding:0;
   white-space:normal;
   text-align:center;
 }
-[data-import-number="245b"] .shop-category-circle {
+:is([data-import-number="245b"],[data-import-number="245c"]) .shop-category-circle {
   display:block;
   position:relative;
   width:168px;
@@ -26,13 +26,13 @@
   margin-bottom:40px;
   border-radius:50% !important;
 }
-[data-import-number="245b"].shop-category-section.shop-category-section .shop-category-circle img {
+:is([data-import-number="245b"],[data-import-number="245c"]).shop-category-section.shop-category-section .shop-category-circle img {
   width:168px;
   height:168px;
   margin:0;
   border-radius:50%;
 }
-[data-import-number="245b"] .shop-category-circle::after {
+:is([data-import-number="245b"],[data-import-number="245c"]) .shop-category-circle::after {
   content:"";
   position:absolute;
   inset:-24px;
@@ -43,22 +43,48 @@
   transition:transform 500ms;
   pointer-events:none;
 }
-[data-import-number="245b"] a:is(:hover,:focus-visible) .shop-category-circle::after {
+:is([data-import-number="245b"],[data-import-number="245c"]) a:is(:hover,:focus-visible) .shop-category-circle::after {
   transform:rotate(-90deg);
 }
-[data-import-number="245b"] .section-bootstrap-card-row > a:focus-visible {
+:is([data-import-number="245b"],[data-import-number="245c"]) .section-bootstrap-card-row > a:focus-visible {
   outline:2px solid #035a21;
   outline-offset:28px;
 }
 @media(max-width:1399px) {
-  #shop-category-245b .section-bootstrap-card-row {grid-template-columns:repeat(3,168px);}
+  :is(#shop-category-245b,#shop-category-245c) .section-bootstrap-card-row {grid-template-columns:repeat(3,168px);}
 }
 @media(max-width:767px) {
-  #shop-category-245b .section-bootstrap-card-row {grid-template-columns:repeat(2,168px);}
+  :is(#shop-category-245b,#shop-category-245c) .section-bootstrap-card-row {grid-template-columns:repeat(2,168px);}
 }
 @media(max-width:479px) {
-  #shop-category-245b .section-bootstrap-card-row {grid-template-columns:168px;}
+  :is(#shop-category-245b,#shop-category-245c) .section-bootstrap-card-row {grid-template-columns:168px;}
 }
 @media(prefers-reduced-motion:reduce) {
-  [data-import-number="245b"] .shop-category-circle::after {transition:none;}
+  :is([data-import-number="245b"],[data-import-number="245c"]) .shop-category-circle::after {transition:none;}
+}
+
+/* The icon badge straddles the category image's top edge. */
+#shop-category-245c .section-bootstrap-card-row {padding-top:30px;}
+#shop-category-245c .shop-category-badge {
+  position:absolute;
+  z-index:1;
+  top:-30px;
+  left:50%;
+  display:grid;
+  place-items:center;
+  width:60px;
+  height:60px;
+  margin:0;
+  padding:0;
+  border-radius:50% !important;
+  background:#fff;
+  transform:translateX(-50%);
+  pointer-events:none;
+}
+#shop-category-245c.shop-category-section.shop-category-section .shop-category-badge img {
+  width:32px;
+  height:32px;
+  margin:0;
+  border-radius:0 !important;
+  object-fit:contain;
 }
