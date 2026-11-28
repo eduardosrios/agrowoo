@@ -1,0 +1,57 @@
+/* Four partner marks share the studio carousel's clipped, recycling track. */
+[data-import-number="249"].partners-slate-section.partners-slate-section {
+  min-height: 0;
+}
+[data-import-number="249"] .section-bootstrap-column {
+  min-height: 216px;
+  grid-template-columns: minmax(0, 40%) minmax(0, 60%);
+}
+[data-import-number="249"] .partners-slate-viewport {
+  --partner-visible: 4;
+  min-width: 0;
+  overflow: hidden;
+  margin-right: 120px;
+}
+[data-import-number="249"] .partners-slate-logos {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  width: max-content;
+  margin: 0;
+  gap: 0 !important;
+}
+[data-import-number="249"] .partners-slate-logos > .col {
+  flex: 0 0 var(--partner-cell-width);
+  width: var(--partner-cell-width);
+  max-width: none;
+  margin: 0;
+  padding: 12px;
+}
+[data-import-number="249"] .partners-slate-logo {
+  display: block;
+  width: 180px;
+  max-width: 100%;
+  height: 180px;
+  margin-inline: auto;
+  object-fit: contain;
+}
+@media (max-width: 991.98px) {
+  [data-import-number="249"].partners-slate-section.partners-slate-section {
+    padding: 80px 20px 24px;
+  }
+  [data-import-number="249"] .section-bootstrap-column {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    min-height: 0;
+    padding-block: 24px;
+  }
+  [data-import-number="249"] .partners-slate-viewport {
+    --partner-visible: 2;
+    margin-right: 0;
+  }
+}
+@media (max-width: 575.98px) {
+  [data-import-number="249"] .partners-slate-viewport {
+    --partner-visible: 1;
+  }
+}
