@@ -1217,11 +1217,11 @@ import-html import-body > main > section.enrol-cta[data-reference-section="107c"
 .transformation-editorial-187__copy p{max-width:36rem;margin:0px;color:inherit;font-size:1.15rem;line-height:1.35;}
 .transformation-editorial-187__treatments{position:absolute;z-index:3;top:23.9rem;left:6.5%;display:grid;width:calc(35px + 22.5rem);--step:37px;}
 .transformation-editorial-187__treatments a{position:relative;z-index:3;display:flex;box-sizing:border-box;width:calc(100% - var(--shrink, 0px));height:60px;align-items:center;justify-content:space-between;padding:0px 14px 0px 24px;background:#035a21;color:#ffffff;font:500 1.18rem / 1.4 "Manrope", sans-serif;text-decoration:none;box-shadow:rgba(16,38,28,0.1) 5px 5px 30px;transition:background-color 300ms;}
-#transformation-editorial-187 .transformation-editorial-187__treatments a{border-top-right-radius:500px;border-bottom-right-radius:500px;line-height:1.4!important;}
+#transformation-editorial-187 .transformation-editorial-187__treatments a{border-radius:0;line-height:1.4!important;}
 .transformation-editorial-187__treatments a:nth-child(2){z-index:2;--shrink:var(--step);}
 .transformation-editorial-187__treatments a:nth-child(3){z-index:1;--shrink:calc(var(--step) + var(--step));}
 .transformation-editorial-187__treatments a:first-child, .transformation-editorial-187__treatments a.is-active{background:#10261c;}
-.transformation-editorial-187__arrow-badge{position:absolute;top:50%;right:15px;width:44px;height:44px;background:#ffffff;mask-image:url("../images/8648586.svg");mask-position:center center;mask-repeat:no-repeat;mask-size:contain;opacity:0;translate:0px -50%;rotate:var(--badge-turn, 0deg);scale:0.78;transition:opacity 300ms, scale 500ms ease-in-out, rotate 1200ms ease-in-out;pointer-events:none;}
+.transformation-editorial-187__arrow-badge{position:absolute;top:50%;right:15px;width:44px;height:44px;background:#ffffff;mask-image:url("../images/transformation-badge.svg");mask-position:center center;mask-repeat:no-repeat;mask-size:contain;opacity:0;translate:0px -50%;rotate:var(--badge-turn, 0deg);scale:0.78;transition:opacity 300ms, scale 500ms ease-in-out, rotate 1200ms ease-in-out;pointer-events:none;}
 .transformation-editorial-187__treatments a.is-active .transformation-editorial-187__arrow-badge{opacity:1;}
 .transformation-editorial-187__arrow-badge.is-expanded, .transformation-editorial-187__treatments a:first-child .transformation-editorial-187__arrow-badge{scale:1;}
 @media (prefers-reduced-motion: reduce){
@@ -1241,7 +1241,7 @@ import-html import-body > main > section.enrol-cta[data-reference-section="107c"
 .transformation-editorial-187__arc-content{transform-box:view-box;transform-origin:50% 50%;transform:rotate(30deg) scale(0.78);}
 .transformation-editorial-187__arc-text textpath{dominant-baseline:middle;}
 .transformation-editorial-187__play{position:absolute;z-index:2;top:15rem;left:65%;display:grid;width:9rem;height:9rem;place-items:center;border:0px;border-radius:50%;background:rgba(255,255,255,0.24);color:#10261c;font-size:3.1rem;box-shadow:rgba(255,255,255,0.14) 0px 0px 0px 1rem, rgba(255,255,255,0.09) 0px 0px 0px 1rem;}
-.transformation-editorial-187__play-badge{position:absolute;inset:0px;background:#ffffff;mask:url("../images/8648586.svg") center center / contain no-repeat;pointer-events:none;}
+.transformation-editorial-187__play-badge{position:absolute;inset:0px;background:#ffffff;mask:url("../images/transformation-badge.svg") center center / contain no-repeat;pointer-events:none;}
 .transformation-editorial-187__play i{position:relative;z-index:1;}
 @media (min-width: 901px){
 .transformation-editorial-187__hero{--portrait-radius:clamp(14rem,19vw,16rem);overflow:visible;}
@@ -5486,7 +5486,7 @@ import-html import-body > main > section[data-reference-section="67b"].guiding-h
 [data-barber-import="childcare:87b"] .safe-space__grid article > i.card-image-mask::after{mask:url("../images/8648586.svg") center/contain no-repeat!important}
 [data-barber-import="childcare:87b"] .safe-space__grid > :is(:nth-child(2),:nth-child(3)) .safe-space__more{color:#fff!important}
 [data-barber-import="childcare:87b"] .safe-space__grid > :is(:nth-child(2),:nth-child(3)) i.card-image-mask{color:#fff!important}
-[data-barber-import="childcare:187"] .transformation-editorial-187__portrait-mask{mask:url("../images/8648586.svg") center/contain no-repeat!important}
+[data-barber-import="childcare:187"] .transformation-editorial-187__portrait-mask{mask:url("../images/transformation-badge.svg") center/contain no-repeat!important}
 [data-barber-import="childcare:179"] i.fa-leaf{color:#fff!important}
 [data-barber-import^="childcare:155"] .parent-progress__label::before{background:#c8f359!important}
 [data-barber-import="childcare:196"] .treat-offer__copy strong{color:#c8f359!important}
