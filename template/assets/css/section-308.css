@@ -1,0 +1,33 @@
+/* Section 308: centered service copy and compact outlined image-icon actions. */
+#service-panels[data-import-number="308"] article p {
+  max-width: 100%;
+  white-space: normal;
+}
+
+#service-panels[data-import-number="308"] article a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5vw;
+  height: 60px;
+  padding: 0 1.4vw;
+  border: 1px solid #c8f359;
+  border-radius: 0;
+  background: transparent;
+  color: #fff;
+  line-height: 1.8;
+}
+
+#service-panels[data-import-number="308"] article a > .barbwoo-service-panels__action-icon {
+  position: static;
+  inset: auto;
+  flex: none;
+  display: block;
+  width: 16px !important;
+  height: 16px;
+  max-width: none;
+  margin: 0;
+  opacity: 1;
+  object-fit: contain;
+  filter: brightness(0) invert(1);
+}
