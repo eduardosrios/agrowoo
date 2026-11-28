@@ -1,0 +1,33 @@
+/* Image icons aligned above each service footer. */
+#new-moving-difference-277b .body-section-159__service {
+  position: relative;
+}
+
+#new-moving-difference-277b .body-section-159yb__icon {
+  display: block;
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+}
+
+#new-moving-difference-277b .body-section-159__service > .body-section-159yb__icon {
+  position: absolute;
+  top: calc(50% - 12px);
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+#new-moving-difference-277b .body-section-159__team > a {
+  top: calc(50% - 12px);
+  transform: translate(-50%, -50%);
+}
+
+#new-moving-difference-277b :is(.body-section-159__service--office, .body-section-159__service--support) > .body-section-159yb__icon {
+  filter: brightness(0) invert(1);
+}
+
+@media (max-width: 575px) {
+  #new-moving-difference-277b .body-section-159__team > h3 {
+    line-height: 1.4;
+  }
+}
