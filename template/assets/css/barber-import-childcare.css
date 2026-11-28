@@ -195,7 +195,7 @@ import-html{;}
 import-body{margin:0px;color:var(--ink);background:var(--paper);font-family:"Manrope", sans-serif;}
 a{color:inherit;text-decoration:none;}
 .learning-connections{padding:86px max(28px, 9vw) 0px;background:#ffffff;color:#035a21;}
-.learning-connections__stories article{position:relative;overflow:hidden;min-height:345px;padding:50px 46px;border-radius:25px;background:#ffffff;}
+.learning-connections__stories article{position:relative;overflow:hidden;min-height:345px;padding:50px 46px;border-radius:0px;background:#ffffff;}
 .learning-connections__stories h2{position:relative;z-index:1;max-width:530px;margin:0px;font:700 clamp(1.75rem,2.7vw,3rem)/var(--text-leading) "Manrope", sans-serif;letter-spacing:0.02em;}
 .learning-connections__stories a{position:relative;z-index:1;display:inline-flex;margin-top:32px;align-items:center;gap:10px;color:#035a21;font:800 16px/var(--text-leading) "Manrope", sans-serif;text-decoration:none;}
 .learning-connections__icons i{position:absolute;display:grid;width:84px;height:84px;place-items:center;border:9px solid #ffffff;border-radius:50%;background:#ffffff;color:#035a21;box-shadow:rgba(3,90,33,0.13) 0px 7px 15px;font-size:2.1rem;}
