@@ -5522,6 +5522,10 @@ import-html import-body > main > section.treat-offer[data-import-number="234"] .
 import-html import-body > main > section.treat-offer[data-import-number="234"] .treat-offer__timer span{font-size:13px!important;}
 }
 [data-barber-import="childcare:177"] .import-reference-controls{top:8px!important;transform:none!important}
+section[data-import-number="236"] .consultation-callout__more{margin-top:24px;text-align:right;}
+section[data-import-number="236"] .consultation-callout__showcases{display:inline-flex;min-height:0;margin:0;padding:0;gap:16px;align-items:center;border-radius:0;background:transparent;color:#111;font-size:18px;font-weight:400;line-height:1.8;text-decoration:none;}
+section[data-import-number="236"] .consultation-callout__showcases::before{content:"";width:6px;height:6px;flex:0 0 6px;background:#111;}
+section[data-import-number="236"] .consultation-callout__showcases > span{border-bottom:1px dotted currentColor;}
 [data-barber-import="dermatology:101"] h2{color:#fff!important}
 [data-barber-import="industrial:135"] h2 span{color:#c8f359!important}
 [data-barber-import="industrial:140"] .body-section-140__round-link{color:#c8f359!important}

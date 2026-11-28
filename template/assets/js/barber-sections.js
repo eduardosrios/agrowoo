@@ -58,11 +58,14 @@
     }, 1100);
   }, true);
 
-  function go(section, hash) {
+  function go(section, hash, acrossFamilies = false) {
     if (!hash || !hash.startsWith('#')) return;
     const id = decodeURIComponent(hash.slice(1));
     const root = section.getRootNode();
     let target = root.getElementById(id);
+    if (!target && acrossFamilies) {
+      target = document.getElementById(id) || roots.map(family => family.getElementById(id)).find(Boolean);
+    }
     if (!target) {
       const booking = /contact|book|appoint|consult|estimate|plan|enroll|sign|guide/i.test(id);
       const team = /team|doctor|staff|barber/i.test(id);
@@ -97,7 +100,7 @@
       const link = event.target.closest('a,button');
       if (!link || link.closest('.import-reference-controls')) return;
       const href = link.getAttribute('href') || link.dataset.buttonHref || link.dataset.href;
-      if (href?.startsWith('#')) { event.preventDefault(); go(section, href); }
+      if (href?.startsWith('#')) { event.preventDefault(); go(section, href, link.classList.contains('consultation-callout__showcases')); }
     });
     section.querySelectorAll('form').forEach(form => {
       form.addEventListener('submit', event => {
