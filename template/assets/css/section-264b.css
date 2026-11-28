@@ -43,7 +43,8 @@
   border-radius: inherit;
   transform: rotate(0deg);
   transition: transform 500ms;
-  pointer-events: none;
+  /* The visible outer arc must trigger the button's hover as well. */
+  pointer-events: auto;
   content: "";
 }
 
