@@ -1,11 +1,11 @@
-/* Independent, synchronized testimonial tracks for the three section 136 variants. */
+/* Independent, synchronized testimonial tracks for the section 136 variants. */
 (() => {
   'use strict';
   if (!matchMedia('(min-width: 1001px)').matches) return;
   const prefix = 'expert-testimonial-136__';
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 
-  ['136', '136b', '136c'].forEach(number => {
+  ['136', '136b', '136c', '136d'].forEach(number => {
     const section = document.getElementById(`expert-testimonial-${number}`);
     if (!section) return;
     const stage = section.querySelector(`.${prefix}stage`);
@@ -13,7 +13,7 @@
     const portrait = stage.querySelector(`.${prefix}portrait--lead`);
     const quote = stage.querySelector(`.${prefix}quote`);
     const images = [...rail.querySelectorAll('img')].map(img => img.getAttribute('src'));
-    const captions = number === '136c';
+    const captions = number === '136c' || number === '136d';
     const curvedLabels = number === '136b';
     const entries = [
       { name: quote.querySelector('strong').textContent, role: quote.querySelector('span').textContent,

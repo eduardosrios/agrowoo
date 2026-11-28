@@ -1,17 +1,20 @@
 /* Variants retain section 136 geometry; only their requested details differ. */
+html body main #expert-testimonial-136d.section-repair.expert-testimonial-136 :is(figcaption, .expert-testimonial-136__author) {
+  border: 1px solid #ddd;
+}
 @media (min-width: 821px) {
-  html body main :is(#expert-testimonial-136b, #expert-testimonial-136c).section-repair.expert-testimonial-136 .expert-testimonial-136__stage {
+  html body main :is(#expert-testimonial-136b, #expert-testimonial-136c, #expert-testimonial-136d).section-repair.expert-testimonial-136 .expert-testimonial-136__stage {
     display: grid !important;
     grid-template-columns: 640fr 890fr;
     height: auto !important;
   }
-  html body main :is(#expert-testimonial-136b, #expert-testimonial-136c).section-repair.expert-testimonial-136 .expert-testimonial-136__portrait--lead {
+  html body main :is(#expert-testimonial-136b, #expert-testimonial-136c, #expert-testimonial-136d).section-repair.expert-testimonial-136 .expert-testimonial-136__portrait--lead {
     position: relative !important;
     width: 100% !important;
     height: 100% !important;
     min-height: calc(var(--repair-unit) * 830);
   }
-  html body main :is(#expert-testimonial-136b, #expert-testimonial-136c).section-repair.expert-testimonial-136 .expert-testimonial-136__quote {
+  html body main :is(#expert-testimonial-136b, #expert-testimonial-136c, #expert-testimonial-136d).section-repair.expert-testimonial-136 .expert-testimonial-136__quote {
     position: relative !important;
     left: 0 !important;
     width: 100% !important;
@@ -26,51 +29,51 @@ html body main #expert-testimonial-136b.section-repair.expert-testimonial-136 .e
   border-radius: 50% !important;
   transform: translateY(-50%);
 }
-html body main #expert-testimonial-136c.section-repair.expert-testimonial-136 .expert-testimonial-136__rail {
+html body main :is(#expert-testimonial-136c, #expert-testimonial-136d).section-repair.expert-testimonial-136 .expert-testimonial-136__rail {
   top: 0 !important;
   height: auto !important;
 }
-html body main #expert-testimonial-136c.section-repair.expert-testimonial-136 .expert-testimonial-136__person {
+html body main :is(#expert-testimonial-136c, #expert-testimonial-136d).section-repair.expert-testimonial-136 .expert-testimonial-136__person {
   position: absolute;
   top: 0;
   width: calc(var(--repair-unit) * 380);
   margin: 0;
 }
-html body main #expert-testimonial-136c.section-repair.expert-testimonial-136 .expert-testimonial-136__person:nth-child(1) { left: calc(var(--repair-unit) * -190); }
-html body main #expert-testimonial-136c.section-repair.expert-testimonial-136 .expert-testimonial-136__person:nth-child(2) { left: calc(var(--repair-unit) * 247); }
-html body main #expert-testimonial-136c.section-repair.expert-testimonial-136 .expert-testimonial-136__person:nth-child(3) { right: calc(var(--repair-unit) * 247); }
-html body main #expert-testimonial-136c.section-repair.expert-testimonial-136 .expert-testimonial-136__person:nth-child(4) { right: calc(var(--repair-unit) * -190); }
-html body main #expert-testimonial-136c.section-repair.expert-testimonial-136 .expert-testimonial-136__person img {
+html body main :is(#expert-testimonial-136c, #expert-testimonial-136d).section-repair.expert-testimonial-136 .expert-testimonial-136__person:nth-child(1) { left: calc(var(--repair-unit) * -190); }
+html body main :is(#expert-testimonial-136c, #expert-testimonial-136d).section-repair.expert-testimonial-136 .expert-testimonial-136__person:nth-child(2) { left: calc(var(--repair-unit) * 247); }
+html body main :is(#expert-testimonial-136c, #expert-testimonial-136d).section-repair.expert-testimonial-136 .expert-testimonial-136__person:nth-child(3) { right: calc(var(--repair-unit) * 247); }
+html body main :is(#expert-testimonial-136c, #expert-testimonial-136d).section-repair.expert-testimonial-136 .expert-testimonial-136__person:nth-child(4) { right: calc(var(--repair-unit) * -190); }
+html body main :is(#expert-testimonial-136c, #expert-testimonial-136d).section-repair.expert-testimonial-136 .expert-testimonial-136__person img {
   position: static !important;
   display: block;
   width: 100% !important;
   border-radius: 4px 4px 0 0 !important;
 }
-html body main #expert-testimonial-136c.section-repair.expert-testimonial-136 :is(figcaption, .expert-testimonial-136__author) {
+html body main :is(#expert-testimonial-136c, #expert-testimonial-136d).section-repair.expert-testimonial-136 :is(figcaption, .expert-testimonial-136__author) {
   box-sizing: border-box;
   padding: 24px;
   background: #fff;
 }
-html body main #expert-testimonial-136c.section-repair.expert-testimonial-136 figcaption strong {
+html body main :is(#expert-testimonial-136c, #expert-testimonial-136d).section-repair.expert-testimonial-136 figcaption strong {
   display: block;
   font-size: 16px;
   font-weight: 600;
   line-height: 1.5;
   overflow-wrap: normal;
 }
-html body main #expert-testimonial-136c.section-repair.expert-testimonial-136 figcaption span {
+html body main :is(#expert-testimonial-136c, #expert-testimonial-136d).section-repair.expert-testimonial-136 figcaption span {
   display: block;
   margin-top: 8px;
   font-size: 14px;
   line-height: 1.5;
   color: #30382a;
 }
-html body main #expert-testimonial-136c.section-repair.expert-testimonial-136 .expert-testimonial-136__author {
+html body main :is(#expert-testimonial-136c, #expert-testimonial-136d).section-repair.expert-testimonial-136 .expert-testimonial-136__author {
   margin-top: 24px;
 }
-html body main #expert-testimonial-136c.section-repair.expert-testimonial-136 .expert-testimonial-136__author strong {
+html body main :is(#expert-testimonial-136c, #expert-testimonial-136d).section-repair.expert-testimonial-136 .expert-testimonial-136__author strong {
   margin-top: 0 !important;
 }
-html body main #expert-testimonial-136c.section-repair.expert-testimonial-136 .expert-testimonial-136__author span {
+html body main :is(#expert-testimonial-136c, #expert-testimonial-136d).section-repair.expert-testimonial-136 .expert-testimonial-136__author span {
   margin-top: 8px !important;
 }
