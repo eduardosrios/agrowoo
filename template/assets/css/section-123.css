@@ -29,11 +29,17 @@ html body main #offer-grid-123.section-repair .offer-grid-123__card img { positi
 html body main #offer-grid-123.section-repair.offer-grid-123 .offer-grid-123__copy > .ag-button {
   --ag-button-background:#fff;
   --ag-button-color:#035a21;
-  align-self:flex-start;
-  width:auto !important;
+  align-self:stretch;
+  width:100% !important;
+  justify-content:space-between;
   background:var(--ag-button-background) !important;
   color:var(--ag-button-color) !important;
   font-weight:700 !important;
+}
+
+html body main #offer-grid-123.section-repair.offer-grid-123 .offer-grid-123__copy {
+  padding:24px !important;
+  gap:24px;
 }
 
 /* Keep portrait cards while reducing their desktop height. */
