@@ -137,8 +137,9 @@
     });
   });
 
-  const story = find('childcare:81');
-  story?.querySelectorAll('.parent-testimonials__controls button').forEach((button, i) => button.addEventListener('click', () => rotate(story.querySelector('.parent-testimonials__rail'), i ? 1 : -1)));
+  sections.filter(section => ['childcare:81', 'childcare:81b'].includes(section.dataset.barberImport)).forEach(story => {
+    story.querySelectorAll('.parent-testimonials__controls button').forEach((button, i) => button.addEventListener('click', () => rotate(story.querySelector('.parent-testimonials__rail'), i ? 1 : -1)));
+  });
 
   const estimate = find('industrial:151');
   estimate?.querySelectorAll('[data-estimate-step]').forEach(button => button.addEventListener('click', () => {
