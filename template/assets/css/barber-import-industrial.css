@@ -2838,3 +2838,7 @@ button.template-action.template-action--61{align-items:center!important;justify-
   [data-import-number="278"] .body-section-161__form{width:100%;max-width:none;}
   [data-import-number="278"] .body-section-161__form input{min-width:0;width:100%;}
 }
+
+/* Keep the section action centered across the image's upper edge. */
+[data-import-number="264"] .body-section-123__intro > .layout-column + .layout-column > div{padding-bottom:60px;}
+[data-import-number="264"] .section-264__read-more{position:absolute;bottom:-30px;z-index:3;font-family:"Manrope",sans-serif;font-size:16px;font-weight:600;--ag-button-background:#035a21;--ag-button-color:#fff;--ag-button-icon-background:#fff;--ag-button-icon-color:#035a21;}
