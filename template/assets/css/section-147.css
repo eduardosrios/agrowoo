@@ -18,3 +18,29 @@ html body main #garden-stats-147.section-repair .garden-stats-147__metrics { max
 html body main #garden-stats-147.section-repair.garden-stats-147 h2 {  }
 html body main #garden-stats-147.section-repair .garden-stats-147__metrics { grid-template-columns:1fr !important; gap:calc(var(--repair-unit) * 24) !important; }
 }
+
+/* Compact grower heading and the template's standard badge mask. */
+html body main #garden-stats-147.section-repair.garden-stats-147 .garden-stats-147__metric span {
+  white-space:normal !important;
+}
+
+html body main #garden-stats-147.section-repair.garden-stats-147 h2 {
+  max-width:100% !important;
+  font-size:clamp(28px, 2.778vw, 40px) !important;
+  line-height:1.2 !important;
+  letter-spacing:normal !important;
+}
+
+html body main #garden-stats-147.section-repair.garden-stats-147 .garden-stats-147__metric > i {
+  border-radius:0 !important;
+  background:#035A21 !important;
+  color:#fff !important;
+  -webkit-mask-image:url('../images/8648586.svg');
+  mask-image:url('../images/8648586.svg');
+  -webkit-mask-size:contain;
+  mask-size:contain;
+  -webkit-mask-position:center;
+  mask-position:center;
+  -webkit-mask-repeat:no-repeat;
+  mask-repeat:no-repeat;
+}
