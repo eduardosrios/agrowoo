@@ -1,0 +1,92 @@
+/* Section 260: the overlapping circle layout and size exchange from Barber 74x. */
+#layout-consultation[data-import-number="260"] > .section-container > .section-row > .section-column > .section-content {
+  padding-inline: 0;
+}
+
+#layout-consultation[data-import-number="260"] .body-section-74__panel {
+  padding: 48px 24px;
+  margin-top: 0;
+  --bs-gutter-y: 0;
+}
+
+#layout-consultation[data-import-number="260"] .body-section-74__circles {
+  --cta-circle-size: 200px;
+  --cta-circle-small-size: calc(var(--cta-circle-size) - 30px);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  width: max-content;
+  max-width: 100%;
+  height: var(--cta-circle-size);
+  margin-inline: auto;
+}
+
+#layout-consultation[data-import-number="260"] :is(.body-section-74__explore, .body-section-74__cta) {
+  position: relative;
+  inset: auto;
+  flex: 0 0 var(--cta-circle-size);
+  width: var(--cta-circle-size);
+  height: var(--cta-circle-size);
+  box-sizing: border-box;
+  transition: flex-basis 350ms ease, width 350ms ease, height 350ms ease !important;
+}
+
+#layout-consultation[data-import-number="260"] .body-section-74__explore {
+  flex-basis: var(--cta-circle-small-size);
+  width: var(--cta-circle-small-size);
+  height: var(--cta-circle-small-size);
+  border-color: #ddd;
+}
+
+#layout-consultation[data-import-number="260"] .body-section-74__cta {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  margin: 0 0 0 -30px;
+  padding: 24px;
+  font-weight: 500;
+  line-height: 1.6;
+}
+
+#layout-consultation[data-import-number="260"] .body-section-74__cta i {
+  flex-shrink: 0;
+  margin: 0;
+}
+
+#layout-consultation[data-import-number="260"] .body-section-74__circles:has(> .body-section-74__explore:is(:hover, :focus-visible)) .body-section-74__explore {
+  z-index: 2;
+  flex-basis: var(--cta-circle-size);
+  width: var(--cta-circle-size);
+  height: var(--cta-circle-size);
+}
+
+#layout-consultation[data-import-number="260"] .body-section-74__circles:has(> .body-section-74__explore:is(:hover, :focus-visible)) .body-section-74__cta {
+  z-index: 1;
+  flex-basis: var(--cta-circle-small-size);
+  width: var(--cta-circle-small-size);
+  height: var(--cta-circle-small-size);
+}
+
+@media (max-width: 1399.98px) {
+  #layout-consultation[data-import-number="260"] .body-section-74__circles {
+    --cta-circle-size: clamp(160px, calc(14vw + 10px), 200px);
+  }
+
+  #layout-consultation[data-import-number="260"] .body-section-74__cta {
+    gap: 12px;
+    padding: 12px;
+    line-height: 1.3;
+  }
+
+  #layout-consultation[data-import-number="260"] .body-section-74__cta span {
+    white-space: nowrap;
+  }
+}
+
+@media (max-width: 991.98px) {
+  #layout-consultation[data-import-number="260"] .body-section-74__panel {
+    padding-inline: 12px;
+  }
+}
