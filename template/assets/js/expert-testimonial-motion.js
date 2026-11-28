@@ -14,6 +14,7 @@
     const quote = stage.querySelector(`.${prefix}quote`);
     const images = [...rail.querySelectorAll('img')].map(img => img.getAttribute('src'));
     const captions = number === '136c';
+    const curvedLabels = number === '136b';
     const entries = [
       { name: quote.querySelector('strong').textContent, role: quote.querySelector('span').textContent,
         image: portrait.getAttribute('src'), copy: quote.querySelector('p').textContent },
@@ -54,7 +55,7 @@
       const window = make('side-window');
       window.classList.add(`${prefix}side-window--${direction < 0 ? 'previous' : 'next'}`);
       const strip = make('side-track');
-      const buttons = Array.from({ length: 4 }, () => {
+      const buttons = Array.from({ length: 4 }, (_, index) => {
         const button = document.createElement('button');
         button.className = prefix + 'thumb';
         button.type = 'button';
@@ -68,6 +69,14 @@
           figure.append(img, caption);
           button.append(figure);
         } else button.append(img);
+        if (curvedLabels) {
+          const label = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+          const id = `testimonial-${number}-${direction < 0 ? 'previous' : 'next'}-${index}`;
+          label.classList.add(prefix + 'curved-label');
+          label.setAttribute('aria-hidden', 'true');
+          label.innerHTML = `<defs><path id="${id}-name" class="${prefix}name-arc"/><path id="${id}-role" class="${prefix}role-arc"/></defs><text><textPath class="${prefix}curved-name" href="#${id}-name" startOffset="50%" text-anchor="middle"></textPath></text><text><textPath class="${prefix}curved-role" href="#${id}-role" startOffset="50%" text-anchor="middle"></textPath></text>`;
+          button.append(label);
+        }
         const arrow = document.createElement('span');
         arrow.className = prefix + 'thumb-arrow';
         arrow.setAttribute('aria-hidden', 'true');
@@ -101,7 +110,11 @@
           button.querySelector('strong').textContent = entry.name;
           button.querySelector('figcaption span').textContent = entry.role;
         }
-        button.setAttribute('aria-label', `${direction < 0 ? 'Previous' : 'Next'} testimonial: ${entry.name}`);
+        if (curvedLabels) {
+          button.querySelector(`.${prefix}curved-name`).textContent = entry.name;
+          button.querySelector(`.${prefix}curved-role`).textContent = entry.role;
+        }
+        button.setAttribute('aria-label', `${direction < 0 ? 'Previous' : 'Next'} testimonial: ${entry.name}${curvedLabels ? ', ' + entry.role : ''}`);
         button.tabIndex = i === 1 || i === 2 ? 0 : -1;
       }));
       section.dataset.testimonialIndex = String(current);
@@ -142,6 +155,19 @@
       const width = stage.getBoundingClientRect().width;
       if (width === fittedWidth) return;
       fittedWidth = width;
+      if (curvedLabels) {
+        sides.forEach(({ buttons }) => buttons.forEach(button => {
+          const diameter = button.getBoundingClientRect().width;
+          const size = diameter + 72;
+          const center = size / 2;
+          const nameRadius = diameter / 2 + 16;
+          const roleRadius = diameter / 2 + 24;
+          const label = button.querySelector('svg');
+          label.setAttribute('viewBox', `0 0 ${size} ${size}`);
+          label.querySelector(`.${prefix}name-arc`).setAttribute('d', `M ${center - nameRadius} ${center} A ${nameRadius} ${nameRadius} 0 0 1 ${center + nameRadius} ${center}`);
+          label.querySelector(`.${prefix}role-arc`).setAttribute('d', `M ${center - roleRadius} ${center} A ${roleRadius} ${roleRadius} 0 0 0 ${center + roleRadius} ${center}`);
+        }));
+      }
       const panel = slides[1].querySelector('article');
       const copy = panel.querySelector('p');
       const name = panel.querySelector('strong');

@@ -112,8 +112,34 @@
     color: #035a21;
   }
   html body main #expert-testimonial-136b.section-repair.expert-testimonial-136[data-testimonial-index] .expert-testimonial-136__rail {
-    top: calc(50% - var(--repair-unit) * 190) !important;
-    height: calc(var(--repair-unit) * 380) !important;
+    top: calc(50% - var(--repair-unit) * 190 - 36px) !important;
+    height: calc(var(--repair-unit) * 380 + 72px) !important;
+  }
+  #expert-testimonial-136b[data-testimonial-index] .expert-testimonial-136__side-track { align-items: center; }
+  #expert-testimonial-136b[data-testimonial-index] .expert-testimonial-136__side-window {
+    width: calc(var(--repair-unit) * 817 + 36px);
+  }
+  #expert-testimonial-136b[data-testimonial-index] .expert-testimonial-136__side-window--next .expert-testimonial-136__side-track {
+    position: relative;
+    left: 36px;
+  }
+  #expert-testimonial-136b[data-testimonial-index] .expert-testimonial-136__thumb {
+    height: calc(var(--repair-unit) * 380);
+    overflow: visible;
+  }
+  #expert-testimonial-136b[data-testimonial-index] .expert-testimonial-136__curved-label {
+    position: absolute;
+    top: -36px;
+    left: -36px;
+    width: calc(100% + 72px);
+    height: calc(100% + 72px);
+    overflow: visible;
+    pointer-events: none;
+    fill: #035a21;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 500;
+    letter-spacing: .3px;
   }
   html body main #expert-testimonial-136b.section-repair.expert-testimonial-136[data-testimonial-index] .expert-testimonial-136__thumb img {
     border-radius: 50% !important;
