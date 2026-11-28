@@ -1,0 +1,59 @@
+/* Section 303: full-width booking composition with Agrowoo colors. */
+#grooming-booking[data-import-number="303"] .repair-booking-hero {
+  filter: none;
+}
+
+#grooming-booking[data-import-number="303"] .repair-booking-hero::before {
+  background: linear-gradient(90deg, rgba(3, 90, 33, .85), rgba(3, 90, 33, .65)),
+    url("../images/hand-wheat-unsplash.webp") center 42% / cover;
+}
+
+#grooming-booking[data-import-number="303"] h2 > span {
+  color: #c8f359 !important;
+}
+
+#grooming-booking[data-import-number="303"] .repair-service-form {
+  background: #024619;
+}
+
+#grooming-booking[data-import-number="303"] .repair-service-form :is(input, select) {
+  border-bottom-color: #c8f359;
+}
+
+#grooming-booking[data-import-number="303"] .repair-service-form input::placeholder {
+  color: #fff;
+  opacity: 1;
+}
+
+#grooming-booking[data-import-number="303"] .repair-service-form :is(input, select):focus {
+  outline: none;
+  box-shadow: none;
+  border-bottom-color: #fff;
+}
+
+#grooming-booking[data-import-number="303"] .repair-service-form select {
+  appearance: none;
+  padding-right: 24px !important;
+  background-image: none !important;
+}
+
+#grooming-booking[data-import-number="303"] .repair-service-form label:has(select) {
+  position: relative;
+}
+
+#grooming-booking[data-import-number="303"] .repair-service-form label:has(select)::after {
+  position: absolute;
+  top: 50%;
+  right: 4px;
+  width: 8px;
+  height: 8px;
+  border-right: 1px solid #fff;
+  border-bottom: 1px solid #fff;
+  transform: rotate(45deg) translateY(-70%);
+  pointer-events: none;
+  content: "";
+}
+
+#grooming-booking[data-import-number="303"] .repair-service-form small {
+  color: #eee;
+}
