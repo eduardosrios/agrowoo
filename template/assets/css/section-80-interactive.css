@@ -1,0 +1,100 @@
+/* Four photo badges share one detail column. */
+html body main #tech-statement-80.section-repair.tech-statement-80 .tech-statement-80__bottom.tech-statement-80__interactive {
+  display:grid !important;
+  grid-template-columns:minmax(0, 7fr) minmax(0, 4fr) !important;
+  align-items:center !important;
+  gap:24px !important;
+}
+
+html body main #tech-statement-80.section-repair.tech-statement-80 .tech-statement-80__badge-selector {
+  display:flex;
+  align-items:center;
+  gap:24px;
+  min-width:0;
+}
+
+html body main #tech-statement-80.section-repair.tech-statement-80 .tech-statement-80__badge-option {
+  position:relative;
+  display:grid !important;
+  flex:1 1 0;
+  align-self:center;
+  place-items:center;
+  box-sizing:border-box;
+  width:auto !important;
+  min-width:0 !important;
+  height:auto !important;
+  min-height:0 !important;
+  aspect-ratio:1;
+  margin:0;
+  padding:0 !important;
+  border:0 !important;
+  border-radius:0 !important;
+  background:transparent !important;
+  box-shadow:none;
+  cursor:pointer;
+  transition:flex-grow 600ms cubic-bezier(.22, .61, .36, 1);
+}
+
+html body main #tech-statement-80.section-repair.tech-statement-80 .tech-statement-80__badge-option.is-current {
+  flex-grow:1.2;
+}
+
+html body main #tech-statement-80.section-repair.tech-statement-80 .tech-statement-80__badge-photo {
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  /* Trim the transparent margin in the existing mask, keeping its silhouette. */
+  -webkit-mask:url('../images/8648586.svg') center / 119.5% 119.5% no-repeat;
+  mask:url('../images/8648586.svg') center / 119.5% 119.5% no-repeat;
+}
+
+html body main #tech-statement-80.section-repair.tech-statement-80 .tech-statement-80__badge-icon {
+  position:relative;
+  z-index:1;
+  display:grid;
+  place-items:center;
+  width:72px;
+  height:72px;
+  border-radius:50%;
+  background:#C8F359;
+  color:#111;
+  font-size:28px;
+  pointer-events:none;
+}
+
+html body main #tech-statement-80.section-repair.tech-statement-80 .tech-statement-80__badge-option:focus-visible {
+  outline:2px solid #035A21;
+  outline-offset:4px;
+}
+
+html body main #tech-statement-80.section-repair.tech-statement-80 .tech-statement-80__detail {
+  display:grid;
+  align-content:center;
+  gap:24px;
+  min-height:180px;
+  color:#111;
+}
+
+html body main #tech-statement-80.section-repair.tech-statement-80 .tech-statement-80__detail h3 {
+  margin:0;
+  color:#111;
+  font-size:clamp(24px, 1.945vw, 28px);
+  font-weight:700;
+  line-height:1.3;
+  letter-spacing:normal;
+}
+
+html body main #tech-statement-80.section-repair.tech-statement-80 .tech-statement-80__detail p {
+  margin:0;
+  color:#111;
+  font-size:16px;
+  line-height:1.6;
+}
+
+@media (prefers-reduced-motion:reduce) {
+  html body main #tech-statement-80.section-repair.tech-statement-80 .tech-statement-80__badge-option {
+    transition:none;
+  }
+}
