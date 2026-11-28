@@ -1,0 +1,89 @@
+/* Section 264b: section 216's circular action, overlapping the image edge. */
+#manufacturing-solutions-b[data-import-number="264b"] .body-section-123__intro {
+  height: auto;
+}
+
+#manufacturing-solutions-b[data-import-number="264b"] .body-section-123__intro > .layout-column:last-child > div {
+  padding-bottom: 105px;
+}
+
+#manufacturing-solutions-b[data-import-number="264b"] .body-section-123__intro p {
+  margin-bottom: 24px;
+}
+
+#manufacturing-solutions-b[data-import-number="264b"] .section-264b__circle {
+  position: absolute;
+  bottom: -105px;
+  z-index: 3;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 210px;
+  height: 210px;
+  max-width: 100%;
+  margin: 0;
+  padding: 24px;
+  gap: 12px;
+  border: 0;
+  border-radius: 50%;
+  background: #035a21;
+  color: #fff;
+  font: 500 16px/1.8 Manrope, sans-serif;
+  text-align: center;
+  cursor: pointer;
+}
+
+#manufacturing-solutions-b[data-import-number="264b"] .section-264b__circle::after {
+  position: absolute;
+  inset: -24px;
+  border: 12px solid transparent;
+  border-bottom-color: #c8f359;
+  border-radius: inherit;
+  transform: rotate(0deg);
+  transition: transform 500ms;
+  pointer-events: none;
+  content: "";
+}
+
+#manufacturing-solutions-b[data-import-number="264b"] .section-264b__circle > span {
+  display: block;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+
+#manufacturing-solutions-b[data-import-number="264b"] .section-264b__circle > i {
+  order: -1;
+  display: grid;
+  width: 56px;
+  height: 56px;
+  flex: 0 0 56px;
+  place-items: center;
+  border-radius: 50%;
+  background: #fff;
+  color: #035a21;
+  font-size: 20px;
+  transform: translateY(0);
+  transition: transform 500ms;
+}
+
+@media (min-width: 992px) {
+  #manufacturing-solutions-b[data-import-number="264b"] .section-264b__circle:is(:hover, :focus-visible)::after {
+    transform: rotate(-90deg);
+  }
+
+  #manufacturing-solutions-b[data-import-number="264b"] .section-264b__circle:is(:hover, :focus-visible) > i {
+    transform: translateY(-8px);
+  }
+}
+
+@media (max-width: 991.98px) {
+  #manufacturing-solutions-b[data-import-number="264b"] .body-section-123__intro h2 > span {
+    top: calc(100% + 129px);
+  }
+
+  #manufacturing-solutions-b[data-import-number="264b"] .body-section-123__hero {
+    min-height: calc(6 * 1.32 * (var(--type-h2) + 8px) + 349px);
+  }
+}

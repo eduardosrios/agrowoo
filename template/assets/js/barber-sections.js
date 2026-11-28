@@ -176,7 +176,7 @@
   }
 
   // Preserve the source carousels' card structures and cycle their existing content.
-  [['industrial:123','.body-section-123__hero']].forEach(([key,selector])=>{
+  [['industrial:123','.body-section-123__hero'],['industrial:123:b','.body-section-123__hero']].forEach(([key,selector])=>{
     const section=find(key);const track=section?.querySelector(selector);
     if(!track)return;
     const buttons=[...section.querySelectorAll('button')].filter(button=>!button.textContent.trim()&&!button.closest('.import-reference-controls'));
