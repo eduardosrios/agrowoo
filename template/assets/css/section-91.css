@@ -83,7 +83,7 @@ html body main #contact-split-91.section-repair .contact-split-91__detail {
   gap: 12px !important;
 }
 html body main #contact-split-91.section-repair .contact-split-91__detail p {
-  font-size: 14px !important;
+  font-size: 16px !important;
   line-height: 1.6 !important;
   overflow-wrap: anywhere;
 }
@@ -113,3 +113,44 @@ html body main #contact-split-91.section-repair.contact-split-91 textarea {
 @media (max-width: 700px) {
   html body main #contact-split-91.section-repair.contact-split-91 { padding-top: 144px !important; }
 }
+
+/* Email-first form and square contact details. */
+html body main #contact-split-91.section-repair.contact-split-91 :is(.contact-split-91__aside, .contact-split-91__form, .contact-split-91__details) { padding:24px !important; }
+html body main #contact-split-91.section-repair.contact-split-91 .contact-split-91__fields { grid-template-columns:minmax(0,1fr) !important; gap:24px !important; }
+@layer agrowoo-component-radius {
+  html body main #contact-split-91.section-repair.contact-split-91,
+  html body main #contact-split-91.section-repair.contact-split-91 *:not(.reference-controls, .reference-controls *) { border-radius:0 !important; }
+}
+html body main #contact-split-91.section-repair.contact-split-91 :is(p, strong, input, select, button, option) { font-size:16px !important; line-height:1.5 !important; }
+html body main #contact-split-91.section-repair.contact-split-91 .contact-split-91__detail {
+  grid-template-columns:44px minmax(0,1fr) !important;
+  column-gap:24px !important;
+  padding-bottom:24px !important;
+  margin-bottom:24px !important;
+}
+html body main #contact-split-91.section-repair.contact-split-91 .contact-split-91__detail:last-child { padding-bottom:0 !important; margin-bottom:0 !important; }
+html body main #contact-split-91.section-repair.contact-split-91 .contact-split-91__detail i {
+  width:44px !important; height:44px !important; font-size:18px !important;
+  background:#C8F359 !important; color:#035A21 !important;
+}
+html body main #contact-split-91.section-repair.contact-split-91 .contact-split-91__email-row { display:grid; grid-template-columns:minmax(0,1fr) 60px; }
+html body main #contact-split-91.section-repair.contact-split-91 .contact-split-91__email-row input { min-width:0; }
+html body main #contact-split-91.section-repair.contact-split-91 .contact-split-91__form .contact-split-91__toggle {
+  display:grid; place-items:center; width:60px !important; height:60px !important; min-height:60px !important;
+  padding:0 !important; margin:0 !important; background:#035A21 !important;
+  cursor:pointer;
+}
+html body main #contact-split-91.section-repair.contact-split-91 .contact-split-91__toggle i { margin:0 !important; transition:transform .2s ease; }
+html body main #contact-split-91.section-repair.contact-split-91 .contact-split-91__toggle[aria-expanded="true"] i { transform:rotate(180deg); }
+html body main #contact-split-91.section-repair.contact-split-91 .contact-split-91__extra-fields {
+  display:grid; gap:24px; min-width:0; padding:0; margin:0; border:0;
+}
+html body main #contact-split-91.section-repair.contact-split-91 .contact-split-91__extra-fields[hidden] { display:none !important; }
+html body main #contact-split-91.section-repair.contact-split-91 .contact-split-91__form .contact-split-91__submit {
+  justify-content:space-between !important; margin:24px 0 0 !important;
+  background:#035A21 !important; color:#fff !important;
+}
+html body main #contact-split-91.section-repair.contact-split-91 .contact-split-91__submit .ag-button__icon { background:#fff; color:#035A21; }
+html body main #contact-split-91.section-repair.contact-split-91 .contact-split-91__submit .ag-button__icon i { margin:0 !important; }
+html body main #contact-split-91.section-repair.contact-split-91 .contact-split-91__status:empty { display:none; }
+html body main #contact-split-91.section-repair.contact-split-91 .contact-split-91__form > .contact-split-91__status:not(:empty) { margin:24px 0 0 !important; }
