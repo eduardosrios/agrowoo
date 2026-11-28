@@ -1,0 +1,42 @@
+/* Full-width topic loop, with the same spacing at every sequence boundary. */
+[data-import-number="280"] > .section-container {
+  width: 100%;
+  max-width: none;
+  padding-inline: 0 !important;
+}
+[data-import-number="280"] > .section-container > .row {
+  margin: 0;
+}
+[data-import-number="280"] .section-content {
+  margin: 0;
+  padding: 0;
+}
+[data-import-number="280"] .bootstrap-row-209 {
+  display: block;
+  width: 100%;
+  margin: 0;
+  padding: 10px 0 !important;
+  overflow: hidden;
+  white-space: nowrap;
+}
+[data-import-number="280"] .topic-marquee__track {
+  display: flex;
+  flex: 0 0 auto;
+  width: max-content;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+}
+[data-import-number="280"] .topic-marquee__group {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 24px;
+  padding-right: 24px;
+}
+[data-import-number="280"] .topic-marquee__group > .bootstrap-cell {
+  flex: 0 0 auto;
+  width: auto;
+  margin: 0;
+  padding: 0;
+}
