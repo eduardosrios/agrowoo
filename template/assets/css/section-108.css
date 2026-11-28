@@ -63,3 +63,37 @@ html body main #selling-partners-108.selling-partners-108 .selling-partners-108_
     justify-self:start;
   }
 }
+
+/* Clip a sliding column while preserving the six-card, two-row composition. */
+html body main #selling-partners-108 .selling-partners-108__viewport {
+  overflow:hidden;
+  min-width:0;
+}
+html body main #selling-partners-108 .selling-partners-108__viewport .selling-partners-108__track {
+  display:flex !important;
+  flex-wrap:nowrap !important;
+  gap:24px !important;
+  width:100%;
+  margin:0 !important;
+  padding:0 !important;
+}
+html body main #selling-partners-108 .selling-partners-108__column {
+  display:grid;
+  flex:0 0 calc((100% - 48px) / 3);
+  grid-template-rows:repeat(2,minmax(94px,auto));
+  gap:24px;
+  min-width:0;
+}
+html body main #selling-partners-108 .selling-partners-108__column > * {
+  width:100% !important;
+  min-width:0;
+  margin:0 !important;
+  padding:0 !important;
+}
+html body main #selling-partners-108 .selling-partners-108__column .selling-partners-108__brand {
+  min-height:94px;
+  height:100%;
+}
+html body main #selling-partners-108 [data-partner-animating="true"] .selling-partners-108__track {
+  will-change:transform;
+}

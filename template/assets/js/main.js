@@ -97,7 +97,83 @@
     });
   });
 document.querySelectorAll('[data-support-faq]').forEach(function(faq){faq.querySelectorAll('.support-faq-100__question').forEach(function(button){button.addEventListener('click',function(){faq.querySelectorAll('.support-faq-100__item').forEach(function(item){var active=item.contains(button);var itemButton=item.querySelector('.support-faq-100__question');var icon=itemButton.querySelector('i');item.classList.toggle('is-open',active);itemButton.setAttribute('aria-expanded',String(active));icon.classList.toggle('fa-minus',active);icon.classList.toggle('fa-plus',!active);});});});});
-document.querySelectorAll('[data-partner-rail]').forEach(function(rail){var track=rail.querySelector('.selling-partners-108__track');rail.querySelectorAll('[data-partner-shift]').forEach(function(button){button.addEventListener('click',function(){var amount=button.dataset.partnerShift==='next'?1:-1;for(var step=0;step<Math.abs(amount);step+=1){if(amount>0){track.appendChild(track.firstElementChild)}else{track.insertBefore(track.lastElementChild,track.firstElementChild)}}});});});
+document.querySelectorAll('[data-partner-rail]').forEach(function (rail) {
+  const track = rail.querySelector('.selling-partners-108__track');
+  if (!track || track.children.length !== 6) return;
+  const cards = [...track.children];
+  const viewport = document.createElement('div');
+  viewport.className = 'selling-partners-108__viewport';
+  track.before(viewport);
+  viewport.append(track);
+  track.classList.remove('row', 'g-4');
+  // Each slide is one column of the existing three-column, two-row grid.
+  for (let i = 0; i < 3; i += 1) {
+    const column = document.createElement('div');
+    column.className = 'selling-partners-108__column';
+    [i, i + 3].forEach(index => {
+      cards[index].dataset.partnerIndex = String(index);
+      column.append(cards[index]);
+    });
+    track.append(column);
+  }
+  const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+  const pending = [];
+  let busy = false;
+  let motion = null;
+
+  async function rotate(direction) {
+    const previous = direction === 'previous';
+    const original = previous ? track.lastElementChild : track.firstElementChild;
+    const clone = original.cloneNode(true);
+    clone.setAttribute('aria-hidden', 'true');
+    clone.inert = true;
+    clone.querySelectorAll('img').forEach(image => image.loading = 'eager');
+    const step = original.getBoundingClientRect().width + parseFloat(getComputedStyle(track).columnGap);
+    if (previous) track.prepend(clone);
+    else track.append(clone);
+
+    motion = track.animate([
+      { transform: `translateX(${previous ? -step : 0}px)` },
+      { transform: `translateX(${previous ? 0 : -step}px)` }
+    ], {
+      duration: reducedMotion.matches ? 0 : 550,
+      easing: 'cubic-bezier(.22, .61, .36, 1)',
+      fill: 'both'
+    });
+    try { await motion.finished; } catch { /* Always settle the requested column order. */ }
+    if (previous) track.prepend(original);
+    else track.append(original);
+    clone.remove();
+    motion.cancel();
+    motion = null;
+  }
+
+  async function drain() {
+    if (busy) return;
+    busy = true;
+    viewport.setAttribute('aria-busy', 'true');
+    rail.dataset.partnerAnimating = 'true';
+    while (pending.length) await rotate(pending.shift());
+    rail.dataset.partnerAnimating = 'false';
+    viewport.removeAttribute('aria-busy');
+    busy = false;
+  }
+  rail.querySelectorAll('[data-partner-shift]').forEach(button => {
+    button.addEventListener('click', () => {
+      pending.push(button.dataset.partnerShift);
+      drain();
+    });
+  });
+  let viewportWidth = viewport.clientWidth;
+  new ResizeObserver(() => {
+    const width = viewport.clientWidth;
+    if (width !== viewportWidth) motion?.finish();
+    viewportWidth = width;
+  }).observe(viewport);
+  reducedMotion.addEventListener('change', () => {
+    if (reducedMotion.matches) motion?.finish();
+  });
+});
 document.querySelectorAll('[data-footer-primary-form]').forEach(function(form){form.addEventListener('submit',function(event){event.preventDefault();var status=form.parentElement.querySelector('.footer-section-1__status');status.textContent='You are on the list. Welcome to Agrowoo.';form.reset();});});
 document.querySelectorAll('[data-footer-secondary-form]').forEach(function(form){form.addEventListener('submit',function(event){event.preventDefault();var status=form.parentElement.querySelector('.footer-section-2__status');status.textContent='Field updates are on their way.';form.reset();});});
 var primaryNav=document.querySelector('[data-primary-nav]');
