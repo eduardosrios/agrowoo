@@ -48,3 +48,19 @@ html body main #organic-leader-103.section-repair.organic-leader-103 .organic-le
 html body main #organic-leader-103.section-repair.organic-leader-103 .organic-leader-103__contact-item {
   gap: 1.5rem !important;
 }
+
+/* Square contact surfaces with an exact Bootstrap g-4 inset. */
+@layer agrowoo-component-radius {
+  html body main #organic-leader-103.section-repair.organic-leader-103,
+  html body main #organic-leader-103.section-repair.organic-leader-103 *:not(.reference-controls, .reference-controls *) { border-radius:0 !important; }
+}
+#organic-leader-103 #organic-leader-103-contact { padding:24px !important; }
+#organic-leader-103 #organic-leader-103-contact .organic-leader-103__contact-item {
+  grid-template-columns:calc(var(--repair-unit) * 114) minmax(0,1fr) !important;
+  gap:24px !important;
+}
+#organic-leader-103 #organic-leader-103-contact .organic-leader-103__contact-item i {
+  width:calc(var(--repair-unit) * 114) !important;
+  height:calc(var(--repair-unit) * 114) !important;
+}
+#organic-leader-103 #organic-leader-103-contact .organic-leader-103__contact-item strong { margin-bottom:4px !important; }
