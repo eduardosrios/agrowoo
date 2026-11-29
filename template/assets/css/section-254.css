@@ -17,11 +17,24 @@
   align-items: center;
   gap: 1.5rem;
   margin: 0;
-  padding: 1.5rem;
+  padding: 1.5rem 0;
+  border: 0;
+  width: 100%;
 }
 
 #reveal-cta[data-import-number="254"] h2 {
   min-width: 0;
   letter-spacing: -0.02em;
   line-height: 1.2;
+}
+
+#reveal-cta[data-import-number="254"] .ag-button {
+  background: #c8f359;
+  color: #111;
+  text-transform: none;
+}
+
+#reveal-cta[data-import-number="254"] .ag-button__icon {
+  background: #fff;
+  color: #035a21;
 }
