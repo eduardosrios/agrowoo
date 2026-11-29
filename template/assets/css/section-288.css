@@ -1,0 +1,18 @@
+/* Each gallery caption keeps its description at the card's lower right. */
+@media (min-width: 992px) {
+  #section-100[data-import-number="288"] .body-section-100-gallery article > div {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 24px;
+    left: 32px;
+    right: 32px;
+    bottom: 35px;
+  }
+
+  #section-100[data-import-number="288"] .body-section-100-gallery article > div > p {
+    flex: 0 1 265px;
+    max-width: 265px;
+    margin: 0 0 0 auto;
+  }
+}
