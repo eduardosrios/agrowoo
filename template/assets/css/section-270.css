@@ -1,4 +1,9 @@
 /* Service image assets and comfortably sized detail toggles. */
+#new-moving-services[data-import-number="270"] :is(h2, h3) {
+  color: #111;
+  opacity: 1;
+}
+
 #new-moving-services[data-import-number="270"] .body-section-138__icon > img {
   width: 65px;
   height: 65px;
