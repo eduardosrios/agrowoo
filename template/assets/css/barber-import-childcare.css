@@ -5880,3 +5880,13 @@ import-body > main > section[data-import-number="212"] .learner-plans__price b {
   font-size:32px !important;
   line-height:1.4 !important;
 }
+/* Main directory symbols use the supplied image asset. */
+.program-directory:is([data-import-number="218"],[data-import-number="218b"]) .program-directory__icon::before {
+  content:none !important;
+}
+.program-directory:is([data-import-number="218"],[data-import-number="218b"]) .program-directory__icon > img {
+  display:block;
+  width:40px;
+  height:40px;
+  object-fit:contain;
+}
