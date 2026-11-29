@@ -6,6 +6,11 @@
 #section-179[data-import-number="302"] .skin-priority-179__line + .skin-priority-179__line {
   margin-top:24px !important;
 }
+@media (min-width:801px) {
+  #section-179[data-import-number="302"] .skin-priority-179__line {
+    height:6rem;
+  }
+}
 @media (max-width:800px) {
   #section-179[data-import-number="302"] .skin-priority-179__line + .skin-priority-179__line {
     margin-top:16px !important;
