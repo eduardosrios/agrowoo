@@ -10,7 +10,7 @@
   --partner-visible: 4;
   min-width: 0;
   overflow: hidden;
-  margin-right: 120px;
+  margin-right: 0;
 }
 [data-import-number="249"] .partners-slate-logos {
   display: flex;
