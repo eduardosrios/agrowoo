@@ -5947,3 +5947,36 @@ import-html import-body > main > section.safe-space[data-import-number="226"] ar
   top:-22px !important;
   border-top-color:#035a21 !important;
 }
+/* Service tabs: image icons, visible badges, and frame clearance. */
+import-html import-body > main > section.academic-path:is([data-import-number="229"], [data-import-number="230"]) .academic-tabs__label{
+  font-size:16px!important;
+  white-space:nowrap;
+}
+import-html import-body > main > section.academic-path:is([data-import-number="229"], [data-import-number="230"]) .academic-tabs__icon img{
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:contain;
+  filter:brightness(0) saturate(100%) invert(23%) sepia(87%) saturate(1061%) hue-rotate(108deg) brightness(91%) contrast(98%);
+}
+import-html import-body > main > section.academic-path:is([data-import-number="229"], [data-import-number="230"]) .academic-tabs .is-active img{
+  filter:brightness(0) invert(1);
+}
+import-html import-body > main > section.academic-path:is([data-import-number="229"], [data-import-number="230"]) .academic-subject__badge::before{
+  background:#c8f359!important;
+}
+import-html import-body > main > section.academic-path:is([data-import-number="229"], [data-import-number="230"]) .academic-subject__badge > img{
+  display:block;
+  width:48px;
+  height:48px;
+  margin:0;
+  border:0;
+  border-radius:0;
+  object-fit:contain;
+  transform:none;
+  filter:brightness(0) saturate(100%) invert(23%) sepia(87%) saturate(1061%) hue-rotate(108deg) brightness(91%) contrast(98%);
+}
+import-html import-body > main > section.academic-path[data-import-number="229"] .academic-subjects{
+  padding-top:48px!important;
+  padding-bottom:72px!important;
+}
