@@ -1,3 +1,8 @@
+#section-100[data-import-number="288"] .ag-carousel-navigation {
+  gap: 0;
+  padding: 0;
+}
+
 /* Each gallery caption keeps its description at the card's lower right. */
 @media (min-width: 992px) {
   #section-100[data-import-number="288"] .body-section-100-gallery article > div {
