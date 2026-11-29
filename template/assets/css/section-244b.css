@@ -1,4 +1,7 @@
 /* Diagonal comparison with external markers and area-dependent image zoom. */
+#transformations-244b[data-import-number="244b"] {
+  --transformation-marker-space:34px;
+}
 #transformations-244b[data-import-number="244b"] .transformation-pair {
   overflow:visible;
   cursor:ns-resize;
@@ -40,7 +43,3 @@
 }
 #transformations-244b[data-import-number="244b"] .transformation-reveal__label--before {top:-34px;left:0;}
 #transformations-244b[data-import-number="244b"] .transformation-reveal__label--after {right:0;bottom:-34px;}
-#transformations-244b[data-import-number="244b"] .transformation-actions {
-  /* Clear the external marker and the track's existing 24px offset. */
-  margin-top:82px;
-}

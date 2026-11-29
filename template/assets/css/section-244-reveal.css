@@ -1,4 +1,17 @@
 /* Image reveal stays aligned while the divider follows the pointer. */
+:is(#transformations[data-import-number="244"], #transformations-244b[data-import-number="244b"]) {
+  --transformation-spacing:var(--bs-gutter-x,1.5rem);
+  --transformation-marker-space:0px;
+}
+:is(#transformations[data-import-number="244"], #transformations-244b[data-import-number="244b"]) .transformation-tabs {
+  margin-bottom:calc(var(--transformation-spacing) + var(--transformation-marker-space));
+}
+:is(#transformations[data-import-number="244"], #transformations-244b[data-import-number="244b"]) .transformation-grid .transformation-track {
+  margin:0;
+}
+:is(#transformations[data-import-number="244"], #transformations-244b[data-import-number="244b"]) .transformation-actions {
+  margin-top:calc(var(--transformation-spacing) + var(--transformation-marker-space));
+}
 :is(#transformations[data-import-number="244"], #transformations-244b[data-import-number="244b"]) .transformation-pair {
   display:block;
   cursor:ew-resize;
