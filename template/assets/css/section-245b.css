@@ -5,7 +5,7 @@
 :is(#shop-category-245b,#shop-category-245c) .section-bootstrap-card-row {
   display:grid;
   grid-template-columns:repeat(6,168px);
-  gap:48px;
+  gap:var(--bs-gutter-x,1.5rem);
   box-sizing:border-box;
   width:max-content;
   max-width:100%;
@@ -17,6 +17,8 @@
   padding:0;
   white-space:normal;
   text-align:center;
+  transform:translateX(0);
+  transition:transform 500ms !important;
 }
 :is([data-import-number="245b"],[data-import-number="245c"]) .shop-category-circle {
   display:block;
@@ -40,11 +42,17 @@
   border-bottom-color:#c8f359;
   border-radius:50% !important;
   transform:rotate(0deg);
-  transition:transform 500ms;
+  transition:transform 500ms !important;
   pointer-events:none;
 }
 :is([data-import-number="245b"],[data-import-number="245c"]) a:is(:hover,:focus-visible) .shop-category-circle::after {
   transform:rotate(-90deg);
+}
+:is(#shop-category-245b,#shop-category-245c) .section-bootstrap-card-row > a:has(~ a:is(:hover,:focus-visible)) {
+  transform:translateX(-24px);
+}
+:is(#shop-category-245b,#shop-category-245c) .section-bootstrap-card-row > a:is(:hover,:focus-visible) ~ a {
+  transform:translateX(24px);
 }
 :is([data-import-number="245b"],[data-import-number="245c"]) .section-bootstrap-card-row > a:focus-visible {
   outline:2px solid #035a21;
@@ -59,10 +67,6 @@
 @media(max-width:479px) {
   :is(#shop-category-245b,#shop-category-245c) .section-bootstrap-card-row {grid-template-columns:168px;}
 }
-@media(prefers-reduced-motion:reduce) {
-  :is([data-import-number="245b"],[data-import-number="245c"]) .shop-category-circle::after {transition:none;}
-}
-
 /* The icon badge straddles the category image's top edge. */
 #shop-category-245c .section-bootstrap-card-row {padding-top:30px;}
 #shop-category-245c .shop-category-badge {
