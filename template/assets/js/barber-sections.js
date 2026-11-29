@@ -777,6 +777,7 @@ document.querySelectorAll('#academic-path-176, #academic-path-176b').forEach(sec
     const card = template.cloneNode(true);
     const images = card.querySelectorAll('img');
     const name = tabs[categoryIndex].textContent.trim();
+    card.removeAttribute('aria-hidden');
     images[0].src = photos[photoIndex];
     images[0].alt = `${name} example ${itemIndex + 1}, before farm support`;
     images[1].src = photos[photoIndex];
@@ -828,17 +829,103 @@ document.querySelectorAll('#academic-path-176, #academic-path-176b').forEach(sec
   }
 
   function renderCategory(index) {
+    track.querySelectorAll('.transformation-pair').forEach(card => revealResets.get(card)?.());
     const cards = cardsByCategory[index];
     track.replaceChildren(
       clone(cards[1]), clone(cards[2]), clone(cards[3]),
       ...cards,
       clone(cards[0]), clone(cards[1]), clone(cards[2])
     );
+    track.querySelectorAll('.transformation-pair').forEach(initializeReveal);
     activeCategory = index;
     current = 0;
     positionTrack(true);
     updateNavigation();
     grid.setAttribute('aria-labelledby', tabs[index].id);
+  }
+
+  const revealResets = new WeakMap();
+  function initializeReveal(card) {
+    if (revealResets.has(card)) return revealResets.get(card)();
+    const handle = card.querySelector('.bootstrap-column-content > span i');
+    if (!handle) return;
+    handle.className = 'fa-solid fa-arrows-left-right';
+    card.querySelectorAll('img').forEach(image => { image.draggable = false; });
+    card.setAttribute('role', 'slider');
+    card.setAttribute('aria-label', 'Before and after farm support image reveal');
+    card.setAttribute('aria-orientation', 'horizontal');
+    card.setAttribute('aria-valuemin', '0');
+    card.setAttribute('aria-valuemax', '100');
+    card.tabIndex = card.getAttribute('aria-hidden') === 'true' ? -1 : 0;
+    let split = 50;
+    let velocity = 0;
+    let frame = 0;
+    let lastTime = 0;
+    function draw() {
+      card.style.setProperty('--transformation-split', `${split}%`);
+      card.setAttribute('aria-valuenow', String(Math.round(split)));
+      card.setAttribute('aria-valuetext', `${Math.round(split)}% before image revealed`);
+    }
+    function stop() {
+      cancelAnimationFrame(frame);
+      frame = 0;
+      lastTime = 0;
+      velocity = 0;
+    }
+    function reset() {
+      stop();
+      split = 50;
+      draw();
+    }
+    function setSplit(value) {
+      stop();
+      split = Math.max(0, Math.min(100, value));
+      draw();
+    }
+    function spring(time) {
+      if (!card.isConnected) return stop();
+      const seconds = (lastTime ? Math.min(64, time - lastTime) : 16) / 1000;
+      lastTime = time;
+      // The same underdamped spring used by the client case reveal.
+      const damping = 3.4;
+      const stiffness = 65;
+      const frequency = Math.sqrt(stiffness - damping ** 2);
+      const displacement = split - 50;
+      const sine = Math.sin(frequency * seconds);
+      const cosine = Math.cos(frequency * seconds);
+      const decay = Math.exp(-damping * seconds);
+      split = 50 + decay * (displacement * cosine + (velocity + damping * displacement) / frequency * sine);
+      velocity = decay * (velocity * cosine - (damping * velocity + stiffness * displacement) / frequency * sine);
+      if (Math.abs(split - 50) < .02 && Math.abs(velocity) < .08) {
+        reset();
+        return;
+      }
+      draw();
+      frame = requestAnimationFrame(spring);
+    }
+    function returnToCenter() {
+      stop();
+      if (split !== 50) frame = requestAnimationFrame(spring);
+    }
+    function followPointer(event) {
+      if (event.pointerType === 'touch' && !event.buttons) return;
+      const bounds = card.getBoundingClientRect();
+      setSplit(100 * (event.clientX - bounds.left) / bounds.width);
+    }
+    card.addEventListener('pointermove', followPointer, { passive:true });
+    card.addEventListener('pointerdown', event => {
+      if (event.button === 0) followPointer(event);
+    });
+    card.addEventListener('pointerleave', returnToCenter);
+    card.addEventListener('pointercancel', returnToCenter);
+    card.addEventListener('blur', returnToCenter);
+    card.addEventListener('keydown', event => {
+      if (!['ArrowLeft', 'ArrowRight', 'Home', 'End'].includes(event.key)) return;
+      event.preventDefault();
+      setSplit(event.key === 'Home' ? 0 : event.key === 'End' ? 100 : split + (event.key === 'ArrowRight' ? 5 : -5));
+    });
+    revealResets.set(card, reset);
+    reset();
   }
 
   function selectCategory(index, instant = false) {
