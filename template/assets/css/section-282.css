@@ -15,6 +15,9 @@
 #section-3[data-import-number="282"] :is(.body-section-03-main-card, .body-section-03-side-card) > .column-inner {
   background: #fff;
 }
+#section-3[data-import-number="282"] .body-section-03-main-card > .column-inner {
+  background: #eee;
+}
 #section-3[data-import-number="282"] :is(.body-section-03-main-card, .body-section-03-side-card) {
   background: #fff;
 }
