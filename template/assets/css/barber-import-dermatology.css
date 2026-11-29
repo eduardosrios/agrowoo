@@ -369,7 +369,7 @@ a{color:inherit;text-decoration:none;}
 .personalized-treatments-section__cards h3{position:absolute;top:var(--bs-gutter-y, 1.5rem);left:var(--bs-gutter-x, 1.5rem);margin:0px;font:400 1.1rem Manrope, sans-serif;letter-spacing:-0.05em;}
 .personalized-treatments-section__cards article > .bootstrap-column-content > div{position:absolute;right:0px;bottom:0px;left:0px;display:flex;justify-content:space-between;min-height:6rem;border-top:1px solid rgba(255,255,255,0.55);background:rgba(3,90,33,0.17);}
 .personalized-treatments-section__cards span{flex:1 1 0%;min-width:0;padding:var(--bs-gutter-y, 1.5rem) var(--bs-gutter-x, 1.5rem);}
-.personalized-treatments-section__cards h4{margin:0px 0px var(--bs-gutter-y, 1.5rem);font:600 20px / 1.35 Manrope, sans-serif;letter-spacing:0;}
+.personalized-treatments-section__cards h4{margin:0px 0px 0.5rem;font:600 20px / 1.35 Manrope, sans-serif;letter-spacing:0;}
 .personalized-treatments-section__cards p{max-width:17rem;margin:0px;color:rgba(255,255,255,0.72);font:400 1rem / 1.45 Manrope, sans-serif;}
 .personalized-treatments-section__cards strong{display:flex;align-items:center;gap:0.35rem;min-width:8.7rem;border-left:1px solid rgba(255,255,255,0.55);padding:1rem 1.35rem;font:400 clamp(3rem, 4.5vw, 5.4rem) Manrope, sans-serif;letter-spacing:-0.1em;}
 @media (max-width: 800px){
@@ -413,7 +413,7 @@ a{color:inherit;text-decoration:none;}
 .personalized-treatments-section__cards{grid-template-columns:minmax(0px, 1fr);}
 }
 .personalized-treatments-section__cards p{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;}
-.personalized-treatments-section__cards strong.personalized-treatments-section__icon{justify-content:center;padding:var(--bs-gutter-y, 1.5rem) var(--bs-gutter-x, 1.5rem);}
+.personalized-treatments-section__cards strong.personalized-treatments-section__icon{box-sizing:border-box;flex:0 0 8rem;align-self:center;justify-content:center;width:8rem;min-width:0;height:8rem;padding:var(--bs-gutter-y, 1.5rem) var(--bs-gutter-x, 1.5rem);}
 .personalized-treatments-section__cards strong.personalized-treatments-section__icon :is(img,i:where(.imported-asset-icon)){display:block;flex:0 0 auto;width:4.5rem;height:4.5rem;object-fit:contain;filter:brightness(0) invert(1);}
 .shop-category-section{overflow:hidden;background:#ffffff;color:#111;padding:4.78rem 1rem 4rem;text-align:center;}
 .shop-category-section h2{margin:0px 0px 2.12rem;font:600 2.3rem / 1 Manrope, sans-serif;letter-spacing:-0.07em;}
