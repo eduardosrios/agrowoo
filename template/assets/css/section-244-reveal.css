@@ -1,42 +1,42 @@
 /* Image reveal stays aligned while the divider follows the pointer. */
-#transformations[data-import-number="244"] .transformation-pair {
+:is(#transformations[data-import-number="244"], #transformations-244b[data-import-number="244b"]) .transformation-pair {
   display:block;
   cursor:ew-resize;
   touch-action:pan-y;
   user-select:none;
 }
-#transformations[data-import-number="244"] .transformation-pair > .bootstrap-column-content {
+:is(#transformations[data-import-number="244"], #transformations-244b[data-import-number="244b"]) .transformation-pair > .bootstrap-column-content {
   position:relative;
   display:block;
   width:100%;
   height:100%;
 }
-#transformations[data-import-number="244"] .transformation-pair :is(.transformation-before,.transformation-after) {
+:is(#transformations[data-import-number="244"], #transformations-244b[data-import-number="244b"]) .transformation-pair :is(.transformation-before,.transformation-after) {
   position:absolute;
   inset:0;
   width:100%;
   height:100%;
   pointer-events:none;
 }
-#transformations[data-import-number="244"] .transformation-pair .transformation-before {
+:is(#transformations[data-import-number="244"], #transformations-244b[data-import-number="244b"]) .transformation-pair .transformation-before {
   z-index:1;
   clip-path:inset(0 calc(100% - var(--transformation-split,50%)) 0 0);
   transition:none !important;
 }
-#transformations[data-import-number="244"] .transformation-pair :is(.transformation-before,.transformation-after) img {
+:is(#transformations[data-import-number="244"], #transformations-244b[data-import-number="244b"]) .transformation-pair :is(.transformation-before,.transformation-after) img {
   width:100%;
   height:100%;
   margin:0;
   pointer-events:none;
   -webkit-user-drag:none;
 }
-#transformations[data-import-number="244"] .transformation-pair > .bootstrap-column-content > span {
+:is(#transformations[data-import-number="244"], #transformations-244b[data-import-number="244b"]) .transformation-pair > .bootstrap-column-content > span {
   z-index:2;
   left:var(--transformation-split,50%);
   pointer-events:none;
   transition:none !important;
 }
-#transformations[data-import-number="244"] .transformation-pair > .bootstrap-column-content > span i {
+:is(#transformations[data-import-number="244"], #transformations-244b[data-import-number="244b"]) .transformation-pair > .bootstrap-column-content > span i {
   box-sizing:border-box;
   width:48px;
   height:48px;
@@ -46,7 +46,7 @@
   color:#fff;
   font-size:18px;
 }
-#transformations[data-import-number="244"] .transformation-pair:focus-visible {
+:is(#transformations[data-import-number="244"], #transformations-244b[data-import-number="244b"]) .transformation-pair:focus-visible {
   outline:3px solid #035a21;
   outline-offset:4px;
 }

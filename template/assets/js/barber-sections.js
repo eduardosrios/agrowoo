@@ -752,8 +752,9 @@ document.querySelectorAll('#academic-path-176, #academic-path-176b').forEach(sec
 
   // Transformation category fades and bounded carousel transitions.
   initializeMotion('dermatology', document => {
-(() => {
-  const section = document.querySelector('#transformations');
+document.querySelectorAll('#transformations, #transformations-244b').forEach(section => {
+  const diagonal = section.dataset.importNumber === '244b';
+  const idSuffix = diagonal ? '-244b' : '';
   const grid = section?.querySelector('.transformation-grid');
   const tabs = [...section?.querySelectorAll('.transformation-tabs [role="tab"]') || []];
   const previous = section?.querySelector('[aria-label="Previous transformation"]');
@@ -792,7 +793,7 @@ document.querySelectorAll('#academic-path-176, #academic-path-176b').forEach(sec
   grid.replaceChildren(track);
   grid.classList.add('is-ready');
   section.classList.add('is-carousel-ready');
-  grid.id = 'transformation-results';
+  grid.id = `transformation-results${idSuffix}`;
   grid.setAttribute('role', 'tabpanel');
   let activeCategory = 0;
   let current = 0;
@@ -829,7 +830,10 @@ document.querySelectorAll('#academic-path-176, #academic-path-176b').forEach(sec
   }
 
   function renderCategory(index) {
-    track.querySelectorAll('.transformation-pair').forEach(card => revealResets.get(card)?.());
+    track.querySelectorAll('.transformation-pair').forEach(card => {
+      revealResets.get(card)?.();
+      revealSizes?.unobserve(card);
+    });
     const cards = cardsByCategory[index];
     track.replaceChildren(
       clone(cards[1]), clone(cards[2]), clone(cards[3]),
@@ -845,8 +849,117 @@ document.querySelectorAll('#academic-path-176, #academic-path-176b').forEach(sec
   }
 
   const revealResets = new WeakMap();
+  const revealSizes = diagonal ? new ResizeObserver(entries => entries.forEach(({ target, contentRect }) => {
+    const { width, height } = contentRect;
+    target.style.setProperty('--transformation-diagonal-length', `${Math.hypot(width, height)}px`);
+    target.style.setProperty('--transformation-diagonal-angle', `${-Math.atan2(height, width)}rad`);
+  })) : null;
+
+  function initializeDiagonalReveal(card) {
+    const handle = card.querySelector('.bootstrap-column-content > span i');
+    if (!handle) return;
+    handle.className = 'fa-solid fa-arrows-up-down';
+    card.querySelectorAll('img').forEach(image => { image.draggable = false; });
+    if (!card.querySelector('.transformation-reveal__label')) {
+      ['Before', 'After'].forEach(text => {
+        const label = document.createElement('span');
+        label.className = `transformation-reveal__label transformation-reveal__label--${text.toLowerCase()}`;
+        label.textContent = text;
+        card.append(label);
+      });
+    }
+    card.setAttribute('role', 'slider');
+    card.setAttribute('aria-label', 'Before and after farm support diagonal image reveal');
+    card.setAttribute('aria-orientation', 'vertical');
+    card.setAttribute('aria-valuemin', '0');
+    card.setAttribute('aria-valuemax', '100');
+    card.tabIndex = card.getAttribute('aria-hidden') === 'true' ? -1 : 0;
+    let split = 50;
+    let target = 50;
+    let velocity = 0;
+    let frame = 0;
+    let lastTime = 0;
+    let elastic = false;
+    function draw() {
+      card.style.setProperty('--transformation-split', `${split}%`);
+      const diagonalShare = split / 100;
+      const beforeShare = diagonalShare <= .5
+        ? .5 * (diagonalShare + .5) ** 2
+        : 1 - .5 * (1.5 - diagonalShare) ** 2;
+      card.style.setProperty('--transformation-before-scale', String(1 + .08 * beforeShare));
+      card.style.setProperty('--transformation-after-scale', String(1 + .08 * (1 - beforeShare)));
+      const value = Math.round((150 - split) / 2);
+      card.setAttribute('aria-valuenow', String(value));
+      card.setAttribute('aria-valuetext', `${value}% after image revealed`);
+    }
+    function reset() {
+      cancelAnimationFrame(frame);
+      frame = 0;
+      lastTime = 0;
+      velocity = 0;
+      split = target = 50;
+      elastic = false;
+      draw();
+    }
+    function tick(time) {
+      if (!card.isConnected) return reset();
+      const elapsed = lastTime ? Math.min(64, time - lastTime) : 16;
+      lastTime = time;
+      if (reducedMotion.matches && !elastic) {
+        split = target;
+        velocity = 0;
+      } else if (elastic) {
+        const seconds = elapsed / 1000;
+        const damping = 3.4;
+        const stiffness = 65;
+        const frequency = Math.sqrt(stiffness - damping ** 2);
+        const displacement = split - target;
+        const sine = Math.sin(frequency * seconds);
+        const cosine = Math.cos(frequency * seconds);
+        const decay = Math.exp(-damping * seconds);
+        split = target + decay * (displacement * cosine + (velocity + damping * displacement) / frequency * sine);
+        velocity = decay * (velocity * cosine - (damping * velocity + stiffness * displacement) / frequency * sine);
+      } else {
+        split += (target - split) * (1 - Math.exp(-elapsed / 95));
+      }
+      if (Math.abs(target - split) < .02 && (!elastic || Math.abs(velocity) < .08)) {
+        split = target;
+        velocity = 0;
+      }
+      draw();
+      if (split !== target || velocity !== 0) frame = requestAnimationFrame(tick);
+      else { frame = 0; lastTime = 0; }
+    }
+    function revealTo(value, springReturn = false) {
+      elastic = springReturn;
+      velocity = 0;
+      target = Math.max(-50, Math.min(150, value));
+      if (reducedMotion.matches && !elastic) { split = target; draw(); }
+      else if (!frame) frame = requestAnimationFrame(tick);
+    }
+    function followPointer(event) {
+      if (event.pointerType === 'touch') return;
+      const bounds = card.getBoundingClientRect();
+      revealTo(150 - 200 * (event.clientY - bounds.top) / bounds.height);
+    }
+    card.addEventListener('pointermove', followPointer, { passive:true });
+    card.addEventListener('pointerdown', event => { if (event.button === 0) followPointer(event); });
+    card.addEventListener('pointerleave', event => { if (event.pointerType !== 'touch') revealTo(50, true); });
+    card.addEventListener('pointercancel', () => revealTo(50, true));
+    card.addEventListener('blur', () => revealTo(50, true));
+    card.addEventListener('keydown', event => {
+      if (!['ArrowUp', 'ArrowDown', 'Home', 'End'].includes(event.key)) return;
+      event.preventDefault();
+      revealTo(event.key === 'Home' ? 150 : event.key === 'End' ? -50 : target + (event.key === 'ArrowUp' ? 10 : -10));
+    });
+    revealResets.set(card, reset);
+    reset();
+  }
+
   function initializeReveal(card) {
+    revealSizes?.observe(card);
     if (revealResets.has(card)) return revealResets.get(card)();
+    if (diagonal) return initializeDiagonalReveal(card);
     const handle = card.querySelector('.bootstrap-column-content > span i');
     if (!handle) return;
     handle.className = 'fa-solid fa-arrows-left-right';
@@ -984,7 +1097,7 @@ document.querySelectorAll('#academic-path-176, #academic-path-176b').forEach(sec
   }
 
   tabs.forEach((tab, index) => {
-    tab.id = `transformation-tab-${index}`;
+    tab.id = `transformation-tab-${index}${idSuffix}`;
     tab.setAttribute('aria-controls', grid.id);
     tab.addEventListener('click', () => selectCategory(index));
     tab.addEventListener('keydown', event => {
@@ -1006,7 +1119,7 @@ document.querySelectorAll('#academic-path-176, #academic-path-176b').forEach(sec
     }
   });
   selectCategory(0, true);
-})();
+});
   });
 
   // Travelling testimonial identities and sequenced quote fades.
