@@ -793,9 +793,9 @@ import-html import-body > main > section.learning-connections[data-reference-sec
 import-html import-body > main > section.learning-connections[data-reference-section="39"] .learning-connections__stories > .bootstrap-column:has(article:is(:hover, :focus-within)){z-index:2;}
 import-html import-body > main > section.learning-connections[data-reference-section="39"]{padding-left:0px;padding-right:0px;}
 import-html import-body > main > section.learning-connections[data-reference-section="39"] .learning-connections__superstars{max-width:none;}
-import-html import-body > main > section.learning-connections[data-reference-section="39"] .learning-connections__stories article{background:var(--story-background, #f6f7f6);color:var(--story-color, #035a21);transition:background-color 450ms, color 450ms;}
+import-html import-body > main > section.learning-connections[data-reference-section="39"] .learning-connections__stories article{background:var(--story-background, #eee);color:var(--story-color, #035a21);transition:background-color 450ms, color 450ms;}
 import-html import-body > main > section.learning-connections[data-reference-section="39"] .learning-connections__stories > .bootstrap-column:first-child{--story-background:#035a21;--story-color:#ffffff;}
-import-html import-body > main > section.learning-connections[data-reference-section="39"] .learning-connections__stories:has(> .bootstrap-column:nth-child(2) article:is(:hover, :focus-within)) > .bootstrap-column:first-child{--story-background:#f6f7f6;--story-color:#035a21;}
+import-html import-body > main > section.learning-connections[data-reference-section="39"] .learning-connections__stories:has(> .bootstrap-column:nth-child(2) article:is(:hover, :focus-within)) > .bootstrap-column:first-child{--story-background:#eee;--story-color:#035a21;}
 import-html import-body > main > section.learning-connections[data-reference-section="39"] .learning-connections__stories > .bootstrap-column:nth-child(2):has(article:is(:hover, :focus-within)){--story-background:#035a21;--story-color:#ffffff;}
 import-html import-body > main > section.learning-connections[data-reference-section="39"] .learning-connections__stories article :is(h2, a){color:inherit;transition:none;}
 import-html import-body > main > section.learning-connections[data-reference-section="39"] .learning-connections__stories a.stretched-link{position:static;}
@@ -1657,7 +1657,7 @@ import-body > main > section.restored-section.learning-connections{padding-left:
 .learning-connections__superstars header{display:flex;margin-bottom:50px;align-items:center;justify-content:space-between;gap:30px;}
 .learning-connections__superstars h2{margin:0px;font-size:clamp(2rem, 3.5vw, 3.6rem);font-weight:800;}
 .learning-connections__superstars header a{flex:0 0 auto;padding:12px 22px;border-radius:999px;background:#035a21;color:#ffffff;}
-.learning-connections.restored-section .learning-connections__stories article{background:#f6f7f6;}
+.learning-connections.restored-section .learning-connections__stories article{background:#eee;}
 .learning-connections__ebook{position:relative;width:min(340px,100%);margin-top:28px;}
 .learning-connections__ebook label{display:block;margin-bottom:16px;color:#035a21;}
 .learning-connections__ebook-field{position:relative;}
