@@ -58,7 +58,8 @@
   .ag-carousel-navigation > button:disabled {cursor:default;}
   .ag-carousel-navigation > button:focus-visible {outline:2px solid #035a21;outline-offset:3px;}
   @media(prefers-reduced-motion:reduce) {
-    .ag-carousel-navigation > button {transition:none;}
+    /* Keep the requested hover resizing; omit the secondary color transitions. */
+    .ag-carousel-navigation > button {transition:width .36s cubic-bezier(.22,1,.36,1) !important;}
   }
 }
 [data-import-number="244"] .transformation-actions {flex-wrap:wrap;gap:24px;}

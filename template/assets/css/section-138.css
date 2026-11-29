@@ -69,5 +69,6 @@ html body main .projects-carousel-138 .projects-carousel-138__controls button:fo
   outline-offset:3px;
 }
 @media(prefers-reduced-motion:reduce) {
-  html body main .projects-carousel-138 .projects-carousel-138__controls button { transition:none; }
+  /* Keep the requested hover resizing; omit the secondary color transitions. */
+  html body main .projects-carousel-138 .projects-carousel-138__controls button { transition:width .36s cubic-bezier(.22,1,.36,1) !important; }
 }
