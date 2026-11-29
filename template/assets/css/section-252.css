@@ -12,6 +12,12 @@
   line-height: 1.2;
 }
 
+#results-mosaic-176[data-import-number="252"] .results-mosaic-176__header-aside {
+  width: 23rem;
+  flex-basis: 23rem;
+  text-align: right;
+}
+
 #results-mosaic-176[data-import-number="252"] .results-mosaic-176__header-aside p,
 #results-mosaic-176[data-import-number="252"] .results-mosaic-176__copy p {
   line-height: 1.8;
