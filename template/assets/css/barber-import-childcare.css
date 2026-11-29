@@ -5890,3 +5890,60 @@ import-body > main > section[data-import-number="212"] .learner-plans__price b {
   height:40px;
   object-fit:contain;
 }
+/* Persistent benefit selection: lime neighbors and one green current card. */
+import-html import-body > main > section.safe-space[data-import-number="226"] .safe-space__grid article > :is(i.card-image-mask,.safe-space__more) {
+  --benefit-badge-color:#c8f359 !important;
+  color:#035a21 !important;
+}
+import-html import-body > main > section.safe-space[data-import-number="226"] .safe-space__grid article.is-current > :is(i.card-image-mask,.safe-space__more) {
+  --benefit-badge-color:#035a21 !important;
+  color:#fff !important;
+}
+import-html import-body > main > section.safe-space[data-import-number="226"] .safe-space__grid article > i.card-image-mask {
+  display:grid;
+  place-items:center;
+}
+import-html import-body > main > section.safe-space[data-import-number="226"] .safe-space__grid article > i.card-image-mask::before {
+  content:none !important;
+}
+import-html import-body > main > section.safe-space[data-import-number="226"] .safe-space__grid article > i.card-image-mask > img {
+  width:48px;
+  height:48px;
+  margin:0;
+  border:0;
+  border-radius:0;
+  object-fit:contain;
+  transform:none;
+  filter:brightness(0) saturate(100%) invert(24%) sepia(71%) saturate(1016%) hue-rotate(103deg) brightness(88%) contrast(102%);
+  transition:filter 550ms ease;
+}
+import-html import-body > main > section.safe-space[data-import-number="226"] .safe-space__grid article.is-current > i.card-image-mask > img {
+  filter:brightness(0) invert(1);
+}
+import-html import-body > main > section.safe-space[data-import-number="226"] .safe-space__grid article > i.card-image-mask::after,
+import-html import-body > main > section.safe-space[data-import-number="226"] .safe-space__more {
+  transition:background-color 550ms ease,color 550ms ease;
+}
+import-html import-body > main > section.safe-space[data-import-number="226"] .safe-space__photo-pair > img:first-child {
+  transform:translate(-12px,-16px) !important;
+  transition:transform 550ms cubic-bezier(.22,.61,.36,1);
+}
+import-html import-body > main > section.safe-space[data-import-number="226"] .safe-space__photo-pair > img:last-child {
+  transform:translate(12px,16px) !important;
+  transition:transform 550ms cubic-bezier(.22,.61,.36,1);
+}
+import-html import-body > main > section.safe-space[data-import-number="226"] article.is-current .safe-space__photo-pair > img:first-child {
+  transform:translate(-12px,16px) !important;
+}
+import-html import-body > main > section.safe-space[data-import-number="226"] article.is-current .safe-space__photo-pair > img:last-child {
+  transform:translate(12px,-16px) !important;
+}
+import-html import-body > main > section.safe-space[data-import-number="226"] .safe-space__photo-pair::after {
+  top:10px !important;
+  border-top-color:#c8f359 !important;
+  transition:top 550ms cubic-bezier(.22,.61,.36,1),border-top-color 550ms ease;
+}
+import-html import-body > main > section.safe-space[data-import-number="226"] article.is-current .safe-space__photo-pair::after {
+  top:-22px !important;
+  border-top-color:#035a21 !important;
+}
