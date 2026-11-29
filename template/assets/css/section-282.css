@@ -10,7 +10,7 @@
 }
 #section-3[data-import-number="282"] .section-3-control:is(:hover, :focus-visible) {
   background: #c8f359;
-  color: #035a21;
+  color: #111;
 }
 #section-3[data-import-number="282"] :is(.body-section-03-main-card, .body-section-03-side-card) > .column-inner {
   background: #fff;

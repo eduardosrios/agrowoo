@@ -22,7 +22,10 @@
   border-radius: 0;
 }
 
-#membership-inner-circle[data-import-number="307"] header > p,
+#membership-inner-circle[data-import-number="307"] header > p {
+  color: #fff !important;
+}
+
 #membership-inner-circle[data-import-number="307"] h3 {
   color: #c8f359 !important;
 }
@@ -42,5 +45,5 @@
 #membership-inner-circle[data-import-number="307"] article > button.ag-button--filled {
   background: #c8f359;
   border-color: #c8f359;
-  color: #035a21;
+  color: #111;
 }

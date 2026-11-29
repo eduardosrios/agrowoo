@@ -1,11 +1,11 @@
 /* Light service cards keep the photographic header and schedule in white. */
 [data-import-number="279"] .body-section-181-cards article {
   background:#fff;
-  color:#035a21;
+  color:#111;
 }
 
 [data-import-number="279"] .body-section-181-cards :is(h3,p) {
-  color:#035a21;
+  color:#111;
 }
 
 [data-import-number="279"] .body-section-181-cards .section-181-action {
@@ -14,5 +14,5 @@
   --hospmed-button-icon-background:#035a21;
   --hospmed-button-icon-color:#fff;
   background:#c8f359;
-  color:#035a21;
+  color:#111;
 }

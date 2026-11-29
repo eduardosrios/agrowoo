@@ -1,5 +1,5 @@
 /* Isolated imported layouts; Agrowoo typography, palette, and existing assets. */
-:host{display:block;min-width:0;max-width:100%;font-family:"Manrope",sans-serif;color:#035a21;background:#fff;line-height:1.6;text-align:left;--bs-font-sans-serif:"Manrope",sans-serif}import-html,import-body{display:block;min-width:0;margin:0;padding:0}
+:host{display:block;min-width:0;max-width:100%;font-family:"Manrope",sans-serif;color:#111;background:#fff;line-height:1.6;text-align:left;--bs-font-sans-serif:"Manrope",sans-serif}import-html,import-body{display:block;min-width:0;margin:0;padding:0}
 *, ::after, ::before{box-sizing:border-box;}
 @media (prefers-reduced-motion: no-preference){
 :is(import-html,:root){;}
@@ -84,10 +84,10 @@ select{overflow-wrap:normal;}
 .align-items-end{align-items:flex-end!important;}
 .mx-0{margin-right:0px!important;margin-left:0px!important;}
 :is(import-html,:root){--bs-font-sans-serif:"Manrope", sans-serif;--bs-font-monospace:"Manrope", sans-serif;--barbwoo-green:#035a21;--barbwoo-orange:#035a21;--barbwoo-yellow:#035a21;--barbwoo-ink:#035a21;--barbwoo-paper:#ffffff;}
-.barbwoo-tips-row{align-items:center;padding:88px 100px 72px;background:#ffffff;color:#035a21;overflow:hidden;}
+.barbwoo-tips-row{align-items:center;padding:88px 100px 72px;background:#ffffff;color:#111;overflow:hidden;}
 .barbwoo-tips-row h2{justify-self:center;writing-mode:vertical-rl;font-family:"Manrope", sans-serif;font-size:3.65rem;font-weight:700;letter-spacing:0.02em;line-height:1;}
 :where(.barbwoo-column-shell):has(> :where(.barbwoo-column-content) > :is(.barbwoo-tips-row h2)){margin-top:0px;margin-bottom:0px;transform:translateX(-40px) rotate(180deg);}
-.barbwoo-tips-row h2 span{color:#035a21;}
+.barbwoo-tips-row h2 span{color:#111;}
 .barbwoo-tips-row :where(.barbwoo-native-column) article:where(:where(.barbwoo-native-column) > article, :where(.barbwoo-native-column) > .barbwoo-column-content > article, :where(.barbwoo-native-column) > .barbwoo-column-shell > .barbwoo-column-content > article){position:relative;height:420px;background:#035a21;}
 .barbwoo-tips-row :where(.barbwoo-native-column) article:where(:where(.barbwoo-native-column) > article, :where(.barbwoo-native-column) > .barbwoo-column-content > article, :where(.barbwoo-native-column) > .barbwoo-column-shell > .barbwoo-column-content > article) :is(img,i:where(.imported-asset-icon)):where(article > :is(img,i:where(.imported-asset-icon)), article > .barbwoo-column-content > :is(img,i:where(.imported-asset-icon)), article > .barbwoo-column-shell > .barbwoo-column-content > :is(img,i:where(.imported-asset-icon))){position:absolute;top:0px;left:20px;width:370px;height:395px;object-fit:cover;filter:brightness(0.55);}
 .barbwoo-tips-row :where(.barbwoo-native-column) article:where(:where(.barbwoo-native-column) > article, :where(.barbwoo-native-column) > .barbwoo-column-content > article, :where(.barbwoo-native-column) > .barbwoo-column-shell > .barbwoo-column-content > article) div:not(:where(.barbwoo-column-content, .barbwoo-column-shell)):where(article > div:not(:where(.barbwoo-column-content, .barbwoo-column-shell)), article > .barbwoo-column-content > div:not(:where(.barbwoo-column-content, .barbwoo-column-shell)), article > .barbwoo-column-shell > .barbwoo-column-content > div:not(:where(.barbwoo-column-content, .barbwoo-column-shell))){position:absolute;z-index:1;right:-10px;bottom:61px;left:40px;color:#ffffff;}
@@ -115,13 +115,13 @@ select{overflow-wrap:normal;}
 }
 :where(.barbwoo-native-column) :not(:where(.barbwoo-column-content, .barbwoo-column-shell)):where(:where(.barbwoo-native-column) > :not(:where(.barbwoo-column-content, .barbwoo-column-shell)), :where(.barbwoo-native-column) > .barbwoo-column-content > :not(:where(.barbwoo-column-content, .barbwoo-column-shell)), :where(.barbwoo-native-column) > .barbwoo-column-shell > .barbwoo-column-content > :not(:where(.barbwoo-column-content, .barbwoo-column-shell))){box-sizing:border-box;}
 import-html{;}
-import-body{margin:0px;color:var(--barbwoo-ink);font-family:"Manrope", sans-serif;letter-spacing:0.02em;background:var(--barbwoo-paper);}
+import-body{margin:0px;color:#111;font-family:"Manrope", sans-serif;letter-spacing:0.02em;background:var(--barbwoo-paper);}
 import-body *{letter-spacing:0.02em;}
 import-body, import-body :where(:not(i, svg, svg *)){line-height:1.8!important;}
 import-body :where(h1, h1 *){line-height:1.1!important;}
 import-body :where(h2, h2 *){line-height:1.2!important;}
 import-body :where(h3, h3 *){line-height:1.3!important;}
-.barbwoo-manifesto{position:relative;min-height:650px;overflow:hidden;padding:clamp(65px, 8vw, 126px) max(28px, 7.5vw);background:#035a21;color:#035a21;}
+.barbwoo-manifesto{position:relative;min-height:650px;overflow:hidden;padding:clamp(65px, 8vw, 126px) max(28px, 7.5vw);background:#035a21;color:#111;}
 .barbwoo-value-row{padding:clamp(80px, 10vw, 158px) max(24px, 9vw);background:#035a21;color:#ffffff;}
 .barbwoo-value-row :where(.barbwoo-native-column) article:where(:where(.barbwoo-native-column) > article, :where(.barbwoo-native-column) > .barbwoo-column-content > article, :where(.barbwoo-native-column) > .barbwoo-column-shell > .barbwoo-column-content > article) i:where(article > i, article > .barbwoo-column-content > i, article > .barbwoo-column-shell > .barbwoo-column-content > i){display:grid;width:105px;height:105px;place-items:center;margin-bottom:34px;border-radius:50%;background:#035a21;font-size:2.4rem;}
 .barbwoo-value-row h2{margin:0px;font-family:"Manrope", sans-serif;font-size:clamp(1.5rem, 2vw, 2.35rem);font-weight:400;letter-spacing:0.02em;line-height:1.2;text-transform:uppercase;}
@@ -136,18 +136,18 @@ import-body :where(h3, h3 *){line-height:1.3!important;}
 .barbwoo-service-panels a{display:inline-flex;align-items:center;margin-top:23px;padding:17px 25px;border:1px solid #ffffff;color:#ffffff;font-weight:700;text-decoration:none;}
 .barbwoo-appointment-form{min-height:550px;}
 .barbwoo-appointment-form aside{padding:88px max(8%, 70px);background:linear-gradient(90deg, rgba(3,90,33,0.83), rgba(3,90,33,0.74)), url("../images/hand-wheat-unsplash.webp") center center / cover;color:#ffffff;}
-.barbwoo-appointment-form aside p:is(:first-child:not(:where(.barbwoo-column-component)), :where(.barbwoo-column-shell:first-child > .barbwoo-column-content > .barbwoo-column-component)):where(aside > p:is(:first-child:not(:where(.barbwoo-column-component)), :where(.barbwoo-column-shell:first-child > .barbwoo-column-content > .barbwoo-column-component)), aside > .barbwoo-column-content > p:is(:first-child:not(:where(.barbwoo-column-component)), :where(.barbwoo-column-shell:first-child > .barbwoo-column-content > .barbwoo-column-component)), aside > .barbwoo-column-shell > .barbwoo-column-content > p:is(:first-child:not(:where(.barbwoo-column-component)), :where(.barbwoo-column-shell:first-child > .barbwoo-column-content > .barbwoo-column-component))){margin:0px 0px 20px;color:#035a21;font-family:"Manrope", sans-serif;font-size:1.45rem;}
+.barbwoo-appointment-form aside p:is(:first-child:not(:where(.barbwoo-column-component)), :where(.barbwoo-column-shell:first-child > .barbwoo-column-content > .barbwoo-column-component)):where(aside > p:is(:first-child:not(:where(.barbwoo-column-component)), :where(.barbwoo-column-shell:first-child > .barbwoo-column-content > .barbwoo-column-component)), aside > .barbwoo-column-content > p:is(:first-child:not(:where(.barbwoo-column-component)), :where(.barbwoo-column-shell:first-child > .barbwoo-column-content > .barbwoo-column-component)), aside > .barbwoo-column-shell > .barbwoo-column-content > p:is(:first-child:not(:where(.barbwoo-column-component)), :where(.barbwoo-column-shell:first-child > .barbwoo-column-content > .barbwoo-column-component))){margin:0px 0px 20px;color:#111;font-family:"Manrope", sans-serif;font-size:1.45rem;}
 .barbwoo-appointment-form aside h2, .barbwoo-appointment-form form h2{margin:0px;font-family:"Manrope", sans-serif;font-size:clamp(2.4rem, 3.8vw, 4.15rem);line-height:1.12;}
 .barbwoo-appointment-form aside span{display:block;width:46px;height:2px;margin:37px 0px;background:#035a21;}
 .barbwoo-appointment-form aside p:is(:last-child:not(:where(.barbwoo-column-component)), :where(.barbwoo-column-shell:last-child > .barbwoo-column-content > .barbwoo-column-component)):where(aside > p:is(:last-child:not(:where(.barbwoo-column-component)), :where(.barbwoo-column-shell:last-child > .barbwoo-column-content > .barbwoo-column-component)), aside > .barbwoo-column-content > p:is(:last-child:not(:where(.barbwoo-column-component)), :where(.barbwoo-column-shell:last-child > .barbwoo-column-content > .barbwoo-column-component)), aside > .barbwoo-column-shell > .barbwoo-column-content > p:is(:last-child:not(:where(.barbwoo-column-component)), :where(.barbwoo-column-shell:last-child > .barbwoo-column-content > .barbwoo-column-component))){max-width:430px;font-size:1.05rem;line-height:1.65;}
-.barbwoo-appointment-form form{padding:78px 13%;background:#ffffff;color:#035a21;}
+.barbwoo-appointment-form form{padding:78px 13%;background:#ffffff;color:#111;}
 .barbwoo-appointment-form form h2{font-size:clamp(2.2rem, 3.3vw, 3.8rem);}
 .barbwoo-appointment-form__fields{;}
-.barbwoo-appointment-form input, .barbwoo-appointment-form select{width:100%;height:56px;padding:0px 15px;border:1px solid #ffffff;border-radius:0px;background:#ffffff;color:#035a21;font:inherit;}
+.barbwoo-appointment-form input, .barbwoo-appointment-form select{width:100%;height:56px;padding:0px 15px;border:1px solid #ffffff;border-radius:0px;background:#ffffff;color:#111;font:inherit;}
 .barbwoo-appointment-form button{border:0px;border-radius:0px;padding:19px 24px;background:#035a21;color:#ffffff;font-size:1rem;font-weight:800;text-transform:uppercase;}
 .barbwoo-plan-gallery{padding:80px 9%;background:#035a21;color:#ffffff;}
 .barbwoo-plan-gallery header{text-align:center;}
-.barbwoo-plan-gallery header p, .barbwoo-plan-gallery :where(.barbwoo-native-column) article:where(:where(.barbwoo-native-column) > article, :where(.barbwoo-native-column) > .barbwoo-column-content > article, :where(.barbwoo-native-column) > .barbwoo-column-shell > .barbwoo-column-content > article) p:where(article > p, article > .barbwoo-column-content > p, article > .barbwoo-column-shell > .barbwoo-column-content > p){margin:0px;color:#035a21;font-size:16px;font-weight:800;letter-spacing:0.02em;text-transform:uppercase;}
+.barbwoo-plan-gallery header p, .barbwoo-plan-gallery :where(.barbwoo-native-column) article:where(:where(.barbwoo-native-column) > article, :where(.barbwoo-native-column) > .barbwoo-column-content > article, :where(.barbwoo-native-column) > .barbwoo-column-shell > .barbwoo-column-content > article) p:where(article > p, article > .barbwoo-column-content > p, article > .barbwoo-column-shell > .barbwoo-column-content > p){margin:0px;color:#111;font-size:16px;font-weight:800;letter-spacing:0.02em;text-transform:uppercase;}
 .barbwoo-plan-gallery header h2{margin:18px 0px 55px;font-size:clamp(2.3rem, 4vw, 4.6rem);font-weight:800;line-height:1.05;text-transform:uppercase;}
 .barbwoo-plan-gallery > :where(.container) > :where(.barbwoo-section-row) > div{margin-top:auto;margin-bottom:auto;}
 .barbwoo-plan-gallery :where(.barbwoo-native-column) article:where(:where(.barbwoo-native-column) > article, :where(.barbwoo-native-column) > .barbwoo-column-content > article, :where(.barbwoo-native-column) > .barbwoo-column-shell > .barbwoo-column-content > article){display:flex;min-height:575px;align-items:center;padding:36px 34px 23px;border:1px solid #ffffff;text-align:center;}
@@ -191,7 +191,7 @@ import-body :where(h3, h3 *){line-height:1.3!important;}
 .barbwoo-inner-circle ul{display:grid;margin:33px 0px 0px;padding:0px;list-style:none;gap:21px;}
 .barbwoo-inner-circle li{position:relative;padding-left:64px;color:#ffffff;font-size:16px;letter-spacing:0.02em;line-height:1.2;}
 .barbwoo-inner-circle li::before{position:absolute;top:-5px;left:0px;display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:#ffffff;color:#035a21;font-family:"Font Awesome 6 Free";font-size:16px;font-weight:900;content:"\\f061";transform:rotate(45deg);}
-.barbwoo-inner-circle :where(.barbwoo-native-column) article:where(:where(.barbwoo-native-column) > article, :where(.barbwoo-native-column) > .barbwoo-column-content > article, :where(.barbwoo-native-column) > .barbwoo-column-shell > .barbwoo-column-content > article) button{width:100%;height:40px;margin-top:34px;border:0px;border-radius:0px;background:#ffffff;color:#035a21;font-size:16px;letter-spacing:0.02em;}
+.barbwoo-inner-circle :where(.barbwoo-native-column) article:where(:where(.barbwoo-native-column) > article, :where(.barbwoo-native-column) > .barbwoo-column-content > article, :where(.barbwoo-native-column) > .barbwoo-column-shell > .barbwoo-column-content > article) button{width:100%;height:40px;margin-top:34px;border:0px;border-radius:0px;background:#ffffff;color:#111;font-size:16px;letter-spacing:0.02em;}
 .barbwoo-inner-circle .barbwoo-native-column + .barbwoo-native-column article:where(.barbwoo-native-column > article, .barbwoo-native-column > .barbwoo-column-content > article, .barbwoo-native-column > .barbwoo-column-shell > .barbwoo-column-content > article) button{border:1px solid #ffffff;background:transparent;color:#ffffff;}
 .barbwoo-inner-circle footer{height:1px;margin:45px 55px 0px;background:#035a21;}
 @media (max-width: 900px){
@@ -233,7 +233,7 @@ import-body :where(h3, h3 *){line-height:1.3!important;}
 }
 .barbwoo-grooming-booking{position:relative;min-height:900px;padding:12px 2% 0px;overflow:hidden;background:#035a21;color:#ffffff;font-family:"Manrope", sans-serif;}
 .barbwoo-grooming-booking h2{margin:0px;font-size:58px;font-weight:800;line-height:1.38;text-transform:uppercase;}
-.barbwoo-grooming-booking h2 span{display:block;color:#035a21;}
+.barbwoo-grooming-booking h2 span{display:block;color:#111;}
 .barbwoo-grooming-booking h2 b{display:block;color:#ffffff;}
 .barbwoo-grooming-booking aside{position:absolute;top:367px;right:18%;z-index:1;}
 .barbwoo-grooming-booking aside h3{margin:0px 0px 30px;font-size:18px;text-transform:uppercase;}
@@ -242,8 +242,8 @@ import-body :where(h3, h3 *){line-height:1.3!important;}
 .barbwoo-grooming-booking form{position:absolute;right:15%;bottom:42px;left:15%;z-index:2;padding-top:60px;padding-bottom:55px;background:#035a21;}
 .barbwoo-grooming-booking form h3{font-size:21px;}
 .barbwoo-grooming-booking input, .barbwoo-grooming-booking select{width:100%;padding:0px 0px 15px;border-width:0px 0px 1px;border-style:none none solid;border-color:currentcolor currentcolor #035a21;border-image:none;background:transparent;color:#ffffff;font:inherit;}
-.barbwoo-grooming-booking select option{color:#035a21;}
-.barbwoo-grooming-booking form small{color:#035a21;font-size:16px;}
+.barbwoo-grooming-booking select option{color:#111;}
+.barbwoo-grooming-booking form small{color:#111;font-size:16px;}
 @media (max-width: 900px){
 .barbwoo-grooming-booking h2{font-size:46px;}
 .barbwoo-grooming-booking aside{right:10%;}
@@ -256,7 +256,7 @@ import-body :where(h3, h3 *){line-height:1.3!important;}
 .barbwoo-grooming-booking form{position:static;padding-top:35px;padding-bottom:35px;}
 }
 :is(import-html,:root){--barbwoo-green:#035a21;--barbwoo-gold:#035a21;--barbwoo-ink:#035a21;--barbwoo-paper:#ffffff;}
-import-body{font-family:"Manrope", sans-serif;color:var(--barbwoo-ink);line-height:1.5;}
+import-body{font-family:"Manrope", sans-serif;color:#111;line-height:1.5;}
 import-body :where(.barbwoo-native-column) :where(:not(:where(.barbwoo-column-content, .barbwoo-column-shell))):not(.fa):not(.fa-solid):not(.fa-regular):not(.fa-brands):where(:where(.barbwoo-native-column) > :where(:not(:where(.barbwoo-column-content, .barbwoo-column-shell))):not(.fa):not(.fa-solid):not(.fa-regular):not(.fa-brands), :where(.barbwoo-native-column) > .barbwoo-column-content > :where(:not(:where(.barbwoo-column-content, .barbwoo-column-shell))):not(.fa):not(.fa-solid):not(.fa-regular):not(.fa-brands), :where(.barbwoo-native-column) > .barbwoo-column-shell > .barbwoo-column-content > :where(:not(:where(.barbwoo-column-content, .barbwoo-column-shell))):not(.fa):not(.fa-solid):not(.fa-regular):not(.fa-brands)){font-family:"Manrope", sans-serif!important;}
 import-body :where(.barbwoo-native-column) :where(p, a, span, li, label, button, input, select, textarea, time, small, cite, dt, dd, figcaption, strong, b):not(:where(.barbwoo-column-content, .barbwoo-column-shell)):where(:where(.barbwoo-native-column) > :where(p, a, span, li, label, button, input, select, textarea, time, small, cite, dt, dd, figcaption, strong, b):not(:where(.barbwoo-column-content, .barbwoo-column-shell)), :where(.barbwoo-native-column) > .barbwoo-column-content > :where(p, a, span, li, label, button, input, select, textarea, time, small, cite, dt, dd, figcaption, strong, b):not(:where(.barbwoo-column-content, .barbwoo-column-shell)), :where(.barbwoo-native-column) > .barbwoo-column-shell > .barbwoo-column-content > :where(p, a, span, li, label, button, input, select, textarea, time, small, cite, dt, dd, figcaption, strong, b):not(:where(.barbwoo-column-content, .barbwoo-column-shell))){font-size:1rem;}
 import-body :where(input, select, textarea){min-height:48px;border-radius:0px;font:500 1rem / 1.8 Manrope, sans-serif!important;}
@@ -366,11 +366,11 @@ import-body #service-panels h2{font-size:max(16px, 3vw);line-height:1.1;backgrou
 import-body #partner-booking :is(header > p, h2, footer > span){font-family:"Manrope", sans-serif!important;}
 #appointment-form[data-fidelity]{--section-font:"Manrope", sans-serif;min-height:0px;height:30vw;padding:0px 6.7vw 0px 0px;background:#035a21;}
 #appointment-form[data-fidelity] > :where(.container) > :where(.barbwoo-section-row) > aside{padding:2.2vw 3vw 0px 10.5vw;min-height:0px;background:linear-gradient(rgba(3,90,33,0.85), rgba(3,90,33,0.85)), url("../images/hand-wheat-unsplash.webp") center center / cover;}
-#appointment-form[data-fidelity] :where(.container):where(#appointment-form[data-fidelity] > :where(.container), #appointment-form[data-fidelity] > .barbwoo-column-content > :where(.container), #appointment-form[data-fidelity] > .barbwoo-column-shell > .barbwoo-column-content > :where(.container)) :where(.barbwoo-section-row):where(:where(.container) > :where(.barbwoo-section-row), :where(.container) > .barbwoo-column-content > :where(.barbwoo-section-row), :where(.container) > .barbwoo-column-shell > .barbwoo-column-content > :where(.barbwoo-section-row)) aside:where(:where(.barbwoo-section-row) > aside, :where(.barbwoo-section-row) > .barbwoo-column-content > aside, :where(.barbwoo-section-row) > .barbwoo-column-shell > .barbwoo-column-content > aside) p:is(:first-child:not(:where(.barbwoo-column-component)), :where(.barbwoo-column-shell:first-child > .barbwoo-column-content > .barbwoo-column-component)):where(aside > p:is(:first-child:not(:where(.barbwoo-column-component)), :where(.barbwoo-column-shell:first-child > .barbwoo-column-content > .barbwoo-column-component)), aside > .barbwoo-column-content > p:is(:first-child:not(:where(.barbwoo-column-component)), :where(.barbwoo-column-shell:first-child > .barbwoo-column-content > .barbwoo-column-component)), aside > .barbwoo-column-shell > .barbwoo-column-content > p:is(:first-child:not(:where(.barbwoo-column-component)), :where(.barbwoo-column-shell:first-child > .barbwoo-column-content > .barbwoo-column-component))){margin:0px 0px 1.3vw;color:#035a21;font-size:max(16px, 2vw)!important;}
+#appointment-form[data-fidelity] :where(.container):where(#appointment-form[data-fidelity] > :where(.container), #appointment-form[data-fidelity] > .barbwoo-column-content > :where(.container), #appointment-form[data-fidelity] > .barbwoo-column-shell > .barbwoo-column-content > :where(.container)) :where(.barbwoo-section-row):where(:where(.container) > :where(.barbwoo-section-row), :where(.container) > .barbwoo-column-content > :where(.barbwoo-section-row), :where(.container) > .barbwoo-column-shell > .barbwoo-column-content > :where(.barbwoo-section-row)) aside:where(:where(.barbwoo-section-row) > aside, :where(.barbwoo-section-row) > .barbwoo-column-content > aside, :where(.barbwoo-section-row) > .barbwoo-column-shell > .barbwoo-column-content > aside) p:is(:first-child:not(:where(.barbwoo-column-component)), :where(.barbwoo-column-shell:first-child > .barbwoo-column-content > .barbwoo-column-component)):where(aside > p:is(:first-child:not(:where(.barbwoo-column-component)), :where(.barbwoo-column-shell:first-child > .barbwoo-column-content > .barbwoo-column-component)), aside > .barbwoo-column-content > p:is(:first-child:not(:where(.barbwoo-column-component)), :where(.barbwoo-column-shell:first-child > .barbwoo-column-content > .barbwoo-column-component)), aside > .barbwoo-column-shell > .barbwoo-column-content > p:is(:first-child:not(:where(.barbwoo-column-component)), :where(.barbwoo-column-shell:first-child > .barbwoo-column-content > .barbwoo-column-component))){margin:0px 0px 1.3vw;color:#111;font-size:max(16px, 2vw)!important;}
 #appointment-form[data-fidelity] :where(.container):where(#appointment-form[data-fidelity] > :where(.container), #appointment-form[data-fidelity] > .barbwoo-column-content > :where(.container), #appointment-form[data-fidelity] > .barbwoo-column-shell > .barbwoo-column-content > :where(.container)) :where(.barbwoo-section-row):where(:where(.container) > :where(.barbwoo-section-row), :where(.container) > .barbwoo-column-content > :where(.barbwoo-section-row), :where(.container) > .barbwoo-column-shell > .barbwoo-column-content > :where(.barbwoo-section-row)) aside:where(:where(.barbwoo-section-row) > aside, :where(.barbwoo-section-row) > .barbwoo-column-content > aside, :where(.barbwoo-section-row) > .barbwoo-column-shell > .barbwoo-column-content > aside) h2:where(aside > h2, aside > .barbwoo-column-content > h2, aside > .barbwoo-column-shell > .barbwoo-column-content > h2){font-size:max(16px, 3.2vw);line-height:1.3;margin:0px 0px 2.5vw;color:#f6f7f6;}
 #appointment-form[data-fidelity] :where(.container):where(#appointment-form[data-fidelity] > :where(.container), #appointment-form[data-fidelity] > .barbwoo-column-content > :where(.container), #appointment-form[data-fidelity] > .barbwoo-column-shell > .barbwoo-column-content > :where(.container)) :where(.barbwoo-section-row):where(:where(.container) > :where(.barbwoo-section-row), :where(.container) > .barbwoo-column-content > :where(.barbwoo-section-row), :where(.container) > .barbwoo-column-shell > .barbwoo-column-content > :where(.barbwoo-section-row)) aside:where(:where(.barbwoo-section-row) > aside, :where(.barbwoo-section-row) > .barbwoo-column-content > aside, :where(.barbwoo-section-row) > .barbwoo-column-shell > .barbwoo-column-content > aside) p:is(:last-child:not(:where(.barbwoo-column-component)), :where(.barbwoo-column-shell:last-child > .barbwoo-column-content > .barbwoo-column-component)):where(aside > p:is(:last-child:not(:where(.barbwoo-column-component)), :where(.barbwoo-column-shell:last-child > .barbwoo-column-content > .barbwoo-column-component)), aside > .barbwoo-column-content > p:is(:last-child:not(:where(.barbwoo-column-component)), :where(.barbwoo-column-shell:last-child > .barbwoo-column-content > .barbwoo-column-component)), aside > .barbwoo-column-shell > .barbwoo-column-content > p:is(:last-child:not(:where(.barbwoo-column-component)), :where(.barbwoo-column-shell:last-child > .barbwoo-column-content > .barbwoo-column-component))){line-height:1.7;margin:0px;color:#657166;font-family:"Manrope", sans-serif!important;font-size:max(16px, 1.1vw)!important;}
 #appointment-form[data-fidelity] :where(.container):where(#appointment-form[data-fidelity] > :where(.container), #appointment-form[data-fidelity] > .barbwoo-column-content > :where(.container), #appointment-form[data-fidelity] > .barbwoo-column-shell > .barbwoo-column-content > :where(.container)) :where(.barbwoo-section-row):where(:where(.container) > :where(.barbwoo-section-row), :where(.container) > .barbwoo-column-content > :where(.barbwoo-section-row), :where(.container) > .barbwoo-column-shell > .barbwoo-column-content > :where(.barbwoo-section-row)) aside:where(:where(.barbwoo-section-row) > aside, :where(.barbwoo-section-row) > .barbwoo-column-content > aside, :where(.barbwoo-section-row) > .barbwoo-column-shell > .barbwoo-column-content > aside) span:where(aside > span, aside > .barbwoo-column-content > span, aside > .barbwoo-column-shell > .barbwoo-column-content > span){display:none;}
-#appointment-form[data-fidelity] > :where(.container) > :where(.barbwoo-section-row) > form{padding:2.2vw 3.3vw;background:#ffffff;color:#035a21;}
+#appointment-form[data-fidelity] > :where(.container) > :where(.barbwoo-section-row) > form{padding:2.2vw 3.3vw;background:#ffffff;color:#111;}
 #appointment-form[data-fidelity] > :where(.container) > :where(.barbwoo-section-row) > form h2{font-size:max(16px, 2.6vw);line-height:1.2;margin:0px 0px 2.7vw;}
 #appointment-form[data-fidelity] :is(input, select){min-height:0px;height:3.4vw;padding:0px 1vw;border:1px solid #dce3dc;background-color:transparent;color:#657166;font:500 max(16px, 0.95vw) / 1.8 Manrope, sans-serif!important;}
 #appointment-form[data-fidelity] button[type="submit"]{margin-top:2.7vw;padding:1vw 1.5vw;border:0px;border-radius:0px;background:#035a21;color:#ffffff;text-transform:uppercase;font:700 max(16px, 1.3vw) / 1.8 Manrope, sans-serif!important;}
@@ -402,7 +402,7 @@ import-body #hair-stylists :is(h2, h3){font-family:"Manrope", sans-serif!importa
 #membership-inner-circle ul{display:grid;list-style:none;padding:2.7vw 0px 0px;margin:0px 0px 2.6vw;border-top:1px solid #657166;grid-template-columns:1fr;gap:2.3vw;}
 #membership-inner-circle li{position:relative;line-height:1.4;padding-left:4.3vw;white-space:nowrap;font-size:max(16px, 1.05vw)!important;}
 #membership-inner-circle li::before{width:2.4vw;height:2.4vw;top:-0.5vw;left:0px;font-size:max(16px, 1vw);background:#ffffff;color:#035a21;}
-#membership-inner-circle :where(.barbwoo-native-column) article:where(:where(.barbwoo-native-column) > article, :where(.barbwoo-native-column) > .barbwoo-column-content > article, :where(.barbwoo-native-column) > .barbwoo-column-shell > .barbwoo-column-content > article) button:where(article > button, article > .barbwoo-column-content > button, article > .barbwoo-column-shell > .barbwoo-column-content > button){display:block;width:100%;height:2.6vw;min-height:0px;border:1px solid #dce3dc;border-radius:0px;background:#ffffff;color:#035a21;margin:0px;line-height:1;font-size:max(16px, 1vw)!important;}
+#membership-inner-circle :where(.barbwoo-native-column) article:where(:where(.barbwoo-native-column) > article, :where(.barbwoo-native-column) > .barbwoo-column-content > article, :where(.barbwoo-native-column) > .barbwoo-column-shell > .barbwoo-column-content > article) button:where(article > button, article > .barbwoo-column-content > button, article > .barbwoo-column-shell > .barbwoo-column-content > button){display:block;width:100%;height:2.6vw;min-height:0px;border:1px solid #dce3dc;border-radius:0px;background:#ffffff;color:#111;margin:0px;line-height:1;font-size:max(16px, 1vw)!important;}
 #membership-inner-circle .barbwoo-native-column + .barbwoo-native-column article:where(.barbwoo-native-column > article, .barbwoo-native-column > .barbwoo-column-content > article, .barbwoo-native-column > .barbwoo-column-shell > .barbwoo-column-content > article) button:where(article > button, article > .barbwoo-column-content > button, article > .barbwoo-column-shell > .barbwoo-column-content > button){background:transparent;color:#f6f7f6;}
 #membership-inner-circle footer{height:1px;margin:3vw 3.6vw 0px;border:0px;background:#657166;}
 [data-fidelity="123"]{--section-font:"Manrope", sans-serif;height:18.72vw;min-height:0px;margin:0px;padding:0px;background:#035a21;}
@@ -534,7 +534,7 @@ import-body [data-fidelity="H1"] #hero-title{font-size:44px;line-height:1.14;}
 :is(#appointment-hero, #grooming-booking, #manifesto, #relaxation, #benefits, #hair-styling-feature, #product-showcase, #working-hours, #open-hours, #selected-work, #our-prices, #contact-footer) :where(.repair-body) :where(div:not(.row):not([class*="col-"])){position:static;inset:auto;transform:none;min-width:0px;min-height:0px;margin:0px;padding:0px;}
 :is(#appointment-hero, #grooming-booking, #manifesto, #relaxation, #benefits, #hair-styling-feature, #product-showcase, #working-hours, #open-hours, #selected-work, #our-prices, #contact-footer) :where(.repair-body) :where(p, li, a, label, small, address, dt, dd, button, input, select){font-size:16px;font-weight:400;}
 :is(#appointment-hero, #grooming-booking, #manifesto, #relaxation, #benefits, #hair-styling-feature, #product-showcase, #working-hours, #open-hours, #selected-work, #our-prices, #contact-footer) .repair-body .repair-content{display:block;width:100%;height:100%;}
-:is(#manifesto, #selected-work, #contact-footer) .repair-body .repair-cta{display:inline-flex;align-items:center;gap:12px;padding:5px 5px 5px 18px;background:#035a21;color:#035a21;font-size:16px;font-weight:800;text-transform:uppercase;text-decoration:none;}
+:is(#manifesto, #selected-work, #contact-footer) .repair-body .repair-cta{display:inline-flex;align-items:center;gap:12px;padding:5px 5px 5px 18px;background:#035a21;color:#111;font-size:16px;font-weight:800;text-transform:uppercase;text-decoration:none;}
 :is(#manifesto, #selected-work, #contact-footer) .repair-cta i{display:flex;align-items:center;justify-content:center;width:36px;height:36px;background:#035a21;color:#035a21;}
 #grooming-booking{padding-top:0px;padding-bottom:60px;background:#035a21;}
 #grooming-booking .repair-booking-hero{position:relative;isolation:isolate;min-height:43vw;padding-top:13vw;padding-bottom:100px;background:none;filter:grayscale(1);}
@@ -553,7 +553,7 @@ import-body [data-fidelity="H1"] #hero-title{font-size:44px;line-height:1.14;}
 #grooming-booking .repair-service-form option{background:#035a21;}
 #grooming-booking .repair-service-form button{width:100%;min-height:48px;padding:10px;border:1px solid #dce3dc;color:#ffffff;font-weight:600;}
 #grooming-booking .repair-service-form small{display:block;margin-top:20px;color:#657166;}
-#manifesto{padding-top:80px;padding-bottom:80px;background:#035a21;color:#035a21;}
+#manifesto{padding-top:80px;padding-bottom:80px;background:#035a21;color:#111;}
 #manifesto .repair-manifesto-brand{display:flex;flex-direction:column;justify-content:space-between;height:100%;padding-right:32px;}
 #manifesto .repair-stat > span{display:block;height:2px;margin:0px 0px 24px;background:linear-gradient(to right, #035a21 25%, #035a21 25%);}
 #manifesto .repair-stat strong{display:block;font-size:54px;font-weight:800;}
@@ -562,7 +562,7 @@ import-body [data-fidelity="H1"] #hero-title{font-size:44px;line-height:1.14;}
 #manifesto .repair-eyebrow{padding-top:7px;font-weight:700;text-transform:uppercase;}
 #manifesto h2{font-size:clamp(34px, 3.4vw, 60px);font-weight:800;text-transform:uppercase;}
 #manifesto .repair-manifesto-copy > p{margin:24px 0px;text-transform:uppercase;}
-#manifesto .repair-body .repair-cta{background:#035a21;color:#035a21;}
+#manifesto .repair-body .repair-cta{background:#035a21;color:#111;}
 #manifesto .repair-cta i{border:1px solid #035a21;}
 @media (min-width: 992px){
 :is(#appointment-hero, #grooming-booking, #manifesto, #relaxation, #hair-styling-feature, #product-showcase, #working-hours, #open-hours, #selected-work, #our-prices) .barbwoo-reference-controls{top:24px!important;bottom:auto!important;transform:none!important;}
@@ -575,14 +575,14 @@ import-body [data-fidelity="H1"] #hero-title{font-size:44px;line-height:1.14;}
 import-html import-body main :is(#expert-testimonial-136, #faq-panel-137).agro-import.section-repair .reference-controls .reference-controls__button--multi.is-enabled{background:#035a21!important;opacity:1!important;}
 import-html import-body .studio-import[data-source-layout="95c"] .site-button-filled:not(:focus-visible){outline:none;}
 import-html import-body .studio-import[data-source-layout="91"] .daily-learning__creative{background:#f6f7f6;}
-import-html import-body .studio-import[data-source-layout="170"] time{color:#035a21;}
+import-html import-body .studio-import[data-source-layout="170"] time{color:#111;}
 import-html import-body .studio-import[data-source-layout="170"] .bootstrap-column:last-child time{color:#ffffff;}
-import-html import-body .studio-import[data-source-layout="196"] strong{color:#035a21;}
+import-html import-body .studio-import[data-source-layout="196"] strong{color:#111;}
 import-html import-body .studio-import .site-button-filled[style*="--pill-fill: rgb(184,157,101)"]{--site-button-shadow:8px 8px #035a21;}
 import-html import-body .studio-import[data-source-layout="170"] time{color:#ffffff;text-shadow:#035a21 0px 1px 3px;}
-import-html import-body .studio-import[data-source-layout="170"] time strong{color:#035a21;text-shadow:none;}
+import-html import-body .studio-import[data-source-layout="170"] time strong{color:#111;text-shadow:none;}
 import-html import-body .studio-import[data-source-layout="170"] .bootstrap-column:last-child time strong{color:#ffffff;}
-import-html import-body .studio-import[data-source-layout="196"] strong{color:#035a21!important;}
+import-html import-body .studio-import[data-source-layout="196"] strong{color:#111!important;}
 import-html import-body .studio-import[data-source-layout="87b"] .safe-space__grid article > i.card-image-mask::after{mask:var(--benefit-badge-mask) center/contain no-repeat;}
 import-html import-body .studio-import[data-source-layout="220"] .bootstrap-column:nth-child(5) i.card-image-mask{--card-image-mask-color:#035a21;}
 import-html import-body .studio-import[data-source-layout="220"] .bootstrap-column:nth-child(5) i.card-image-mask::before{color:#035a21;}
@@ -632,13 +632,13 @@ import-html import-body .studio-import[data-source-layout="220"] .bootstrap-colu
 [data-barber-import="hospital:130"] label{color:#dce3dc!important}
 [data-barber-import="hospital:130"] .form-date-icon{color:#c8f359!important}
 [data-barber-import="hospital:138"] header .bootstrap-col-2025 :is(span,i){color:#fff!important}
-[data-barber-import="hospital:138"] .body-section-138-details .template-action{background:#c8f359!important;color:#035a21!important}
+[data-barber-import="hospital:138"] .body-section-138-details .template-action{background:#c8f359!important;color:#111!important}
 [data-barber-import^="hospital:"] i.fa-leaf::after{content:none!important;display:none!important}
 [data-barber-import^="hospital:"] i.fa-leaf::before{display:inline-block!important;position:static!important}
 [data-barber-import="hospital:79"] i.fa-leaf::before,[data-barber-import="hospital:138"] .body-section-138-departments i.fa-leaf::before,[data-barber-import="hospital:173"] i.fa-leaf::before{color:#035a21!important;-webkit-text-fill-color:currentColor!important}
 [data-barber-import="hospital:179"] i.fa-leaf{color:#fff!important}
-[data-barber-import="barber:8"] :is(strong,p,h2){color:#c8f359!important}
-[data-barber-import="barber:8"] .repair-cta{background:#c8f359!important;color:#035a21!important}
+[data-barber-import="barber:8"] :is(strong,p,h2){color:#fff!important}
+[data-barber-import="barber:8"] .repair-cta{background:#c8f359!important;color:#111!important}
 [data-barber-import="barber:8"] .repair-cta i{color:#fff!important}
 [data-barber-import="barber:133"] small,[data-barber-import="barber:60"] :is(p,li),[data-barber-import="barber:116"] :is(h3,small),[data-barber-import="barber:57"] p,[data-barber-import="barber:59"] p{color:#dce3dc!important}
 [data-barber-import="barber:60"] .barbwoo-native-column:last-child article{background:#035a21!important}
@@ -661,7 +661,7 @@ import-html import-body .studio-import[data-source-layout="220"] .bootstrap-colu
 /* Animated states and keyframes retained from the section styles. */
 @layer barbwoo-contrast;
 .barbwoo-inner-circle :where(.barbwoo-native-column) article:where(:where(.barbwoo-native-column) > article, :where(.barbwoo-native-column) > .barbwoo-column-content > article, :where(.barbwoo-native-column) > .barbwoo-column-shell > .barbwoo-column-content > article) button.is-selected{box-shadow:#dce3dc 0px 0px 0px 3px;}
-.barbwoo-grooming-booking form button.is-booked{background:#ffffff;color:#035a21;}
+.barbwoo-grooming-booking form button.is-booked{background:#ffffff;color:#111;}
 
 /* Keep booking copy and fields inside the native column gutters. */
 #appointment-form[data-import-number="310"] > .container > .row > :is(aside,form){padding-inline:calc(var(--bs-gutter-x) * .5);}

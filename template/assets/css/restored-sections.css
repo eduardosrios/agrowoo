@@ -166,7 +166,7 @@ html body main #organic-deal-68 .organic-deal-68__count span {   }
 #organic-deal-68 .organic-deal-68__copy { padding: 51px 26px 50px; }
 html body main #organic-deal-68 .organic-deal-68__copy .organic-deal-68__price { margin-bottom: 22px;  }
 .organic-deal-68__price del { color: #999 !important; }
-html body main #organic-deal-68 .organic-deal-68__price span { color: #035A21;  }
+html body main #organic-deal-68 .organic-deal-68__price span { color: #111;  }
 html body main #organic-deal-68 .organic-deal-68__copy > p:not(.organic-deal-68__price) {   color: #777; }
 .organic-deal-68__cart { display: inline-flex; align-items: center; justify-content: center; margin-top: 18px; padding: 12px 34px; min-height: 50px; border: 0; border-radius: 30px; color: #fff; background: #035A21; }
 
@@ -184,7 +184,7 @@ html body main #organic-stories-71 .organic-stories-71__program p { max-width: 2
 #organic-stories-71 .organic-stories-71__team { grid-template-columns: 47% 1fr; gap: 36px; margin-top: 265px; padding: 0 20px 0 0; }
 #organic-stories-71 .organic-stories-71__portraits img { height: 247px; border-radius: 26px; }
 #organic-stories-71 .organic-stories-71__quote { height: auto; min-height: 517px; padding: 58px 42px; background: #C8F359; }
-#organic-stories-71 .organic-stories-71__quote .stars {  color: #035A21; letter-spacing: 0.02em; }
+#organic-stories-71 .organic-stories-71__quote .stars {  color: #111; letter-spacing: 0.02em; }
 html body main #organic-stories-71 .organic-stories-71__quote p { margin: 90px 0 65px; color: #747b70;   }
 html body main #organic-stories-71 .organic-stories-71__quote strong {  }
 html body main #organic-stories-71 .organic-stories-71__quote span {  color: #747b70; }

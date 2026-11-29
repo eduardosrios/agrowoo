@@ -1,6 +1,6 @@
 
 /* Section-local geometry and typography; excluded from automatic grid conversion. */
-html body main #quality-cards-124.section-repair.quality-cards-124 { position:relative !important; z-index:10000 !important; box-sizing:border-box !important; max-width:none !important; padding:calc(var(--repair-unit) * 19) 0 calc(var(--repair-unit) * 47) !important; background:#ffffff !important; color:#035a21 !important; }
+html body main #quality-cards-124.section-repair.quality-cards-124 { position:relative !important; z-index:10000 !important; box-sizing:border-box !important; max-width:none !important; padding:calc(var(--repair-unit) * 19) 0 calc(var(--repair-unit) * 47) !important; background:#ffffff !important; color:#111 !important; }
 html body main #quality-cards-124.section-repair .quality-cards-124__grid { display:grid !important; grid-template-columns:repeat(4,minmax(0,1fr)) !important; gap:calc(var(--repair-unit) * 26) !important; }
 html body main #quality-cards-124.section-repair .quality-cards-124__card { position:relative !important; box-sizing:border-box !important; min-height:calc(var(--repair-unit) * 274) !important; padding:calc(var(--repair-unit) * 34) calc(var(--repair-unit) * 32) !important; border-radius:calc(var(--repair-unit) * 23) !important; background:#ffffff !important; }
 html body main #quality-cards-124.section-repair.quality-cards-124 h2 { max-width:calc(var(--repair-unit) * 345) !important; margin:0 !important; font-family:'Manrope', sans-serif;font-weight:700;font-style:normal;font-variant:normal; letter-spacing:0.02em; }

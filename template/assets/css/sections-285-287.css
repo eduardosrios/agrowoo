@@ -2,13 +2,13 @@
 [data-import-number="285"],
 [data-import-number="287"] { background:#fff; }
 
-[data-import-number="285"] header p { color:#035a21; }
+[data-import-number="285"] header p { color:#111; }
 
 #section-109[data-import-number="285"] .body-section-109-form label {
   height:60px;
   min-height:60px;
   border:0;
-  color:#035a21;
+  color:#111;
 }
 
 #section-109[data-import-number="285"] .body-section-109-form :is(input,select) {
@@ -19,7 +19,7 @@
   border-bottom:1px solid #035a21;
   border-radius:0;
   background:#fff;
-  color:#035a21;
+  color:#111;
   font-weight:500;
 }
 
@@ -47,7 +47,7 @@
 }
 
 #section-109[data-import-number="285"] input::placeholder {
-  color:#035a21;
+  color:#111;
   opacity:1;
 }
 
@@ -72,7 +72,7 @@
 }
 
 #section-165[data-import-number="287"] :is(input,select) {
-  color:#035a21;
+  color:#111;
   font-weight:500;
 }
 

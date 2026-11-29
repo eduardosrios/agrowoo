@@ -1,6 +1,6 @@
 
 /* Section-local geometry and typography; excluded from automatic grid conversion. */
-html body main :is(#innovation-panel-81, #innovation-panel-81b).section-repair.innovation-panel-81 { display:grid !important; grid-template-columns:1.08fr 1fr !important; gap:calc(var(--repair-unit) * 60) !important; max-width:calc(var(--repair-unit) * 1125) !important; margin:0 auto !important; padding:calc(var(--repair-unit) * 58) !important; background:#ffffff !important; color:#035A21 !important; }
+html body main :is(#innovation-panel-81, #innovation-panel-81b).section-repair.innovation-panel-81 { display:grid !important; grid-template-columns:1.08fr 1fr !important; gap:calc(var(--repair-unit) * 60) !important; max-width:calc(var(--repair-unit) * 1125) !important; margin:0 auto !important; padding:calc(var(--repair-unit) * 58) !important; background:#ffffff !important; color:#111 !important; }
 html body main :is(#innovation-panel-81, #innovation-panel-81b).section-repair .innovation-panel-81__hero { position:relative !important; min-height:calc(var(--repair-unit) * 680) !important; margin:0 !important; overflow:hidden !important; border-radius:calc(var(--repair-unit) * 28) !important; }
 html body main :is(#innovation-panel-81, #innovation-panel-81b).section-repair .innovation-panel-81__hero>img { width:100% !important; height:100% !important; object-fit:cover !important; filter:brightness(.83) !important; }
 html body main :is(#innovation-panel-81, #innovation-panel-81b).section-repair .innovation-panel-81__card { position:absolute !important; right:calc(var(--repair-unit) * 50) !important; bottom:calc(var(--repair-unit) * 50) !important; left:calc(var(--repair-unit) * 50) !important; padding:calc(var(--repair-unit) * 43) !important; border-radius:calc(var(--repair-unit) * 27) !important; background:#ffffff !important; }
@@ -84,7 +84,7 @@ html body main :is(#innovation-panel-81, #innovation-panel-81b).section-repair .
   border:1px solid #035a21;
   border-radius:50%;
   background:#fff;
-  color:#035a21;
+  color:#111;
   text-decoration:none;
   transition:background-color .2s ease,color .2s ease;
 }
@@ -158,7 +158,7 @@ html body main :is(#innovation-panel-81, #innovation-panel-81b).section-repair.i
   border:1px solid #035A21;
   border-radius:4px !important;
   background:#fff !important;
-  color:#035A21 !important;
+  color:#111 !important;
   font-size:15px;
   font-weight:500 !important;
   line-height:1.4;

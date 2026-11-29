@@ -63,12 +63,12 @@
   bottom:-32px;
   z-index:0;
   background:#C8F359;
-  color:#035A21;
+  color:#111;
 }
 #smart-solutions-163b .smart-solutions-163b__actions:has(.smart-solutions-163b__cta:is(:hover,:focus-visible)) .smart-solutions-163b__cta {
   z-index:0;
   background:#C8F359;
-  color:#035A21;
+  color:#111;
 }
 #smart-solutions-163b .smart-solutions-163b__actions:has(.smart-solutions-163b__cta:hover) .smart-solutions-163b__cta:hover,
 #smart-solutions-163b .smart-solutions-163b__actions:has(.smart-solutions-163b__cta:focus-visible):not(:has(.smart-solutions-163b__cta:hover)) .smart-solutions-163b__cta:focus-visible {
@@ -163,7 +163,7 @@
   #smart-solutions-163b .smart-solutions-163b__column:nth-child(1) { margin-top:calc(3 * var(--s163b-step)); }
   #smart-solutions-163b .smart-solutions-163b__column:nth-child(2) { margin-top:calc(2 * var(--s163b-step)); }
   #smart-solutions-163b .smart-solutions-163b__column:nth-child(3) { margin-top:var(--s163b-step); }
-  #smart-solutions-163b .smart-solutions-163b__stair { position:absolute; top:0; left:50%; width:100vw; height:100%; display:block; transform:translateX(-50%); overflow:hidden; pointer-events:none; color:#035A21; }
+  #smart-solutions-163b .smart-solutions-163b__stair { position:absolute; top:0; left:50%; width:100vw; height:100%; display:block; transform:translateX(-50%); overflow:hidden; pointer-events:none; color:#111; }
   #smart-solutions-163b .smart-solutions-163b__stair-path { fill:none; stroke:currentColor; stroke-width:2; stroke-dasharray:8 6; stroke-linecap:round; vector-effect:non-scaling-stroke; }
 }
 @media(min-width:1200px) and (max-width:1399.98px) {
