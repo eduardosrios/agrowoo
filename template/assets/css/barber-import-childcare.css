@@ -5867,3 +5867,16 @@ import-html import-body > main > section[data-import-number="204"][data-import-n
 import-html import-body > main > section[data-import-number="207"][data-import-number] header p {
   color:#111 !important;
 }
+/* Pricing typography follows the plan-name, amount and billing-period hierarchy. */
+import-body > main > section[data-import-number="212"] h3 {
+  font-size:32px;
+  line-height:1.3;
+}
+import-body > main > section[data-import-number="212"] .learner-plans__price {
+  font-size:22px !important;
+  line-height:1.4 !important;
+}
+import-body > main > section[data-import-number="212"] .learner-plans__price b {
+  font-size:32px !important;
+  line-height:1.4 !important;
+}
