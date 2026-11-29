@@ -16,3 +16,9 @@
   background:#c8f359;
   color:#111;
 }
+
+@layer shared-action-buttons {
+  [data-import-number="279"] .body-section-181-cards .section-181-action {
+    width:100% !important;
+  }
+}
