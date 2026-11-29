@@ -1378,7 +1378,8 @@ button.dw-button--round-arrow:disabled{border-color:#dce3dc;background:#ffffff;c
 [data-barber-import="dermatology:150:1"] .bestsellers-category--all::before{filter:invert(1);}
 
 [data-barber-import="dermatology:88"] .imported-asset-icon{color:#fff!important;filter:none!important}
-[data-barber-import="dermatology:80"] :is(.beauty-services-section__offer-count,.beauty-services-section__offer-old-price){color:#fff!important}
+[data-barber-import="dermatology:80"] .beauty-services-section__offer-count{color:#111!important}
+[data-barber-import="dermatology:80"] .beauty-services-section__offer-old-price{color:#fff!important}
 [data-barber-import="dermatology:137"] .is-active i{color:#c8f359!important}
 [data-barber-import="dermatology:178"] :is(nav,footer,p,b,a){color:#dce3dc!important}
 #aloa-legal-footer-178[data-barber-import] .aloa-legal-footer-178__links :is(a,b){color:#dce3dc!important}
