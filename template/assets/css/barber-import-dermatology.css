@@ -859,7 +859,7 @@ a{color:inherit;text-decoration:none;}
 }
 .social-gallery-section{box-sizing:border-box;overflow:hidden;background:#ffffff;padding:6.5rem 0px 4.5rem;color:#111;}
 .social-gallery-section h2{display:flex;align-items:center;justify-content:center;gap:0.2em;margin:0px 0px 3rem;padding:0px 2rem;text-align:center;font-family:"Manrope", sans-serif;font-size:clamp(3rem, 3.5vw, 4.2rem);font-weight:800;letter-spacing:-0.045em;line-height:1;white-space:nowrap;}
-.social-gallery-section h2 .social-gallery-section__instagram-icon{display:block;width:1em;height:1em;flex:0 0 1em;object-fit:contain;opacity:0.55;}
+.social-gallery-section h2 .social-gallery-section__instagram-icon{display:block;width:1em;height:1em;flex:0 0 1em;padding:0.0625em;object-fit:contain;opacity:0.55;}
 .social-gallery-section__viewport{width:100vw;margin-left:calc(50% - 50vw);overflow:hidden;}
 .social-gallery-section__track{--gallery-size:clamp(17rem,19vw,25rem);--gallery-gap:var(--bs-gutter-x,1.5rem);--gallery-step:calc(var(--gallery-size) + var(--gallery-gap));display:flex;width:max-content;gap:var(--gallery-gap);margin-left:-4.8rem;animation:10s ease-in-out 0s infinite normal none running social-gallery-158-carousel;will-change:transform;}
 .social-gallery-section__tile{display:block;flex:0 0 var(--gallery-size);width:var(--gallery-size);aspect-ratio:1 / 1;overflow:hidden;background:#ffffff;}
@@ -1453,7 +1453,9 @@ button.dw-button--round-arrow:disabled{border-color:#dce3dc;background:#ffffff;c
 .lumiere-hero-section__circle-pair:has(> .lumiere-hero-section__circle--explore:is(:hover, :focus-visible)) .lumiere-hero-section__circle--explore{right:min(110px, -265px + 100vw);}
 }
 #transformations .transformation-actions .transformation-arrow:not(:disabled):is(:hover, :focus-visible), #transformations .transformation-actions .transformation-cta:is(:hover, :focus-visible){border-color:#035a21!important;background:#035a21!important;color:#ffffff!important;}
-.social-gallery-section__viewport:is(:hover, :focus-within) .social-gallery-section__track{animation-play-state:paused;}
+@media (prefers-reduced-motion: reduce){
+#social-gallery[data-import-number="253"] .social-gallery-section__track{animation-duration:20s!important;animation-iteration-count:infinite!important;}
+}
 
 /* Bootstrap owns the imported sections' container width. */
 [data-import-number="251"], [data-import-number="252"],
