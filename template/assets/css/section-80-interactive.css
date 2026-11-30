@@ -95,6 +95,6 @@ html body main #tech-statement-80.section-repair.tech-statement-80 .tech-stateme
 
 @media (prefers-reduced-motion:reduce) {
   html body main #tech-statement-80.section-repair.tech-statement-80 .tech-statement-80__badge-option {
-    transition:none;
+    transition-duration:200ms;
   }
 }
