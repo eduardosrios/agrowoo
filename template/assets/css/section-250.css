@@ -1,4 +1,12 @@
 /* Match the style-signatures carousel while retaining Agrowoo's colors. */
+#featured-press[data-import-number="250"] #featured-press-title {
+  font-weight: 700;
+  letter-spacing: normal;
+  line-height: 1.2;
+}
+#featured-press[data-import-number="250"] .featured-press-logos {
+  border-color: #e9e9ed;
+}
 #featured-press[data-import-number="250"] .featured-press-logo {
   width: 100%;
   max-width: 160px;
