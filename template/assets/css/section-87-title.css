@@ -1,0 +1,11 @@
+/* Target the heading inside the section's Bootstrap wrappers. */
+html body main #season-tips-87.section-repair.season-tips-87 #season-tips-87-title {
+  margin: 0 0 55px !important;
+  color: #111 !important;
+  font-family: 'Manrope', sans-serif !important;
+  font-size: 40px !important;
+  font-weight: 600 !important;
+  line-height: 1.2 !important;
+  letter-spacing: 0 !important;
+  text-align: center !important;
+}
