@@ -44,3 +44,28 @@ html body main #garden-stats-147.section-repair.garden-stats-147 .garden-stats-1
   -webkit-mask-repeat:no-repeat;
   mask-repeat:no-repeat;
 }
+
+/* Align the heading with the first badge while protecting the text column. */
+@media (min-width:768px) {
+  html body main #garden-stats-147.section-repair.garden-stats-147 .garden-stats-147__layout {
+    align-items:flex-start !important;
+  }
+
+  html body main #garden-stats-147.section-repair.garden-stats-147 .garden-stats-147__layout > :first-child:not(.template-layout-column),
+  html body main #garden-stats-147.section-repair.garden-stats-147 .garden-stats-147__layout > .template-layout-column:first-child > div {
+    padding-top:calc((var(--repair-unit) * 60 - clamp(28px, 2.778vw, 40px) * 1.2) / 2);
+    padding-right:48px;
+  }
+
+  html body main #garden-stats-147.section-repair.garden-stats-147 .garden-stats-147__layout .garden-stats-147__metrics {
+    margin-top:0 !important;
+  }
+
+  html body main #garden-stats-147.section-repair.garden-stats-147 .garden-stats-147__layout .garden-stats-147__metrics.row {
+    margin-top:calc(-1 * var(--bs-gutter-y)) !important;
+  }
+
+  html body main #garden-stats-147.section-repair.garden-stats-147 .garden-stats-147__metric > i {
+    align-self:start;
+  }
+}
