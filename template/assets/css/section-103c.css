@@ -1,0 +1,48 @@
+/* Newsletter variant keeps the white inset around the lime signup strip. */
+#organic-leader-103c .organic-leader-103c__signup {
+  display: flex;
+  align-items: center;
+  padding: 24px;
+  background: #c8f359;
+}
+#organic-leader-103c #organic-leader-103c-contact .organic-leader-103c__signup input {
+  flex: 1;
+  min-width: 0;
+  min-height: 60px !important;
+  padding: 0 16px;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: #111;
+  font: inherit;
+  font-size: 16px;
+}
+#organic-leader-103c .organic-leader-103c__signup input::placeholder { color: #789457; opacity: 1; }
+#organic-leader-103c #organic-leader-103c-contact .organic-leader-103c__signup button {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  min-height: 60px !important;
+  padding: 12px 24px;
+  border: 0;
+  border-radius: 0;
+  background: #77a03f;
+  color: #fff;
+  font: inherit;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+}
+#organic-leader-103c .organic-leader-103c__signup :is(input, button):focus-visible {
+  outline: 2px solid #035a21;
+  outline-offset: 2px;
+}
+#organic-leader-103c .organic-leader-103c__newsletter .organic-leader-103c__policy {
+  margin: 24px 0 0;
+  text-align: left;
+}
+#organic-leader-103c .organic-leader-103c__policy a { color: #111; }
+#organic-leader-103c .organic-leader-103c__newsletter .organic-leader-103c__status { margin: 24px 0 0; text-align: left; }
+#organic-leader-103c .organic-leader-103c__status:empty { display: none; }
