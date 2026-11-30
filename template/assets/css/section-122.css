@@ -27,3 +27,16 @@
 /* Bootstrap g-4 rhythm inside the existing white panel width. */
 .organic-hero-122 .organic-hero-122__card { padding: 24px; }
 .organic-hero-122__faces { margin-block: 24px; }
+
+/* Three benefits with native green disc markers and Bootstrap g-4 rhythm. */
+.organic-hero-122__card .organic-hero-122__faces { margin-bottom: 0; }
+.organic-hero-122__benefits {
+  margin: 24px 0;
+  padding: 0 0 0 20px;
+  list-style: disc outside;
+  color: #111;
+  font-size: 16px;
+  line-height: 1.8;
+}
+.organic-hero-122__benefits > li { display: list-item; }
+.organic-hero-122__benefits > li::marker { color: #035a21; }
