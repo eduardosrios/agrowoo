@@ -24,13 +24,15 @@
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
   let visible = false;
   function syncPlayback() {
-    if (visible && !document.hidden && !reducedMotion.matches) motion.play();
+    // Keep the requested continuous drift, with gentler motion when preferred.
+    motion.updatePlaybackRate(reducedMotion.matches ? 0.5 : 1);
+    if (visible && !document.hidden) motion.play();
     else motion.pause();
   }
   const observer = new IntersectionObserver(entries => {
-    visible = entries[0].isIntersecting;
+    visible = entries[0].isIntersecting && entries[0].intersectionRatio > 0;
     syncPlayback();
-  }, { threshold: 0 });
+  }, { threshold: [0, 0.001] });
   observer.observe(section);
   document.addEventListener('visibilitychange', syncPlayback);
   reducedMotion.addEventListener('change', syncPlayback);
