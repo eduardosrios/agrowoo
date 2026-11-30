@@ -6,7 +6,31 @@
   if (!section) return;
 
   const desktop = matchMedia('(min-width: 992px)');
+  const compactCards = [...section.querySelectorAll('.dermatology-expertise-cards > article')];
   let dispose;
+
+  function selectCompact(index) {
+    compactCards.forEach((card, slot) => {
+      const active = slot === index, button = card.querySelector('button');
+      card.classList.toggle('is-current', active);
+      button.classList.toggle('dw-button--expertise-dark', active);
+      button.classList.toggle('dw-button--expertise-outline', !active);
+      button.setAttribute('aria-pressed', String(active));
+    });
+    section.dataset.expertiseCurrent = String(index);
+  }
+  compactCards.forEach((card, index) => {
+    card.addEventListener('pointerenter', event => {
+      if (!desktop.matches && event.pointerType !== 'touch') selectCompact(index);
+    });
+    card.addEventListener('focusin', () => { if (!desktop.matches) selectCompact(index); });
+    card.querySelector('button').addEventListener('click', event => {
+      if (desktop.matches) return;
+      event.preventDefault();
+      event.stopPropagation();
+      selectCompact(index);
+    });
+  });
 
   function mount() {
     const wrap = section.querySelector('.dermatology-expertise-wrap');
@@ -172,6 +196,7 @@
   function update() {
     if (desktop.matches && !dispose) dispose = mount();
     else if (!desktop.matches && dispose) { dispose(); dispose = null; }
+    if (!desktop.matches) selectCompact(0);
   }
   desktop.addEventListener('change', update);
   update();
