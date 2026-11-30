@@ -1229,6 +1229,28 @@ document.querySelectorAll('#transformations, #transformations-244b').forEach(sec
     });
   }
 
+  const starAnimations = new Set();
+  function spinIncomingStars(flight, node, travelDuration) {
+    if (!window.matchMedia('(min-width: 992px)').matches) return;
+    const startTime = document.timeline.currentTime;
+    const duration = travelDuration + 1000;
+    const settlingEase = `cubic-bezier(.333333, ${1000 / travelDuration / 3}, .666667, 1)`;
+    [flight, node].forEach(target => {
+      const animation = target.animate([
+        { transform: 'translateX(-50%) rotate(0deg)', offset: 0, easing: 'linear' },
+        { transform: 'translateX(-50%) rotate(-360deg)', offset: travelDuration / duration, easing: settlingEase },
+        { transform: 'translateX(-50%) rotate(-720deg)', offset: 1 }
+      ], { duration, pseudoElement: '::before', fill: 'both' });
+      animation.id = 'agrowoo-241-star-spin';
+      animation.startTime = startTime;
+      starAnimations.add(animation);
+      animation.finished.then(() => {
+        animation.cancel();
+        starAnimations.delete(animation);
+      }, () => starAnimations.delete(animation));
+    });
+  }
+
   function moveCircles(previousRects, previousQueued, outgoing, incoming, direction, travelDuration) {
     const flights = [];
     if (narrowScreen.matches) return { animations: [], flights };
@@ -1261,6 +1283,7 @@ document.querySelectorAll('#transformations, #transformations-244b').forEach(sec
         matchFlightTypography(flight, left.querySelector('.editorial-testimonial-195__identity'));
         document.body.append(flight);
         node.style.visibility = 'hidden';
+        spinIncomingStars(flight, node, travelDuration);
         flights.push(flight);
         return flight.animate([
           { transform: 'translate(0, 0)' },
@@ -1308,6 +1331,8 @@ document.querySelectorAll('#transformations, #transformations-244b').forEach(sec
   async function show(index, direction = 'next') {
     if (busy || index === current) return;
     busy = true;
+    starAnimations.forEach(animation => animation.cancel());
+    starAnimations.clear();
     const content = [rating, mobileRating, quote];
     const outgoing = testimonials[current];
     const incoming = testimonials[index];
@@ -1351,14 +1376,17 @@ document.querySelectorAll('#transformations, #transformations-244b').forEach(sec
       moving.animations.forEach(animation => animation.cancel());
       testimonials.forEach(person => { person.node.style.visibility = ''; });
     } finally {
-      flights.forEach(flight => flight.remove());
+      flights.forEach(flight => {
+        flight.getAnimations({ subtree: true }).forEach(animation => animation.cancel());
+        flight.remove();
+      });
       testimonials.forEach(person => {
         person.node.style.zIndex = '';
         person.node.style.opacity = '';
         person.node.style.visibility = '';
         person.node.classList.remove('is-flying-active');
         person.node.querySelector('strong').style.removeProperty('color');
-        person.node.getAnimations().forEach(animation => animation.cancel());
+        person.node.getAnimations().filter(animation => animation.id !== 'agrowoo-241-star-spin').forEach(animation => animation.cancel());
       });
       content.forEach(node => {
         node.style.opacity = '';
