@@ -1,19 +1,19 @@
 /* Four photo badges share one detail column. */
-html body main #tech-statement-80.section-repair.tech-statement-80 .tech-statement-80__bottom.tech-statement-80__interactive {
+html body main :is(#tech-statement-80, #tech-statement-80b).section-repair.tech-statement-80 .tech-statement-80__bottom.tech-statement-80__interactive {
   display:grid !important;
   grid-template-columns:minmax(0, 7fr) minmax(0, 4fr) !important;
   align-items:center !important;
   gap:24px !important;
 }
 
-html body main #tech-statement-80.section-repair.tech-statement-80 .tech-statement-80__badge-selector {
+html body main :is(#tech-statement-80, #tech-statement-80b).section-repair.tech-statement-80 .tech-statement-80__badge-selector {
   display:flex;
   align-items:center;
   gap:24px;
   min-width:0;
 }
 
-html body main #tech-statement-80.section-repair.tech-statement-80 .tech-statement-80__badge-option {
+html body main :is(#tech-statement-80, #tech-statement-80b).section-repair.tech-statement-80 .tech-statement-80__badge-option {
   position:relative;
   display:grid !important;
   flex:1 1 0;
@@ -35,11 +35,11 @@ html body main #tech-statement-80.section-repair.tech-statement-80 .tech-stateme
   transition:flex-grow 600ms cubic-bezier(.22, .61, .36, 1);
 }
 
-html body main #tech-statement-80.section-repair.tech-statement-80 .tech-statement-80__badge-option.is-current {
+html body main :is(#tech-statement-80, #tech-statement-80b).section-repair.tech-statement-80 .tech-statement-80__badge-option.is-current {
   flex-grow:1.2;
 }
 
-html body main #tech-statement-80.section-repair.tech-statement-80 .tech-statement-80__badge-photo {
+html body main :is(#tech-statement-80, #tech-statement-80b).section-repair.tech-statement-80 .tech-statement-80__badge-photo {
   position:absolute;
   inset:0;
   width:100%;
@@ -50,7 +50,7 @@ html body main #tech-statement-80.section-repair.tech-statement-80 .tech-stateme
   mask:url('../images/8648586.svg') center / 119.5% 119.5% no-repeat;
 }
 
-html body main #tech-statement-80.section-repair.tech-statement-80 .tech-statement-80__badge-icon {
+html body main :is(#tech-statement-80, #tech-statement-80b).section-repair.tech-statement-80 .tech-statement-80__badge-icon {
   position:relative;
   z-index:1;
   display:grid;
@@ -64,12 +64,12 @@ html body main #tech-statement-80.section-repair.tech-statement-80 .tech-stateme
   pointer-events:none;
 }
 
-html body main #tech-statement-80.section-repair.tech-statement-80 .tech-statement-80__badge-option:focus-visible {
+html body main :is(#tech-statement-80, #tech-statement-80b).section-repair.tech-statement-80 .tech-statement-80__badge-option:focus-visible {
   outline:2px solid #035A21;
   outline-offset:4px;
 }
 
-html body main #tech-statement-80.section-repair.tech-statement-80 .tech-statement-80__detail {
+html body main :is(#tech-statement-80, #tech-statement-80b).section-repair.tech-statement-80 .tech-statement-80__detail {
   display:grid;
   align-content:center;
   gap:24px;
@@ -77,7 +77,7 @@ html body main #tech-statement-80.section-repair.tech-statement-80 .tech-stateme
   color:#111;
 }
 
-html body main #tech-statement-80.section-repair.tech-statement-80 .tech-statement-80__detail h3 {
+html body main :is(#tech-statement-80, #tech-statement-80b).section-repair.tech-statement-80 .tech-statement-80__detail h3 {
   margin:0;
   color:#111;
   font-size:clamp(24px, 1.945vw, 28px);
@@ -86,7 +86,7 @@ html body main #tech-statement-80.section-repair.tech-statement-80 .tech-stateme
   letter-spacing:normal;
 }
 
-html body main #tech-statement-80.section-repair.tech-statement-80 .tech-statement-80__detail p {
+html body main :is(#tech-statement-80, #tech-statement-80b).section-repair.tech-statement-80 .tech-statement-80__detail p {
   margin:0;
   color:#111;
   font-size:16px;
@@ -94,7 +94,12 @@ html body main #tech-statement-80.section-repair.tech-statement-80 .tech-stateme
 }
 
 @media (prefers-reduced-motion:reduce) {
-  html body main #tech-statement-80.section-repair.tech-statement-80 .tech-statement-80__badge-option {
+  html body main :is(#tech-statement-80, #tech-statement-80b).section-repair.tech-statement-80 .tech-statement-80__badge-option {
     transition-duration:200ms;
   }
+}
+
+html body main :is(#tech-statement-80, #tech-statement-80b).section-repair.tech-statement-80 .reference-controls .reference-controls__button.reference-controls__button--multi.is-enabled {
+  background:#035A21 !important;
+  opacity:1 !important;
 }
