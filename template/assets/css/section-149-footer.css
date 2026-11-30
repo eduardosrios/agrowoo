@@ -1,0 +1,17 @@
+/* Reuse the existing support circle beneath the two circular feature layouts. */
+.farm-solutions-149__footer {
+  --hero-circle-size:200px;
+  --hero-circle-dark:#035a21;
+  position:relative;
+  z-index:3;
+  display:flex;
+  grid-column:1 / -1;
+  justify-content:center;
+  margin-top:var(--farm-footer-offset, -50px);
+}
+.farm-solutions-149__footer .mission-mosaic-83__circle--support {
+  flex-shrink:0;
+}
+.farm-solutions-149__footer .mission-mosaic-83__circle--support:is(:hover, :focus-visible) {
+  border-right-color:#c8f359;
+}

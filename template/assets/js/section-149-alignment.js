@@ -17,6 +17,11 @@
       const x = circle.x + circle.width / 2 - frame.x;
       const y = circle.y + circle.height / 2 - frame.y;
       const radius = Math.min(circle.width, circle.height) / 2;
+      if (section.querySelector('.farm-solutions-149__footer')) {
+        const row = body.querySelector(':scope > .row');
+        const bottom = row ? row.getBoundingClientRect().bottom : circle.bottom;
+        body.style.setProperty('--farm-footer-offset', `${circle.bottom - bottom - 50}px`);
+      }
       const geometry = `${x},${y},${radius}`;
       if (!radius || geometry === previous) return;
       previous = geometry;
