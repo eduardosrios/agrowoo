@@ -1,0 +1,24 @@
+/* Contact variant: address, centered message, then phone with an outside icon. */
+#organic-leader-103b .organic-leader-103b__message {
+  padding: 24px;
+  background: #fff;
+  color: #111;
+  text-align: center;
+}
+#organic-leader-103b .organic-leader-103b__message h3 {
+  margin: 0 0 8px;
+  color: #111;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+#organic-leader-103b .organic-leader-103b__message p {
+  margin: 0;
+  color: #111;
+  font-size: 16px;
+  line-height: 1.75;
+}
+#organic-leader-103b #organic-leader-103b-contact .organic-leader-103b__phone {
+  grid-template-columns: minmax(0, 1fr) calc(var(--repair-unit) * 114) !important;
+  text-align: right;
+}
