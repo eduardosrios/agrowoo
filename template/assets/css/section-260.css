@@ -44,7 +44,7 @@
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  gap: 20px;
+  gap: 16px;
   margin: 0 0 0 -30px;
   padding: 24px;
   font-weight: 500;
@@ -76,13 +76,24 @@
   }
 
   #layout-consultation[data-import-number="260"] .body-section-74__cta {
-    gap: 12px;
+    gap: 8px;
     padding: 12px;
     line-height: 1.3;
   }
 
   #layout-consultation[data-import-number="260"] .body-section-74__cta span {
     white-space: nowrap;
+  }
+}
+
+@media (min-width: 992px) {
+  #layout-consultation[data-import-number="260"] .body-section-74__panel {
+    min-height: 0;
+    padding-inline: 36px;
+  }
+
+  #layout-consultation[data-import-number="260"] .body-section-74__circles {
+    margin-inline: auto 0;
   }
 }
 
