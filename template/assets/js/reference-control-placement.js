@@ -39,7 +39,7 @@
     if (parent.id === 'smart-solutions-163') protectedSelector += ', .smart-solutions-163__card > div';
     if (parent.id === 'smart-solutions-163b') protectedSelector += ', .smart-solutions-163b__card > div, .smart-solutions-163b__metrics .template-column__inner';
     if (parent.id === 'eco-transition-2b') protectedSelector += ', .eco-stat';
-    if (parent.id === 'innovation-panel-81') protectedSelector += ', .innovation-panel-81__stats article';
+    if (['innovation-panel-81', 'innovation-panel-81c'].includes(parent.id)) protectedSelector += ', .innovation-panel-81__stats article';
     if (parent.id === 'service-gallery') protectedSelector += ', .service-gallery__values';
     if (parent.id === 'innovation-rail-190') protectedSelector += ', .innovation-rail-190__vertical, .innovation-rail-190__lead-copy';
     var actions = Array.prototype.slice.call(parent.querySelectorAll(protectedSelector))
