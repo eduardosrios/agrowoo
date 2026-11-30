@@ -1,5 +1,5 @@
 /* Bootstrap containers and gutters own the selected sections' outer geometry. */
-html body main :is(:is(#innovation-panel-81, #innovation-panel-81b), #service-gallery, .projects-carousel-138, #season-tips-87,
+html body main :is(:is(#innovation-panel-81, #innovation-panel-81d), #service-gallery, .projects-carousel-138, #season-tips-87,
   #fresh-products, #design-process-178, .farm-market-165, #organic-wordstrip-169,
   #insights-192, #contact-split-91, :is(#organic-leader-103, #organic-leader-103b, #organic-leader-103c), :is(#newsletter-band-92, #newsletter-band-92b)),
 html body .footer-section-2 {
@@ -13,11 +13,11 @@ html body main #season-tips-87.section-repair.season-tips-87 {
   padding-inline: 0 !important;
 }
 
-html body main :is(#innovation-panel-81, #innovation-panel-81b).section-repair.innovation-panel-81 {
+html body main :is(#innovation-panel-81, #innovation-panel-81d).section-repair.innovation-panel-81 {
   display: block !important;
   height: auto !important;
 }
-html body main :is(#innovation-panel-81, #innovation-panel-81b) .innovation-panel-81__hero {
+html body main :is(#innovation-panel-81, #innovation-panel-81d) .innovation-panel-81__hero {
   width: 100% !important;
   height: 100% !important;
   min-height: 0 !important;
@@ -26,14 +26,14 @@ html body main :is(#innovation-panel-81, #innovation-panel-81b) .innovation-pane
   display: flex !important;
   align-items: flex-end;
 }
-html body main :is(#innovation-panel-81, #innovation-panel-81b) .innovation-panel-81__hero > img {
+html body main :is(#innovation-panel-81, #innovation-panel-81d) .innovation-panel-81__hero > img {
   position: absolute;
   inset: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
 }
-html body main :is(#innovation-panel-81, #innovation-panel-81b).section-repair .innovation-panel-81__card {
+html body main :is(#innovation-panel-81, #innovation-panel-81d).section-repair .innovation-panel-81__card {
   position: relative !important;
   inset: auto !important;
   width: calc(100% - 56px) !important;
@@ -41,7 +41,7 @@ html body main :is(#innovation-panel-81, #innovation-panel-81b).section-repair .
   margin: 28px !important;
   padding: 28px !important;
 }
-html body main :is(#innovation-panel-81, #innovation-panel-81b).section-repair .innovation-panel-81__card a {
+html body main :is(#innovation-panel-81, #innovation-panel-81d).section-repair .innovation-panel-81__card a {
   width: 100% !important;
 }
 
