@@ -1,4 +1,9 @@
 /* Spacing refinement for the Growing Innovation composition. */
+html body main #innovation-panel-81.section-repair.innovation-panel-81 .innovation-panel-81__hero {
+  justify-content: flex-end !important;
+  padding-top: 258px !important;
+  padding-bottom: 24px !important;
+}
 html body main #innovation-panel-81.section-repair.innovation-panel-81 .innovation-panel-81__card {
   padding: 24px !important;
 }
@@ -25,7 +30,7 @@ html body main #innovation-panel-81.section-repair.innovation-panel-81 .innovati
     flex: 1;
   }
   html body main #innovation-panel-81.section-repair.innovation-panel-81 .innovation-panel-81__content {
-    padding-block: 48px !important;
+    padding-block: 72px !important;
   }
   html body main #innovation-panel-81.section-repair.innovation-panel-81 .innovation-panel-81__content > p {
     margin-top: 24px !important;
