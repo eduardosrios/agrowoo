@@ -37,3 +37,41 @@
   .garden-manifesto-156__image--three,
   .garden-manifesto-156__image--six { left: auto; right: 24px; }
 }
+
+/* Keep the original smallest badge; vary the surrounding photo accents. */
+.garden-manifesto-156 {
+  --manifesto-badge-small:105px;
+  --manifesto-badge-medium:130px;
+  --manifesto-badge-large:150px;
+}
+.garden-manifesto-156__image {
+  width:var(--manifesto-badge-small);
+  height:var(--manifesto-badge-small);
+}
+.garden-manifesto-156__image--two {
+  width:var(--manifesto-badge-large);
+  height:var(--manifesto-badge-large);
+}
+.garden-manifesto-156__image--four,
+.garden-manifesto-156__image--six {
+  width:var(--manifesto-badge-medium);
+  height:var(--manifesto-badge-medium);
+}
+@media (max-width:1199.98px) {
+  .garden-manifesto-156 {
+    --manifesto-badge-medium:120px;
+    --manifesto-badge-large:130px;
+  }
+  .garden-manifesto-156__image--two,
+  .garden-manifesto-156__image--five {
+    left:50%;
+    translate:-50% 0;
+  }
+}
+@media (max-width:650px) {
+  .garden-manifesto-156 {
+    --manifesto-badge-small:72px;
+    --manifesto-badge-medium:80px;
+    --manifesto-badge-large:87px;
+  }
+}
