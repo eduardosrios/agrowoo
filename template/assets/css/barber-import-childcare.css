@@ -5821,6 +5821,11 @@ import-body > main > section:is([data-import-number="201"],[data-import-number="
   font-size:24px;
   gap:24px;
 }
+/* Slightly smaller, tighter ratings in the original testimonial cards. */
+import-body > main > section[data-import-number="201"] .parent-testimonials__stars {
+  font-size:22px;
+  gap:20px;
+}
 /* Full-width rating strip for the alternate testimonial cards. */
 import-body > main > section[data-import-number="201b"] .parent-testimonials__card {
   padding:24px;
