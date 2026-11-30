@@ -5630,6 +5630,46 @@ section[data-reference-section="178b"] .consultation-circle:is(:hover, :focus-vi
 section[data-reference-section="178b"] .consultation-circle:is(:hover, :focus-visible) > i{transform:translateY(-8px);}
 }
 
+/* Section 215Fx: isolated growing guide with an overlapping email form. */
+import-body > main > section.learning-guide-215Fx[data-import-number="215Fx"] {
+  padding: 0;
+  margin: 0;
+}
+import-body > main > section.learning-guide-215Fx[data-import-number="215Fx"] .learning-connections__future-band {
+  margin: 0;
+  background: #c8f359 !important;
+}
+import-body > main > section.learning-guide-215Fx[data-import-number="215Fx"] .learning-guide-215Fx__content {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 5fr 4fr 3fr;
+  align-items: center;
+  gap: 24px;
+  min-height: 430px;
+  padding-block: 56px;
+}
+import-body > main > section.learning-guide-215Fx[data-import-number="215Fx"] .learning-guide-215Fx__copy h2 {
+  margin: 0;
+  color: #111;
+  font: 700 44px / 1.2 "Manrope", sans-serif !important;
+}
+import-body > main > section.learning-guide-215Fx[data-import-number="215Fx"] .learning-guide-215Fx__copy label {
+  display: block;
+  margin-top: 24px;
+  color: #111;
+  font: 500 20px / 1.8 "Manrope", sans-serif !important;
+}
+import-body > main > section.learning-guide-215Fx[data-import-number="215Fx"] .learning-connections__ebook {
+  width: 100%;
+  margin: 0;
+}
+import-body > main > section.learning-guide-215Fx[data-import-number="215Fx"] .learning-connections__future-photo {
+  min-height: 0;
+}
+import-body > main > section.learning-guide-215Fx[data-import-number="215Fx"] .learning-connections__ebook .restored-form__status:empty {
+  display: none;
+}
 /* Section 213: retain the original three-card proportions and Bootstrap gutters. */
 import-body > main > section.daily-learning[data-import-number="213"] .daily-learning__cards {
   --bs-gutter-x: 1.5rem;
