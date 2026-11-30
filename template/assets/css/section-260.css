@@ -1,4 +1,4 @@
-/* Section 260: the overlapping circle layout and size exchange from Barber 74x. */
+/* Section 260: overlapping circles exchange size and visual treatment on hover. */
 #layout-consultation[data-import-number="260"] > .section-container > .section-row > .section-column > .section-content {
   padding-inline: 0;
 }
@@ -30,7 +30,7 @@
   height: var(--cta-circle-size);
   box-sizing: border-box;
   border: 0;
-  transition: flex-basis 350ms ease, width 350ms ease, height 350ms ease !important;
+  transition: flex-basis 350ms ease, width 350ms ease, height 350ms ease, background-color 350ms ease, color 350ms ease !important;
 }
 
 #layout-consultation[data-import-number="260"] .body-section-74__explore {
@@ -54,20 +54,30 @@
 #layout-consultation[data-import-number="260"] .body-section-74__cta i {
   flex-shrink: 0;
   margin: 0;
+  transition: background-color 350ms ease, color 350ms ease;
 }
 
 #layout-consultation[data-import-number="260"] .body-section-74__circles:has(> .body-section-74__explore:is(:hover, :focus-visible)) .body-section-74__explore {
-  z-index: 2;
+  z-index: 1;
   flex-basis: var(--cta-circle-size);
   width: var(--cta-circle-size);
   height: var(--cta-circle-size);
+  background: #fff;
+  color: #111;
 }
 
 #layout-consultation[data-import-number="260"] .body-section-74__circles:has(> .body-section-74__explore:is(:hover, :focus-visible)) .body-section-74__cta {
-  z-index: 1;
+  z-index: 2;
   flex-basis: var(--cta-circle-small-size);
   width: var(--cta-circle-small-size);
   height: var(--cta-circle-small-size);
+  background: var(--agro-lime, #c8f359);
+  color: var(--agro-on-lime, #035a21);
+}
+
+#layout-consultation[data-import-number="260"] .body-section-74__circles:has(> .body-section-74__explore:is(:hover, :focus-visible)) .body-section-74__cta i {
+  background: #fff;
+  color: #035a21;
 }
 
 @media (max-width: 1399.98px) {
