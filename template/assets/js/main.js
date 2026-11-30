@@ -101,6 +101,7 @@ document.querySelectorAll('[data-partner-rail]').forEach(function (rail) {
   const track = rail.querySelector('.selling-partners-108__track');
   if (!track || track.children.length < 6 || track.children.length % 2 !== 0) return;
   const cards = [...track.children];
+  cards.forEach(card => card.querySelectorAll('img').forEach(image => image.loading = 'eager'));
   const columnCount = cards.length / 2;
   const viewport = document.createElement('div');
   viewport.className = 'selling-partners-108__viewport';
@@ -124,6 +125,8 @@ document.querySelectorAll('[data-partner-rail]').forEach(function (rail) {
 
   async function rotate(direction) {
     const previous = direction === 'previous';
+    const incoming = previous ? track.lastElementChild : track.children[3 % columnCount];
+    await Promise.all([...incoming.querySelectorAll('img')].map(image => image.decode().catch(() => {})));
     const original = previous ? track.lastElementChild : track.firstElementChild;
     const clone = original.cloneNode(true);
     clone.setAttribute('aria-hidden', 'true');
@@ -137,7 +140,7 @@ document.querySelectorAll('[data-partner-rail]').forEach(function (rail) {
       { transform: `translateX(${previous ? -step : 0}px)` },
       { transform: `translateX(${previous ? 0 : -step}px)` }
     ], {
-      duration: reducedMotion.matches ? 0 : 550,
+      duration: reducedMotion.matches ? 0 : 700,
       easing: 'cubic-bezier(.22, .61, .36, 1)',
       fill: 'both'
     });

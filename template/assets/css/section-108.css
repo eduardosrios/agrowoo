@@ -97,3 +97,21 @@ html body main #selling-partners-108 .selling-partners-108__column .selling-part
 html body main #selling-partners-108 [data-partner-animating="true"] .selling-partners-108__track {
   will-change:transform;
 }
+
+/* A compact heading and supporting copy beside the partner rail. */
+html body main #selling-partners-108.selling-partners-108 h2 {
+  font-size:clamp(32px, 2.778vw, 40px);
+  font-weight:700;
+  line-height:1.2;
+  letter-spacing:normal;
+}
+
+html body main #selling-partners-108.selling-partners-108 .selling-partners-108__subtitle {
+  max-width:32ch;
+  margin:24px 24px 0 0;
+  color:#111;
+  font-size:16px;
+  font-weight:400;
+  line-height:1.6;
+  letter-spacing:normal;
+}
