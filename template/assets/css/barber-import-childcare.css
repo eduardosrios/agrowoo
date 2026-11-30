@@ -6034,3 +6034,10 @@ import-html import-body > main > section.academic-path[data-import-number="230"]
 import-body > main > section.skin-priority-179[data-import-number="231"] .skin-priority-179__line + .skin-priority-179__line{
   margin-top:12px!important;
 }
+/* Keep the upright photo behind every point of the rotating mask. */
+import-body > main > section[data-import-number="232"] .transformation-editorial-187__portrait-mask > img{
+  inset:-5%;
+  width:110%;
+  max-width:none;
+  height:110%;
+}
