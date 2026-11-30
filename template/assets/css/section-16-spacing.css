@@ -1,0 +1,12 @@
+/* Bootstrap g-4 spacing inside and between the value cards. */
+#service-gallery .service-gallery__values.row {
+  --bs-gutter-x: 24px;
+  --bs-gutter-y: 24px;
+}
+#service-gallery .service-gallery__values article {
+  padding: 24px;
+}
+html body main #service-gallery .service-gallery__values h3 {
+  font-size: 20px !important;
+  line-height: 1.35 !important;
+}
