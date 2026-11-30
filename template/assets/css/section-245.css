@@ -1,0 +1,45 @@
+/* Keep category labels inside their cards and use Bootstrap g-4 spacing. */
+#shop-category[data-import-number="245"] .section-bootstrap-card-row {
+  display:grid;
+  grid-template-columns:repeat(8,136px);
+  gap:var(--bs-gutter-y,1.5rem) var(--bs-gutter-x,1.5rem);
+  width:100%;
+  margin:0;
+  justify-content:center;
+}
+#shop-category[data-import-number="245"] .section-bootstrap-card-row > a {
+  width:136px;
+  min-width:0;
+  margin:0;
+  padding:0;
+  white-space:normal;
+  text-align:center;
+}
+#shop-category[data-import-number="245"] .section-bootstrap-card-col > .bootstrap-column-content {
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:var(--bs-gutter-y,1.5rem);
+  width:100%;
+}
+#shop-category[data-import-number="245"] .section-bootstrap-card-col img {
+  margin:0;
+}
+#shop-category[data-import-number="245"] .section-bootstrap-card-col .dermwoo-type-step-0 {
+  display:block;
+  width:100%;
+  color:#111;
+  font:600 16px/1.5 Manrope,sans-serif;
+  white-space:normal;
+  overflow-wrap:break-word;
+}
+@media(max-width:1399px) {
+  #shop-category[data-import-number="245"] .section-bootstrap-card-row {
+    grid-template-columns:repeat(4,136px);
+  }
+}
+@media(max-width:767px) {
+  #shop-category[data-import-number="245"] .section-bootstrap-card-row {
+    grid-template-columns:repeat(2,minmax(0,136px));
+  }
+}
