@@ -63,7 +63,8 @@
   writeCopy(buttons[0]);
 
   buttons.forEach((button, index) => {
-    button.addEventListener('pointerenter', () => activate(index));
+    // Layout movement alone must not select a badge beneath a stationary pointer.
+    button.addEventListener('pointermove', () => activate(index));
     button.addEventListener('focus', () => activate(index));
     button.addEventListener('click', () => activate(index));
     button.addEventListener('keydown', event => {

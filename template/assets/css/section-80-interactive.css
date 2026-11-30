@@ -4,6 +4,7 @@ html body main :is(#tech-statement-80, #tech-statement-80b).section-repair.tech-
   grid-template-columns:minmax(0, 7fr) minmax(0, 4fr) !important;
   align-items:center !important;
   gap:24px !important;
+  container-type:inline-size;
 }
 
 html body main :is(#tech-statement-80, #tech-statement-80b).section-repair.tech-statement-80 .tech-statement-80__badge-selector {
@@ -11,6 +12,8 @@ html body main :is(#tech-statement-80, #tech-statement-80b).section-repair.tech-
   align-items:center;
   gap:24px;
   min-width:0;
+  /* Reserve the largest badge throughout the flex transition. */
+  min-height:calc(((100cqw - 24px) * 7 / 11 - 72px) * 1.2 / 4.2);
 }
 
 html body main :is(#tech-statement-80, #tech-statement-80b).section-repair.tech-statement-80 .tech-statement-80__badge-option {

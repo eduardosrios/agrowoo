@@ -4,7 +4,10 @@
   if (!root) return;
   const items = [...root.querySelectorAll('.tech-statement-80b__item')];
   const buttons = items.map(item => item.querySelector('button'));
+  let current = -1;
   function activate(index) {
+    if (index === current) return;
+    current = index;
     items.forEach((item, i) => {
       const active = i === index;
       item.classList.toggle('is-current', active);
@@ -18,7 +21,8 @@
   activate(0);
 
   buttons.forEach((button, index) => {
-    button.addEventListener('pointerenter', () => activate(index));
+    // Layout movement alone must not select a badge beneath a stationary pointer.
+    button.addEventListener('pointermove', () => activate(index));
     button.addEventListener('focus', () => activate(index));
     button.addEventListener('click', () => activate(index));
     button.addEventListener('keydown', event => {
