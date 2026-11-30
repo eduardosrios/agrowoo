@@ -6025,4 +6025,8 @@ import-html import-body > main > section.academic-path:is([data-import-number="2
 import-html import-body > main > section.academic-path[data-import-number="229"] .academic-subjects{
   padding-top:48px!important;
   padding-bottom:72px!important;
+  padding-inline:60px!important;
+}
+import-html import-body > main > section.academic-path[data-import-number="230"] .academic-subjects__inner{
+  padding-inline:24px!important;
 }
