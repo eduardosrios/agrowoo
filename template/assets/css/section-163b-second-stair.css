@@ -1,0 +1,12 @@
+/* Two matching cards per step, with Bootstrap g-4 between each pair. */
+#smart-solutions-163b .smart-solutions-163b__column > .template-column__inner {
+  flex-direction: column;
+  gap: 24px;
+}
+#smart-solutions-163b .smart-solutions-163b__column .smart-solutions-163b__card {
+  flex: 0 0 440px;
+  height: 440px;
+}
+#smart-solutions-163b .smart-solutions-163b__card + .smart-solutions-163b__card {
+  margin-top: 0;
+}
