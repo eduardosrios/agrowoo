@@ -15,6 +15,8 @@
       detail.setAttribute('aria-hidden', String(!active));
     });
   }
+  activate(0);
+
   buttons.forEach((button, index) => {
     button.addEventListener('pointerenter', () => activate(index));
     button.addEventListener('focus', () => activate(index));

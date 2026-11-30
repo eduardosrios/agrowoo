@@ -8,7 +8,7 @@
   const title = detail.querySelector('h3');
   const description = detail.querySelector('p');
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
-  let current = buttons.findIndex(button => button.classList.contains('is-current'));
+  let current = 0;
   let animation = null;
   let version = 0;
 
@@ -17,14 +17,18 @@
     description.textContent = button.dataset.description;
   }
 
-  async function activate(index) {
-    if (index === current) return;
-    current = index;
-    const turn = ++version;
+  function select(index) {
     buttons.forEach((button, i) => {
       button.classList.toggle('is-current', i === index);
       button.setAttribute('aria-pressed', String(i === index));
     });
+  }
+
+  async function activate(index) {
+    if (index === current) return;
+    current = index;
+    const turn = ++version;
+    select(index);
     const previous = getComputedStyle(detail);
     const opacity = previous.opacity;
     const transform = previous.transform;
@@ -54,6 +58,9 @@
       detail.removeAttribute('aria-busy');
     }
   }
+
+  select(0);
+  writeCopy(buttons[0]);
 
   buttons.forEach((button, index) => {
     button.addEventListener('pointerenter', () => activate(index));
