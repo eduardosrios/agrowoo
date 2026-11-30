@@ -99,18 +99,19 @@
 document.querySelectorAll('[data-support-faq]').forEach(function(faq){faq.querySelectorAll('.support-faq-100__question').forEach(function(button){button.addEventListener('click',function(){faq.querySelectorAll('.support-faq-100__item').forEach(function(item){var active=item.contains(button);var itemButton=item.querySelector('.support-faq-100__question');var icon=itemButton.querySelector('i');item.classList.toggle('is-open',active);itemButton.setAttribute('aria-expanded',String(active));icon.classList.toggle('fa-minus',active);icon.classList.toggle('fa-plus',!active);});});});});
 document.querySelectorAll('[data-partner-rail]').forEach(function (rail) {
   const track = rail.querySelector('.selling-partners-108__track');
-  if (!track || track.children.length !== 6) return;
+  if (!track || track.children.length < 6 || track.children.length % 2 !== 0) return;
   const cards = [...track.children];
+  const columnCount = cards.length / 2;
   const viewport = document.createElement('div');
   viewport.className = 'selling-partners-108__viewport';
   track.before(viewport);
   viewport.append(track);
   track.classList.remove('row', 'g-4');
   // Each slide is one column of the existing three-column, two-row grid.
-  for (let i = 0; i < 3; i += 1) {
+  for (let i = 0; i < columnCount; i += 1) {
     const column = document.createElement('div');
     column.className = 'selling-partners-108__column';
-    [i, i + 3].forEach(index => {
+    [i, i + columnCount].forEach(index => {
       cards[index].dataset.partnerIndex = String(index);
       column.append(cards[index]);
     });
