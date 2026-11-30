@@ -21,5 +21,9 @@
 }
 
 @media (min-width: 992px) {
-  .organic-hero-122 .organic-hero-122__card { min-height: 440px; }
+  .organic-hero-122 .organic-hero-122__card { min-height: 0; }
 }
+
+/* Bootstrap g-4 rhythm inside the existing white panel width. */
+.organic-hero-122 .organic-hero-122__card { padding: 24px; }
+.organic-hero-122__faces { margin-block: 24px; }
