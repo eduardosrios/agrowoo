@@ -1681,6 +1681,11 @@ main .body-section-164.reference-revised .bootstrap-row-2786 > :where(.bootstrap
 [data-import-number="301"]{padding-inline:0!important;}
 [data-import-number="286"] form.row,
 [data-import-number="301"] .bootstrap-row-2862{margin-inline:0;}
+/* Keep the consultation form's visible insets and row spacing at Bootstrap g-4. */
+#section-130[data-import-number="286"] form.row{--bs-gutter-x:24px;--bs-gutter-y:24px;margin-block:0;padding:24px 12px;}
+#section-130[data-import-number="286"] form.row > :first-child{margin-top:0;}
+#section-130[data-import-number="286"] h2{margin:0;}
+#section-130[data-import-number="286"] label{gap:8px;}
 @media(min-width:992px){
   [data-import-number="293"] .body-section-158-list article.row{margin-inline:0;}
   [data-import-number="293"] .body-section-158-list article.row > :first-child{padding-left:0;}
