@@ -1,0 +1,50 @@
+/* Section 2b: a clearer play target at the slideshow boundary. */
+#eco-transition-2b .eco-transition__hero > .eco-transition__play {
+  outline: 0;
+  box-shadow: 0 8px 24px rgba(16, 39, 28, .2);
+  transition: background-color 240ms ease, box-shadow 240ms ease;
+}
+
+#eco-transition-2b .eco-transition__play::before {
+  position: absolute;
+  inset: -10px;
+  content: "";
+  pointer-events: none;
+  border: 2px solid rgba(200, 243, 89, .6);
+  border-radius: 50%;
+  transition: transform 300ms ease, border-color 300ms ease;
+}
+
+#eco-transition-2b .eco-transition__play > i {
+  font-size: 24px;
+  transform: translateX(2px);
+  transition: transform 240ms ease, color 240ms ease;
+}
+
+#eco-transition-2b .eco-transition__play:is(:hover, :focus-visible) {
+  background: #10271c;
+  box-shadow: 0 12px 28px rgba(16, 39, 28, .28);
+}
+
+#eco-transition-2b .eco-transition__play:is(:hover, :focus-visible)::before {
+  border-color: #c8f359;
+  transform: scale(1.06);
+}
+
+#eco-transition-2b .eco-transition__play:is(:hover, :focus-visible) > i {
+  color: #c8f359;
+  transform: translateX(2px) scale(1.12);
+}
+
+#eco-transition-2b .eco-transition__play:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #eco-transition-2b .eco-transition__play,
+  #eco-transition-2b .eco-transition__play::before,
+  #eco-transition-2b .eco-transition__play > i {
+    transition: none;
+  }
+}
