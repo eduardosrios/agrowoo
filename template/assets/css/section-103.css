@@ -1,4 +1,7 @@
 /* Section-local geometry and typography; excluded from automatic grid conversion. */
+/* Let address lines wrap inside the four-column contact strip. */
+#organic-leader-103 #organic-leader-103-contact { display:block !important; }
+#organic-leader-103 #organic-leader-103-contact address { white-space:normal !important; }
 html body main #organic-leader-103.section-repair.organic-leader-103 { position:relative !important; max-width:calc(var(--repair-unit) * 1125) !important; min-height:calc(var(--repair-unit) * 500) !important; margin:0 auto !important; padding:calc(var(--repair-unit) * 83) calc(var(--repair-unit) * 96) calc(var(--repair-unit) * 76) !important; overflow:hidden !important; background:linear-gradient(rgba(7,92,63,0.7),rgba(7,92,63,0.74)),url('../images/hero-field.jpg') center/cover !important; color:#ffffff !important; }
 html body main #organic-leader-103.section-repair.organic-leader-103 h2 { max-width:calc(var(--repair-unit) * 620) !important; margin:0 !important; font-family:'Manrope', sans-serif;font-weight:400;font-style:normal;font-variant:normal; letter-spacing:0.02em; }
 html body main #organic-leader-103.section-repair.organic-leader-103 h2::after { display:block !important; width:calc(var(--repair-unit) * 174) !important; height:calc(var(--repair-unit) * 5) !important; margin-top:calc(var(--repair-unit) * 43) !important; border-radius:50% !important; background:#c8f359 !important; content:'' !important; }
