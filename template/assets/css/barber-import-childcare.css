@@ -5647,9 +5647,11 @@ import-body > main > section.daily-learning[data-import-number="213"] .daily-lea
   background: #eaf7cd;
 }
 import-body > main > section.daily-learning[data-import-number="213"] .daily-learning__creative > a {
-  width: 84px;
-  height: 84px;
+  width: 116px;
+  height: 116px;
+  border: 12px solid #fff;
   border-radius: 50%;
+  box-shadow: none;
 }
 @media (min-width: 992px) {
   import-body > main > section.daily-learning[data-import-number="213"] .daily-learning__feature-column {
