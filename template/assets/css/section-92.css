@@ -1,49 +1,49 @@
 
 /* Section-local geometry and typography; excluded from automatic grid conversion. */
-html body main #newsletter-band-92.section-repair.newsletter-band-92 { position:relative !important; max-width:calc(var(--repair-unit) * 1125) !important; min-height:calc(var(--repair-unit) * 153) !important; margin:0 auto !important; overflow:hidden !important; padding:calc(var(--repair-unit) * 28) calc(var(--repair-unit) * 34) calc(var(--repair-unit) * 25) !important; border-radius:calc(var(--repair-unit) * 12) !important; background:#c8f359 url('../images/foliage-unsplash.webp') center bottom/cover no-repeat !important; }
-html body main #newsletter-band-92.section-repair .newsletter-band-92__card { display:grid !important; grid-template-columns:1fr 1fr !important; gap:calc(var(--repair-unit) * 45) !important; align-items:center !important; padding:calc(var(--repair-unit) * 28) calc(var(--repair-unit) * 30) !important; border-radius:calc(var(--repair-unit) * 11) !important; background:rgba(255,255,255,0.96) !important; color:#111 !important; }
-html body main #newsletter-band-92.section-repair.newsletter-band-92 h2 { margin:0 !important; font-family:'Manrope', sans-serif;font-weight:600;font-style:normal;font-variant:normal; }
-html body main #newsletter-band-92.section-repair.newsletter-band-92 p { margin:calc(var(--repair-unit) * 10) 0 0 !important; font-family:'Manrope', sans-serif;font-weight:400;font-style:normal;font-variant:normal; }
-html body main #newsletter-band-92.section-repair .newsletter-band-92__form { display:grid !important; grid-template-columns:1fr calc(var(--repair-unit) * 110) !important; gap:calc(var(--repair-unit) * 12) !important; }
-html body main #newsletter-band-92.section-repair.newsletter-band-92 input { min-height:calc(var(--repair-unit) * 44) !important; padding:0 calc(var(--repair-unit) * 17) !important; border:0 !important; border-radius:calc(var(--repair-unit) * 5) !important; color:#111 !important; background:#ffffff !important; font-family:'Manrope', sans-serif;font-weight:400;font-style:normal;font-variant:normal; }
-html body main #newsletter-band-92.section-repair.newsletter-band-92 input:focus { outline:calc(var(--repair-unit) * 2) solid #035A21 !important; outline-offset:1px !important; }
-html body main #newsletter-band-92.section-repair.newsletter-band-92 button { border:0 !important; border-radius:calc(var(--repair-unit) * 5) !important; color:#ffffff !important; background:#035A21 !important; font-family:'Manrope', sans-serif;font-weight:600;font-style:normal;font-variant:normal; }
-html body main #newsletter-band-92.section-repair.newsletter-band-92 button i { margin-left:calc(var(--repair-unit) * 10) !important; }
-html body main #newsletter-band-92.section-repair .newsletter-band-92__policy { grid-column:span 2 !important; margin:0 !important;  }
-html body main #newsletter-band-92.section-repair .newsletter-band-92__policy a { color:#111 !important; text-underline-offset:calc(var(--repair-unit) * 3) !important; }
-html body main #newsletter-band-92.section-repair .newsletter-band-92__status { grid-column:span 2 !important; min-height:calc(var(--repair-unit) * 14) !important; margin:0 !important; color:#111 !important;  }
-@media(max-width:650px){html body main #newsletter-band-92.section-repair.newsletter-band-92 { padding:calc(var(--repair-unit) * 16) !important; }
-html body main #newsletter-band-92.section-repair .newsletter-band-92__card { grid-template-columns:1fr !important; gap:calc(var(--repair-unit) * 22) !important; padding:calc(var(--repair-unit) * 25) !important; }
-html body main #newsletter-band-92.section-repair .newsletter-band-92__policy, html body main #newsletter-band-92.section-repair .newsletter-band-92__status { grid-column:auto !important; }
-}@media(max-width:410px){html body main #newsletter-band-92.section-repair .newsletter-band-92__form { grid-template-columns:1fr !important; }
-html body main #newsletter-band-92.section-repair.newsletter-band-92 button { min-height:calc(var(--repair-unit) * 43) !important; }
+html body main :is(#newsletter-band-92, #newsletter-band-92b).section-repair.newsletter-band-92 { position:relative !important; max-width:calc(var(--repair-unit) * 1125) !important; min-height:calc(var(--repair-unit) * 153) !important; margin:0 auto !important; overflow:hidden !important; padding:calc(var(--repair-unit) * 28) calc(var(--repair-unit) * 34) calc(var(--repair-unit) * 25) !important; border-radius:calc(var(--repair-unit) * 12) !important; background:#c8f359 url('../images/foliage-unsplash.webp') center bottom/cover no-repeat !important; }
+html body main :is(#newsletter-band-92, #newsletter-band-92b).section-repair .newsletter-band-92__card { display:grid !important; grid-template-columns:1fr 1fr !important; gap:calc(var(--repair-unit) * 45) !important; align-items:center !important; padding:calc(var(--repair-unit) * 28) calc(var(--repair-unit) * 30) !important; border-radius:calc(var(--repair-unit) * 11) !important; background:rgba(255,255,255,0.96) !important; color:#111 !important; }
+html body main :is(#newsletter-band-92, #newsletter-band-92b).section-repair.newsletter-band-92 h2 { margin:0 !important; font-family:'Manrope', sans-serif;font-weight:600;font-style:normal;font-variant:normal; }
+html body main :is(#newsletter-band-92, #newsletter-band-92b).section-repair.newsletter-band-92 p { margin:calc(var(--repair-unit) * 10) 0 0 !important; font-family:'Manrope', sans-serif;font-weight:400;font-style:normal;font-variant:normal; }
+html body main :is(#newsletter-band-92, #newsletter-band-92b).section-repair .newsletter-band-92__form { display:grid !important; grid-template-columns:1fr calc(var(--repair-unit) * 110) !important; gap:calc(var(--repair-unit) * 12) !important; }
+html body main :is(#newsletter-band-92, #newsletter-band-92b).section-repair.newsletter-band-92 input { min-height:calc(var(--repair-unit) * 44) !important; padding:0 calc(var(--repair-unit) * 17) !important; border:0 !important; border-radius:calc(var(--repair-unit) * 5) !important; color:#111 !important; background:#ffffff !important; font-family:'Manrope', sans-serif;font-weight:400;font-style:normal;font-variant:normal; }
+html body main :is(#newsletter-band-92, #newsletter-band-92b).section-repair.newsletter-band-92 input:focus { outline:calc(var(--repair-unit) * 2) solid #035A21 !important; outline-offset:1px !important; }
+html body main :is(#newsletter-band-92, #newsletter-band-92b).section-repair.newsletter-band-92 button { border:0 !important; border-radius:calc(var(--repair-unit) * 5) !important; color:#ffffff !important; background:#035A21 !important; font-family:'Manrope', sans-serif;font-weight:600;font-style:normal;font-variant:normal; }
+html body main :is(#newsletter-band-92, #newsletter-band-92b).section-repair.newsletter-band-92 button i { margin-left:calc(var(--repair-unit) * 10) !important; }
+html body main :is(#newsletter-band-92, #newsletter-band-92b).section-repair .newsletter-band-92__policy { grid-column:span 2 !important; margin:0 !important;  }
+html body main :is(#newsletter-band-92, #newsletter-band-92b).section-repair .newsletter-band-92__policy a { color:#111 !important; text-underline-offset:calc(var(--repair-unit) * 3) !important; }
+html body main :is(#newsletter-band-92, #newsletter-band-92b).section-repair .newsletter-band-92__status { grid-column:span 2 !important; min-height:calc(var(--repair-unit) * 14) !important; margin:0 !important; color:#111 !important;  }
+@media(max-width:650px){html body main :is(#newsletter-band-92, #newsletter-band-92b).section-repair.newsletter-band-92 { padding:calc(var(--repair-unit) * 16) !important; }
+html body main :is(#newsletter-band-92, #newsletter-band-92b).section-repair .newsletter-band-92__card { grid-template-columns:1fr !important; gap:calc(var(--repair-unit) * 22) !important; padding:calc(var(--repair-unit) * 25) !important; }
+html body main :is(#newsletter-band-92, #newsletter-band-92b).section-repair .newsletter-band-92__policy, html body main :is(#newsletter-band-92, #newsletter-band-92b).section-repair .newsletter-band-92__status { grid-column:auto !important; }
+}@media(max-width:410px){html body main :is(#newsletter-band-92, #newsletter-band-92b).section-repair .newsletter-band-92__form { grid-template-columns:1fr !important; }
+html body main :is(#newsletter-band-92, #newsletter-band-92b).section-repair.newsletter-band-92 button { min-height:calc(var(--repair-unit) * 43) !important; }
 }
-@media (min-width:821px){html body main #newsletter-band-92.section-repair.newsletter-band-92 { box-sizing:border-box !important; max-width:none !important; height:calc(var(--repair-unit) * 227) !important; margin:0 !important; padding:calc(var(--repair-unit) * 28) calc(var(--repair-unit) * 34) calc(var(--repair-unit) * 47) !important; border-radius:0 !important; background:#ffffff !important; }
-html body main #newsletter-band-92.section-repair.newsletter-band-92::before { position:absolute !important; z-index:-1 !important; top:calc(var(--repair-unit) * 28) !important; right:calc(var(--repair-unit) * 34) !important; bottom:calc(var(--repair-unit) * 47) !important; left:calc(var(--repair-unit) * 34) !important; border-radius:calc(var(--repair-unit) * 12) !important; background:#c8f359 url('../images/foliage-unsplash.webp') center bottom/cover no-repeat !important; content:'' !important; }
-html body main #newsletter-band-92.section-repair .newsletter-band-92__card { box-sizing:border-box !important; grid-template-columns:calc(var(--repair-unit) * 442) calc(var(--repair-unit) * 330) !important; gap:calc(var(--repair-unit) * 80) !important; height:calc(var(--repair-unit) * 127) !important; padding:calc(var(--repair-unit) * 32) calc(var(--repair-unit) * 30) !important; border-radius:calc(var(--repair-unit) * 11) !important; background:rgba(255,255,255,0.96) !important; }
-html body main #newsletter-band-92.section-repair.newsletter-band-92 h2 {   }
-html body main #newsletter-band-92.section-repair.newsletter-band-92 p { margin-top:calc(var(--repair-unit) * 10) !important;   }
-html body main #newsletter-band-92.section-repair .newsletter-band-92__form { grid-template-columns:1fr calc(var(--repair-unit) * 108) !important; gap:calc(var(--repair-unit) * 10) !important; }
-html body main #newsletter-band-92.section-repair.newsletter-band-92 input { min-height:calc(var(--repair-unit) * 44) !important;  }
-html body main #newsletter-band-92.section-repair.newsletter-band-92 button {  }
-html body main #newsletter-band-92.section-repair .newsletter-band-92__policy {  }
+@media (min-width:821px){html body main :is(#newsletter-band-92, #newsletter-band-92b).section-repair.newsletter-band-92 { box-sizing:border-box !important; max-width:none !important; height:calc(var(--repair-unit) * 227) !important; margin:0 !important; padding:calc(var(--repair-unit) * 28) calc(var(--repair-unit) * 34) calc(var(--repair-unit) * 47) !important; border-radius:0 !important; background:#ffffff !important; }
+html body main :is(#newsletter-band-92, #newsletter-band-92b).section-repair.newsletter-band-92::before { position:absolute !important; z-index:-1 !important; top:calc(var(--repair-unit) * 28) !important; right:calc(var(--repair-unit) * 34) !important; bottom:calc(var(--repair-unit) * 47) !important; left:calc(var(--repair-unit) * 34) !important; border-radius:calc(var(--repair-unit) * 12) !important; background:#c8f359 url('../images/foliage-unsplash.webp') center bottom/cover no-repeat !important; content:'' !important; }
+html body main :is(#newsletter-band-92, #newsletter-band-92b).section-repair .newsletter-band-92__card { box-sizing:border-box !important; grid-template-columns:calc(var(--repair-unit) * 442) calc(var(--repair-unit) * 330) !important; gap:calc(var(--repair-unit) * 80) !important; height:calc(var(--repair-unit) * 127) !important; padding:calc(var(--repair-unit) * 32) calc(var(--repair-unit) * 30) !important; border-radius:calc(var(--repair-unit) * 11) !important; background:rgba(255,255,255,0.96) !important; }
+html body main :is(#newsletter-band-92, #newsletter-band-92b).section-repair.newsletter-band-92 h2 {   }
+html body main :is(#newsletter-band-92, #newsletter-band-92b).section-repair.newsletter-band-92 p { margin-top:calc(var(--repair-unit) * 10) !important;   }
+html body main :is(#newsletter-band-92, #newsletter-band-92b).section-repair .newsletter-band-92__form { grid-template-columns:1fr calc(var(--repair-unit) * 108) !important; gap:calc(var(--repair-unit) * 10) !important; }
+html body main :is(#newsletter-band-92, #newsletter-band-92b).section-repair.newsletter-band-92 input { min-height:calc(var(--repair-unit) * 44) !important;  }
+html body main :is(#newsletter-band-92, #newsletter-band-92b).section-repair.newsletter-band-92 button {  }
+html body main :is(#newsletter-band-92, #newsletter-band-92b).section-repair .newsletter-band-92__policy {  }
 }
-@media (min-width:821px){html body main #newsletter-band-92.section-repair.newsletter-band-92::before { z-index:0 !important; }
-html body main #newsletter-band-92.section-repair .newsletter-band-92__card { position:relative !important; z-index:1 !important; grid-template-columns:calc(var(--repair-unit) * 436) calc(var(--repair-unit) * 330) !important; align-items:start !important; padding-top:calc(var(--repair-unit) * 30) !important; }
+@media (min-width:821px){html body main :is(#newsletter-band-92, #newsletter-band-92b).section-repair.newsletter-band-92::before { z-index:0 !important; }
+html body main :is(#newsletter-band-92, #newsletter-band-92b).section-repair .newsletter-band-92__card { position:relative !important; z-index:1 !important; grid-template-columns:calc(var(--repair-unit) * 436) calc(var(--repair-unit) * 330) !important; align-items:start !important; padding-top:calc(var(--repair-unit) * 30) !important; }
 }
-@media (min-width:821px){html body main #newsletter-band-92.section-repair .newsletter-band-92__policy { position:relative !important; top:calc(var(--repair-unit) * -19) !important; }
+@media (min-width:821px){html body main :is(#newsletter-band-92, #newsletter-band-92b).section-repair .newsletter-band-92__policy { position:relative !important; top:calc(var(--repair-unit) * -19) !important; }
 }
 
 /* Keep the lime frame outside the shared 60px action. */
 /* Anchor the image frame to the card: equal left, right and bottom borders. */
 @layer agrowoo-component-radius {
-  html body main #newsletter-band-92.section-repair.newsletter-band-92,
-  html body main #newsletter-band-92.section-repair.newsletter-band-92 *:not(.reference-controls, .reference-controls *) { border-radius:0 !important; }
+  html body main :is(#newsletter-band-92, #newsletter-band-92b).section-repair.newsletter-band-92,
+  html body main :is(#newsletter-band-92, #newsletter-band-92b).section-repair.newsletter-band-92 *:not(.reference-controls, .reference-controls *) { border-radius:0 !important; }
 }
 @media (min-width:821px) {
-  html body main #newsletter-band-92#newsletter-band-92::before { display:none !important; }
-  #newsletter-band-92 > .container > .row > .template-section__content { position:relative; }
-  #newsletter-band-92 > .container > .row > .template-section__content::before {
+  html body main :is(#newsletter-band-92, #newsletter-band-92b):is(#newsletter-band-92, #newsletter-band-92b)::before { display:none !important; }
+  :is(#newsletter-band-92, #newsletter-band-92b) > .container > .row > .template-section__content { position:relative; }
+  :is(#newsletter-band-92, #newsletter-band-92b) > .container > .row > .template-section__content::before {
     content:'';
     position:absolute;
     z-index:0;
@@ -56,52 +56,52 @@ html body main #newsletter-band-92.section-repair .newsletter-band-92__card { po
     pointer-events:none;
   }
 }
-html body main #newsletter-band-92.section-repair.newsletter-band-92 .newsletter-band-92__card > .row > :first-child p {
+html body main :is(#newsletter-band-92, #newsletter-band-92b).section-repair.newsletter-band-92 .newsletter-band-92__card > .row > :first-child p {
   max-width:calc(100% - 24px);
   margin-top:24px !important;
 }
-html body main #newsletter-band-92.section-repair.newsletter-band-92 form[data-newsletter-band] {
+html body main :is(#newsletter-band-92, #newsletter-band-92b).section-repair.newsletter-band-92 form[data-newsletter-band] {
   container:newsletter-signup / inline-size;
 }
-html body main #newsletter-band-92.section-repair.newsletter-band-92 .newsletter-band-92__form.ag-button-input-row {
+html body main :is(#newsletter-band-92, #newsletter-band-92b).section-repair.newsletter-band-92 .newsletter-band-92__form.ag-button-input-row {
   padding:24px !important;
   gap:0 !important;
   border-radius:8px !important;
   background:#C8F359 !important;
   align-items:center !important;
 }
-html body main #newsletter-band-92.section-repair.newsletter-band-92 .newsletter-band-92__form > input[type="email"] {
+html body main :is(#newsletter-band-92, #newsletter-band-92b).section-repair.newsletter-band-92 .newsletter-band-92__form > input[type="email"] {
   height:60px !important;
   min-height:60px !important;
   padding-inline:max(8px,calc(var(--repair-unit) * 17 - 8px)) !important;
   border-radius:0 !important;
   background:transparent !important;
 }
-html body main #newsletter-band-92.section-repair.newsletter-band-92 .newsletter-band-92__form > .ag-button {
+html body main :is(#newsletter-band-92, #newsletter-band-92b).section-repair.newsletter-band-92 .newsletter-band-92__form > .ag-button {
   border:0 !important;
   background:#77a03f !important;
   justify-content:space-between !important;
 }
-html body main #newsletter-band-92.section-repair.newsletter-band-92 form > .newsletter-band-92__policy {
+html body main :is(#newsletter-band-92, #newsletter-band-92b).section-repair.newsletter-band-92 form > .newsletter-band-92__policy {
   position:static !important;
   top:auto !important;
   margin:24px 0 0 !important;
 }
-html body main #newsletter-band-92.section-repair.newsletter-band-92 form > .newsletter-band-92__status:empty { display:none !important; }
+html body main :is(#newsletter-band-92, #newsletter-band-92b).section-repair.newsletter-band-92 form > .newsletter-band-92__status:empty { display:none !important; }
 @layer agrowoo-action-buttons {
   @container newsletter-signup (max-width:360px) {
-    #newsletter-band-92 .newsletter-band-92__form.ag-button-input-row {
+    :is(#newsletter-band-92, #newsletter-band-92b) .newsletter-band-92__form.ag-button-input-row {
       grid-template-columns:minmax(0,1fr) !important;
     }
-    #newsletter-band-92 .newsletter-band-92__form > .ag-button { width:100% !important; }
+    :is(#newsletter-band-92, #newsletter-band-92b) .newsletter-band-92__form > .ag-button { width:100% !important; }
   }
 }
 @media(min-width:821px) {
-  html body main #newsletter-band-92.section-repair.newsletter-band-92:has(form[data-newsletter-band]) {
+  html body main :is(#newsletter-band-92, #newsletter-band-92b).section-repair.newsletter-band-92:has(form[data-newsletter-band]) {
     height:auto !important;
     padding-bottom:calc(var(--repair-unit) * 72) !important;
   }
-  html body main #newsletter-band-92.section-repair.newsletter-band-92 .newsletter-band-92__card:has(form[data-newsletter-band]) {
+  html body main :is(#newsletter-band-92, #newsletter-band-92b).section-repair.newsletter-band-92 .newsletter-band-92__card:has(form[data-newsletter-band]) {
     height:auto !important;
     min-height:calc(var(--repair-unit) * 127) !important;
   }

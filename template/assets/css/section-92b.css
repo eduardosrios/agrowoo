@@ -1,0 +1,17 @@
+/* The newsletter variant uses Bootstrap g-4 for every internal inset and gap. */
+html body main #newsletter-band-92b.section-repair.newsletter-band-92 .newsletter-band-92__card {
+  padding: 24px !important;
+}
+html body main #newsletter-band-92b.section-repair.newsletter-band-92 .newsletter-band-92__card > .row > :first-child p {
+  margin-top: 24px !important;
+}
+html body main #newsletter-band-92b.section-repair.newsletter-band-92 .newsletter-band-92__form.ag-button-input-row {
+  padding: 24px !important;
+  column-gap: 24px !important;
+}
+html body main #newsletter-band-92b.section-repair.newsletter-band-92 .newsletter-band-92__form > input[type="email"] {
+  padding-inline: 0 !important;
+}
+html body main #newsletter-band-92b.section-repair.newsletter-band-92 form > .newsletter-band-92__policy {
+  margin: 24px 0 0 !important;
+}

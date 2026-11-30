@@ -1,7 +1,7 @@
 /* Bootstrap containers and gutters own the selected sections' outer geometry. */
 html body main :is(:is(#innovation-panel-81, #innovation-panel-81b), #service-gallery, .projects-carousel-138, #season-tips-87,
   #fresh-products, #design-process-178, .farm-market-165, #organic-wordstrip-169,
-  #insights-192, #contact-split-91, :is(#organic-leader-103, #organic-leader-103b, #organic-leader-103c), #newsletter-band-92),
+  #insights-192, #contact-split-91, :is(#organic-leader-103, #organic-leader-103b, #organic-leader-103c), :is(#newsletter-band-92, #newsletter-band-92b)),
 html body .footer-section-2 {
   padding-inline: 0 !important;
 }

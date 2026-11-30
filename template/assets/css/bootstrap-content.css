@@ -197,7 +197,7 @@ html body main #garden-process.section-repair.garden-process .garden-process__ro
 
 /* The photo remains circular; its Bootstrap column owns only its slot. */
 .farm-solutions-149__visual { max-width:100%; }
-html body main #newsletter-band-92 .newsletter-band-92__card { height:auto !important; }
+html body main :is(#newsletter-band-92, #newsletter-band-92b) .newsletter-band-92__card { height:auto !important; }
 
 /* Essential exception: accordion columns animate, native gutters stay untouched. */
 @media(min-width:768px) {
