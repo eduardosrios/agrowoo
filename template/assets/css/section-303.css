@@ -8,7 +8,7 @@
 }
 
 #grooming-booking[data-import-number="303"] .repair-booking-hero::before {
-  background: linear-gradient(90deg, rgba(16, 39, 28, .85), rgba(16, 39, 28, .65)),
+  background: linear-gradient(90deg, rgba(17,17,17,.85), rgba(17,17,17,.65)),
     url("../images/hand-wheat-unsplash.webp") center 42% / cover;
 }
 

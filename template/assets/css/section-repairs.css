@@ -296,7 +296,7 @@ html body main #drone-offers-93.section-repair.drone-offers-93 .drone-offers-93_
 html body main #drone-offers-93.section-repair.drone-offers-93 .drone-offers-93__card{align-items:flex-start!important;text-align:left!important;}
 html body main #service-awards-95.section-repair.service-awards-95.service-awards-95{background:#faf9f7!important;color:#111!important;}
 html body main #service-awards-95.section-repair.service-awards-95 .service-awards-95__card p{color:#686b66!important;}
-html body main :is(#organic-leader-103, #organic-leader-103b, #organic-leader-103c).section-repair.organic-leader-103.organic-leader-103{height:calc(var(--repair-unit) * 837)!important;background:linear-gradient(to bottom,rgba(23,88,32,.68) 0 79.5%,rgba(8,51,18,.9) 79.5% 100%),url("../images/hero-field.jpg") center/cover!important;}
+html body main :is(#organic-leader-103, #organic-leader-103b, #organic-leader-103c).section-repair.organic-leader-103.organic-leader-103{height:calc(var(--repair-unit) * 837)!important;background:linear-gradient(to bottom,rgba(17,17,17,.68) 0 79.5%,rgba(17,17,17,.9) 79.5% 100%),url("../images/hero-field.jpg") center/cover!important;}
 html body main :is(#organic-leader-103, #organic-leader-103b, #organic-leader-103c).section-repair.organic-leader-103 h2{max-width:calc(var(--repair-unit) * 1300)!important;color:#fff!important;}
 html body main :is(#organic-leader-103, #organic-leader-103b, #organic-leader-103c).section-repair.organic-leader-103 h2::after{background:#C8F359!important;}
 html body main :is(#organic-leader-103, #organic-leader-103b, #organic-leader-103c).section-repair.organic-leader-103 .organic-leader-103__cta{background:#050505!important;}
