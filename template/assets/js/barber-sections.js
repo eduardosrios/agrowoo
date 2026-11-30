@@ -940,7 +940,9 @@ document.querySelectorAll('#transformations, #transformations-244b').forEach(sec
     function followPointer(event) {
       if (event.pointerType === 'touch') return;
       const bounds = card.getBoundingClientRect();
-      revealTo(150 - 200 * (event.clientY - bounds.top) / bounds.height);
+      const x = (event.clientX - bounds.left) / bounds.width;
+      const y = (event.clientY - bounds.top) / bounds.height;
+      revealTo(100 * (x + y) - 50);
     }
     card.addEventListener('pointermove', followPointer, { passive:true });
     card.addEventListener('pointerdown', event => { if (event.button === 0) followPointer(event); });
