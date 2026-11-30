@@ -1,4 +1,25 @@
-/* Subtle elevation for the service cards. */
+/* Bootstrap g-4 spacing and subtle elevation for the service cards. */
+#section-173[data-import-number="297"] {
+  height: auto;
+}
+
 #section-173[data-import-number="297"] .bootstrap-row-2734 a {
+  gap: 24px;
+  padding: 24px;
   box-shadow: 0 4px 16px rgba(0, 0, 0, 0.07);
+}
+
+#section-173[data-import-number="297"] .bootstrap-row-2734 a > span {
+  gap: 24px;
+}
+
+@media (max-width: 767.98px) {
+  #section-173[data-import-number="297"] .bootstrap-row-2734 a {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  #section-173[data-import-number="297"] .bootstrap-row-2734 a > span {
+    width: 100%;
+  }
 }
