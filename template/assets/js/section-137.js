@@ -1,16 +1,15 @@
 (function () {
   'use strict';
 
-  var section = document.getElementById('faq-panel-137');
-  if (!section) return;
+  document.querySelectorAll('#faq-panel-137, #faq-panel-137b').forEach(function (section) {
 
   var entries = Array.from(section.querySelectorAll('.faq-panel-137__item')).map(function (item, index) {
     var button = item.querySelector('.faq-panel-137__question');
     var answer = item.querySelector('.faq-panel-137__answer');
     var icon = button.querySelector('i');
 
-    button.id = button.id || 'faq-panel-137-question-' + (index + 1);
-    answer.id = answer.id || 'faq-panel-137-answer-' + (index + 1);
+    button.id = button.id || section.id + '-question-' + (index + 1);
+    answer.id = answer.id || section.id + '-answer-' + (index + 1);
     button.setAttribute('aria-controls', answer.id);
     answer.setAttribute('aria-labelledby', button.id);
     answer.setAttribute('role', 'region');
@@ -47,5 +46,6 @@
       var open = entry.button.getAttribute('aria-expanded') !== 'true';
       entries.forEach(function (other) { setOpen(other, other === entry && open); });
     });
+  });
   });
 }());

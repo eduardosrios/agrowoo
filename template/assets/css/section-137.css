@@ -1,40 +1,40 @@
 
 /* Section-local geometry and typography; excluded from automatic grid conversion. */
-html body main #faq-panel-137.section-repair.faq-panel-137 { position:relative !important; z-index:10000 !important; box-sizing:border-box !important; max-width:none !important; min-height:calc(var(--repair-unit) * 1553) !important; padding:calc(var(--repair-unit) * 140) calc(var(--repair-unit) * 78) !important; background:#ffffff !important; color:#111 !important; }
-html body main #faq-panel-137.section-repair .faq-panel-137__layout { display:grid !important; grid-template-columns:1.03fr 1fr !important; gap:calc(var(--repair-unit) * 124) !important; }
-html body main #faq-panel-137.section-repair.faq-panel-137 h2 { margin:0 !important; font-family:'Manrope', sans-serif;font-weight:600;font-style:normal;font-variant:normal; letter-spacing:0.02em; }
-html body main #faq-panel-137.section-repair .faq-panel-137__intro p { max-width:calc(var(--repair-unit) * 880) !important; margin:calc(var(--repair-unit) * 65) 0 0 !important; color:#111 !important; font-family:'Manrope', sans-serif;font-weight:400;font-style:normal;font-variant:normal; }
-html body main #faq-panel-137.section-repair .faq-panel-137__cta { display:inline-flex !important; align-items:center !important; gap:calc(var(--repair-unit) * 35) !important; margin-top:calc(var(--repair-unit) * 75) !important; padding:calc(var(--repair-unit) * 10) calc(var(--repair-unit) * 12) calc(var(--repair-unit) * 10) calc(var(--repair-unit) * 34) !important; border-radius:calc(var(--repair-unit) * 55) !important; background:#c8f359 !important; color:#111 !important; font-family:'Manrope', sans-serif;font-weight:600;font-style:normal;font-variant:normal; text-decoration:none !important; }
-html body main #faq-panel-137.section-repair .faq-panel-137__cta i { display:grid !important; width:calc(var(--repair-unit) * 70) !important; height:calc(var(--repair-unit) * 70) !important; place-items:center !important; border-radius:50% !important; background:#035a21 !important; color:#ffffff !important; font-size:calc(var(--repair-unit) * 28) !important; }
-html body main #faq-panel-137.section-repair .faq-panel-137__list { display:grid !important; gap:calc(var(--repair-unit) * 34) !important; }
-html body main #faq-panel-137.section-repair .faq-panel-137__item { overflow:hidden !important; border:calc(var(--repair-unit) * 2) solid #f6f7f6 !important; border-radius:calc(var(--repair-unit) * 55) !important; }
-html body main #faq-panel-137.section-repair .faq-panel-137__question { display:flex !important; width:100% !important; align-items:center !important; justify-content:space-between !important; gap:calc(var(--repair-unit) * 25) !important; padding:calc(var(--repair-unit) * 37) calc(var(--repair-unit) * 46) !important; border:0 !important; background:#ffffff !important; color:#111 !important; text-align:left !important; font-family:'Manrope', sans-serif;font-weight:700;font-style:normal;font-variant:normal; }
-html body main #faq-panel-137.section-repair .faq-panel-137__answer { display:none !important; padding:0 calc(var(--repair-unit) * 46) calc(var(--repair-unit) * 44) !important; color:#111 !important; font-family:'Manrope', sans-serif;font-weight:400;font-style:normal;font-variant:normal; }
-html body main #faq-panel-137.section-repair .faq-panel-137__item.is-open { border:0 !important; background:#c8f359 !important; }
-html body main #faq-panel-137.section-repair .faq-panel-137__item.is-open .faq-panel-137__question { background:#c8f359 !important; }
-html body main #faq-panel-137.section-repair .faq-panel-137__item.is-open .faq-panel-137__answer { display:block !important; }
+html body main :is(#faq-panel-137, #faq-panel-137b).section-repair.faq-panel-137 { position:relative !important; z-index:10000 !important; box-sizing:border-box !important; max-width:none !important; min-height:calc(var(--repair-unit) * 1553) !important; padding:calc(var(--repair-unit) * 140) calc(var(--repair-unit) * 78) !important; background:#ffffff !important; color:#111 !important; }
+html body main :is(#faq-panel-137, #faq-panel-137b).section-repair .faq-panel-137__layout { display:grid !important; grid-template-columns:1.03fr 1fr !important; gap:calc(var(--repair-unit) * 124) !important; }
+html body main :is(#faq-panel-137, #faq-panel-137b).section-repair.faq-panel-137 h2 { margin:0 !important; font-family:'Manrope', sans-serif;font-weight:600;font-style:normal;font-variant:normal; letter-spacing:0.02em; }
+html body main :is(#faq-panel-137, #faq-panel-137b).section-repair .faq-panel-137__intro p { max-width:calc(var(--repair-unit) * 880) !important; margin:calc(var(--repair-unit) * 65) 0 0 !important; color:#111 !important; font-family:'Manrope', sans-serif;font-weight:400;font-style:normal;font-variant:normal; }
+html body main :is(#faq-panel-137, #faq-panel-137b).section-repair .faq-panel-137__cta { display:inline-flex !important; align-items:center !important; gap:calc(var(--repair-unit) * 35) !important; margin-top:calc(var(--repair-unit) * 75) !important; padding:calc(var(--repair-unit) * 10) calc(var(--repair-unit) * 12) calc(var(--repair-unit) * 10) calc(var(--repair-unit) * 34) !important; border-radius:calc(var(--repair-unit) * 55) !important; background:#c8f359 !important; color:#111 !important; font-family:'Manrope', sans-serif;font-weight:600;font-style:normal;font-variant:normal; text-decoration:none !important; }
+html body main :is(#faq-panel-137, #faq-panel-137b).section-repair .faq-panel-137__cta i { display:grid !important; width:calc(var(--repair-unit) * 70) !important; height:calc(var(--repair-unit) * 70) !important; place-items:center !important; border-radius:50% !important; background:#035a21 !important; color:#ffffff !important; font-size:calc(var(--repair-unit) * 28) !important; }
+html body main :is(#faq-panel-137, #faq-panel-137b).section-repair .faq-panel-137__list { display:grid !important; gap:calc(var(--repair-unit) * 34) !important; }
+html body main :is(#faq-panel-137, #faq-panel-137b).section-repair .faq-panel-137__item { overflow:hidden !important; border:calc(var(--repair-unit) * 2) solid #f6f7f6 !important; border-radius:calc(var(--repair-unit) * 55) !important; }
+html body main :is(#faq-panel-137, #faq-panel-137b).section-repair .faq-panel-137__question { display:flex !important; width:100% !important; align-items:center !important; justify-content:space-between !important; gap:calc(var(--repair-unit) * 25) !important; padding:calc(var(--repair-unit) * 37) calc(var(--repair-unit) * 46) !important; border:0 !important; background:#ffffff !important; color:#111 !important; text-align:left !important; font-family:'Manrope', sans-serif;font-weight:700;font-style:normal;font-variant:normal; }
+html body main :is(#faq-panel-137, #faq-panel-137b).section-repair .faq-panel-137__answer { display:none !important; padding:0 calc(var(--repair-unit) * 46) calc(var(--repair-unit) * 44) !important; color:#111 !important; font-family:'Manrope', sans-serif;font-weight:400;font-style:normal;font-variant:normal; }
+html body main :is(#faq-panel-137, #faq-panel-137b).section-repair .faq-panel-137__item.is-open { border:0 !important; background:#c8f359 !important; }
+html body main :is(#faq-panel-137, #faq-panel-137b).section-repair .faq-panel-137__item.is-open .faq-panel-137__question { background:#c8f359 !important; }
+html body main :is(#faq-panel-137, #faq-panel-137b).section-repair .faq-panel-137__item.is-open .faq-panel-137__answer { display:block !important; }
 /* Preserve icon sizing; replace rounded solid glyphs with sharp, 1px thinner strokes. */
-#faq-panel-137 .faq-panel-137__chevron::before { content:none !important; }
-#faq-panel-137 .faq-panel-137__chevron svg { display:block; width:100%; height:1em; overflow:visible; }
-#faq-panel-137 .faq-panel-137__chevron polyline { fill:none; stroke:currentColor; stroke-width:calc(0.125em - 1px); stroke-linecap:butt; stroke-linejoin:miter; vector-effect:non-scaling-stroke; }
-#faq-panel-137 .faq-panel-137__question[aria-expanded="true"] .faq-panel-137__chevron svg { transform:rotate(180deg); }
+:is(#faq-panel-137, #faq-panel-137b) .faq-panel-137__chevron::before { content:none !important; }
+:is(#faq-panel-137, #faq-panel-137b) .faq-panel-137__chevron svg { display:block; width:100%; height:1em; overflow:visible; }
+:is(#faq-panel-137, #faq-panel-137b) .faq-panel-137__chevron polyline { fill:none; stroke:currentColor; stroke-width:calc(0.125em - 1px); stroke-linecap:butt; stroke-linejoin:miter; vector-effect:non-scaling-stroke; }
+:is(#faq-panel-137, #faq-panel-137b) .faq-panel-137__question[aria-expanded="true"] .faq-panel-137__chevron svg { transform:rotate(180deg); }
 /* Keep the CTA icon tile in the template's dark green. */
-html body main #faq-panel-137.section-repair.faq-panel-137 .faq-panel-137__cta i.ag-button__icon {
+html body main :is(#faq-panel-137, #faq-panel-137b).section-repair.faq-panel-137 .faq-panel-137__cta i.ag-button__icon {
   background:#035A21 !important;
 }
 
 /* Override the shared 4px card/button corners for this accordion only. */
 @layer agrowoo-component-radius {
-  html body main #faq-panel-137.section-repair.faq-panel-137 :is(.faq-panel-137__item, .faq-panel-137__question, .faq-panel-137__answer) {
+  html body main :is(#faq-panel-137, #faq-panel-137b).section-repair.faq-panel-137 :is(.faq-panel-137__item, .faq-panel-137__question, .faq-panel-137__answer) {
     border-radius:0 !important;
   }
 }
-@media(max-width:1000px){html body main #faq-panel-137.section-repair.faq-panel-137 { padding:calc(var(--repair-unit) * 80) calc(var(--repair-unit) * 35) !important; }
-html body main #faq-panel-137.section-repair .faq-panel-137__layout { grid-template-columns:1fr !important; gap:calc(var(--repair-unit) * 60) !important; }
-html body main #faq-panel-137.section-repair.faq-panel-137 h2 {  }
-html body main #faq-panel-137.section-repair .faq-panel-137__intro p {  }
-}@media(max-width:560px){html body main #faq-panel-137.section-repair.faq-panel-137 { padding:calc(var(--repair-unit) * 60) calc(var(--repair-unit) * 24) !important; }
-html body main #faq-panel-137.section-repair.faq-panel-137 h2 {  }
-html body main #faq-panel-137.section-repair .faq-panel-137__question { padding:calc(var(--repair-unit) * 28) !important;  }
-html body main #faq-panel-137.section-repair .faq-panel-137__answer { padding:0 calc(var(--repair-unit) * 28) calc(var(--repair-unit) * 30) !important;  }
+@media(max-width:1000px){html body main :is(#faq-panel-137, #faq-panel-137b).section-repair.faq-panel-137 { padding:calc(var(--repair-unit) * 80) calc(var(--repair-unit) * 35) !important; }
+html body main :is(#faq-panel-137, #faq-panel-137b).section-repair .faq-panel-137__layout { grid-template-columns:1fr !important; gap:calc(var(--repair-unit) * 60) !important; }
+html body main :is(#faq-panel-137, #faq-panel-137b).section-repair.faq-panel-137 h2 {  }
+html body main :is(#faq-panel-137, #faq-panel-137b).section-repair .faq-panel-137__intro p {  }
+}@media(max-width:560px){html body main :is(#faq-panel-137, #faq-panel-137b).section-repair.faq-panel-137 { padding:calc(var(--repair-unit) * 60) calc(var(--repair-unit) * 24) !important; }
+html body main :is(#faq-panel-137, #faq-panel-137b).section-repair.faq-panel-137 h2 {  }
+html body main :is(#faq-panel-137, #faq-panel-137b).section-repair .faq-panel-137__question { padding:calc(var(--repair-unit) * 28) !important;  }
+html body main :is(#faq-panel-137, #faq-panel-137b).section-repair .faq-panel-137__answer { padding:0 calc(var(--repair-unit) * 28) calc(var(--repair-unit) * 30) !important;  }
 }
