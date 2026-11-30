@@ -17,9 +17,12 @@ html body main #insights-192 .insights-192__image img {
 
 html body main #insights-192 .insights-192__meta {
   gap:24px;
-  margin-top:24px;
+  /* Font ascenders add 4px above the ink: 20px + 4px matches the 24px gutter. */
+  margin-top:20px;
+  line-height:1.25;
 }
 
 html body main #insights-192 .insights-192__card h3 {
-  margin-top:24px;
+  /* Metadata and heading line boxes add about 12px around the visible text. */
+  margin-top:12px;
 }
