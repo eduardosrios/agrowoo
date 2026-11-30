@@ -1,4 +1,8 @@
 /* Four photo badges share one detail column. */
+html body main :is(#tech-statement-80, #tech-statement-80b).section-repair.tech-statement-80 h2 {
+  font-size:clamp(32px, 3.333333vw, 48px) !important;
+}
+
 html body main :is(#tech-statement-80, #tech-statement-80b).section-repair.tech-statement-80 .tech-statement-80__bottom.tech-statement-80__interactive {
   display:grid !important;
   grid-template-columns:minmax(0, 7fr) minmax(0, 4fr) !important;
