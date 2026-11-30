@@ -1,0 +1,8 @@
+/* Clip the entering category while retaining each variant's own gutters. */
+.farm-market-165 .farm-market-165__carousel {
+  overflow: hidden;
+}
+.farm-market-165 .farm-market-165__cards {
+  position: relative;
+  flex-wrap: nowrap;
+}
