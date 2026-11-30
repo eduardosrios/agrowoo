@@ -6030,3 +6030,7 @@ import-html import-body > main > section.academic-path[data-import-number="229"]
 import-html import-body > main > section.academic-path[data-import-number="230"] .academic-subjects__inner{
   padding-inline:24px!important;
 }
+/* Section 231: matching, compact spacing between statement rows. */
+import-body > main > section.skin-priority-179[data-import-number="231"] .skin-priority-179__line + .skin-priority-179__line{
+  margin-top:12px!important;
+}
