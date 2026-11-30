@@ -6031,6 +6031,39 @@ import-html import-body > main > section.academic-path[data-import-number="230"]
   padding-inline:24px!important;
 }
 /* Section 231: matching, compact spacing between statement rows. */
+section[data-import-number="231"] .skin-priority-179__line:has(.skin-priority-179__portraits){
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:1.4rem;
+  height:auto;
+  min-height:6rem;
+  white-space:normal;
+}
+section[data-import-number="231"] .skin-priority-179__portraits{
+  display:inline-flex;
+  align-items:center;
+  flex:0 1 auto;
+  flex-wrap:wrap;
+  width:max-content;
+  max-width:100%;
+  height:auto;
+}
+section[data-import-number="231"] .skin-priority-179__portraits > img{
+  box-sizing:border-box;
+  display:block;
+  width:6rem;
+  height:6rem;
+  flex:0 0 6rem;
+  margin:0;
+  border:11px solid #fff;
+  border-radius:50%;
+  object-fit:cover;
+}
+section[data-import-number="231"] .skin-priority-179__portraits > img:not(:last-child){
+  margin-right:-1.65rem;
+}
 import-body > main > section.skin-priority-179[data-import-number="231"] .skin-priority-179__line + .skin-priority-179__line{
   margin-top:12px!important;
 }
