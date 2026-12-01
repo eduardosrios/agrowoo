@@ -5877,7 +5877,7 @@ import-body > main > section:is([data-import-number="201b"],[data-import-number=
 import-body > main > section:is([data-import-number="201b"],[data-import-number="201c"]) .parent-testimonials__stars {
   margin:-24px -24px 0;
   padding:24px;
-  gap:24px;
+  gap:20px;
   background:#c8f359;
   color:#035a21;
   font-size:20px;
