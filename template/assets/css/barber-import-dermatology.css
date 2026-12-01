@@ -647,7 +647,7 @@ a{color:inherit;text-decoration:none;}
 [data-import-number="240"] .dermatology-expertise-cards .dw-button{
   border:1px solid #fff!important;
   box-shadow:none!important;
-  background:transparent!important;
+  background:#fff!important;
   color:#111!important;
   transition:background-color 300ms,border-color 300ms,color 300ms;
 }
