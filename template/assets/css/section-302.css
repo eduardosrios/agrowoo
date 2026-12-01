@@ -25,9 +25,9 @@ section[data-import-number="302"] .skin-priority-179__portraits{
 section[data-import-number="302"] .skin-priority-179__portraits > img{
   box-sizing:border-box;
   display:block;
-  width:6rem;
-  height:6rem;
-  flex:0 0 6rem;
+  width:calc(6rem + 4px);
+  height:calc(6rem + 4px);
+  flex:0 0 calc(6rem + 4px);
   margin:0;
   border:11px solid #fff;
   border-radius:50%;
