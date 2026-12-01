@@ -140,7 +140,8 @@ document.querySelectorAll('[data-partner-rail]').forEach(function (rail) {
       { transform: `translateX(${previous ? -step : 0}px)` },
       { transform: `translateX(${previous ? 0 : -step}px)` }
     ], {
-      duration: reducedMotion.matches ? 0 : 700,
+      // Keep user-triggered card changes visible in either motion preference.
+      duration: reducedMotion.matches ? 450 : 700,
       easing: 'cubic-bezier(.22, .61, .36, 1)',
       fill: 'both'
     });
@@ -174,9 +175,6 @@ document.querySelectorAll('[data-partner-rail]').forEach(function (rail) {
     if (width !== viewportWidth) motion?.finish();
     viewportWidth = width;
   }).observe(viewport);
-  reducedMotion.addEventListener('change', () => {
-    if (reducedMotion.matches) motion?.finish();
-  });
 });
 document.querySelectorAll('[data-footer-primary-form]').forEach(function(form){form.addEventListener('submit',function(event){event.preventDefault();var status=form.parentElement.querySelector('.footer-section-1__status');status.textContent='You are on the list. Welcome to Agrowoo.';form.reset();});});
 document.querySelectorAll('[data-footer-secondary-form]').forEach(function(form){form.addEventListener('submit',function(event){event.preventDefault();var status=form.parentElement.querySelector('.footer-section-2__status');status.textContent='Field updates are on their way.';form.reset();});});
