@@ -4,7 +4,7 @@
   if (!root) return;
   const buttons = [...root.querySelectorAll('.tech-statement-80__badge-option')];
   const detail = root.querySelector('.tech-statement-80__detail');
-  if (buttons.length !== 4 || !detail) return;
+  if (!buttons.length || !detail) return;
   const title = detail.querySelector('h3');
   const description = detail.querySelector('p');
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');

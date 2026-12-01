@@ -19,13 +19,12 @@ html body main #tech-statement-80b.section-repair.tech-statement-80 .tech-statem
   display:flex;
   align-items:center;
   min-width:0;
-  flex:1 1 0px;
+  flex:0 0 var(--inline-badge-size);
   gap:0;
-  transition:flex-grow 600ms cubic-bezier(.22,.61,.36,1), flex-basis 600ms cubic-bezier(.22,.61,.36,1), gap 600ms cubic-bezier(.22,.61,.36,1);
+  transition:flex-basis 600ms cubic-bezier(.22,.61,.36,1), gap 600ms cubic-bezier(.22,.61,.36,1);
 }
 html body main #tech-statement-80b.section-repair.tech-statement-80 .tech-statement-80b__item.is-current {
-  flex-grow:3.8;
-  flex-basis:24px;
+  flex-basis:calc(var(--inline-badge-size) * 3.8 + 24px);
   gap:24px;
 }
 html body main #tech-statement-80b.section-repair.tech-statement-80 .tech-statement-80__badge-option {
@@ -52,7 +51,7 @@ html body main #tech-statement-80b.section-repair.tech-statement-80 .is-current 
 }
 html body main #tech-statement-80b.section-repair.tech-statement-80 .tech-statement-80b__copy {
   display:grid;
-  gap:24px;
+  gap:20px;
   width:var(--inline-copy-size);
 }
 @media (prefers-reduced-motion:reduce) {
