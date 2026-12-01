@@ -1,0 +1,105 @@
+/* News variants retain section 192's photography, typography and g-4 grid. */
+html body main .insights-192--variant,
+html body main .insights-192--variant :is(h2,h3,.insights-192__tag,.insights-192__tag b,.insights-192__meta) {
+  color:#111;
+}
+
+html body main .insights-192--variant .insights-192__image,
+html body main .insights-192--variant .insights-192__image img {
+  display:block !important;
+  border-radius:0;
+}
+
+.insights-192--variant {
+  --insights-date-size:114px;
+}
+
+html body main .insights-192--variant {
+  padding-inline:0 !important;
+}
+
+.insights-192--variant .insights-192__media {
+  position:relative;
+  margin:0;
+}
+
+html body main .insights-192--variant .insights-192__date {
+  position:absolute;
+  z-index:1;
+  right:24px;
+  bottom:calc(var(--insights-date-size) / -2);
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  box-sizing:border-box;
+  width:var(--insights-date-size);
+  height:var(--insights-date-size);
+  padding:20px;
+  border-radius:50%;
+  background:#fff;
+  color:#111;
+  text-align:center;
+  font:700 16px/1.25 'Manrope',sans-serif;
+}
+
+html body main .insights-192--variant .insights-192__date span {
+  display:block;
+  font-size:16px;
+  line-height:1.25;
+}
+
+html body main .insights-192--variant .insights-192__date strong {
+  display:block;
+  font-size:24px;
+  font-weight:800;
+  line-height:1.25;
+}
+
+html body main .insights-192--variant .insights-192__meta {
+  position:relative;
+  gap:24px;
+  margin-top:20px;
+  padding-bottom:20px;
+  border:0;
+  line-height:1.25;
+}
+
+html body main .insights-192--variant .insights-192__meta::after {
+  position:absolute;
+  right:auto;
+  bottom:0;
+  left:0;
+  width:50%;
+  border-bottom:1px solid #999;
+  content:'';
+}
+
+html body main .insights-192--overlap .insights-192__meta {
+  min-height:calc(var(--insights-date-size) / 2 + 4px);
+}
+
+html body main .insights-192--variant .insights-192__card h3 {
+  margin-top:20px;
+  font-size:clamp(20px,1.67vw,24px);
+  line-height:1.35;
+  box-shadow:0 3px 10px rgba(0,0,0,.06);
+}
+
+html body main .insights-192--inset .insights-192__date {
+  bottom:24px;
+}
+
+@media (max-width:991.98px) {
+  .insights-192--variant {
+    --insights-date-size:96px;
+  }
+
+  html body main .insights-192--variant .insights-192__date span {
+    font-size:12px;
+  }
+
+  html body main .insights-192--variant .insights-192__date strong {
+    font-size:22px;
+  }
+}
