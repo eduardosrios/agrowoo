@@ -48,11 +48,13 @@
   width:var(--manifesto-badge-small);
   height:var(--manifesto-badge-small);
 }
-.garden-manifesto-156__image--two {
+.garden-manifesto-156__image--two,
+.garden-manifesto-156__image--three {
   width:var(--manifesto-badge-large);
   height:var(--manifesto-badge-large);
 }
 .garden-manifesto-156__image--four,
+.garden-manifesto-156__image--five,
 .garden-manifesto-156__image--six {
   width:var(--manifesto-badge-medium);
   height:var(--manifesto-badge-medium);
