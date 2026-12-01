@@ -14,6 +14,10 @@
   }
 
   function schedule() {
+    if (frame && (!moving.size || document.hidden)) {
+      cancelAnimationFrame(frame);
+      frame = 0;
+    }
     if (!frame && moving.size && !document.hidden) {
       previousTime = performance.now();
       frame = requestAnimationFrame(tick);
@@ -40,6 +44,8 @@
   }
 
   document.querySelectorAll('#tech-statement-80, #tech-statement-80b').forEach(section => {
+    let visible = false;
+    const refresh = [];
     section.querySelectorAll('.tech-statement-80__badge-option').forEach((button, index) => {
       const original = button.querySelector('.tech-statement-80__badge-photo');
       if (!original) return;
@@ -71,10 +77,15 @@
       let hovered = false;
       let focused = false;
       function engage() {
-        state.engaged = hovered || focused;
-        if (state.engaged || state.velocity) moving.add(state);
+        state.engaged = button.classList.contains('is-current') || hovered || focused;
+        if (!visible) {
+          // Freeze the phase offscreen; resume with the same smooth speed ramp.
+          state.velocity = 0;
+          moving.delete(state);
+        } else if (state.engaged || state.velocity) moving.add(state);
         schedule();
       }
+      refresh.push(engage);
       button.addEventListener('pointerenter', event => {
         if (event.pointerType === 'touch') return;
         hovered = true;
@@ -84,6 +95,18 @@
       button.addEventListener('focus', () => { focused = button.matches(':focus-visible'); engage(); });
       button.addEventListener('blur', () => { focused = false; engage(); });
     });
+    const visibility = new IntersectionObserver(entries => {
+      visible = entries[0].isIntersecting && entries[0].intersectionRatio > 0;
+      refresh.forEach(engage => engage());
+    }, { threshold: [0, 0.001] });
+    visibility.observe(section);
+    // Selection can change through pointer, keyboard, or click in either layout.
+    const selection = new MutationObserver(records => {
+      if (records.some(record => record.target.matches('.tech-statement-80__badge-option'))) {
+        refresh.forEach(engage => engage());
+      }
+    });
+    selection.observe(section, { subtree: true, attributes: true, attributeFilter: ['class'] });
   });
 
   document.addEventListener('visibilitychange', () => {
