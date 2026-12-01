@@ -2,7 +2,7 @@
   'use strict';
   const sections = [...document.querySelectorAll('#mission-mosaic-83, #mission-mosaic-83b')];
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
-  const durations = [84000, 108000, 96000, 132000, 78000, 116000, 148000, 92000, 124000];
+  const durations = [8000, 12000, 9500, 14000, 7000, 11000, 16000, 8500, 13000];
   sections.forEach(section => {
     const gallery = section.querySelector('.mission-mosaic-83__gallery');
     if (!gallery) return;
