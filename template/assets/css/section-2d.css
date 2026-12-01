@@ -171,6 +171,7 @@ html body main #eco-transition-2d .eco-mission__cta:is(:hover, :focus-visible) {
   gap: 0;
   width: 60px;
   height: 210px;
+  outline: 1px solid #fff;
   transform: translateY(-50%);
 }
 #eco-transition-2d .eco-transition-2d__navigation button {
