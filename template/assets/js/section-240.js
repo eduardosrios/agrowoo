@@ -13,12 +13,14 @@
 
   function updateSpacing() {
     const panelTop = panel.getBoundingClientRect().top;
-    const copyBottom = Math.max(...[...panel.querySelectorAll('.dermatology-expertise-hero > div')]
-      .map(copy => copy.getBoundingClientRect().bottom - panelTop));
+    const copies = [...panel.querySelectorAll('.dermatology-expertise-hero > div')]
+      .map(copy => copy.getBoundingClientRect());
+    const topGap = Math.min(...copies.map(copy => copy.top - panelTop));
+    const copyBottom = Math.max(...copies.map(copy => copy.bottom - panelTop));
     const bottomInset = parseFloat(getComputedStyle(cardRow).bottom) || 0;
     const rowBounds = cardRow.getBoundingClientRect();
     const cardTopInset = Math.min(...compactCards.map(card => card.getBoundingClientRect().top)) - rowBounds.top;
-    const height = Math.ceil(copyBottom + 48 + rowBounds.height + bottomInset - cardTopInset);
+    const height = Math.ceil(copyBottom + topGap + rowBounds.height + bottomInset - cardTopInset);
     panel.style.setProperty('--expertise-panel-height', `${height}px`);
   }
 
