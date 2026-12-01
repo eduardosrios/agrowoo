@@ -1,52 +1,52 @@
 /* Spacing refinement for the Growing Innovation composition. */
-html body main :is(#innovation-panel-81, #innovation-panel-81c).section-repair.innovation-panel-81 .innovation-panel-81__hero {
+html body main :is(#innovation-panel-81, #innovation-panel-81c, #innovation-panel-81e, #innovation-panel-81f).section-repair.innovation-panel-81 .innovation-panel-81__hero {
   justify-content: flex-end !important;
   padding-top: 258px !important;
   padding-bottom: 24px !important;
 }
-html body main :is(#innovation-panel-81, #innovation-panel-81c).section-repair.innovation-panel-81 .innovation-panel-81__card {
+html body main :is(#innovation-panel-81, #innovation-panel-81c, #innovation-panel-81e, #innovation-panel-81f).section-repair.innovation-panel-81 .innovation-panel-81__card {
   padding: 24px !important;
 }
-html body main :is(#innovation-panel-81, #innovation-panel-81c).section-repair.innovation-panel-81 .innovation-panel-81__actions {
+html body main :is(#innovation-panel-81, #innovation-panel-81c, #innovation-panel-81e, #innovation-panel-81f).section-repair.innovation-panel-81 .innovation-panel-81__actions {
   margin-top: 24px !important;
   gap: 24px !important;
 }
 @layer text-rhythm {
-  html body main :is(#innovation-panel-81, #innovation-panel-81c).section-repair.innovation-panel-81 .innovation-panel-81__card > h2 {
+  html body main :is(#innovation-panel-81, #innovation-panel-81c, #innovation-panel-81e, #innovation-panel-81f).section-repair.innovation-panel-81 .innovation-panel-81__card > h2 {
     font-size: 26px !important;
     font-weight: 700 !important;
   }
 }
 @layer agrowoo-action-buttons {
-  html body main :is(#innovation-panel-81, #innovation-panel-81c).section-repair.innovation-panel-81 .innovation-panel-81__actions {
+  html body main :is(#innovation-panel-81, #innovation-panel-81c, #innovation-panel-81e, #innovation-panel-81f).section-repair.innovation-panel-81 .innovation-panel-81__actions {
     gap: 24px !important;
   }
 }
-html body main :is(#innovation-panel-81, #innovation-panel-81c).section-repair.innovation-panel-81 .innovation-panel-81__card > p {
+html body main :is(#innovation-panel-81, #innovation-panel-81c, #innovation-panel-81e, #innovation-panel-81f).section-repair.innovation-panel-81 .innovation-panel-81__card > p {
   margin-top: 24px !important;
 }
-html body main :is(#innovation-panel-81, #innovation-panel-81c).section-repair.innovation-panel-81 .innovation-panel-81__card > a {
+html body main :is(#innovation-panel-81, #innovation-panel-81c, #innovation-panel-81e, #innovation-panel-81f).section-repair.innovation-panel-81 .innovation-panel-81__card > a {
   margin-top: 24px !important;
 }
-html body main :is(#innovation-panel-81, #innovation-panel-81c).section-repair.innovation-panel-81 .innovation-panel-81__stats strong {
+html body main :is(#innovation-panel-81, #innovation-panel-81c, #innovation-panel-81e, #innovation-panel-81f).section-repair.innovation-panel-81 .innovation-panel-81__stats strong {
   margin-top: 24px !important;
   font-size: 24px !important;
   line-height: 1.25 !important;
 }
 @media (min-width: 992px) {
-  html body main :is(#innovation-panel-81, #innovation-panel-81c).section-repair.innovation-panel-81 > .container > .row {
+  html body main :is(#innovation-panel-81, #innovation-panel-81c, #innovation-panel-81e, #innovation-panel-81f).section-repair.innovation-panel-81 > .container > .row {
     --bs-gutter-x: 48px;
   }
-  html body main :is(#innovation-panel-81, #innovation-panel-81c).section-repair.innovation-panel-81 > .container > .row > :first-child > .template-column__inner {
+  html body main :is(#innovation-panel-81, #innovation-panel-81c, #innovation-panel-81e, #innovation-panel-81f).section-repair.innovation-panel-81 > .container > .row > :first-child > .template-column__inner {
     display: flex;
   }
-  html body main :is(#innovation-panel-81, #innovation-panel-81c).section-repair.innovation-panel-81 .innovation-panel-81__hero {
+  html body main :is(#innovation-panel-81, #innovation-panel-81c, #innovation-panel-81e, #innovation-panel-81f).section-repair.innovation-panel-81 .innovation-panel-81__hero {
     flex: 1;
   }
-  html body main :is(#innovation-panel-81, #innovation-panel-81c).section-repair.innovation-panel-81 .innovation-panel-81__content {
+  html body main :is(#innovation-panel-81, #innovation-panel-81c, #innovation-panel-81e, #innovation-panel-81f).section-repair.innovation-panel-81 .innovation-panel-81__content {
     padding-block: 72px !important;
   }
-  html body main :is(#innovation-panel-81, #innovation-panel-81c).section-repair.innovation-panel-81 .innovation-panel-81__content > p {
+  html body main :is(#innovation-panel-81, #innovation-panel-81c, #innovation-panel-81e, #innovation-panel-81f).section-repair.innovation-panel-81 .innovation-panel-81__content > p {
     margin-top: 24px !important;
   }
 }

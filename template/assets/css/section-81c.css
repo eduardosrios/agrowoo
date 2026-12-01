@@ -1,9 +1,9 @@
 /* Top caption and footer navigation for the duplicated innovation carousel. */
-html body main #innovation-panel-81c.section-repair.innovation-panel-81 .innovation-panel-81__hero {
+html body main :is(#innovation-panel-81c, #innovation-panel-81f).section-repair.innovation-panel-81 .innovation-panel-81__hero {
   justify-content:flex-start !important;
   padding:24px 28px 258px !important;
 }
-html body main #innovation-panel-81c.section-repair.innovation-panel-81 .innovation-panel-81__arrows {
+html body main :is(#innovation-panel-81c, #innovation-panel-81f).section-repair.innovation-panel-81 .innovation-panel-81__arrows {
   top:auto !important;
   right:24px !important;
   bottom:24px !important;

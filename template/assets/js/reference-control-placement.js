@@ -40,7 +40,7 @@
     if (parent.id === 'smart-solutions-163b') protectedSelector += ', .smart-solutions-163b__card > div, .smart-solutions-163b__metrics .template-column__inner';
     if (['eco-transition-2b', 'eco-transition-2c'].includes(parent.id)) protectedSelector += ', .eco-stat';
     if (parent.classList.contains('organic-hero-122')) protectedSelector += ', .organic-hero-122__benefits';
-    if (['innovation-panel-81', 'innovation-panel-81c'].includes(parent.id)) protectedSelector += ', .innovation-panel-81__stats article';
+    if (['innovation-panel-81', 'innovation-panel-81c', 'innovation-panel-81e', 'innovation-panel-81f'].includes(parent.id)) protectedSelector += ', .innovation-panel-81__stats article';
     if (parent.id === 'service-gallery') protectedSelector += ', .service-gallery__values';
     if (parent.id === 'innovation-rail-190') protectedSelector += ', .innovation-rail-190__vertical, .innovation-rail-190__lead-copy';
     var actions = Array.prototype.slice.call(parent.querySelectorAll(protectedSelector))
