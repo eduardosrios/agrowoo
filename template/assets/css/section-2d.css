@@ -158,3 +158,88 @@ html body main #eco-transition-2d:is(#eco-transition-2d) article.eco-mission :is
 html body main #eco-transition-2d .eco-mission__cta { background: #c8f359; color: #111; }
 html body main #eco-transition-2d .eco-mission__cta:is(:hover, :focus-visible) { background: #c8f359; color: #111; }
 #eco-transition-2d .eco-stat { box-shadow: 0 0 0 6px #035a21; }
+
+/* Original joined vertical arrows, contained within the mission panel. */
+#eco-transition-2d .eco-transition__stats { position: relative; }
+#eco-transition-2d .eco-transition-2d__navigation {
+  position: absolute;
+  z-index: 3;
+  top: 50%;
+  right: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  width: 60px;
+  height: 210px;
+  transform: translateY(-50%);
+}
+#eco-transition-2d .eco-transition-2d__navigation button {
+  --eco-arrow-height: 60px;
+  box-sizing: border-box;
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: var(--eco-arrow-height);
+  min-height: 0;
+  padding: 0;
+  border: 1px solid #035a21;
+  border-radius: 0;
+  box-shadow: none;
+  background: #fff;
+  color: #035a21;
+  cursor: pointer;
+  transition: height .36s cubic-bezier(.22,1,.36,1), background-color .25s ease, color .25s ease;
+}
+#eco-transition-2d .eco-transition-2d__navigation button:last-child {
+  --eco-arrow-height: 150px;
+  background: #035a21;
+  color: #fff;
+}
+#eco-transition-2d .eco-transition-2d__nav-arrow {
+  display: block;
+  flex: none;
+  width: 26px;
+  height: max(28px,calc(100% - 48px));
+  overflow: visible;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2px;
+  stroke-linecap: butt;
+  stroke-linejoin: miter;
+  transform: rotate(180deg);
+}
+#eco-transition-2d .eco-transition-2d__navigation button:last-child .eco-transition-2d__nav-arrow { transform: none; }
+#eco-transition-2d .eco-transition-2d__navigation:has(button:first-child:is(:hover,:focus-visible)):not(:has(button:last-child:hover)) button:first-child {
+  --eco-arrow-height: 150px;
+  background: #035a21;
+  color: #fff;
+}
+#eco-transition-2d .eco-transition-2d__navigation:has(button:first-child:is(:hover,:focus-visible)):not(:has(button:last-child:hover)) button:last-child {
+  --eco-arrow-height: 60px;
+  background: #fff;
+  color: #035a21;
+}
+#eco-transition-2d .eco-transition-2d__navigation button:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+@layer agrowoo-component-radius {
+  html body main #eco-transition-2d.eco-transition .eco-transition-2d__navigation button { border-radius: 0 !important; }
+}
+@media (min-width: 1200px) and (max-width: 1399.98px) {
+  #eco-transition-2d .eco-transition-2d__circles { transform: translateX(-24px); }
+}
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  #eco-transition-2d .eco-transition-2d__circles { transform: translateX(-48px); }
+}
+@media (max-width: 991.98px) {
+  #eco-transition-2d .eco-transition-2d__navigation {
+    position: relative;
+    top: auto;
+    right: auto;
+    margin: 24px 0 0 auto;
+    transform: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  #eco-transition-2d .eco-transition-2d__navigation button { transition: height .36s cubic-bezier(.22,1,.36,1); }
+}
