@@ -38,11 +38,11 @@
   .garden-manifesto-156__image--six { left: auto; right: 24px; }
 }
 
-/* Keep the original smallest badge; vary the surrounding photo accents. */
+/* Preserve the varied photo accents with a 4px increase at every breakpoint. */
 .garden-manifesto-156 {
-  --manifesto-badge-small:105px;
-  --manifesto-badge-medium:130px;
-  --manifesto-badge-large:150px;
+  --manifesto-badge-small:109px;
+  --manifesto-badge-medium:134px;
+  --manifesto-badge-large:154px;
 }
 .garden-manifesto-156__image {
   width:var(--manifesto-badge-small);
@@ -61,8 +61,8 @@
 }
 @media (max-width:1199.98px) {
   .garden-manifesto-156 {
-    --manifesto-badge-medium:120px;
-    --manifesto-badge-large:130px;
+    --manifesto-badge-medium:124px;
+    --manifesto-badge-large:134px;
   }
   .garden-manifesto-156__image--two,
   .garden-manifesto-156__image--five {
@@ -72,8 +72,8 @@
 }
 @media (max-width:650px) {
   .garden-manifesto-156 {
-    --manifesto-badge-small:72px;
-    --manifesto-badge-medium:80px;
-    --manifesto-badge-large:87px;
+    --manifesto-badge-small:76px;
+    --manifesto-badge-medium:84px;
+    --manifesto-badge-large:91px;
   }
 }
