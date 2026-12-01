@@ -122,7 +122,7 @@ a{color:inherit;text-decoration:none;}
 .diniz-profile__cta::after{right:0px;bottom:-8px;}
 }
 .diniz-profile__cta h2{margin:0px;font-family:"Manrope", sans-serif;font-size:40px;font-weight:400;letter-spacing:0px;line-height:0.94;}
-[data-import-number="239"] .diniz-profile__cta{gap:24px;padding:24px;}
+[data-import-number="239"] .diniz-profile__cta{gap:24px;padding:48px;}
 [data-import-number="239"] .diniz-profile__copy{min-width:0;}
 [data-import-number="239"] .diniz-profile__cta h2{font:700 44px/1.2 "Manrope",sans-serif;letter-spacing:0;color:#fff;}
 [data-import-number="239"] .diniz-profile__copy p{margin:24px 0 0;font:400 16px/1.8 "Manrope",sans-serif;color:#fff;}
@@ -131,6 +131,7 @@ a{color:inherit;text-decoration:none;}
 @media (max-width: 767.98px){
 .diniz-profile__cta{flex-wrap:wrap;padding:32px;}
 .diniz-profile__cta h2{font-size:clamp(28px, 7vw, 40px);}
+[data-import-number="239"] .diniz-profile__cta{padding:32px;}
 }
 .lumiere-hero-section{height:65rem;position:relative;overflow:hidden;background:#035a21;color:#ffffff;font-family:"Manrope", sans-serif;}
 .lumiere-hero-section__image{position:absolute;inset:0px;background:#035a21;}
