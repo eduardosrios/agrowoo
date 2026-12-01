@@ -34,7 +34,7 @@
     var maxX = Math.max(inset, parentBox.width - width - inset);
     var maxY = Math.max(inset, parentBox.height - height - inset);
     var protectedSelector = parent.classList.contains('section-repair') || controls.classList.contains('reference-controls--grouped')
-      ? 'a, button, input, select, textarea, summary, h1, h2, h3, p, label, .garden-stats-147__metric, .brand-rail-119__logo'
+      ? 'a, button, input, select, textarea, summary, h1, h2, h3, p, label, .faq-panel-137__answer, .garden-stats-147__metric, .brand-rail-119__logo'
       : 'a, button, input, select, textarea, summary';
     if (parent.id === 'smart-solutions-163') protectedSelector += ', .smart-solutions-163__card > div';
     if (parent.id === 'smart-solutions-163b') protectedSelector += ', .smart-solutions-163b__card > div, .smart-solutions-163b__metrics .template-column__inner';
@@ -65,6 +65,13 @@
     add(inset, (parentBox.height - height) / 2);
     add(inset, inset);
     add(inset, maxY);
+
+    // Native gutters leave a precise mobile slot beside this section's CTA.
+    // Its answer is a div, so protect that text as well as paragraphs/buttons.
+    if (parent.id === 'faq-panel-137' || parent.id === 'faq-panel-137b') {
+      var intro = parent.querySelector('.faq-panel-137__intro p');
+      if (intro) add(maxX, intro.getBoundingClientRect().bottom - parentBox.top + 8);
+    }
 
     for (var y = inset; y <= maxY; y += 32) {
       for (var x = inset; x <= maxX; x += 32) {
