@@ -5742,45 +5742,45 @@ import-body > main > section.daily-learning[data-import-number="213"] .daily-lea
     transform: translate(50%, -50%);
   }
 }
-.parent-testimonials:is([data-import-number="201"],[data-import-number="201b"]) .parent-testimonials__rail > .bootstrap-column {
+.parent-testimonials:is([data-import-number="201"],:is([data-import-number="201b"],[data-import-number="201c"])) .parent-testimonials__rail > .bootstrap-column {
   display: flex;
   align-items: stretch;
 }
-.parent-testimonials:is([data-import-number="201"],[data-import-number="201b"]) .parent-testimonials__card {
+.parent-testimonials:is([data-import-number="201"],:is([data-import-number="201b"],[data-import-number="201c"])) .parent-testimonials__card {
   border-radius: 0 !important;
 }
-.parent-testimonials:is([data-import-number="201"],[data-import-number="201b"]) .parent-testimonials__person {
+.parent-testimonials:is([data-import-number="201"],:is([data-import-number="201b"],[data-import-number="201c"])) .parent-testimonials__person {
   gap: 24px !important;
   min-width: 0;
 }
-.parent-testimonials:is([data-import-number="201"],[data-import-number="201b"]) .parent-testimonials__person > img {
+.parent-testimonials:is([data-import-number="201"],:is([data-import-number="201b"],[data-import-number="201c"])) .parent-testimonials__person > img {
   flex-shrink: 0;
 }
-.parent-testimonials:is([data-import-number="201"],[data-import-number="201b"]) .parent-testimonials__person > span {
+.parent-testimonials:is([data-import-number="201"],:is([data-import-number="201b"],[data-import-number="201c"])) .parent-testimonials__person > span {
   display: grid;
   gap: 4px;
   min-width: 0;
 }
-.parent-testimonials:is([data-import-number="201"],[data-import-number="201b"]) .parent-testimonials__person strong,
-.parent-testimonials:is([data-import-number="201"],[data-import-number="201b"]) .parent-testimonials__person small {
+.parent-testimonials:is([data-import-number="201"],:is([data-import-number="201b"],[data-import-number="201c"])) .parent-testimonials__person strong,
+.parent-testimonials:is([data-import-number="201"],:is([data-import-number="201b"],[data-import-number="201c"])) .parent-testimonials__person small {
   margin: 0 !important;
   line-height: 1.4 !important;
 }
-.parent-testimonials:is([data-import-number="201"],[data-import-number="201b"]) footer {
+.parent-testimonials:is([data-import-number="201"],:is([data-import-number="201b"],[data-import-number="201c"])) footer {
   flex-wrap: wrap;
 }
-.parent-testimonials:is([data-import-number="201"],[data-import-number="201b"]) footer > b {
+.parent-testimonials:is([data-import-number="201"],:is([data-import-number="201b"],[data-import-number="201c"])) footer > b {
   display: flex;
   padding-left: 24px;
 }
-.parent-testimonials:is([data-import-number="201"],[data-import-number="201b"]) .parent-testimonials__logo {
+.parent-testimonials:is([data-import-number="201"],:is([data-import-number="201b"],[data-import-number="201c"])) .parent-testimonials__logo {
   display: block;
   width: 112px;
   height: 46px;
   object-fit: contain;
 }
 @media (max-width: 700px) {
-  .parent-testimonials:is([data-import-number="201"],[data-import-number="201b"]) footer > b {
+  .parent-testimonials:is([data-import-number="201"],:is([data-import-number="201b"],[data-import-number="201c"])) footer > b {
     padding-left: 0;
     border-left: 0;
   }
@@ -5859,7 +5859,7 @@ import-body > main > section.daily-learning[data-import-number="213"] .daily-lea
   }
 }
 /* Compact rating icons with Bootstrap g-4 spacing. */
-import-body > main > section:is([data-import-number="201"],[data-import-number="201b"]) .parent-testimonials__stars {
+import-body > main > section:is([data-import-number="201"],:is([data-import-number="201b"],[data-import-number="201c"])) .parent-testimonials__stars {
   font-size:24px;
   gap:24px;
 }
@@ -5869,12 +5869,12 @@ import-body > main > section[data-import-number="201"] .parent-testimonials__sta
   gap:20px;
 }
 /* Full-width rating strip for the alternate testimonial cards. */
-import-body > main > section[data-import-number="201b"] .parent-testimonials__card {
+import-body > main > section:is([data-import-number="201b"],[data-import-number="201c"]) .parent-testimonials__card {
   padding:24px;
   justify-content:flex-start;
   gap:24px;
 }
-import-body > main > section[data-import-number="201b"] .parent-testimonials__stars {
+import-body > main > section:is([data-import-number="201b"],[data-import-number="201c"]) .parent-testimonials__stars {
   margin:-24px -24px 0;
   padding:24px;
   gap:24px;
@@ -5885,14 +5885,14 @@ import-body > main > section[data-import-number="201b"] .parent-testimonials__st
   align-items:center;
   flex-shrink:0;
 }
-import-body > main > section[data-import-number="201b"] .parent-testimonials__stars > i {
+import-body > main > section:is([data-import-number="201b"],[data-import-number="201c"]) .parent-testimonials__stars > i {
   font-size:inherit;
   line-height:1;
 }
-import-body > main > section[data-import-number="201b"] blockquote {
+import-body > main > section:is([data-import-number="201b"],[data-import-number="201c"]) blockquote {
   margin:0;
 }
-import-body > main > section[data-import-number="201b"] .parent-testimonials__card > footer {
+import-body > main > section:is([data-import-number="201b"],[data-import-number="201c"]) .parent-testimonials__card > footer {
   margin-top:auto;
 }
 /* Right-inset article dates and neutral text on light section surfaces. */
@@ -6073,4 +6073,26 @@ import-body > main > section[data-import-number="232"] .transformation-editorial
   width:110%;
   max-width:none;
   height:110%;
+}
+
+/* A rising left tip and descending diagonal behind the rating stars. */
+import-body > main > section[data-import-number="201c"] .parent-testimonials__stars {
+  position:relative;
+  isolation:isolate;
+  background:#fff;
+}
+import-body > main > section[data-import-number="201c"] .parent-testimonials__stars::before {
+  content:'';
+  position:absolute;
+  inset:-36px 0 0;
+  z-index:-1;
+  background:#c8f359;
+  clip-path:polygon(0 0,100% 100%,0 100%);
+  pointer-events:none;
+}
+@media (max-width:1199.98px) {
+  import-body > main > section[data-import-number="201c"] .parent-testimonials__stars { gap:12px; }
+}
+@media (max-width:575.98px) {
+  import-body > main > section[data-import-number="201c"] .parent-testimonials__stars { gap:8px; font-size:16px; }
 }
