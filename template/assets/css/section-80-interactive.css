@@ -57,6 +57,16 @@ html body main :is(#tech-statement-80, #tech-statement-80b).section-repair.tech-
   mask:url('../images/8648586.svg') center / 119.5% 119.5% no-repeat;
 }
 
+html body main :is(#tech-statement-80, #tech-statement-80b).section-repair.tech-statement-80 .tech-statement-80__mask-scene {
+  position:absolute;
+  inset:0;
+  display:block;
+  width:100%;
+  height:100%;
+  overflow:visible;
+  pointer-events:none;
+}
+
 html body main :is(#tech-statement-80, #tech-statement-80b).section-repair.tech-statement-80 .tech-statement-80__badge-icon {
   position:relative;
   z-index:1;
