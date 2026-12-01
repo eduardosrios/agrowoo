@@ -636,7 +636,7 @@ a{color:inherit;text-decoration:none;}
   border-left:10px solid #fff;
   background:var(--agro-lime,#c8f359);
   color:#111;
-  transition:background-color 300ms,border-color 300ms,color 300ms;
+  transition:background-color 300ms ease,border-color 300ms ease,color 300ms ease!important;
 }
 [data-import-number="240"] .dermatology-expertise-cards > article::before{content:none;}
 [data-import-number="240"] .dermatology-expertise-cards > article.is-current{
@@ -649,7 +649,10 @@ a{color:inherit;text-decoration:none;}
   box-shadow:none!important;
   background:#fff!important;
   color:#111!important;
-  transition:background-color 300ms,border-color 300ms,color 300ms;
+  transition:background-color 300ms ease,border-color 300ms ease,color 300ms ease!important;
+}
+[data-import-number="240"] .dermatology-expertise-cards :is(h3,.ag-button__icon){
+  transition:background-color 300ms ease,border-color 300ms ease,color 300ms ease!important;
 }
 [data-import-number="240"] .dermatology-expertise-cards > article.is-current .dw-button{
   border-color:#035a21!important;
