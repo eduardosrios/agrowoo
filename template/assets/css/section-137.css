@@ -33,14 +33,14 @@ html body main :is(#faq-panel-137, #faq-panel-137b).section-repair.faq-panel-137
 }
 html body main :is(#faq-panel-137, #faq-panel-137b).section-repair.faq-panel-137.faq-panel-137 .faq-panel-137__intro p,
 html body main :is(#faq-panel-137, #faq-panel-137b).section-repair.faq-panel-137.faq-panel-137 .faq-panel-137__answer {
-  font-size:clamp(16px, 1.389vw, 20px) !important;
+  font-size:16px !important;
   font-weight:400;
   line-height:1.6 !important;
   letter-spacing:0;
   color:#111 !important;
 }
 html body main :is(#faq-panel-137, #faq-panel-137b).section-repair.faq-panel-137.faq-panel-137 .faq-panel-137__question {
-  font-size:clamp(18px, 1.667vw, 24px) !important;
+  font-size:18px !important;
   font-weight:600;
   line-height:1.4 !important;
   letter-spacing:0;
