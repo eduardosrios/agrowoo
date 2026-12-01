@@ -7,7 +7,20 @@
 
   const desktop = matchMedia('(min-width: 992px)');
   const compactCards = [...section.querySelectorAll('.dermatology-expertise-cards > article')];
+  const panel = section.querySelector('.dermatology-expertise-wrap');
+  const cardRow = section.querySelector('.dermatology-expertise-cards');
   let dispose;
+
+  function updateSpacing() {
+    const panelTop = panel.getBoundingClientRect().top;
+    const copyBottom = Math.max(...[...panel.querySelectorAll('.dermatology-expertise-hero > div')]
+      .map(copy => copy.getBoundingClientRect().bottom - panelTop));
+    const bottomInset = parseFloat(getComputedStyle(cardRow).bottom) || 0;
+    const rowBounds = cardRow.getBoundingClientRect();
+    const cardTopInset = Math.min(...compactCards.map(card => card.getBoundingClientRect().top)) - rowBounds.top;
+    const height = Math.ceil(copyBottom + 48 + rowBounds.height + bottomInset - cardTopInset);
+    panel.style.setProperty('--expertise-panel-height', `${height}px`);
+  }
 
   function selectCompact(index) {
     compactCards.forEach((card, slot) => {
@@ -197,7 +210,12 @@
     if (desktop.matches && !dispose) dispose = mount();
     else if (!desktop.matches && dispose) { dispose(); dispose = null; }
     if (!desktop.matches) selectCompact(0);
+    updateSpacing();
   }
   desktop.addEventListener('change', update);
   update();
+  const spacingObserver = new ResizeObserver(updateSpacing);
+  spacingObserver.observe(panel);
+  spacingObserver.observe(cardRow);
+  document.fonts.ready.then(updateSpacing);
 })();

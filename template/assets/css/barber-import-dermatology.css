@@ -659,6 +659,16 @@ a{color:inherit;text-decoration:none;}
   background:#035a21!important;
   color:#fff!important;
 }
+[data-import-number="240"] .dermatology-expertise-wrap{
+  min-height:0;
+  height:var(--expertise-panel-height,776px);
+}
+[data-import-number="240"] .dermatology-expertise-hero.dermatology-expertise-hero h2{
+  line-height:1.15;
+  letter-spacing:-0.025em;
+}
+[data-import-number="240"] .dermatology-expertise-subtitle span{line-height:1.5;}
+[data-import-number="240"] .dermatology-expertise-cards h3{line-height:1.2;}
 @media (min-width: 1400px){
 .dermatology-expertise-cards > article{min-height:216px;}
 }
