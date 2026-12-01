@@ -38,7 +38,7 @@
       : 'a, button, input, select, textarea, summary';
     if (parent.id === 'smart-solutions-163') protectedSelector += ', .smart-solutions-163__card > div';
     if (parent.id === 'smart-solutions-163b') protectedSelector += ', .smart-solutions-163b__card > div, .smart-solutions-163b__metrics .template-column__inner';
-    if (['eco-transition-2b', 'eco-transition-2c'].includes(parent.id)) protectedSelector += ', .eco-stat';
+    if (['eco-transition-2b', 'eco-transition-2c', 'eco-transition-2d'].includes(parent.id)) protectedSelector += ', .eco-stat';
     if (parent.classList.contains('organic-hero-122')) protectedSelector += ', .organic-hero-122__benefits';
     if (['innovation-panel-81', 'innovation-panel-81c', 'innovation-panel-81e', 'innovation-panel-81f'].includes(parent.id)) protectedSelector += ', .innovation-panel-81__stats article';
     if (parent.id === 'service-gallery') protectedSelector += ', .service-gallery__values';
