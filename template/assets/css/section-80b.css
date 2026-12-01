@@ -44,13 +44,11 @@ html body main #tech-statement-80b.section-repair.tech-statement-80 .tech-statem
   overflow:hidden;
   visibility:hidden;
   opacity:0;
-  transition:opacity 160ms ease, visibility 600ms;
+  transition:opacity 160ms ease;
 }
 html body main #tech-statement-80b.section-repair.tech-statement-80 .is-current > .tech-statement-80__detail {
   visibility:visible;
   opacity:1;
-  /* Reveal complete copy after its column has opened, avoiding clipped words. */
-  transition-delay:600ms, 0s;
 }
 html body main #tech-statement-80b.section-repair.tech-statement-80 .tech-statement-80b__copy {
   display:grid;

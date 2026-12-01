@@ -65,10 +65,22 @@ html body main :is(#tech-statement-80, #tech-statement-80b).section-repair.tech-
   width:72px;
   height:72px;
   border-radius:50%;
-  background:#C8F359;
+  background:#fff;
   color:#111;
   font-size:28px;
   pointer-events:none;
+  transition:background-color 160ms ease;
+}
+
+html body main :is(#tech-statement-80, #tech-statement-80b).section-repair.tech-statement-80 .tech-statement-80__badge-option.is-current .tech-statement-80__badge-icon {
+  background:#C8F359;
+}
+
+html body main :is(#tech-statement-80, #tech-statement-80b).section-repair.tech-statement-80 .tech-statement-80__badge-icon img {
+  display:block;
+  width:32px;
+  height:32px;
+  object-fit:contain;
 }
 
 html body main :is(#tech-statement-80, #tech-statement-80b).section-repair.tech-statement-80 .tech-statement-80__badge-option:focus-visible {
