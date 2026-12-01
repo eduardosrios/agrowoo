@@ -112,23 +112,23 @@ html body main #eco-transition-2d .eco-mission h2 { font-size: 36px; line-height
 html body main #eco-transition-2d .eco-transition__next { left: auto; right: -24px; border-radius: 4px; box-shadow: rgba(0, 0, 0, 0.1) 5px 5px 10px; }
 #eco-transition-2d .eco-transition-2d__slideshow .carousel-item { padding-block: 283px 171px; }
 @media (min-width: 992px) {
-#eco-transition-2d .eco-transition__stats { padding: var(--bs-gutter-y) var(--bs-gutter-x); padding-right: calc(var(--bs-gutter-x) + 24px); }
-#eco-transition-2d .eco-transition__stats > .row { align-items: stretch !important; }
+#eco-transition-2d .eco-transition__stats { padding: 48px 132px 48px 48px; }
+#eco-transition-2d .eco-transition__stats > .row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.81fr); align-items: stretch !important; gap: 48px; margin: 0; }
+#eco-transition-2d .eco-transition__stats > .row > div { width: auto; min-width: 0; margin: 0; padding: 0; }
 #eco-transition-2d .eco-transition__stats > .row > div:first-child > .template-column__inner { height: 100%; }
-#eco-transition-2d .eco-mission { display: flex; flex-direction: column; height: 100%; padding: var(--bs-gutter-y) var(--bs-gutter-x); background: rgb(255, 255, 255); }
+#eco-transition-2d .eco-mission { display: flex; flex-direction: column; height: 100%; padding: 0; background: rgb(255, 255, 255); }
 #eco-transition-2d .eco-mission__controls { margin-top: auto; padding-top: 28px; }
-#eco-transition-2d .eco-transition-2d__circles { display: flex; align-items: center; width: 90%; max-width: 688px; height: 100%; margin-inline: auto; }
+#eco-transition-2d .eco-transition-2d__circles { display: flex; align-items: center; width: 100%; max-width: 688px; height: 100%; margin-inline: 0; }
 #eco-transition-2d .eco-transition-2d__circles > .row { flex: 1 1 0%; }
 #eco-transition-2d .eco-transition-2d__circles > .row > div > .template-column__inner > .eco-stat { width: calc(100% + var(--bs-gutter-x) * 1.5); }
 #eco-transition-2d .eco-transition-2d__circles > .row > div:nth-child(2) > .template-column__inner > .eco-stat { margin-left: -18px; }
 #eco-transition-2d .eco-transition-2d__circles > .row > div:nth-child(3) > .template-column__inner > .eco-stat { margin-left: -36px; }
 }
 @media (min-width: 992px) and (max-width: 1199.98px) {
-#eco-transition-2d .eco-transition-2d__circles { width: 95%; }
 #eco-transition-2d .eco-stat { padding: 14px; }
 #eco-transition-2d .eco-stat i { font-size: 26px; }
 html body main #eco-transition-2d .eco-stat strong { font-size: 36px; line-height: 1.2; margin-top: 8px; }
-html body main #eco-transition-2d .eco-stat p { max-width: calc(100% - 36px); font-size: 14px; line-height: 1.5; margin-top: 6px; }
+html body main #eco-transition-2d .eco-stat p { max-width: 100%; font-size: 14px; line-height: 1.5; margin-top: 6px; }
 }
 @media (max-width: 575.98px) {
 html body main #eco-transition-2d .eco-transition__next { right: calc(var(--bs-gutter-x) / -2); }
@@ -225,12 +225,6 @@ html body main #eco-transition-2d .eco-mission__cta:is(:hover, :focus-visible) {
 #eco-transition-2d .eco-transition-2d__navigation button:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
 @layer agrowoo-component-radius {
   html body main #eco-transition-2d.eco-transition .eco-transition-2d__navigation button { border-radius: 0 !important; }
-}
-@media (min-width: 1200px) and (max-width: 1399.98px) {
-  #eco-transition-2d .eco-transition-2d__circles { transform: translateX(-24px); }
-}
-@media (min-width: 992px) and (max-width: 1199.98px) {
-  #eco-transition-2d .eco-transition-2d__circles { transform: translateX(-48px); }
 }
 @media (max-width: 991.98px) {
   #eco-transition-2d .eco-transition-2d__navigation {
