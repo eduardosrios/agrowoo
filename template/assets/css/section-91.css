@@ -175,7 +175,7 @@ html body main #contact-split-91.section-repair.contact-split-91 .contact-split-
   display:flex;
   flex:1;
   flex-direction:column;
-  justify-content:space-between;
+  justify-content:flex-start;
 }
 
 html body main #contact-split-91.section-repair.contact-split-91 .contact-split-91__detail {
