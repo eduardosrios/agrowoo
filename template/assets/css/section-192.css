@@ -20,11 +20,11 @@ html body main #insights-192 .insights-192__meta {
   /* Font ascenders add 4px above the ink: 20px + 4px matches the 24px gutter. */
   margin-top:20px;
   line-height:1.25;
-  padding-bottom:12px;
+  padding-bottom:20px;
   border-bottom:1px solid #ddd;
 }
 
 html body main #insights-192 .insights-192__card h3 {
   /* Match the metadata inset above the divider. */
-  margin-top:12px;
+  margin-top:20px;
 }
