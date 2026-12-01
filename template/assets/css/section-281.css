@@ -1,22 +1,27 @@
 /* Keep the first display line longer than the photo-accented second line. */
-#section-159[data-import-number="281"] .body-section-159-display {
+@layer text-rhythm {
+  #section-159b .reference-controls__button--number {
+    font-size:12px!important;
+  }
+}
+:is(#section-159[data-import-number="281"], #section-159b[data-import-number="281b"]) .body-section-159-display {
   max-width:1248px;
 }
-#section-159[data-import-number="281"] .body-section-159-heading > .body-section-159-line:last-child {
+:is(#section-159[data-import-number="281"], #section-159b[data-import-number="281b"]) .body-section-159-heading > .body-section-159-line:last-child {
   justify-content:flex-start;
 }
-#section-159[data-import-number="281"] .body-section-159-pill {
+:is(#section-159[data-import-number="281"], #section-159b[data-import-number="281b"]) .body-section-159-pill {
   flex:0 1 384px;
   max-width:100%;
 }
-#section-159[data-import-number="281"] .body-section-159-portraits {
+:is(#section-159[data-import-number="281"], #section-159b[data-import-number="281b"]) .body-section-159-portraits {
   display:inline-flex;
   align-items:center;
   flex:0 0 auto;
   width:max-content;
   max-width:100%;
 }
-#section-159[data-import-number="281"] .body-section-159-portraits > img {
+:is(#section-159[data-import-number="281"], #section-159b[data-import-number="281b"]) .body-section-159-portraits > img {
   box-sizing:border-box;
   display:block;
   width:6rem;
@@ -27,28 +32,28 @@
   border-radius:50%;
   object-fit:cover;
 }
-#section-159[data-import-number="281"] .body-section-159-portraits > img:not(:last-child) {
+:is(#section-159[data-import-number="281"], #section-159b[data-import-number="281b"]) .body-section-159-portraits > img:not(:last-child) {
   margin-right:-1.65rem;
 }
 @media (max-width:1199.98px) {
-  #section-159[data-import-number="281"] .body-section-159-pill {
+  :is(#section-159[data-import-number="281"], #section-159b[data-import-number="281b"]) .body-section-159-pill {
     flex-basis:320px;
   }
 }
 @media (max-width:991.98px) {
-  #section-159[data-import-number="281"] .body-section-159-caption {
+  :is(#section-159[data-import-number="281"], #section-159b[data-import-number="281b"]) .body-section-159-caption {
     flex-direction:column;
     align-items:flex-start;
     gap:24px;
   }
-  #section-159[data-import-number="281"] .body-section-159-caption p {
+  :is(#section-159[data-import-number="281"], #section-159b[data-import-number="281b"]) .body-section-159-caption p {
     flex:0 1 auto;
   }
-  #section-159[data-import-number="281"] .body-section-159-caption h2 {
+  :is(#section-159[data-import-number="281"], #section-159b[data-import-number="281b"]) .body-section-159-caption h2 {
     flex:0 1 auto;
     width:100%;
   }
-  #section-159[data-import-number="281"] .body-section-159-caption h2 > span {
+  :is(#section-159[data-import-number="281"], #section-159b[data-import-number="281b"]) .body-section-159-caption h2 > span {
     white-space:normal;
   }
 }
