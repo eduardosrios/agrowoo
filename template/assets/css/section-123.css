@@ -21,7 +21,7 @@ html body main #offer-grid-123.section-repair .offer-grid-123__top>p { margin:0 
 html body main #offer-grid-123.section-repair .offer-grid-123__grid { grid-template-columns:1fr !important; }
 html body main #offer-grid-123.section-repair .offer-grid-123__card { min-height:calc(var(--repair-unit) * 525) !important; }
 }
-html body main #offer-grid-123.section-repair .offer-grid-123__copy { display:flex; flex-direction:column; gap:24px; }
+html body main #offer-grid-123.section-repair .offer-grid-123__copy { display:flex; flex-direction:column; gap:16px; }
 html body main #offer-grid-123.section-repair .offer-grid-123__copy a { margin-top:auto; }
 html body main #offer-grid-123.section-repair .offer-grid-123__card img { position:absolute; inset:0; }
 
@@ -39,7 +39,7 @@ html body main #offer-grid-123.section-repair.offer-grid-123 .offer-grid-123__co
 
 html body main #offer-grid-123.section-repair.offer-grid-123 .offer-grid-123__copy {
   padding:24px !important;
-  gap:24px;
+  gap:16px;
 }
 
 /* Keep portrait cards while reducing their desktop height. */
