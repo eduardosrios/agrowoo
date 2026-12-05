@@ -6,6 +6,7 @@
   const slides = [...hero?.querySelectorAll('.hero-zero__stage') || []];
   if (!slider || !slides.length) return;
 
+  const autoplayEnabled = false; // Temporarily paused; re-enable when requested.
   const panResponse = 650;
   const zoom = 1.12;
   const edge = 0.06;
@@ -99,7 +100,7 @@
   function updateAutoplay() {
     clearInterval(autoplay);
     if (!visible || document.hidden) stopSlideMotion();
-    autoplay = visible && !document.hidden ? setInterval(advanceSlide, 3000) : 0;
+    autoplay = autoplayEnabled && visible && !document.hidden ? setInterval(advanceSlide, 3000) : 0;
   }
 
   function paint() {
