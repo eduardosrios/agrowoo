@@ -20,13 +20,23 @@
   let photo = null;
   let image = null;
   let autoplay = 0;
+  let slideFrame = 0;
+
+  function stopSlideMotion() {
+    if (slideFrame) cancelAnimationFrame(slideFrame);
+    slideFrame = 0;
+    slider.style.removeProperty('scroll-snap-type');
+  }
 
   function followingSlide() {
     return slide.nextElementSibling || slide.parentElement.firstElementChild;
   }
 
   function advanceSlide() {
-    if (!visible || document.hidden || slides.length < 2) return;
+    if (!visible || document.hidden || slides.length < 2 || slideFrame) return;
+    // Native smooth scrolling can be disabled by the browser or system settings.
+    // Animate the scroll position directly, with snapping suspended until the card lands.
+    slider.style.scrollSnapType = 'none';
     const next = followingSlide();
     if (next === slide.parentElement.firstElementChild) {
       // Move the first card behind the last without changing the visible composition.
@@ -36,14 +46,26 @@
     }
     const bounds = slider.getBoundingClientRect();
     const nextBounds = next.getBoundingClientRect();
-    slider.scrollBy({
-      left: (nextBounds.left + nextBounds.right - bounds.left - bounds.right) / 2,
-      behavior: reducedMotion.matches ? 'instant' : 'smooth'
-    });
+    const from = slider.scrollLeft;
+    const distance = (nextBounds.left + nextBounds.right - bounds.left - bounds.right) / 2;
+    const started = performance.now();
+    function step(time) {
+      const progress = Math.min(1, (time - started) / 1000);
+      const eased = progress * progress * (3 - 2 * progress);
+      slider.scrollTo({ left: from + distance * eased, behavior: 'instant' });
+      if (progress < 1) {
+        slideFrame = requestAnimationFrame(step);
+      } else {
+        stopSlideMotion();
+        selectCurrent();
+      }
+    }
+    slideFrame = requestAnimationFrame(step);
   }
 
   function updateAutoplay() {
     clearInterval(autoplay);
+    if (!visible || document.hidden) stopSlideMotion();
     autoplay = visible && !document.hidden ? setInterval(advanceSlide, 3000) : 0;
   }
 
@@ -175,10 +197,14 @@
   document.documentElement.addEventListener('pointerleave', resetPointer);
   document.addEventListener('pointercancel', resetPointer, true);
   window.addEventListener('resize', () => {
+    stopSlideMotion();
     selectCurrent();
     resize();
   });
   slider.addEventListener('scroll', selectCurrent, { passive: true });
+  slider.addEventListener('pointerdown', stopSlideMotion, { passive: true });
+  slider.addEventListener('wheel', stopSlideMotion, { passive: true });
+  slider.addEventListener('keydown', stopSlideMotion);
   for (const candidate of slides) {
     candidate.removeAttribute('aria-current');
     candidate.querySelector('.hero-zero__field').addEventListener('load', () => {
