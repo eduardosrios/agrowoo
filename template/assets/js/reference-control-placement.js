@@ -67,6 +67,10 @@
     }
 
     if (landscape) {
+      var slideActions = parent.querySelector('.hero-zero__stage[aria-current="true"] .hero-zero__actions');
+      if (slideActions && window.innerWidth >= 992) {
+        add(maxX, slideActions.getBoundingClientRect().top - parentBox.top - height - 12);
+      }
       // Center the controls in H0's third step, below the right-hand photo.
       var offset = window.innerWidth < 768
         ? landscape.height - height - inset
