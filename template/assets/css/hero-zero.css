@@ -114,7 +114,9 @@
 .hero-zero__stage {
   --hero-zero-copy-gutter: 2.5%;
   --hero-zero-intro-cut: 41.2%;
+  --hero-zero-intro-end: 88%;
   --hero-zero-photo-column: 25%;
+  --hero-zero-right-photo-start: calc(100% - var(--hero-zero-photo-column));
   --hero-zero-photo-step: 25%;
   --hero-zero-photo-step-two: calc(2 * var(--hero-zero-photo-step));
   --hero-zero-photo-step-three: calc(3 * var(--hero-zero-photo-step));
@@ -147,7 +149,7 @@
   z-index: 1;
   top: calc(var(--hero-zero-photo-step) + 3.3%);
   left: calc(var(--hero-zero-intro-cut) + var(--hero-zero-copy-gutter));
-  right: calc(12% + var(--hero-zero-copy-gutter));
+  right: calc(100% - var(--hero-zero-intro-end) + var(--hero-zero-copy-gutter));
   margin: 0;
   color: #303030;
   font-size: clamp(12px, 1.15cqi, 22px);
@@ -158,36 +160,15 @@
 .hero-zero__landscape {
   position: absolute;
   inset: 0;
-}
-
-.hero-zero__field-frame,
-.hero-zero__hills-frame {
-  position: absolute;
-  inset: 0;
   overflow: hidden;
-}
-
-.hero-zero__field,
-.hero-zero__hills {
-  position: absolute;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
-.hero-zero__field {
-  left: -10%;
-  bottom: 0;
-  width: 120%;
-  height: 120%;
-  max-width: none;
-  object-position: center 62%;
-  filter: saturate(1.48) brightness(1.04);
-}
-
-.hero-zero__field-frame {
-  clip-path: polygon(
-    0 0, var(--hero-zero-photo-column) 0,
+  /* The doubled edge along the top lets both cutouts share one photo. */
+  clip-path: polygon(evenodd,
+    0 0, var(--hero-zero-photo-column) 0, var(--hero-zero-right-photo-start) 0,
+    100% 0, 100% var(--hero-zero-photo-step-two),
+    var(--hero-zero-intro-end) var(--hero-zero-photo-step-two),
+    var(--hero-zero-intro-end) var(--hero-zero-photo-step),
+    var(--hero-zero-right-photo-start) var(--hero-zero-photo-step),
+    var(--hero-zero-right-photo-start) 0, var(--hero-zero-photo-column) 0,
     var(--hero-zero-photo-column) var(--hero-zero-photo-step),
     var(--hero-zero-intro-cut) var(--hero-zero-photo-step),
     var(--hero-zero-intro-cut) var(--hero-zero-photo-step-two),
@@ -196,21 +177,16 @@
   );
 }
 
-.hero-zero__hills {
-  top: 0;
-  right: 0;
-  height: var(--hero-zero-photo-step-two);
-  object-position: center 90%;
-  filter: saturate(1.32) brightness(1.14);
-}
-
-.hero-zero__hills-frame {
-  left: auto;
-  width: var(--hero-zero-photo-column);
-  clip-path: polygon(
-    0 0, 100% 0, 100% var(--hero-zero-photo-step-two), 52% var(--hero-zero-photo-step-two),
-    52% var(--hero-zero-photo-step), 0 var(--hero-zero-photo-step)
-  );
+.hero-zero__field {
+  position: absolute;
+  left: -10%;
+  bottom: 0;
+  width: 120%;
+  height: 120%;
+  max-width: none;
+  object-fit: cover;
+  object-position: center 62%;
+  filter: saturate(1.48) brightness(1.04);
 }
 
 #hero-zero > .reference-controls {
@@ -299,9 +275,6 @@
     width: 100%;
     min-height: 210px;
     aspect-ratio: 1.55;
-  }
-
-  .hero-zero__field-frame {
     clip-path: none;
   }
 
@@ -310,10 +283,6 @@
     width: 100%;
     height: 100%;
     object-position: center bottom;
-  }
-
-  .hero-zero__hills-frame {
-    display: none;
   }
 }
 
