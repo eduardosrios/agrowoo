@@ -6,7 +6,7 @@
   const slides = [...hero?.querySelectorAll('.hero-zero__stage') || []];
   if (!slider || !slides.length) return;
 
-  const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+  const panResponse = 650;
   const zoom = 1.12;
   const edge = 0.06;
   const horizontal = { position: 0.5, eased: 0.5, target: 0.5, travel: 0 };
@@ -98,7 +98,7 @@
   function animate(time) {
     const elapsed = Math.max(0, Math.min(time - previousTime, 64));
     previousTime = time;
-    const weight = 1 - Math.exp(-elapsed / (reducedMotion.matches ? 160 : 280));
+    const weight = 1 - Math.exp(-elapsed / panResponse);
 
     // Ease twice for a gradual start and stop. Both values stay inside the available travel.
     let moving = false;
