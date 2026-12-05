@@ -112,6 +112,8 @@
 }
 
 .hero-zero__stage {
+  --hero-zero-photo-column: 25%;
+  --hero-zero-photo-step: 23.7%;
   position: relative;
   margin-top: 4.14vw;
   aspect-ratio: 1.695;
@@ -121,10 +123,10 @@
   position: absolute;
   z-index: 1;
   top: 0.35%;
-  left: 26.95%;
+  left: calc(var(--hero-zero-photo-column) + 1.65%);
   margin: 0;
   color: inherit;
-  font: 400 5.25cqi/1.18 Arial, Helvetica, sans-serif;
+  font: 400 4.75cqi/1.18 Arial, Helvetica, sans-serif;
   letter-spacing: 0;
 }
 
@@ -179,20 +181,29 @@
 }
 
 .hero-zero__field-frame {
-  clip-path: polygon(0 0, 25.3% 0, 25.3% 23.7%, 41.2% 23.7%, 41.2% 40.4%, 57.1% 40.4%, 57.1% 57%, 100% 57%, 100% 100%, 0 100%);
+  clip-path: polygon(
+    0 0, var(--hero-zero-photo-column) 0,
+    var(--hero-zero-photo-column) var(--hero-zero-photo-step),
+    41.2% var(--hero-zero-photo-step), 41.2% 40.4%,
+    57.1% 40.4%, 57.1% 57%, 100% 57%, 100% 100%, 0 100%
+  );
 }
 
 .hero-zero__hills {
   top: 0;
   right: 0;
-  width: 20.47%;
   height: 32.75%;
-  object-position: center 76%;
+  object-position: center 58%;
   filter: saturate(1.32) brightness(1.14);
 }
 
 .hero-zero__hills-frame {
-  clip-path: polygon(79.53% 0, 100% 0, 100% 32.75%, 88% 32.75%, 88% 16.3%, 79.53% 16.3%);
+  left: auto;
+  width: var(--hero-zero-photo-column);
+  clip-path: polygon(
+    0 0, 100% 0, 100% 32.75%, 52% 32.75%,
+    52% var(--hero-zero-photo-step), 0 var(--hero-zero-photo-step)
+  );
 }
 
 #hero-zero > .reference-controls {
