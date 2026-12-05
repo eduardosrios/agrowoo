@@ -2,7 +2,8 @@
   --hero-zero-ink: #101010;
   --hero-zero-paper: #fdfdfd;
   --hero-zero-green: #0aab1c;
-  padding-inline: 10px;
+  --hero-zero-outer-gutter: 10px;
+  padding-inline: var(--hero-zero-outer-gutter);
   background: var(--hero-zero-paper);
   color: var(--hero-zero-ink);
   font-family: Arial, Helvetica, sans-serif;
@@ -111,6 +112,37 @@
   outline-offset: 3px;
 }
 
+.hero-zero__slider {
+  container-type: inline-size;
+  margin-top: 4.14vw;
+  margin-inline: calc(-1 * var(--hero-zero-outer-gutter));
+  padding-inline: var(--hero-zero-outer-gutter);
+  overflow-x: auto;
+  scrollbar-width: none;
+  scroll-snap-type: x mandatory;
+}
+
+.hero-zero__slider:focus-visible {
+  outline: 2px solid var(--hero-zero-green);
+  outline-offset: -2px;
+}
+
+.hero-zero__slider > .container {
+  --bs-gutter-x: inherit;
+}
+
+.hero-zero__track {
+  display: flex;
+  gap: var(--bs-gutter-x);
+}
+
+/* Let the final slide snap to the same center line as the other slides. */
+.hero-zero__track::after {
+  content: "";
+  flex: 0 0 calc((100cqw - 100%) / 2 + var(--hero-zero-outer-gutter));
+  margin-inline-start: calc(-1 * var(--bs-gutter-x));
+}
+
 .hero-zero__stage {
   --hero-zero-copy-gutter: 2.5%;
   --hero-zero-intro-cut: 41.2%;
@@ -122,12 +154,22 @@
   --hero-zero-photo-step: 25%;
   --hero-zero-photo-step-two: calc(2 * var(--hero-zero-photo-step));
   --hero-zero-photo-step-three: calc(3 * var(--hero-zero-photo-step));
+  container-type: inline-size;
   position: relative;
-  margin-top: 4.14vw;
+  flex: 0 0 100%;
   aspect-ratio: 1.9;
+  scroll-snap-align: center;
 }
 
-#hero-zero-title {
+.hero-zero__stage--featured {
+  scroll-initial-target: nearest;
+}
+
+.hero-zero__stage--growers {
+  --hero-zero-photo-position: right center;
+}
+
+#hero-zero .hero-zero__title {
   position: absolute;
   z-index: 1;
   top: 0.35%;
@@ -139,7 +181,7 @@
   letter-spacing: 0;
 }
 
-#hero-zero-title span {
+#hero-zero .hero-zero__title span {
   display: block;
   font: inherit;
   letter-spacing: inherit;
@@ -191,7 +233,7 @@
   height: 120%;
   max-width: none;
   object-fit: cover;
-  object-position: center 62%;
+  object-position: var(--hero-zero-photo-position, center 62%);
   filter: saturate(1.48) brightness(1.04);
 }
 
@@ -207,7 +249,11 @@
   pointer-events: none;
 }
 
-#hero-zero .hero-zero__badge text {
+.hero-zero__badge-defs {
+  position: absolute;
+}
+
+#hero-zero .hero-zero__badge-defs text {
   font-family: Arial, Helvetica, sans-serif !important;
 }
 
@@ -248,7 +294,7 @@
   }
 
   .hero-zero__field {
-    object-position: center 50%;
+    object-position: var(--hero-zero-photo-position, center 50%);
   }
 }
 
@@ -269,32 +315,36 @@
     padding-block: 4px;
   }
 
+  .hero-zero__slider {
+    margin-top: 24px;
+  }
+
   .hero-zero__stage {
     display: grid;
     grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto auto 1fr;
     gap: 14px;
-    margin-top: 24px;
     aspect-ratio: auto;
   }
 
-  #hero-zero-title,
+  #hero-zero .hero-zero__title,
   .hero-zero__intro,
   .hero-zero__landscape {
     position: relative;
     inset: auto;
   }
 
-  #hero-zero-title,
+  #hero-zero .hero-zero__title,
   .hero-zero__intro {
     margin-inline: 4px;
   }
 
-  #hero-zero-title {
+  #hero-zero .hero-zero__title {
     font-size: clamp(27px, 8.2vw, 50px);
     line-height: 1.12;
   }
 
-  #hero-zero-title span {
+  #hero-zero .hero-zero__title span {
     white-space: normal;
   }
 
@@ -305,6 +355,7 @@
   }
 
   .hero-zero__landscape {
+    align-self: end;
     width: 100%;
     min-height: 210px;
     aspect-ratio: 1.55;
@@ -332,6 +383,6 @@
 
 @media (max-width: 510px) {
   #hero-zero {
-    padding-inline: 6px;
+    --hero-zero-outer-gutter: 6px;
   }
 }

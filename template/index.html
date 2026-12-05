@@ -239,7 +239,7 @@
     <link rel="stylesheet" href="assets/css/section-137b.css?v=border-20261130">
   <link rel="stylesheet" href="assets/css/section-2c.css?v=white-circles-20261130">
 <link rel="stylesheet" href="assets/css/section-2d.css?v=balanced-panel-gaps-20261201">
-    <link rel="stylesheet" href="assets/css/hero-zero.css?v=badge-20261205">
+    <link rel="stylesheet" href="assets/css/hero-zero.css?v=static-slider-20261205d">
 </head>
   <body>
     <main>
@@ -264,27 +264,88 @@
                 <i class="fa-solid fa-arrow-up hero-zero__contact-icon" aria-hidden="true"></i>
               </a>
             </header>
-            <div class="hero-zero__stage">
-              <h1 class="hero-zero__title" id="hero-zero-title">
-                <span>Healthy Soil Today,</span>
-                <span>Better Harvests Ahead</span>
-              </h1>
-              <p class="hero-zero__intro">At Agrowoo, we grow quality produce with care for soil and water. We work with local growers to keep farms productive season after season.</p>
-              <div class="hero-zero__landscape">
-                <div class="hero-zero__photo">
-                  <img class="hero-zero__field" src="assets/images/tea-hills.jpg" alt="Rows of green tea plants below wooded hills" width="1600" height="1067" fetchpriority="high">
+          </div>
+        </div>
+        <svg class="hero-zero__badge-defs" width="0" height="0" aria-hidden="true">
+          <defs>
+            <path id="hero-zero-badge-upper" d="M 93 50 A 43 43 0 0 0 7 50" />
+            <path id="hero-zero-badge-lower" d="M 7 50 A 43 43 0 0 0 93 50" />
+            <symbol id="hero-zero-badge-art" viewBox="0 0 100 100">
+              <circle cx="50" cy="50" r="50" fill="#eeae32" />
+              <text class="hero-zero__badge-ring"><textPath href="#hero-zero-badge-upper" startOffset="50%" text-anchor="middle">- BEST MODERN FARM -</textPath></text>
+              <text class="hero-zero__badge-ring"><textPath href="#hero-zero-badge-lower" startOffset="50%" text-anchor="middle">- BEST MODERN FARM -</textPath></text>
+              <text class="hero-zero__badge-rank" x="50" y="50" text-anchor="middle" dominant-baseline="central">1#</text>
+            </symbol>
+          </defs>
+        </svg>
+        <div class="hero-zero__slider g-4" role="region" aria-label="Agrowoo highlights" tabindex="0">
+          <div class="container template-container">
+            <div class="template-column__inner hero-zero__track">
+              <article class="hero-zero__stage" aria-labelledby="hero-zero-planting-title">
+                <h2 class="hero-zero__title" id="hero-zero-planting-title">
+                  <span>Care in Every Row,</span>
+                  <span>From Seed to Field</span>
+                </h2>
+                <p class="hero-zero__intro">Good crops begin with careful planting. We plan each row around what the soil can support and give young plants room to take root.</p>
+                <div class="hero-zero__landscape">
+                  <div class="hero-zero__photo">
+                    <img class="hero-zero__field" src="assets/images/hero-field.jpg" alt="Parallel rows of green crops seen from above" width="1200" height="675" loading="lazy">
+                  </div>
+                  <svg class="hero-zero__badge" viewBox="0 0 100 100" role="img" aria-label="Best Modern Farm, number one"><use href="#hero-zero-badge-art" /></svg>
                 </div>
-                <svg class="hero-zero__badge" viewBox="0 0 100 100" role="img" aria-label="Best Modern Farm, number one">
-                  <defs>
-                    <path id="hero-zero-badge-upper" d="M 93 50 A 43 43 0 0 0 7 50" />
-                    <path id="hero-zero-badge-lower" d="M 7 50 A 43 43 0 0 0 93 50" />
-                  </defs>
-                  <circle cx="50" cy="50" r="50" fill="#eeae32" />
-                  <text class="hero-zero__badge-ring"><textPath href="#hero-zero-badge-upper" startOffset="50%" text-anchor="middle">- BEST MODERN FARM -</textPath></text>
-                  <text class="hero-zero__badge-ring"><textPath href="#hero-zero-badge-lower" startOffset="50%" text-anchor="middle">- BEST MODERN FARM -</textPath></text>
-                  <text class="hero-zero__badge-rank" x="50" y="50" text-anchor="middle" dominant-baseline="central">1#</text>
-                </svg>
-              </div>
+              </article>
+              <article class="hero-zero__stage hero-zero__stage--growers" aria-labelledby="hero-zero-growers-title">
+                <h2 class="hero-zero__title" id="hero-zero-growers-title">
+                  <span>Rooted in Local</span>
+                  <span>Growing Knowledge</span>
+                </h2>
+                <p class="hero-zero__intro">Local growers know their fields in ways no guidebook can capture. We share practical ideas that fit the land, the weather, and the season ahead.</p>
+                <div class="hero-zero__landscape">
+                  <div class="hero-zero__photo">
+                    <img class="hero-zero__field" src="assets/images/farmer-field-unsplash.webp" alt="A grower in a straw hat standing in a field" width="1245" height="480" loading="lazy">
+                  </div>
+                  <svg class="hero-zero__badge" viewBox="0 0 100 100" role="img" aria-label="Best Modern Farm, number one"><use href="#hero-zero-badge-art" /></svg>
+                </div>
+              </article>
+              <article class="hero-zero__stage hero-zero__stage--featured" aria-labelledby="hero-zero-title">
+                <h1 class="hero-zero__title" id="hero-zero-title">
+                  <span>Healthy Soil Today,</span>
+                  <span>Better Harvests Ahead</span>
+                </h1>
+                <p class="hero-zero__intro">At Agrowoo, we grow quality produce with care for soil and water. We work with local growers to keep farms productive season after season.</p>
+                <div class="hero-zero__landscape">
+                  <div class="hero-zero__photo">
+                    <img class="hero-zero__field" src="assets/images/tea-hills.jpg" alt="Rows of green tea plants below wooded hills" width="1600" height="1067" fetchpriority="high">
+                  </div>
+                  <svg class="hero-zero__badge" viewBox="0 0 100 100" role="img" aria-label="Best Modern Farm, number one"><use href="#hero-zero-badge-art" /></svg>
+                </div>
+              </article>
+              <article class="hero-zero__stage" aria-labelledby="hero-zero-harvest-title">
+                <h2 class="hero-zero__title" id="hero-zero-harvest-title">
+                  <span>Time the Harvest,</span>
+                  <span>Keep the Quality</span>
+                </h2>
+                <p class="hero-zero__intro">We look for the right moment to harvest, when crops have had time to mature. Careful handling helps preserve what was grown in the field.</p>
+                <div class="hero-zero__landscape">
+                  <div class="hero-zero__photo">
+                    <img class="hero-zero__field" src="assets/images/hand-wheat-unsplash.webp" alt="A hand reaching toward ripe wheat" width="1245" height="763" loading="lazy">
+                  </div>
+                  <svg class="hero-zero__badge" viewBox="0 0 100 100" role="img" aria-label="Best Modern Farm, number one"><use href="#hero-zero-badge-art" /></svg>
+                </div>
+              </article>
+              <article class="hero-zero__stage" aria-labelledby="hero-zero-rotation-title">
+                <h2 class="hero-zero__title" id="hero-zero-rotation-title">
+                  <span>After the Harvest,</span>
+                  <span>Plan the Next Crop</span>
+                </h2>
+                <p class="hero-zero__intro">Each harvest tells us what worked and what the fields need next. We use those lessons to plan crop rotations and prepare for another season.</p>
+                <div class="hero-zero__landscape">
+                  <div class="hero-zero__photo">
+                    <img class="hero-zero__field" src="assets/images/harvest-combine.jpg" alt="Aerial view of parallel strips across a harvested field" width="1600" height="900" loading="lazy">
+                  </div>
+                  <svg class="hero-zero__badge" viewBox="0 0 100 100" role="img" aria-label="Best Modern Farm, number one"><use href="#hero-zero-badge-art" /></svg>
+                </div>
+              </article>
             </div>
           </div>
         </div>
@@ -2549,7 +2610,7 @@
 <script src="assets/js/section-226.js?v=persistent-current-20261128"></script>
 <script src="assets/js/reference-controls.js?v=hero-zero-20261205"></script>
 <script src="assets/js/comparison-groups.js?v=primary-20261128"></script>
-    <script src="assets/js/reference-control-placement.js?v=equal-steps-20261205"></script>
+    <script src="assets/js/reference-control-placement.js?v=static-slider-20261205"></script>
 <script src="assets/js/stage-05.js?v=category-motion-20261130"></script>
 <script src="assets/js/section-165-carousel.js?v=horizontal-20261130"></script>
 <script src="assets/js/section-193.js?v=primary-20261128"></script><script src="assets/js/section-196.js?v=primary-20261128"></script><script src="assets/js/bootstrap-layout.js?v=primary-20261128"></script>

@@ -31,7 +31,12 @@
         controls.classList.contains('reference-controls--compact') && parentBox.height < 120) inset = 4;
     var viewportInset = window.innerWidth <= 700 ? 8 : inset;
     var viewportMaxX = Math.max(viewportInset, document.documentElement.clientWidth - width - viewportInset);
-    var landscape = parent.id === 'hero-zero' ? parent.querySelector('.hero-zero__landscape').getBoundingClientRect() : null;
+    var landscape = null;
+    if (parent.id === 'hero-zero') {
+      var headerBox = parent.querySelector('.hero-zero__header').getBoundingClientRect();
+      var sliderBox = parent.querySelector('.hero-zero__slider').getBoundingClientRect();
+      landscape = { left: headerBox.left, right: headerBox.right, top: sliderBox.top, height: sliderBox.height };
+    }
     var minX = landscape ? Math.max(inset, landscape.left - parentBox.left) : inset;
     var maxX = Math.max(minX, (landscape ? landscape.right - parentBox.left : parentBox.width - inset) - width);
     var maxY = Math.max(inset, parentBox.height - height - inset);
@@ -44,7 +49,7 @@
     if (parent.classList.contains('organic-hero-122')) protectedSelector += ', .organic-hero-122__benefits';
     if (['innovation-panel-81', 'innovation-panel-81c', 'innovation-panel-81e', 'innovation-panel-81f'].includes(parent.id)) protectedSelector += ', .innovation-panel-81__stats article';
     if (parent.id === 'service-gallery') protectedSelector += ', .service-gallery__values';
-    if (parent.id === 'hero-zero') protectedSelector += ', h1, p';
+    if (parent.id === 'hero-zero') protectedSelector += ', h1, h2, p';
     if (parent.id === 'innovation-rail-190') protectedSelector += ', .innovation-rail-190__vertical, .innovation-rail-190__lead-copy';
     var actions = Array.prototype.slice.call(parent.querySelectorAll(protectedSelector))
       .filter(function (node) { return !node.closest('.reference-controls') && visible(node); })
