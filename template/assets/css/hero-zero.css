@@ -115,6 +115,8 @@
   --hero-zero-copy-gutter: 2.5%;
   --hero-zero-intro-cut: 41.2%;
   --hero-zero-intro-end: 88%;
+  --hero-zero-badge-center: calc(var(--hero-zero-intro-end) - 0.7%);
+  --hero-zero-badge-size: 14.6%;
   --hero-zero-photo-column: 25%;
   --hero-zero-right-photo-start: calc(100% - var(--hero-zero-photo-column));
   --hero-zero-photo-step: 25%;
@@ -149,7 +151,7 @@
   z-index: 1;
   top: calc(var(--hero-zero-photo-step) + 3.3%);
   left: calc(var(--hero-zero-intro-cut) + var(--hero-zero-copy-gutter));
-  right: calc(100% - var(--hero-zero-intro-end) + var(--hero-zero-copy-gutter));
+  right: calc(100% - var(--hero-zero-badge-center) + var(--hero-zero-badge-size) / 2 + var(--hero-zero-copy-gutter));
   margin: 0;
   color: #303030;
   font-size: clamp(12px, 1.15cqi, 22px);
@@ -157,9 +159,13 @@
   letter-spacing: 0;
 }
 
-.hero-zero__landscape {
+.hero-zero__landscape,
+.hero-zero__photo {
   position: absolute;
   inset: 0;
+}
+
+.hero-zero__photo {
   overflow: hidden;
   /* The doubled edge along the top lets both cutouts share one photo. */
   clip-path: polygon(evenodd,
@@ -187,6 +193,33 @@
   object-fit: cover;
   object-position: center 62%;
   filter: saturate(1.48) brightness(1.04);
+}
+
+.hero-zero__badge {
+  position: absolute;
+  z-index: 1;
+  top: var(--hero-zero-photo-step);
+  left: var(--hero-zero-badge-center);
+  width: var(--hero-zero-badge-size);
+  height: auto;
+  transform: translate(-50%, -50%);
+  fill: #161109;
+  pointer-events: none;
+}
+
+#hero-zero .hero-zero__badge text {
+  font-family: Arial, Helvetica, sans-serif !important;
+}
+
+.hero-zero__badge-ring {
+  font-size: 8.4px;
+  font-weight: 500;
+  letter-spacing: 0.55px;
+}
+
+.hero-zero__badge-rank {
+  font-size: 26px;
+  font-weight: 700;
 }
 
 #hero-zero > .reference-controls {
@@ -275,6 +308,9 @@
     width: 100%;
     min-height: 210px;
     aspect-ratio: 1.55;
+  }
+
+  .hero-zero__photo {
     clip-path: none;
   }
 
@@ -283,6 +319,14 @@
     width: 100%;
     height: 100%;
     object-position: center bottom;
+  }
+
+  .hero-zero__badge {
+    top: 12px;
+    right: 12px;
+    left: auto;
+    width: clamp(92px, 27%, 118px);
+    transform: none;
   }
 }
 
