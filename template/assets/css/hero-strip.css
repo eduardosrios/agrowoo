@@ -1,9 +1,10 @@
 #hero-strip {
   position: relative;
   overflow: clip;
-  padding-block: 34px 76px;
-  background: #fff;
+  padding-block: 34px 48px;
+  background: #eee;
   color: #111;
+  margin-bottom: 48px;
 }
 
 #hero-zero > #hero-strip {
