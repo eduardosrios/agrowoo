@@ -233,11 +233,12 @@
 }
 
 .hero-zero__actions {
+  --hero-zero-actions-inset: 3cqi;
   position: absolute;
   z-index: 2;
-  left: calc(var(--hero-zero-bottom-cut) + var(--hero-zero-copy-gutter));
-  right: var(--hero-zero-copy-gutter);
-  bottom: calc(var(--hero-zero-photo-step) + 4.3%);
+  left: calc(var(--hero-zero-bottom-cut) + var(--hero-zero-actions-inset));
+  right: var(--hero-zero-actions-inset);
+  bottom: calc(var(--hero-zero-photo-step) + var(--hero-zero-actions-inset));
   display: flex;
   flex-direction: column;
   align-items: flex-start;
