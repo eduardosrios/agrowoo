@@ -78,7 +78,7 @@
 #hero-strip .hero-strip__card h2 {
   margin: 0;
   color: #111;
-  font: 500 clamp(16px, 1.25vw, 20px)/1.5 Manrope, sans-serif;
+  font: 600 18px Manrope, sans-serif;
   letter-spacing: 0;
 }
 

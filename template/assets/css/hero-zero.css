@@ -114,7 +114,7 @@
 
 .hero-zero__slider {
   container-type: inline-size;
-  margin-top: 4.14vw;
+  margin-top: 24px;
   margin-inline: calc(-1 * var(--hero-zero-outer-gutter));
   padding-inline: var(--hero-zero-outer-gutter);
   overflow-x: auto;
