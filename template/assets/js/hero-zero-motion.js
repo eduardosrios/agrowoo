@@ -2,12 +2,11 @@
   'use strict';
 
   const hero = document.getElementById('hero-zero');
-  const slide = hero?.querySelector('.hero-zero__stage--featured');
-  const photo = slide?.querySelector('.hero-zero__photo');
-  const image = photo?.querySelector('.hero-zero__field');
-  if (!image) return;
+  const slider = hero?.querySelector('.hero-zero__slider');
+  const slides = [...hero?.querySelectorAll('.hero-zero__stage') || []];
+  if (!slider || !slides.length) return;
 
-  const enabled = matchMedia('(any-hover: hover) and (any-pointer: fine) and (prefers-reduced-motion: no-preference)');
+  const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
   const zoom = 1.12;
   const edge = 0.06;
   const horizontal = { position: 0.5, eased: 0.5, target: 0.5, travel: 0 };
@@ -17,6 +16,9 @@
   let previousTime = 0;
   let pointer = null;
   let visible = false;
+  let slide = null;
+  let photo = null;
+  let image = null;
 
   function paint() {
     const x = -horizontal.position * horizontal.travel;
@@ -27,7 +29,7 @@
   function animate(time) {
     const elapsed = Math.max(0, Math.min(time - previousTime, 64));
     previousTime = time;
-    const weight = 1 - Math.exp(-elapsed / 80);
+    const weight = 1 - Math.exp(-elapsed / (reducedMotion.matches ? 45 : 80));
 
     // Ease twice for a gradual start and stop. Both values stay inside the available travel.
     let moving = false;
@@ -45,7 +47,7 @@
   }
 
   function aim(x, y) {
-    if (!enabled.matches || !image.naturalWidth) return;
+    if (!image?.naturalWidth) return;
     if (horizontal.target === x && vertical.target === y) return;
     horizontal.target = x;
     vertical.target = y;
@@ -55,7 +57,8 @@
   }
 
   function resize() {
-    if (!enabled.matches || !image.naturalWidth) {
+    if (!image) return;
+    if (!image.naturalWidth) {
       if (frame) cancelAnimationFrame(frame);
       frame = 0;
       for (const axis of axes) axis.position = axis.eased = axis.target = 0.5;
@@ -105,16 +108,49 @@
     updateTarget();
   }
 
+  function selectCurrent() {
+    const bounds = slider.getBoundingClientRect();
+    const center = (bounds.left + bounds.right) / 2;
+    const next = slides.reduce((closest, candidate) => {
+      const candidateBox = candidate.getBoundingClientRect();
+      const closestBox = closest.getBoundingClientRect();
+      return Math.abs((candidateBox.left + candidateBox.right) / 2 - center) <
+        Math.abs((closestBox.left + closestBox.right) / 2 - center) ? candidate : closest;
+    });
+    if (next === slide) return;
+    if (frame) cancelAnimationFrame(frame);
+    frame = 0;
+    if (image) {
+      image.style.removeProperty('width');
+      image.style.removeProperty('height');
+      image.style.removeProperty('transform');
+      photoSize.disconnect();
+    }
+    for (const axis of axes) axis.position = axis.eased = axis.target = 0.5;
+    slide = next;
+    photo = slide.querySelector('.hero-zero__photo');
+    image = photo.querySelector('.hero-zero__field');
+    photoSize.observe(photo);
+    resize();
+  }
+
+  const photoSize = new ResizeObserver(resize);
   new IntersectionObserver(([entry]) => {
     visible = entry.isIntersecting;
     updateTarget();
-  }).observe(slide);
+  }).observe(slider);
   document.addEventListener('pointermove', onPointerMove, { capture: true, passive: true });
   document.documentElement.addEventListener('pointerleave', resetPointer);
   document.addEventListener('pointercancel', resetPointer, true);
-  window.addEventListener('resize', updateTarget);
-  image.addEventListener('load', resize);
-  enabled.addEventListener('change', resize);
-  new ResizeObserver(resize).observe(photo);
-  resize();
+  window.addEventListener('resize', () => {
+    selectCurrent();
+    resize();
+  });
+  slider.addEventListener('scroll', selectCurrent, { passive: true });
+  for (const candidate of slides) {
+    candidate.querySelector('.hero-zero__field').addEventListener('load', () => {
+      if (candidate === slide) resize();
+    });
+  }
+  selectCurrent();
 })();
