@@ -6,6 +6,10 @@
   color: #111;
 }
 
+#hero-zero > #hero-strip {
+  margin-inline: calc(-1 * var(--hero-zero-outer-gutter));
+}
+
 #hero-strip .hero-strip__track {
   --hero-strip-column: 50%;
   flex-wrap: nowrap;
