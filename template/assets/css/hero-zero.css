@@ -1,0 +1,311 @@
+#hero-zero {
+  --hero-zero-ink: #101010;
+  --hero-zero-paper: #fdfdfd;
+  --hero-zero-green: #0aab1c;
+  background: var(--hero-zero-paper);
+  color: var(--hero-zero-ink);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Match H0's reference typography within the template's global font override. */
+#hero-zero :is(.hero-zero__header, .hero-zero__title) :not(i),
+#hero-zero :is(.hero-zero__header, .hero-zero__title, .hero-zero__intro) {
+  font-family: Arial, Helvetica, sans-serif !important;
+}
+
+.hero-zero__header {
+  display: grid;
+  grid-template-columns: minmax(144px, 15.5vw) 1fr auto;
+  align-items: center;
+  min-height: clamp(60px, 5.86vw, 100px);
+  padding-inline: 4.2%;
+  border-bottom: 1px solid #e9e9e9;
+}
+
+.hero-zero__header a {
+  color: inherit;
+  text-decoration: none;
+  letter-spacing: 0;
+}
+
+.hero-zero__brand,
+.hero-zero__nav,
+.hero-zero__contact {
+  display: flex;
+  align-items: center;
+}
+
+.hero-zero__brand {
+  justify-self: start;
+  gap: 5px;
+  font-size: clamp(13px, 1.12vw, 20px);
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.hero-zero__brand img {
+  width: clamp(20px, 1.85vw, 31px);
+  height: auto;
+  filter: invert(44%) sepia(97%) saturate(2350%) hue-rotate(99deg) brightness(85%);
+}
+
+.hero-zero__nav {
+  flex-wrap: wrap;
+  gap: 4px clamp(11px, 2.25vw, 38px);
+  font-size: clamp(12px, 1.02vw, 17px);
+  line-height: 1.4;
+}
+
+.hero-zero__nav a {
+  font-size: inherit;
+  line-height: inherit;
+}
+
+.hero-zero__nav a:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.3em;
+}
+
+.hero-zero__contact {
+  --hero-zero-contact-size: clamp(36px, 3.42vw, 58px);
+  justify-self: end;
+  font-size: clamp(12px, 1.02vw, 17px);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.hero-zero__contact span,
+.hero-zero__contact-icon {
+  display: grid;
+  place-items: center;
+  min-height: var(--hero-zero-contact-size);
+  border: 1.5px solid currentColor;
+  border-radius: 100vmax;
+  letter-spacing: 0;
+}
+
+.hero-zero__contact span {
+  min-width: clamp(88px, 9.4vw, 161px);
+  padding-inline: 10px;
+}
+
+.hero-zero__contact-icon {
+  width: var(--hero-zero-contact-size);
+}
+
+.hero-zero__contact-icon::before {
+  transform: rotate(45deg);
+}
+
+.hero-zero__contact:hover span,
+.hero-zero__contact:hover .hero-zero__contact-icon {
+  background: var(--hero-zero-ink);
+  color: var(--hero-zero-paper);
+}
+
+.hero-zero__header a:focus-visible {
+  outline: 2px solid var(--hero-zero-green);
+  outline-offset: 3px;
+}
+
+.hero-zero__stage {
+  position: relative;
+  margin: 4.14vw 1.12vw 0;
+  aspect-ratio: 1.695;
+}
+
+#hero-zero-title {
+  position: absolute;
+  z-index: 1;
+  top: 0.35%;
+  left: 26.95%;
+  margin: 0;
+  color: inherit;
+  font: 400 5.13vw/1.18 Arial, Helvetica, sans-serif;
+  letter-spacing: 0;
+}
+
+#hero-zero-title span {
+  display: block;
+  font: inherit;
+  letter-spacing: inherit;
+  white-space: nowrap;
+}
+
+.hero-zero__intro {
+  position: absolute;
+  z-index: 1;
+  top: 25.65%;
+  left: 42.85%;
+  width: 43.8%;
+  margin: 0;
+  color: #303030;
+  font-size: clamp(12px, 1.12vw, 22px);
+  line-height: 1.49;
+  letter-spacing: 0;
+}
+
+.hero-zero__landscape {
+  position: absolute;
+  inset: 0;
+}
+
+.hero-zero__field-frame,
+.hero-zero__hills-frame {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  border-radius: 1.85vw;
+}
+
+.hero-zero__field,
+.hero-zero__hills {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-zero__field {
+  left: -10%;
+  bottom: 0;
+  width: 120%;
+  height: 120%;
+  max-width: none;
+  object-position: center bottom;
+  filter: saturate(1.48) brightness(1.04);
+}
+
+.hero-zero__field-frame {
+  clip-path: polygon(0 0, 25.3% 0, 25.3% 23.7%, 41.2% 23.7%, 41.2% 40.4%, 57.1% 40.4%, 57.1% 57%, 100% 57%, 100% 100%, 0 100%);
+  clip-path: shape(
+    from 0 4%,
+    curve to 2.4% 0 with 0 0, line to 22.9% 0,
+    curve to 25.3% 4% with 25.3% 0, line to 25.3% 19.7%,
+    curve to 27.7% 23.7% with 25.3% 23.7%, line to 38.8% 23.7%,
+    curve to 41.2% 27.7% with 41.2% 23.7%, line to 41.2% 36.4%,
+    curve to 43.6% 40.4% with 41.2% 40.4%, line to 54.7% 40.4%,
+    curve to 57.1% 44.4% with 57.1% 40.4%, line to 57.1% 53%,
+    curve to 59.5% 57% with 57.1% 57%, line to 97.6% 57%,
+    curve to 100% 61% with 100% 57%, line to 100% 96%,
+    curve to 97.6% 100% with 100% 100%, line to 2.4% 100%,
+    curve to 0 96% with 0 100%, close
+  );
+}
+
+.hero-zero__hills {
+  top: 0;
+  right: 0;
+  width: 20.47%;
+  height: 32.75%;
+  object-position: center 76%;
+  filter: saturate(1.32) brightness(1.14);
+}
+
+.hero-zero__hills-frame {
+  clip-path: polygon(79.53% 0, 100% 0, 100% 32.75%, 88% 32.75%, 88% 16.3%, 79.53% 16.3%);
+  clip-path: shape(
+    from 79.53% 4%,
+    curve to 81.93% 0 with 79.53% 0, line to 97.6% 0,
+    curve to 100% 4% with 100% 0, line to 100% 28.75%,
+    curve to 97.6% 32.75% with 100% 32.75%, line to 90.4% 32.75%,
+    curve to 88% 28.75% with 88% 32.75%, line to 88% 20.3%,
+    curve to 85.6% 16.3% with 88% 16.3%, line to 81.93% 16.3%,
+    curve to 79.53% 12.3% with 79.53% 16.3%, close
+  );
+}
+
+#hero-zero > .reference-controls {
+  --hero-zero-control-size: clamp(48px, 3.9vw, 54px);
+  grid-template-columns: repeat(4, var(--hero-zero-control-size));
+  gap: 5px;
+}
+
+#hero-zero > .reference-controls > .reference-controls__button {
+  width: var(--hero-zero-control-size);
+  height: var(--hero-zero-control-size);
+  min-width: var(--hero-zero-control-size);
+  min-height: var(--hero-zero-control-size);
+  border-width: 2px;
+  font-size: 12px;
+  line-height: 1;
+}
+
+@media (768px <= width <= 900px) {
+  .hero-zero__intro {
+    line-height: 1.35;
+  }
+}
+
+@media (max-width: 767px) {
+  .hero-zero__header {
+    grid-template-columns: 1fr auto;
+    gap: 10px;
+    padding-block: 10px;
+  }
+
+  .hero-zero__nav {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    gap: 4px clamp(10px, 3.6vw, 16px);
+  }
+
+  .hero-zero__nav a {
+    padding-block: 4px;
+  }
+
+  .hero-zero__stage {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+    margin: 24px 12px 0;
+    aspect-ratio: auto;
+  }
+
+  #hero-zero-title,
+  .hero-zero__intro,
+  .hero-zero__landscape {
+    position: relative;
+    inset: auto;
+  }
+
+  #hero-zero-title,
+  .hero-zero__intro {
+    margin-inline: 4px;
+  }
+
+  #hero-zero-title {
+    font-size: clamp(27px, 8.2vw, 50px);
+    line-height: 1.12;
+  }
+
+  #hero-zero-title span {
+    white-space: normal;
+  }
+
+  .hero-zero__intro {
+    width: auto;
+    max-width: 62ch;
+    font-size: 14px;
+  }
+
+  .hero-zero__landscape {
+    min-height: 210px;
+    aspect-ratio: 1.55;
+  }
+
+  .hero-zero__field-frame {
+    border-radius: 16px;
+    clip-path: none;
+  }
+
+  .hero-zero__field {
+    left: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  .hero-zero__hills-frame {
+    display: none;
+  }
+}

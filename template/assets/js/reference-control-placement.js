@@ -42,6 +42,7 @@
     if (parent.classList.contains('organic-hero-122')) protectedSelector += ', .organic-hero-122__benefits';
     if (['innovation-panel-81', 'innovation-panel-81c', 'innovation-panel-81e', 'innovation-panel-81f'].includes(parent.id)) protectedSelector += ', .innovation-panel-81__stats article';
     if (parent.id === 'service-gallery') protectedSelector += ', .service-gallery__values';
+    if (parent.id === 'hero-zero') protectedSelector += ', h1, p';
     if (parent.id === 'innovation-rail-190') protectedSelector += ', .innovation-rail-190__vertical, .innovation-rail-190__lead-copy';
     var actions = Array.prototype.slice.call(parent.querySelectorAll(protectedSelector))
       .filter(function (node) { return !node.closest('.reference-controls') && visible(node); })
@@ -56,6 +57,12 @@
       candidate.right = candidate.left + width;
       candidate.bottom = candidate.top + height;
       candidates.push(candidate);
+    }
+
+    if (parent.id === 'hero-zero') {
+      var landscape = parent.querySelector('.hero-zero__landscape').getBoundingClientRect();
+      var offset = window.innerWidth < 768 ? landscape.height - height - inset : landscape.height * 0.42;
+      add(maxX, landscape.top - parentBox.top + offset);
     }
 
     // Preserve the original right-centred placement whenever it is safe.
