@@ -146,9 +146,11 @@
 }
 
 .hero-zero__stage {
+  --hero-zero-stage-ratio: 1.9;
   --hero-zero-copy-gutter: 3%;
   --hero-zero-intro-cut: 41.2%;
-  --hero-zero-intro-end: 88%;
+  /* Match the right arm's width to one 25%-height step. */
+  --hero-zero-intro-end: calc(100% - 25cqi / var(--hero-zero-stage-ratio));
   --hero-zero-intro-badge-gap: 2.5%;
   --hero-zero-badge-center: calc(var(--hero-zero-intro-end) - 0.7%);
   --hero-zero-badge-size: 14.6%;
@@ -161,7 +163,7 @@
   container-type: inline-size;
   position: relative;
   flex: 0 0 100%;
-  aspect-ratio: 1.9;
+  aspect-ratio: var(--hero-zero-stage-ratio);
   scroll-snap-align: center;
 }
 
@@ -288,7 +290,7 @@
 
 @media (768px <= width < 992px) {
   .hero-zero__stage {
-    aspect-ratio: 1.8;
+    --hero-zero-stage-ratio: 1.8;
   }
 
   .hero-zero__intro {
