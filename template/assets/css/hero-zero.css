@@ -112,6 +112,8 @@
 }
 
 .hero-zero__stage {
+  --hero-zero-copy-gutter: 2.5%;
+  --hero-zero-intro-cut: 41.2%;
   --hero-zero-photo-column: 25%;
   --hero-zero-photo-step: 25%;
   --hero-zero-photo-step-two: calc(2 * var(--hero-zero-photo-step));
@@ -125,10 +127,11 @@
   position: absolute;
   z-index: 1;
   top: 0.35%;
-  left: calc(var(--hero-zero-photo-column) + 1.65%);
+  left: calc(var(--hero-zero-photo-column) + var(--hero-zero-copy-gutter));
+  right: calc(var(--hero-zero-photo-column) + var(--hero-zero-copy-gutter));
   margin: 0;
   color: inherit;
-  font: 400 4.75cqi/1.18 Arial, Helvetica, sans-serif;
+  font: 400 4.5cqi/1.18 Arial, Helvetica, sans-serif;
   letter-spacing: 0;
 }
 
@@ -142,9 +145,9 @@
 .hero-zero__intro {
   position: absolute;
   z-index: 1;
-  top: calc(var(--hero-zero-photo-step) + 2%);
-  left: 42.85%;
-  width: 43.8%;
+  top: calc(var(--hero-zero-photo-step) + 3.3%);
+  left: calc(var(--hero-zero-intro-cut) + var(--hero-zero-copy-gutter));
+  right: calc(12% + var(--hero-zero-copy-gutter));
   margin: 0;
   color: #303030;
   font-size: clamp(12px, 1.15cqi, 22px);
@@ -186,7 +189,8 @@
   clip-path: polygon(
     0 0, var(--hero-zero-photo-column) 0,
     var(--hero-zero-photo-column) var(--hero-zero-photo-step),
-    41.2% var(--hero-zero-photo-step), 41.2% var(--hero-zero-photo-step-two),
+    var(--hero-zero-intro-cut) var(--hero-zero-photo-step),
+    var(--hero-zero-intro-cut) var(--hero-zero-photo-step-two),
     57.1% var(--hero-zero-photo-step-two), 57.1% var(--hero-zero-photo-step-three),
     100% var(--hero-zero-photo-step-three), 100% 100%, 0 100%
   );
@@ -249,7 +253,7 @@
   .hero-zero__nav {
     grid-column: 1 / -1;
     grid-row: 2;
-    gap: 4px clamp(10px, 3.6vw, 16px);
+    gap: 4px clamp(8px, 2.4vw, 16px);
   }
 
   .hero-zero__nav a {
