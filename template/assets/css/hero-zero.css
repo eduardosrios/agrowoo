@@ -180,7 +180,7 @@
   /* Match the right arm's width to one 25%-height step. */
   --hero-zero-intro-end: calc(100% - 25cqi / var(--hero-zero-stage-ratio));
   --hero-zero-intro-badge-gap: 2.5%;
-  --hero-zero-badge-center: calc(var(--hero-zero-intro-end) - 0.7%);
+  --hero-zero-badge-center: var(--hero-zero-intro-end);
   --hero-zero-badge-size: 14.6%;
   --hero-zero-photo-column: 25%;
   --hero-zero-right-photo-start: calc(100% - var(--hero-zero-photo-column));
