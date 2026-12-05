@@ -241,13 +241,19 @@
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: 24px;
+  gap: 0;
 }
 
 #hero-zero .hero-zero__actions .ag-button {
   flex: 0 0 auto;
-  width: max(160px, calc((100% - 24px) / 2));
+  width: auto;
   font: 600 16px/1.2 Manrope, sans-serif;
+}
+
+@layer agrowoo-action-buttons {
+  #hero-zero .hero-zero__actions .ag-button {
+    min-width: 0 !important;
+  }
 }
 
 #hero-zero .hero-zero__actions .ag-button--filled {
@@ -257,6 +263,7 @@
 
 #hero-zero .hero-zero__actions .ag-button--outline {
   --ag-button-background: #fff;
+  justify-content: flex-start;
   background: #fff;
   color: #035a21;
 }
@@ -364,10 +371,6 @@
 
   .hero-zero__intro {
     line-height: 1.35;
-  }
-
-  .hero-zero__actions {
-    gap: 12px;
   }
 }
 
