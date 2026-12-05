@@ -19,6 +19,33 @@
   let slide = null;
   let photo = null;
   let image = null;
+  let autoplay = 0;
+
+  function followingSlide() {
+    return slide.nextElementSibling || slide.parentElement.firstElementChild;
+  }
+
+  function advanceSlide() {
+    if (!visible || document.hidden || slides.length < 2) return;
+    const next = followingSlide();
+    if (next === slide.parentElement.firstElementChild) {
+      // Move the first card behind the last without changing the visible composition.
+      const before = slide.getBoundingClientRect().left;
+      slide.parentElement.append(next);
+      slider.scrollBy({ left: slide.getBoundingClientRect().left - before, behavior: 'instant' });
+    }
+    const bounds = slider.getBoundingClientRect();
+    const nextBounds = next.getBoundingClientRect();
+    slider.scrollBy({
+      left: (nextBounds.left + nextBounds.right - bounds.left - bounds.right) / 2,
+      behavior: reducedMotion.matches ? 'instant' : 'smooth'
+    });
+  }
+
+  function updateAutoplay() {
+    clearInterval(autoplay);
+    autoplay = visible && !document.hidden ? setInterval(advanceSlide, 3000) : 0;
+  }
 
   function paint() {
     const x = -horizontal.position * horizontal.travel;
@@ -134,13 +161,16 @@
     image = photo.querySelector('.hero-zero__field');
     photoSize.observe(photo);
     resize();
+    followingSlide().querySelector('.hero-zero__field').loading = 'eager';
   }
 
   const photoSize = new ResizeObserver(resize);
   new IntersectionObserver(([entry]) => {
     visible = entry.isIntersecting;
     updateTarget();
+    updateAutoplay();
   }).observe(slider);
+  document.addEventListener('visibilitychange', updateAutoplay);
   document.addEventListener('pointermove', onPointerMove, { capture: true, passive: true });
   document.documentElement.addEventListener('pointerleave', resetPointer);
   document.addEventListener('pointercancel', resetPointer, true);

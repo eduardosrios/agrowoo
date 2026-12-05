@@ -118,6 +118,7 @@
   margin-inline: calc(-1 * var(--hero-zero-outer-gutter));
   padding-inline: var(--hero-zero-outer-gutter);
   overflow-x: auto;
+  overflow-anchor: none;
   scrollbar-width: none;
   scroll-snap-type: x mandatory;
 }
