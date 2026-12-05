@@ -293,25 +293,6 @@
   );
 }
 
-.hero-zero__photo::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: #fff;
-  pointer-events: none;
-  /* A 12px ribbon, separated from the first two stair edges by 12px. */
-  clip-path: polygon(
-    calc(var(--hero-zero-photo-column) - 24px) 12px,
-    calc(var(--hero-zero-photo-column) - 12px) 12px,
-    calc(var(--hero-zero-photo-column) - 12px) calc(var(--hero-zero-photo-step) + 12px),
-    calc(var(--hero-zero-intro-cut) - 12px) calc(var(--hero-zero-photo-step) + 12px),
-    calc(var(--hero-zero-intro-cut) - 12px) calc(var(--hero-zero-photo-step-two) - 12px),
-    calc(var(--hero-zero-intro-cut) - 24px) calc(var(--hero-zero-photo-step-two) - 12px),
-    calc(var(--hero-zero-intro-cut) - 24px) calc(var(--hero-zero-photo-step) + 24px),
-    calc(var(--hero-zero-photo-column) - 24px) calc(var(--hero-zero-photo-step) + 24px)
-  );
-}
-
 .hero-zero__field {
   position: absolute;
   inset: 0;
@@ -465,10 +446,6 @@
 
   .hero-zero__photo {
     clip-path: none;
-  }
-
-  .hero-zero__photo::after {
-    display: none;
   }
 
   .hero-zero__field {
