@@ -31,7 +31,9 @@
         controls.classList.contains('reference-controls--compact') && parentBox.height < 120) inset = 4;
     var viewportInset = window.innerWidth <= 700 ? 8 : inset;
     var viewportMaxX = Math.max(viewportInset, document.documentElement.clientWidth - width - viewportInset);
-    var maxX = Math.max(inset, parentBox.width - width - inset);
+    var landscape = parent.id === 'hero-zero' ? parent.querySelector('.hero-zero__landscape').getBoundingClientRect() : null;
+    var minX = landscape ? Math.max(inset, landscape.left - parentBox.left) : inset;
+    var maxX = Math.max(minX, (landscape ? landscape.right - parentBox.left : parentBox.width - inset) - width);
     var maxY = Math.max(inset, parentBox.height - height - inset);
     var protectedSelector = parent.classList.contains('section-repair') || controls.classList.contains('reference-controls--grouped')
       ? 'a, button, input, select, textarea, summary, h1, h2, h3, p, label, .faq-panel-137__answer, .garden-stats-147__metric, .brand-rail-119__logo'
@@ -51,7 +53,7 @@
 
     function add(x, y) {
       var candidate = {
-        left: Math.max(viewportInset, Math.min(viewportMaxX, parentBox.left + Math.max(inset, Math.min(maxX, x)))),
+        left: Math.max(viewportInset, Math.min(viewportMaxX, parentBox.left + Math.max(minX, Math.min(maxX, x)))),
         top: parentBox.top + Math.max(inset, Math.min(maxY, y))
       };
       candidate.right = candidate.left + width;
@@ -59,8 +61,7 @@
       candidates.push(candidate);
     }
 
-    if (parent.id === 'hero-zero') {
-      var landscape = parent.querySelector('.hero-zero__landscape').getBoundingClientRect();
+    if (landscape) {
       var offset = window.innerWidth < 768 ? landscape.height - height - inset : landscape.height * 0.42;
       add(maxX, landscape.top - parentBox.top + offset);
     }
@@ -69,9 +70,9 @@
     add(maxX, (parentBox.height - height) / 2);
     add(maxX, inset);
     add(maxX, maxY);
-    add(inset, (parentBox.height - height) / 2);
-    add(inset, inset);
-    add(inset, maxY);
+    add(minX, (parentBox.height - height) / 2);
+    add(minX, inset);
+    add(minX, maxY);
 
     // Native gutters leave a precise mobile slot beside this section's CTA.
     // Its answer is a div, so protect that text as well as paragraphs/buttons.
@@ -81,7 +82,7 @@
     }
 
     for (var y = inset; y <= maxY; y += 32) {
-      for (var x = inset; x <= maxX; x += 32) {
+      for (var x = minX; x <= maxX; x += 32) {
         add(x, y);
       }
     }
@@ -120,7 +121,12 @@
     }
 
     controls.style.top = Math.round(best.top - parentBox.top) + 'px';
-    controls.style.left = Math.round(best.left - parentBox.left) + 'px';
+    if (landscape) {
+      controls.style.left = 'auto';
+      controls.style.right = parentBox.right - best.right + 'px';
+    } else {
+      controls.style.left = Math.round(best.left - parentBox.left) + 'px';
+    }
     controls.dataset.controlPlacement = lowest === 0 ? 'clear' : 'least-overlap';
   }
 

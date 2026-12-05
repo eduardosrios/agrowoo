@@ -2,6 +2,7 @@
   --hero-zero-ink: #101010;
   --hero-zero-paper: #fdfdfd;
   --hero-zero-green: #0aab1c;
+  padding-inline: 10px;
   background: var(--hero-zero-paper);
   color: var(--hero-zero-ink);
   font-family: Arial, Helvetica, sans-serif;
@@ -13,12 +14,15 @@
   font-family: Arial, Helvetica, sans-serif !important;
 }
 
+.hero-zero__inner {
+  container-type: inline-size;
+}
+
 .hero-zero__header {
   display: grid;
-  grid-template-columns: minmax(144px, 15.5vw) 1fr auto;
+  grid-template-columns: minmax(144px, 15.85cqi) minmax(0, 1fr) auto;
   align-items: center;
   min-height: clamp(60px, 5.86vw, 100px);
-  padding-inline: 4.2%;
   border-bottom: 1px solid #e9e9e9;
 }
 
@@ -80,7 +84,6 @@
   place-items: center;
   min-height: var(--hero-zero-contact-size);
   border: 1.5px solid currentColor;
-  border-radius: 100vmax;
   letter-spacing: 0;
 }
 
@@ -110,7 +113,7 @@
 
 .hero-zero__stage {
   position: relative;
-  margin: 4.14vw 1.12vw 0;
+  margin-top: 4.14vw;
   aspect-ratio: 1.695;
 }
 
@@ -121,7 +124,7 @@
   left: 26.95%;
   margin: 0;
   color: inherit;
-  font: 400 5.13vw/1.18 Arial, Helvetica, sans-serif;
+  font: 400 5.25cqi/1.18 Arial, Helvetica, sans-serif;
   letter-spacing: 0;
 }
 
@@ -140,7 +143,7 @@
   width: 43.8%;
   margin: 0;
   color: #303030;
-  font-size: clamp(12px, 1.12vw, 22px);
+  font-size: clamp(12px, 1.15cqi, 22px);
   line-height: 1.49;
   letter-spacing: 0;
 }
@@ -155,7 +158,6 @@
   position: absolute;
   inset: 0;
   overflow: hidden;
-  border-radius: 1.85vw;
 }
 
 .hero-zero__field,
@@ -178,19 +180,6 @@
 
 .hero-zero__field-frame {
   clip-path: polygon(0 0, 25.3% 0, 25.3% 23.7%, 41.2% 23.7%, 41.2% 40.4%, 57.1% 40.4%, 57.1% 57%, 100% 57%, 100% 100%, 0 100%);
-  clip-path: shape(
-    from 0 4%,
-    curve to 2.4% 0 with 0 0, line to 22.9% 0,
-    curve to 25.3% 4% with 25.3% 0, line to 25.3% 19.7%,
-    curve to 27.7% 23.7% with 25.3% 23.7%, line to 38.8% 23.7%,
-    curve to 41.2% 27.7% with 41.2% 23.7%, line to 41.2% 36.4%,
-    curve to 43.6% 40.4% with 41.2% 40.4%, line to 54.7% 40.4%,
-    curve to 57.1% 44.4% with 57.1% 40.4%, line to 57.1% 53%,
-    curve to 59.5% 57% with 57.1% 57%, line to 97.6% 57%,
-    curve to 100% 61% with 100% 57%, line to 100% 96%,
-    curve to 97.6% 100% with 100% 100%, line to 2.4% 100%,
-    curve to 0 96% with 0 100%, close
-  );
 }
 
 .hero-zero__hills {
@@ -204,15 +193,6 @@
 
 .hero-zero__hills-frame {
   clip-path: polygon(79.53% 0, 100% 0, 100% 32.75%, 88% 32.75%, 88% 16.3%, 79.53% 16.3%);
-  clip-path: shape(
-    from 79.53% 4%,
-    curve to 81.93% 0 with 79.53% 0, line to 97.6% 0,
-    curve to 100% 4% with 100% 0, line to 100% 28.75%,
-    curve to 97.6% 32.75% with 100% 32.75%, line to 90.4% 32.75%,
-    curve to 88% 28.75% with 88% 32.75%, line to 88% 20.3%,
-    curve to 85.6% 16.3% with 88% 16.3%, line to 81.93% 16.3%,
-    curve to 79.53% 12.3% with 79.53% 16.3%, close
-  );
 }
 
 #hero-zero > .reference-controls {
@@ -231,7 +211,11 @@
   line-height: 1;
 }
 
-@media (768px <= width <= 900px) {
+@media (768px <= width < 992px) {
+  .hero-zero__stage {
+    aspect-ratio: 1.6;
+  }
+
   .hero-zero__intro {
     line-height: 1.35;
   }
@@ -258,7 +242,7 @@
     display: grid;
     grid-template-columns: minmax(0, 1fr);
     gap: 14px;
-    margin: 24px 12px 0;
+    margin-top: 24px;
     aspect-ratio: auto;
   }
 
@@ -290,12 +274,12 @@
   }
 
   .hero-zero__landscape {
+    width: 100%;
     min-height: 210px;
     aspect-ratio: 1.55;
   }
 
   .hero-zero__field-frame {
-    border-radius: 16px;
     clip-path: none;
   }
 
@@ -307,5 +291,11 @@
 
   .hero-zero__hills-frame {
     display: none;
+  }
+}
+
+@media (max-width: 510px) {
+  #hero-zero {
+    padding-inline: 6px;
   }
 }
