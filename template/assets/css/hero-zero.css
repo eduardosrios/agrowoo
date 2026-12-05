@@ -133,10 +133,11 @@
   min-height: 76px;
   margin: 0 3.7%;
   padding: 20px 24px;
-  background: #035a21;
-  color: #fff;
+  background: #fff;
+  color: #111;
   font: 600 clamp(14px, 1.2vw, 18px)/1.5 Manrope, sans-serif;
   letter-spacing: 0;
+  box-shadow: 6px 6px 6px rgba(0,0,0,0.1), 12px 12px 0 #C8F359, 18px 18px 12px rgba(0,0,0,0.2);
 }
 
 .hero-zero__slider {
