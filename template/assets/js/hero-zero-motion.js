@@ -7,14 +7,16 @@
   const image = photo?.querySelector('.hero-zero__field');
   if (!image) return;
 
-  const enabled = matchMedia('(min-width: 768px) and (any-hover: hover) and (any-pointer: fine) and (prefers-reduced-motion: no-preference)');
-  const zoom = 1.08;
+  const enabled = matchMedia('(any-hover: hover) and (any-pointer: fine) and (prefers-reduced-motion: no-preference)');
+  const zoom = 1.12;
   const edge = 0.06;
   const horizontal = { position: 0.5, eased: 0.5, target: 0.5, travel: 0 };
   const vertical = { position: 0.5, eased: 0.5, target: 0.5, travel: 0 };
   const axes = [horizontal, vertical];
   let frame = 0;
   let previousTime = 0;
+  let pointer = null;
+  let visible = false;
 
   function paint() {
     const x = -horizontal.position * horizontal.travel;
@@ -72,34 +74,45 @@
     image.style.width = `${imageWidth}px`;
     image.style.height = `${imageHeight}px`;
     paint();
+    updateTarget();
   }
 
-  function pointerPosition(position, start, size) {
-    // Reach both ends just inside the slide, even if a nearby control intercepts the pointer.
-    return Math.max(0, Math.min(1, ((position - start) / size - edge) / (1 - 2 * edge)));
+  function pointerPosition(position, size) {
+    // Keep the full range reachable near the viewport edge.
+    return Math.max(0, Math.min(1, (position / size - edge) / (1 - 2 * edge)));
   }
 
-  function onPointerMove(event) {
-    if (event.pointerType === 'touch' || !enabled.matches) return;
-    const { left, top, right, bottom, width, height } = slide.getBoundingClientRect();
-    if (event.clientX < left || event.clientX > right || event.clientY < top || event.clientY > bottom) {
+  function updateTarget() {
+    if (!visible) return;
+    if (!pointer) {
       aim(0.5, 0.5);
       return;
     }
-    aim(pointerPosition(event.clientX, left, width), pointerPosition(event.clientY, top, height));
+    aim(
+      pointerPosition(pointer.x, document.documentElement.clientWidth),
+      pointerPosition(pointer.y, document.documentElement.clientHeight)
+    );
   }
 
-  // The next section's Bootstrap gutter overlaps the visible bottom edge of H0.
+  function onPointerMove(event) {
+    if (event.pointerType !== 'mouse' && event.pointerType !== 'pen') return;
+    pointer = { x: event.clientX, y: event.clientY };
+    updateTarget();
+  }
+
+  function resetPointer() {
+    pointer = null;
+    updateTarget();
+  }
+
   new IntersectionObserver(([entry]) => {
-    if (entry.isIntersecting) {
-      document.addEventListener('pointermove', onPointerMove, { capture: true, passive: true });
-    } else {
-      document.removeEventListener('pointermove', onPointerMove, true);
-      aim(0.5, 0.5);
-    }
+    visible = entry.isIntersecting;
+    updateTarget();
   }).observe(slide);
-  document.documentElement.addEventListener('pointerleave', () => aim(0.5, 0.5));
-  document.addEventListener('pointercancel', () => aim(0.5, 0.5), true);
+  document.addEventListener('pointermove', onPointerMove, { capture: true, passive: true });
+  document.documentElement.addEventListener('pointerleave', resetPointer);
+  document.addEventListener('pointercancel', resetPointer, true);
+  window.addEventListener('resize', updateTarget);
   image.addEventListener('load', resize);
   enabled.addEventListener('change', resize);
   new ResizeObserver(resize).observe(photo);
