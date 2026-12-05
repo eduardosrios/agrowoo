@@ -257,7 +257,8 @@
   position: absolute;
 }
 
-#hero-zero .hero-zero__badge-defs text {
+#hero-zero .hero-zero__badge-defs text,
+#hero-zero .hero-zero__badge-rank {
   font-family: Arial, Helvetica, sans-serif !important;
 }
 
@@ -271,6 +272,10 @@
   font-size: 26px;
   font-weight: 700;
 }
+
+.hero-zero__badge-rank--price { font-size: 18px; }
+.hero-zero__badge-rank--shop { font-size: 20px; }
+.hero-zero__badge-rank--explore { font-size: 14px; }
 
 #hero-zero > .reference-controls {
   --hero-zero-control-size: clamp(48px, 3.9vw, 54px);
