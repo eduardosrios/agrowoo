@@ -1,0 +1,121 @@
+#hero-strip {
+  position: relative;
+  overflow: clip;
+  padding-block: 34px 76px;
+  background: #fff;
+  color: #111;
+}
+
+#hero-strip .hero-strip__track {
+  --hero-strip-column: 50%;
+  flex-wrap: nowrap;
+  width: calc(100% + var(--bs-gutter-x));
+  margin-inline: calc(-.5 * var(--bs-gutter-x));
+  margin-top: 0;
+}
+
+#hero-strip .hero-strip__viewport {
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+#hero-strip .hero-strip__item {
+  flex: 0 0 var(--hero-strip-column);
+  max-width: var(--hero-strip-column);
+  margin-top: 0;
+}
+
+#hero-strip .hero-strip__card {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  color: inherit;
+  text-align: center;
+  text-decoration: none;
+}
+
+.hero-strip__card:focus-visible {
+  outline: 2px solid #111;
+  outline-offset: 6px;
+}
+
+.hero-strip__artwork {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1;
+}
+
+.hero-strip__mask {
+  position: absolute;
+  inset: 0;
+  background: #111 url("../images/hero-strip/portrait.webp") center / cover no-repeat;
+  filter: grayscale(1);
+  mask-position: center;
+  mask-size: contain;
+  mask-repeat: no-repeat;
+  transition: transform 360ms cubic-bezier(.22, 1, .36, 1);
+}
+
+.hero-strip__card:is(:hover, :focus-visible) .hero-strip__mask {
+  transform: scale(1.1);
+}
+
+.hero-strip__icon {
+  position: absolute;
+  inset: 26%;
+  width: 48%;
+  height: 48%;
+  object-fit: contain;
+  filter: brightness(0) invert(1);
+}
+
+#hero-strip .hero-strip__card h2 {
+  margin: 0;
+  color: #111;
+  font: 500 clamp(16px, 1.25vw, 20px)/1.5 Manrope, sans-serif;
+  letter-spacing: 0;
+}
+
+#hero-strip > .reference-controls {
+  --hero-strip-control-size: clamp(45px, 3.9vw, 54px);
+  top: auto !important;
+  right: max(16px, calc((100% - 1320px) / 2)) !important;
+  bottom: 12px !important;
+  left: auto !important;
+  grid-template-columns: repeat(4, var(--hero-strip-control-size));
+}
+
+#hero-strip > .reference-controls > .reference-controls__button {
+  width: var(--hero-strip-control-size);
+  height: var(--hero-strip-control-size);
+  min-width: var(--hero-strip-control-size);
+  min-height: var(--hero-strip-control-size);
+  font-size: 12px;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+@media (min-width: 768px) {
+  #hero-strip .hero-strip__track { --hero-strip-column: 33.333333%; }
+}
+
+@media (min-width: 992px) {
+  #hero-strip .hero-strip__track { --hero-strip-column: 20%; }
+}
+
+@media (any-hover: hover) and (any-pointer: fine) {
+  #hero-strip .hero-strip__viewport {
+    overflow: visible;
+    padding-inline: 0;
+  }
+
+  #hero-strip .hero-strip__item:first-child {
+    margin-inline-start: calc(-3 * var(--hero-strip-column));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-strip__mask { transition: none; }
+}

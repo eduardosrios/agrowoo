@@ -1,0 +1,123 @@
+(() => {
+  'use strict';
+
+  const strip = document.getElementById('hero-strip');
+  const track = strip?.querySelector('.hero-strip__track');
+  if (!track || track.children.length < 2) return;
+
+  const viewport = strip.querySelector('.hero-strip__viewport');
+  const first = track.firstElementChild.firstElementChild;
+  const last = track.lastElementChild.firstElementChild;
+  const motion = matchMedia('(any-hover: hover) and (any-pointer: fine)');
+  const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+  const edgeInset = 90;
+  let pointerX = null;
+  let position = 0;
+  let velocity = 0;
+  let minimum = 0;
+  let maximum = 0;
+  let viewportWidth = 0;
+  let visible = false;
+  let frame = 0;
+  let previousTime = 0;
+
+  function paint() {
+    track.style.transform = position ? `translate3d(${position}px, 0, 0)` : '';
+  }
+
+  function stop() {
+    if (frame) cancelAnimationFrame(frame);
+    frame = 0;
+    previousTime = velocity = 0;
+    track.style.removeProperty('will-change');
+  }
+
+  function measure() {
+    viewportWidth = document.documentElement.clientWidth;
+    // Read the card edges at their untransformed positions.
+    maximum = Math.max(0, edgeInset - first.getBoundingClientRect().left + position);
+    minimum = Math.min(0, viewportWidth - edgeInset - last.getBoundingClientRect().right + position);
+  }
+
+  function destination() {
+    if (pointerX === null) return 0;
+    const middle = viewportWidth / 2;
+    const x = Math.max(0, Math.min(viewportWidth - 1, pointerX));
+    return x <= middle
+      ? maximum * (1 - x / middle)
+      : minimum * (x - middle) / Math.max(1, viewportWidth - 1 - middle);
+  }
+
+  function tick(time) {
+    frame = 0;
+    if (!visible || document.hidden || !motion.matches) { stop(); return; }
+    const target = destination();
+    const offset = position - target;
+    if (Math.abs(offset) <= .05 && Math.abs(velocity) <= .05) {
+      position = target;
+      paint();
+      stop();
+      return;
+    }
+
+    // Barber's critically damped spring keeps momentum when the mouse changes direction.
+    const elapsed = previousTime ? Math.min(64, time - previousTime) / 1000 : 0;
+    previousTime = time;
+    const response = reducedMotion.matches ? 12 : 7.5;
+    const decay = Math.exp(-response * elapsed);
+    const momentum = (velocity + response * offset) * elapsed;
+    const next = target + (offset + momentum) * decay;
+    position = Math.max(minimum, Math.min(maximum, next));
+    velocity = position === next ? (velocity - response * momentum) * decay : 0;
+    paint();
+    frame = requestAnimationFrame(tick);
+  }
+
+  function wake() {
+    if (!visible || document.hidden || frame || !motion.matches) return;
+    track.style.willChange = 'transform';
+    frame = requestAnimationFrame(tick);
+  }
+
+  function onPointerMove(event) {
+    if (event.pointerType === 'touch') return;
+    pointerX = event.clientX;
+    wake();
+  }
+
+  function resize() {
+    if (!motion.matches) {
+      stop();
+      position = 0;
+      paint();
+      return;
+    }
+    measure();
+    wake();
+  }
+
+  track.addEventListener('focusin', event => {
+    if (!motion.matches || !event.target.matches('.hero-strip__card:focus-visible')) return;
+    const { left, right } = event.target.getBoundingClientRect();
+    const inset = 12;
+    if (left >= inset && right <= viewportWidth - inset) return;
+    stop();
+    const shift = left < inset ? inset - left : viewportWidth - inset - right;
+    position = Math.max(minimum, Math.min(maximum, position + shift));
+    paint();
+  });
+
+  new IntersectionObserver(([entry]) => {
+    visible = entry.isIntersecting;
+    if (visible) {
+      document.addEventListener('pointermove', onPointerMove, { capture: true, passive: true });
+      resize();
+    } else {
+      document.removeEventListener('pointermove', onPointerMove, true);
+      stop();
+    }
+  }).observe(viewport);
+  new ResizeObserver(resize).observe(viewport);
+  motion.addEventListener('change', resize);
+  document.addEventListener('visibilitychange', () => document.hidden ? stop() : resize());
+})();
