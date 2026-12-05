@@ -62,7 +62,10 @@
     }
 
     if (landscape) {
-      var offset = window.innerWidth < 768 ? landscape.height - height - inset : landscape.height * 0.42;
+      // Center the controls in H0's third step, below the right-hand photo.
+      var offset = window.innerWidth < 768
+        ? landscape.height - height - inset
+        : landscape.height * 0.625 - height / 2;
       add(maxX, landscape.top - parentBox.top + offset);
     }
 
