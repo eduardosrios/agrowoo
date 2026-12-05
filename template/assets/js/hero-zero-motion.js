@@ -31,7 +31,7 @@
     badgeSlide = candidate;
     badgeAnimation = candidate.querySelector('.hero-zero__badge').animate(
       [{ transform: 'rotate(360deg)' }, { transform: 'rotate(0deg)' }],
-      { duration: 1800, easing: 'cubic-bezier(0.22, 0.61, 0.36, 1)', composite: 'add' }
+      { duration: 900, easing: 'cubic-bezier(0.22, 0.61, 0.36, 1)', composite: 'add' }
     );
   }
 
