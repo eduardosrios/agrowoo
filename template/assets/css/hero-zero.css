@@ -168,10 +168,6 @@
   scroll-initial-target: nearest;
 }
 
-#hero-zero .hero-zero__stage:not([aria-current="true"]) :is(.hero-zero__title, .hero-zero__intro, .hero-zero__badge) {
-  visibility: hidden;
-}
-
 #hero-zero .hero-zero__title {
   position: absolute;
   z-index: 1;
