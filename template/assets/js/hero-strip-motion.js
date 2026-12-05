@@ -9,7 +9,6 @@
   const first = track.firstElementChild.firstElementChild;
   const last = track.lastElementChild.firstElementChild;
   const motion = matchMedia('(any-hover: hover) and (any-pointer: fine)');
-  const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
   const edgeInset = 90;
   let pointerX = null;
   let position = 0;
@@ -63,7 +62,7 @@
     // Barber's critically damped spring keeps momentum when the mouse changes direction.
     const elapsed = previousTime ? Math.min(64, time - previousTime) / 1000 : 0;
     previousTime = time;
-    const response = reducedMotion.matches ? 12 : 7.5;
+    const response = 2.5;
     const decay = Math.exp(-response * elapsed);
     const momentum = (velocity + response * offset) * elapsed;
     const next = target + (offset + momentum) * decay;
