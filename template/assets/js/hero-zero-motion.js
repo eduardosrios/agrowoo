@@ -21,6 +21,19 @@
   let image = null;
   let autoplay = 0;
   let slideFrame = 0;
+  let badgeSlide = null;
+  let badgeAnimation = null;
+
+  function spinBadge(candidate) {
+    if (!visible || !candidate || candidate === badgeSlide) return;
+    // Stop the outgoing badge; only the newly current slide gets an entry spin.
+    badgeAnimation?.cancel();
+    badgeSlide = candidate;
+    badgeAnimation = candidate.querySelector('.hero-zero__badge').animate(
+      [{ transform: 'rotate(360deg)' }, { transform: 'rotate(0deg)' }],
+      { duration: 1800, easing: 'cubic-bezier(0.22, 0.61, 0.36, 1)', composite: 'add' }
+    );
+  }
 
   function stopSlideMotion() {
     if (slideFrame) cancelAnimationFrame(slideFrame);
@@ -202,6 +215,7 @@
     for (const axis of axes) axis.position = axis.eased = axis.target = 0.5;
     slide = next;
     slide.setAttribute('aria-current', 'true');
+    spinBadge(slide);
     photo = slide.querySelector('.hero-zero__photo');
     image = photo.querySelector('.hero-zero__field');
     photoSize.observe(photo);
@@ -212,6 +226,7 @@
   const photoSize = new ResizeObserver(resize);
   new IntersectionObserver(([entry]) => {
     visible = entry.isIntersecting;
+    if (visible) spinBadge(slide);
     updateTarget();
     updateAutoplay();
   }).observe(slider);
