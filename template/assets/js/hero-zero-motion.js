@@ -121,6 +121,7 @@
     if (frame) cancelAnimationFrame(frame);
     frame = 0;
     if (image) {
+      slide.removeAttribute('aria-current');
       image.style.removeProperty('width');
       image.style.removeProperty('height');
       image.style.removeProperty('transform');
@@ -128,6 +129,7 @@
     }
     for (const axis of axes) axis.position = axis.eased = axis.target = 0.5;
     slide = next;
+    slide.setAttribute('aria-current', 'true');
     photo = slide.querySelector('.hero-zero__photo');
     image = photo.querySelector('.hero-zero__field');
     photoSize.observe(photo);
@@ -148,6 +150,7 @@
   });
   slider.addEventListener('scroll', selectCurrent, { passive: true });
   for (const candidate of slides) {
+    candidate.removeAttribute('aria-current');
     candidate.querySelector('.hero-zero__field').addEventListener('load', () => {
       if (candidate === slide) resize();
     });
