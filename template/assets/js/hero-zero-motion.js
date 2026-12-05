@@ -29,7 +29,7 @@
   function animate(time) {
     const elapsed = Math.max(0, Math.min(time - previousTime, 64));
     previousTime = time;
-    const weight = 1 - Math.exp(-elapsed / (reducedMotion.matches ? 45 : 80));
+    const weight = 1 - Math.exp(-elapsed / (reducedMotion.matches ? 160 : 280));
 
     // Ease twice for a gradual start and stop. Both values stay inside the available travel.
     let moving = false;
