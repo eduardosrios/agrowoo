@@ -163,11 +163,8 @@
 }
 
 .hero-zero__stage--featured {
+  --hero-zero-photo-position: center top;
   scroll-initial-target: nearest;
-}
-
-.hero-zero__stage--growers {
-  --hero-zero-photo-position: right center;
 }
 
 #hero-zero .hero-zero__title {
@@ -228,14 +225,12 @@
 
 .hero-zero__field {
   position: absolute;
-  left: -10%;
-  bottom: 0;
-  width: 120%;
-  height: 120%;
+  inset: 0;
+  width: 100%;
+  height: 100%;
   max-width: none;
   object-fit: cover;
-  object-position: var(--hero-zero-photo-position, center 62%);
-  filter: saturate(1.48) brightness(1.04);
+  object-position: var(--hero-zero-photo-position, center);
 }
 
 .hero-zero__badge {
@@ -292,10 +287,6 @@
 
   .hero-zero__intro {
     line-height: 1.35;
-  }
-
-  .hero-zero__field {
-    object-position: var(--hero-zero-photo-position, center 50%);
   }
 }
 
@@ -367,10 +358,7 @@
   }
 
   .hero-zero__field {
-    left: 0;
-    width: 100%;
-    height: 100%;
-    object-position: center bottom;
+    object-position: center;
   }
 
   .hero-zero__badge {
