@@ -56,7 +56,6 @@
   position: absolute;
   inset: 0;
   background: #111 url("../images/hero-strip/portrait.webp") center / cover no-repeat;
-  filter: grayscale(1);
   mask-position: center;
   mask-size: contain;
   mask-repeat: no-repeat;
