@@ -32,6 +32,26 @@
     return slide.nextElementSibling || slide.parentElement.firstElementChild;
   }
 
+  function prepareFollowingSlides() {
+    const track = slide.parentElement;
+    if (!slideFrame && slides.length > 2 && !slide.nextElementSibling?.nextElementSibling) {
+      // Keep the next preview in place before the current card reaches the end of the row.
+      const before = slide.getBoundingClientRect().left;
+      const snapping = slider.style.scrollSnapType;
+      slider.style.scrollSnapType = 'none';
+      while (!slide.nextElementSibling?.nextElementSibling) track.append(track.firstElementChild);
+      slider.scrollBy({ left: slide.getBoundingClientRect().left - before, behavior: 'instant' });
+      if (snapping) slider.style.scrollSnapType = snapping;
+      else slider.style.removeProperty('scroll-snap-type');
+    }
+    let upcoming = slide;
+    for (let index = 0; index < Math.min(2, slides.length - 1); index++) {
+      upcoming = upcoming.nextElementSibling || track.firstElementChild;
+      const upcomingImage = upcoming.querySelector('.hero-zero__field');
+      if (upcomingImage.loading !== 'eager') upcomingImage.loading = 'eager';
+    }
+  }
+
   function advanceSlide() {
     if (!visible || document.hidden || slides.length < 2 || slideFrame) return;
     // Native smooth scrolling can be disabled by the browser or system settings.
@@ -166,7 +186,10 @@
       return Math.abs((candidateBox.left + candidateBox.right) / 2 - center) <
         Math.abs((closestBox.left + closestBox.right) / 2 - center) ? candidate : closest;
     });
-    if (next === slide) return;
+    if (next === slide) {
+      prepareFollowingSlides();
+      return;
+    }
     if (frame) cancelAnimationFrame(frame);
     frame = 0;
     if (image) {
@@ -183,7 +206,7 @@
     image = photo.querySelector('.hero-zero__field');
     photoSize.observe(photo);
     resize();
-    followingSlide().querySelector('.hero-zero__field').loading = 'eager';
+    prepareFollowingSlides();
   }
 
   const photoSize = new ResizeObserver(resize);
