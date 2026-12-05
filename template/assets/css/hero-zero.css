@@ -132,15 +132,16 @@
 }
 
 .hero-zero__track {
+  --hero-zero-slide-gap: 48px;
   display: flex;
-  gap: var(--bs-gutter-x);
+  gap: var(--hero-zero-slide-gap);
 }
 
 /* Let the final slide snap to the same center line as the other slides. */
 .hero-zero__track::after {
   content: "";
   flex: 0 0 calc((100cqw - 100%) / 2 + var(--hero-zero-outer-gutter));
-  margin-inline-start: calc(-1 * var(--bs-gutter-x));
+  margin-inline-start: calc(-1 * var(--hero-zero-slide-gap));
 }
 
 .hero-zero__stage {
