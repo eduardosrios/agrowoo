@@ -163,7 +163,6 @@
 }
 
 .hero-zero__stage--featured {
-  --hero-zero-photo-position: center top;
   scroll-initial-target: nearest;
 }
 
@@ -230,7 +229,10 @@
   height: 100%;
   max-width: none;
   object-fit: cover;
-  object-position: var(--hero-zero-photo-position, center);
+}
+
+.hero-zero__field--floating-mix {
+  object-position: center top;
 }
 
 .hero-zero__badge {
