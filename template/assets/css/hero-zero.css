@@ -238,8 +238,8 @@
 }
 
 .hero-zero__actions {
-  --hero-zero-outline-dash: 3px;
-  --hero-zero-outline-gap: 2px;
+  --hero-zero-outline-dash: 10px;
+  --hero-zero-outline-gap: 6px;
   --hero-zero-outline-width: 1px;
   --hero-zero-outline-color: #111;
   /* Two 60px buttons fit between the preceding step and equal side/bottom insets. */
