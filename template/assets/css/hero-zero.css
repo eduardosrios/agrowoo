@@ -113,6 +113,7 @@
 }
 
 .hero-zero__carousel {
+  --hero-zero-bottom-extension: 12px;
   position: relative;
   margin-top: 24px;
 }
@@ -121,7 +122,8 @@
   position: absolute;
   z-index: 3;
   inset-inline: 0;
-  bottom: 6%;
+  /* Keep the footer at its original height above the unextended slide. */
+  bottom: calc(6% + .94 * var(--hero-zero-bottom-extension));
   margin-inline: auto;
   pointer-events: none;
 }
@@ -146,6 +148,7 @@
   container-type: inline-size;
   margin-inline: calc(-1 * var(--hero-zero-outer-gutter));
   padding-inline: var(--hero-zero-outer-gutter);
+  padding-bottom: var(--hero-zero-bottom-extension);
   overflow-x: auto;
   overflow-anchor: none;
   scrollbar-width: none;
@@ -279,6 +282,11 @@
 }
 
 .hero-zero__photo {
+  /* Extend only the final step; keep the original cutout heights above it. */
+  --hero-zero-photo-step: calc(25cqi / var(--hero-zero-stage-ratio));
+  --hero-zero-photo-step-two: calc(2 * var(--hero-zero-photo-step));
+  --hero-zero-photo-step-three: calc(3 * var(--hero-zero-photo-step));
+  bottom: calc(-1 * var(--hero-zero-bottom-extension));
   overflow: hidden;
   /* The doubled edge along the top lets both cutouts share one photo. */
   clip-path: polygon(evenodd,
@@ -379,6 +387,10 @@
 }
 
 @media (max-width: 767px) {
+  .hero-zero__carousel {
+    --hero-zero-bottom-extension: 0px;
+  }
+
   .hero-zero__header {
     grid-template-columns: 1fr auto;
     gap: 10px;
