@@ -89,13 +89,13 @@
 #hero-strip .hero-strip__mask-shadow {
   position: absolute;
   inset: 0;
-  filter: drop-shadow(0 0 0 rgba(200, 243, 89, 0));
+  filter: drop-shadow(0 -12px 0 #C8F359);
   /* Keep this explicitly requested interaction animated in both motion modes. */
   transition: filter 300ms ease-in-out !important;
 }
 
 #hero-strip .hero-strip__card:is(:hover, :focus-visible) .hero-strip__mask-shadow {
-  filter: drop-shadow(0 -12px 0 #C8F359);
+  filter: drop-shadow(0 12px 0 #C8F359);
 }
 
 #hero-strip .hero-strip__mask {
