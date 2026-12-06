@@ -397,18 +397,24 @@
   object-position: center top;
 }
 
-.hero-zero__badge {
+.hero-zero__badge-wrapper {
   position: absolute;
   z-index: 1;
   top: var(--hero-zero-photo-step);
   left: var(--hero-zero-badge-center);
   width: var(--hero-zero-badge-size);
-  height: auto;
+  aspect-ratio: 1;
   transform: translate(-50%, -50%);
   border-radius: 50%;
   box-shadow: 15px 15px 20px rgba(0,0,0,0.15);
-  fill: #161109;
   pointer-events: none;
+}
+
+.hero-zero__badge {
+  display: block;
+  width: 100%;
+  height: 100%;
+  fill: #161109;
 }
 
 .hero-zero__badge-defs {
@@ -554,7 +560,7 @@
     object-position: center;
   }
 
-  .hero-zero__badge {
+  .hero-zero__badge-wrapper {
     top: 12px;
     right: 12px;
     left: auto;
