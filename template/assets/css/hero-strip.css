@@ -86,6 +86,16 @@
   aspect-ratio: 1;
 }
 
+.hero-strip__mask-shadow {
+  position: absolute;
+  inset: 0;
+  transition: filter 360ms cubic-bezier(.22, 1, .36, 1);
+}
+
+.hero-strip__card:is(:hover, :focus-visible) .hero-strip__mask-shadow {
+  filter: drop-shadow(0 -12px 0 #C8F359);
+}
+
 .hero-strip__mask {
   position: absolute;
   inset: 0;
@@ -177,5 +187,6 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .hero-strip__mask { transition: none; }
+  .hero-strip__mask,
+  .hero-strip__mask-shadow { transition: none; }
 }
