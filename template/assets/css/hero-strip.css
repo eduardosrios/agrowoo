@@ -94,10 +94,28 @@
 }
 
 #hero-strip .hero-strip__card h2 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  max-width: 100%;
   margin: 0;
   color: #111;
   font: 600 18px Manrope, sans-serif;
   letter-spacing: 0;
+}
+
+#hero-strip .hero-strip__count {
+  display: inline-flex;
+  flex: 0 0 32px;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  background: #fff;
+  color: #111;
+  font: inherit;
+  line-height: 1;
 }
 
 #hero-strip > .reference-controls {
