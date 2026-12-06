@@ -6,7 +6,7 @@
   const slides = [...hero?.querySelectorAll('.hero-zero__stage') || []];
   if (!slider || !slides.length) return;
 
-  const autoplayEnabled = true;
+  const autoplayEnabled = false; // Temporarily paused at the user's request.
   const panResponse = 650;
   const zoom = 1.12;
   const edge = 0.06;
