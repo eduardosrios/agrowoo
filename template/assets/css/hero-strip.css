@@ -171,6 +171,7 @@
   mask-size: var(--hero-strip-count-size) 100%, var(--hero-strip-count-size) 100%,
     calc(100% - var(--hero-strip-count-size)) 80.078125%;
   mask-repeat: no-repeat, no-repeat, no-repeat;
+  transform: scale(1.1);
   content: "";
   pointer-events: none;
 }
