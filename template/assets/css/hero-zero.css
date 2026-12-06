@@ -288,6 +288,7 @@
   --hero-zero-photo-step-three: calc(3 * var(--hero-zero-photo-step));
   bottom: calc(-1 * var(--hero-zero-bottom-extension));
   overflow: hidden;
+  border-left: 12px solid #C8F359;
   /* The doubled edge along the top lets both cutouts share one photo. */
   clip-path: polygon(evenodd,
     0 0, var(--hero-zero-photo-column) 0, var(--hero-zero-right-photo-start) 0,
@@ -302,39 +303,6 @@
     var(--hero-zero-bottom-cut) var(--hero-zero-photo-step-two),
     var(--hero-zero-bottom-cut) var(--hero-zero-photo-step-three),
     100% var(--hero-zero-photo-step-three), 100% 100%, 0 100%
-  );
-  /* Separate contours keep both photo arms rounded without a seam across the top. */
-  clip-path: shape(from 6px 0,
-    line to calc(var(--hero-zero-photo-column) - 6px) 0,
-    arc to var(--hero-zero-photo-column) 6px of 6px cw,
-    line to var(--hero-zero-photo-column) calc(var(--hero-zero-photo-step) - 6px),
-    arc to calc(var(--hero-zero-photo-column) + 6px) var(--hero-zero-photo-step) of 6px ccw,
-    line to calc(var(--hero-zero-intro-cut) - 6px) var(--hero-zero-photo-step),
-    arc to var(--hero-zero-intro-cut) calc(var(--hero-zero-photo-step) + 6px) of 6px cw,
-    line to var(--hero-zero-intro-cut) calc(var(--hero-zero-photo-step-two) - 6px),
-    arc to calc(var(--hero-zero-intro-cut) + 6px) var(--hero-zero-photo-step-two) of 6px ccw,
-    line to calc(var(--hero-zero-bottom-cut) - 6px) var(--hero-zero-photo-step-two),
-    arc to var(--hero-zero-bottom-cut) calc(var(--hero-zero-photo-step-two) + 6px) of 6px cw,
-    line to var(--hero-zero-bottom-cut) calc(var(--hero-zero-photo-step-three) - 6px),
-    arc to calc(var(--hero-zero-bottom-cut) + 6px) var(--hero-zero-photo-step-three) of 6px ccw,
-    line to calc(100% - 6px) var(--hero-zero-photo-step-three),
-    arc to 100% calc(var(--hero-zero-photo-step-three) + 6px) of 6px cw,
-    line to 100% calc(100% - 6px),
-    arc to calc(100% - 6px) 100% of 6px cw,
-    line to 6px 100%, arc to 0 calc(100% - 6px) of 6px cw,
-    line to 0 6px, arc to 6px 0 of 6px cw, close,
-    move to calc(var(--hero-zero-right-photo-start) + 6px) 0,
-    line to calc(100% - 6px) 0, arc to 100% 6px of 6px cw,
-    line to 100% calc(var(--hero-zero-photo-step-two) - 6px),
-    arc to calc(100% - 6px) var(--hero-zero-photo-step-two) of 6px cw,
-    line to calc(var(--hero-zero-intro-end) + 6px) var(--hero-zero-photo-step-two),
-    arc to var(--hero-zero-intro-end) calc(var(--hero-zero-photo-step-two) - 6px) of 6px cw,
-    line to var(--hero-zero-intro-end) calc(var(--hero-zero-photo-step) + 6px),
-    arc to calc(var(--hero-zero-intro-end) - 6px) var(--hero-zero-photo-step) of 6px ccw,
-    line to calc(var(--hero-zero-right-photo-start) + 6px) var(--hero-zero-photo-step),
-    arc to var(--hero-zero-right-photo-start) calc(var(--hero-zero-photo-step) - 6px) of 6px cw,
-    line to var(--hero-zero-right-photo-start) 6px,
-    arc to calc(var(--hero-zero-right-photo-start) + 6px) 0 of 6px cw, close
   );
 }
 
@@ -499,7 +467,7 @@
   }
 
   .hero-zero__photo {
-    clip-path: inset(0 round 6px);
+    clip-path: none;
   }
 
   .hero-zero__field {
