@@ -138,20 +138,34 @@
 }
 
 #hero-strip .hero-strip__count {
+  position: relative;
+  isolation: isolate;
   display: inline-flex;
   flex: 0 0 46px;
   align-items: center;
   justify-content: center;
   width: 46px;
   height: 46px;
-  background: #C8F359;
+  background: transparent;
   color: #111;
   font: inherit;
   line-height: 1;
   font-weight: 500;
   font-size: 16px;
   margin-top: 1px;
-  border-radius: 40px;
+}
+
+#hero-strip .hero-strip__count::before {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: var(--signal-green);
+  mask-image: url("../images/hero-strip/counter-mask-arrow.png");
+  mask-position: center;
+  mask-size: contain;
+  mask-repeat: no-repeat;
+  content: "";
+  pointer-events: none;
 }
 
 #hero-strip > .reference-controls {
