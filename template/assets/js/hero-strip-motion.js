@@ -10,6 +10,46 @@
   const cards = track?.querySelectorAll('.hero-strip__card');
   if (!cards || cards.length < 2) return;
 
+  const accentUpdaters = [...track.querySelectorAll('.hero-strip__group')].map(group => {
+    const title = group.querySelector('.hero-strip__group-title');
+    const label = title.querySelector('.hero-strip__group-label');
+    let hovered = null;
+    let focused = null;
+
+    function updateAccent() {
+      const current = hovered || focused;
+      if (!current) {
+        group.style.removeProperty('--hero-strip-group-accent-width');
+        return;
+      }
+      const titleBounds = title.getBoundingClientRect();
+      const end = current.getBoundingClientRect().right - titleBounds.left;
+      const width = Math.max(label.getBoundingClientRect().width, Math.min(titleBounds.width, end));
+      group.style.setProperty('--hero-strip-group-accent-width', `${width}px`);
+    }
+
+    group.querySelectorAll('.hero-strip__card').forEach(card => {
+      card.addEventListener('pointerenter', event => {
+        if (event.pointerType === 'touch') return;
+        hovered = card;
+        updateAccent();
+      });
+      card.addEventListener('pointerleave', () => {
+        hovered = null;
+        updateAccent();
+      });
+      card.addEventListener('focusin', () => {
+        focused = card;
+        updateAccent();
+      });
+      card.addEventListener('focusout', () => {
+        focused = null;
+        updateAccent();
+      });
+    });
+    return updateAccent;
+  });
+
   const viewport = strip.querySelector('.hero-strip__viewport');
   const first = cards[0];
   const last = cards[cards.length - 1];
@@ -90,6 +130,7 @@
   }
 
   function resize() {
+    accentUpdaters.forEach(update => update());
     if (!motion.matches) {
       stop();
       position = 0;
