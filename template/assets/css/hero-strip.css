@@ -43,7 +43,7 @@
   position: absolute;
   top: calc(-1 * (var(--hero-strip-group-border) + var(--hero-strip-group-label-height) + var(--hero-strip-group-gap)));
   left: calc(.5 * var(--bs-gutter-x));
-  width: calc(var(--hero-strip-group-size) * 100% - var(--bs-gutter-x));
+  width: calc(var(--hero-strip-group-size) * 100% - 48px);
   margin: 0;
   border-top: var(--hero-strip-group-border) solid #C8F359;
   color: #333;
