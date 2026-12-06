@@ -296,6 +296,18 @@
   );
 }
 
+.hero-zero__photo::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: var(--hero-zero-photo-column);
+  height: var(--hero-zero-photo-step);
+  box-sizing: border-box;
+  border-right: 12px solid #C8F359;
+  pointer-events: none;
+}
+
 .hero-zero__field {
   position: absolute;
   inset: 0;
@@ -449,6 +461,10 @@
 
   .hero-zero__photo {
     clip-path: none;
+  }
+
+  .hero-zero__photo::after {
+    display: none;
   }
 
   .hero-zero__field {
