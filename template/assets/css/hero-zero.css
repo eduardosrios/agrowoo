@@ -302,6 +302,10 @@
   position: absolute;
   inset: 0;
   background:
+    linear-gradient(#C8F359 0 0)
+      left top / var(--hero-zero-edge-width) 100% no-repeat,
+    linear-gradient(#C8F359 0 0)
+      right bottom / var(--hero-zero-edge-width) var(--hero-zero-photo-step) no-repeat,
     linear-gradient(to right,
       transparent calc(var(--hero-zero-photo-column) - var(--hero-zero-edge-width)),
       #C8F359 0 var(--hero-zero-photo-column),
