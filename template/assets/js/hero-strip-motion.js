@@ -10,8 +10,6 @@
   const first = cards[0];
   const last = cards[cards.length - 1];
   const motion = matchMedia('(any-hover: hover) and (any-pointer: fine)');
-  // Temporary hold: Products stays centered while its cards are being reviewed.
-  const pointerMotionPaused = true;
   const edgeInset = 90;
   let pointerX = null;
   let position = 0;
@@ -82,7 +80,7 @@
   }
 
   function onPointerMove(event) {
-    if (pointerMotionPaused || event.pointerType === 'touch') return;
+    if (event.pointerType === 'touch') return;
     pointerX = event.clientX;
     wake();
   }
