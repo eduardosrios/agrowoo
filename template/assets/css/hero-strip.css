@@ -1,7 +1,8 @@
 #hero-strip {
   --hero-strip-group-border: 12px;
   --hero-strip-group-label-height: 26px;
-  --hero-strip-group-label-gap: 1.5rem;
+  /* Manrope adds 7px below its visible capitals inside the 26px line box. */
+  --hero-strip-group-label-gap: calc(1.5rem - 7px);
   --hero-strip-group-gap: 1.5rem;
   position: relative;
   overflow: clip;
