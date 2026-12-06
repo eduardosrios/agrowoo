@@ -313,6 +313,7 @@
   height: 100%;
   max-width: none;
   object-fit: cover;
+  filter: brightness(0.9);
 }
 
 .hero-zero__field--floating-mix {
