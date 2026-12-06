@@ -3,11 +3,12 @@
 
   const strip = document.getElementById('hero-strip');
   const track = strip?.querySelector('.hero-strip__track');
-  if (!track || track.children.length < 2) return;
+  const cards = track?.querySelectorAll('.hero-strip__card');
+  if (!cards || cards.length < 2) return;
 
   const viewport = strip.querySelector('.hero-strip__viewport');
-  const first = track.firstElementChild.firstElementChild;
-  const last = track.lastElementChild.firstElementChild;
+  const first = cards[0];
+  const last = cards[cards.length - 1];
   const motion = matchMedia('(any-hover: hover) and (any-pointer: fine)');
   const edgeInset = 90;
   let pointerX = null;
