@@ -258,6 +258,25 @@
 @layer agrowoo-action-buttons {
   #hero-zero .hero-zero__actions .ag-button {
     min-width: 0 !important;
+    justify-content: flex-start !important;
+    gap: 0 !important;
+    padding: 0 25px !important;
+    border: 0 !important;
+    transition: padding-right 300ms ease-in-out, background-color 300ms ease-in-out,
+      color 300ms ease-in-out !important;
+  }
+
+  #hero-zero .hero-zero__actions .ag-button--filled {
+    padding-left: 24px !important;
+    padding-right: 12px !important;
+  }
+
+  #hero-zero .hero-zero__actions:has(.ag-button--outline:is(:hover, :focus-visible)) .ag-button--outline {
+    padding-right: 12px !important;
+  }
+
+  #hero-zero .hero-zero__actions:has(.ag-button--outline:is(:hover, :focus-visible)) .ag-button--filled {
+    padding-right: 24px !important;
   }
 }
 
@@ -271,6 +290,57 @@
   border-color: #035a21;
   border-bottom-width: 0;
   justify-content: flex-start;
+  background: #fff;
+  color: #111;
+}
+
+/* Draw only exposed edges: a stroke at the shared seam creates a one-pixel step. */
+#hero-zero .hero-zero__actions .ag-button--outline {
+  box-shadow: inset 1px 0 #035a21, inset -1px 0 #035a21, inset 0 1px #035a21;
+}
+
+#hero-zero .hero-zero__actions .ag-button--filled {
+  box-shadow: inset 1px 0 #035a21, inset -1px 0 #035a21, inset 0 -1px #035a21;
+}
+
+/* Animate intrinsic button widths through their icon slots; no fixed/min widths. */
+#hero-zero .hero-zero__action-icon {
+  display: block;
+  flex: 0 0 auto;
+  width: 0;
+  height: 36px;
+  margin-left: 0;
+  overflow: hidden;
+  opacity: 0;
+  transition: width 300ms ease-in-out, margin-left 300ms ease-in-out,
+    opacity 300ms ease-in-out !important;
+}
+
+#hero-zero .hero-zero__action-icon .ag-button__icon {
+  background: #fff;
+  color: #035a21;
+  font-size: 18px;
+}
+
+#hero-zero .ag-button--filled .hero-zero__action-icon,
+#hero-zero .hero-zero__actions:has(.ag-button--outline:is(:hover, :focus-visible)) .ag-button--outline .hero-zero__action-icon {
+  width: 36px;
+  margin-left: 24px;
+  opacity: 1;
+}
+
+#hero-zero .hero-zero__actions:has(.ag-button--outline:is(:hover, :focus-visible)) .ag-button--filled .hero-zero__action-icon {
+  width: 0;
+  margin-left: 0;
+  opacity: 0;
+}
+
+#hero-zero .hero-zero__actions:has(.ag-button--outline:is(:hover, :focus-visible)) .ag-button--outline {
+  background: #035a21;
+  color: #fff;
+}
+
+#hero-zero .hero-zero__actions:has(.ag-button--outline:is(:hover, :focus-visible)) .ag-button--filled {
   background: #fff;
   color: #111;
 }
