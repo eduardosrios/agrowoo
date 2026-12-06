@@ -201,7 +201,7 @@
   --hero-zero-intro-end: calc(100% - 25cqi / var(--hero-zero-stage-ratio));
   --hero-zero-intro-badge-gap: 2.5%;
   --hero-zero-badge-center: var(--hero-zero-intro-end);
-  --hero-zero-badge-size: 13.2%;
+  --hero-zero-badge-size: 14.6%;
   --hero-zero-photo-column: 25%;
   --hero-zero-right-photo-start: calc(100% - var(--hero-zero-photo-column));
   --hero-zero-photo-step: 25%;
@@ -313,34 +313,6 @@
     var(--hero-zero-bottom-cut) var(--hero-zero-photo-step-three),
     100% var(--hero-zero-photo-step-three), 100% 100%, 0 100%
   );
-}
-
-.hero-zero__photo::after {
-  --hero-zero-edge-width: 12px;
-  content: "";
-  position: absolute;
-  inset: 0;
-  background:
-    linear-gradient(#C8F359 0 0)
-      left top / var(--hero-zero-edge-width) 100% no-repeat,
-    linear-gradient(#C8F359 0 0)
-      right bottom / var(--hero-zero-edge-width) var(--hero-zero-photo-step) no-repeat,
-    linear-gradient(to right,
-      transparent calc(var(--hero-zero-photo-column) - var(--hero-zero-edge-width)),
-      #C8F359 0 var(--hero-zero-photo-column),
-      transparent 0 calc(100% - var(--hero-zero-edge-width)), #C8F359 0)
-      0 0 / 100% var(--hero-zero-photo-step) no-repeat,
-    linear-gradient(to right,
-      transparent calc(var(--hero-zero-intro-cut) - var(--hero-zero-edge-width)),
-      #C8F359 0 var(--hero-zero-intro-cut), transparent 0)
-      0 calc(100% / 3) / 100% var(--hero-zero-photo-step) no-repeat,
-    linear-gradient(to right,
-      transparent calc(var(--hero-zero-bottom-cut) - var(--hero-zero-edge-width)),
-      #C8F359 0 var(--hero-zero-bottom-cut), transparent 0)
-      0 calc(200% / 3) / 100% var(--hero-zero-photo-step) no-repeat,
-    linear-gradient(to left, #C8F359 calc(var(--hero-zero-photo-column) / 2), transparent 0)
-      0 0 / 100% var(--hero-zero-edge-width) no-repeat;
-  pointer-events: none;
 }
 
 .hero-zero__field {
@@ -498,10 +470,6 @@
     clip-path: none;
   }
 
-  .hero-zero__photo::after {
-    display: none;
-  }
-
   .hero-zero__field {
     object-position: center;
   }
@@ -510,7 +478,7 @@
     top: 12px;
     right: 12px;
     left: auto;
-    width: clamp(83px, 24.4%, 107px);
+    width: clamp(92px, 27%, 118px);
     transform: none;
   }
 }
