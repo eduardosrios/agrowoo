@@ -276,7 +276,9 @@
 }
 
 .hero-zero__photo {
+  --hero-zero-radius: 20px;
   overflow: hidden;
+  border-radius: var(--hero-zero-radius);
   /* The doubled edge along the top lets both cutouts share one photo. */
   clip-path: polygon(evenodd,
     0 0, var(--hero-zero-photo-column) 0, var(--hero-zero-right-photo-start) 0,
@@ -292,6 +294,50 @@
     var(--hero-zero-bottom-cut) var(--hero-zero-photo-step-three),
     100% var(--hero-zero-photo-step-three), 100% 100%, 0 100%
   );
+}
+
+@supports (clip-path: shape(from 0 0, line to 1px 1px, close)) {
+  .hero-zero__photo {
+    /* Independent rounded contours keep one continuous photo behind both cutouts. */
+    clip-path: shape(
+      from var(--hero-zero-radius) 0,
+      hline to calc(var(--hero-zero-photo-column) - var(--hero-zero-radius)),
+      arc to var(--hero-zero-photo-column) var(--hero-zero-radius) of var(--hero-zero-radius) cw,
+      vline to calc(var(--hero-zero-photo-step) - var(--hero-zero-radius)),
+      arc to calc(var(--hero-zero-photo-column) + var(--hero-zero-radius)) var(--hero-zero-photo-step) of var(--hero-zero-radius) ccw,
+      hline to calc(var(--hero-zero-intro-cut) - var(--hero-zero-radius)),
+      arc to var(--hero-zero-intro-cut) calc(var(--hero-zero-photo-step) + var(--hero-zero-radius)) of var(--hero-zero-radius) cw,
+      vline to calc(var(--hero-zero-photo-step-two) - var(--hero-zero-radius)),
+      arc to calc(var(--hero-zero-intro-cut) + var(--hero-zero-radius)) var(--hero-zero-photo-step-two) of var(--hero-zero-radius) ccw,
+      hline to calc(var(--hero-zero-bottom-cut) - var(--hero-zero-radius)),
+      arc to var(--hero-zero-bottom-cut) calc(var(--hero-zero-photo-step-two) + var(--hero-zero-radius)) of var(--hero-zero-radius) cw,
+      vline to calc(var(--hero-zero-photo-step-three) - var(--hero-zero-radius)),
+      arc to calc(var(--hero-zero-bottom-cut) + var(--hero-zero-radius)) var(--hero-zero-photo-step-three) of var(--hero-zero-radius) ccw,
+      hline to calc(100% - var(--hero-zero-radius)),
+      arc to 100% calc(var(--hero-zero-photo-step-three) + var(--hero-zero-radius)) of var(--hero-zero-radius) cw,
+      vline to calc(100% - var(--hero-zero-radius)),
+      arc to calc(100% - var(--hero-zero-radius)) 100% of var(--hero-zero-radius) cw,
+      hline to var(--hero-zero-radius),
+      arc to 0 calc(100% - var(--hero-zero-radius)) of var(--hero-zero-radius) cw,
+      vline to var(--hero-zero-radius),
+      arc to var(--hero-zero-radius) 0 of var(--hero-zero-radius) cw,
+      close,
+      move to calc(var(--hero-zero-right-photo-start) + var(--hero-zero-radius)) 0,
+      hline to calc(100% - var(--hero-zero-radius)),
+      arc to 100% var(--hero-zero-radius) of var(--hero-zero-radius) cw,
+      vline to calc(var(--hero-zero-photo-step-two) - var(--hero-zero-radius)),
+      arc to calc(100% - var(--hero-zero-radius)) var(--hero-zero-photo-step-two) of var(--hero-zero-radius) cw,
+      hline to calc(var(--hero-zero-intro-end) + var(--hero-zero-radius)),
+      arc to var(--hero-zero-intro-end) calc(var(--hero-zero-photo-step-two) - var(--hero-zero-radius)) of var(--hero-zero-radius) cw,
+      vline to calc(var(--hero-zero-photo-step) + var(--hero-zero-radius)),
+      arc to calc(var(--hero-zero-intro-end) - var(--hero-zero-radius)) var(--hero-zero-photo-step) of var(--hero-zero-radius) ccw,
+      hline to calc(var(--hero-zero-right-photo-start) + var(--hero-zero-radius)),
+      arc to var(--hero-zero-right-photo-start) calc(var(--hero-zero-photo-step) - var(--hero-zero-radius)) of var(--hero-zero-radius) cw,
+      vline to var(--hero-zero-radius),
+      arc to calc(var(--hero-zero-right-photo-start) + var(--hero-zero-radius)) 0 of var(--hero-zero-radius) cw,
+      close
+    );
+  }
 }
 
 .hero-zero__field {
