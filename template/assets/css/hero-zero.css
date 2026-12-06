@@ -236,6 +236,10 @@
 }
 
 .hero-zero__actions {
+  --hero-zero-outline-dash: 3px;
+  --hero-zero-outline-gap: 2px;
+  --hero-zero-outline-width: 1px;
+  --hero-zero-outline-color: #111;
   /* Two 60px buttons fit between the preceding step and equal side/bottom insets. */
   --hero-zero-actions-inset: max(3cqi, calc(25cqi / var(--hero-zero-stage-ratio) - 120px));
   position: absolute;
@@ -250,6 +254,7 @@
 }
 
 #hero-zero .hero-zero__actions .ag-button {
+  position: relative;
   flex: 0 0 auto;
   width: auto;
   font: 600 16px/1.2 Manrope, sans-serif;
@@ -294,20 +299,50 @@
 
 #hero-zero .hero-zero__actions .ag-button--outline {
   --ag-button-background: #fff;
-  border-color: #035a21;
+  border-color: #111;
   border-bottom-width: 0;
   justify-content: flex-start;
   background: #fff;
   color: #111;
 }
 
-/* Draw only exposed edges: a stroke at the shared seam creates a one-pixel step. */
-#hero-zero .hero-zero__actions .ag-button--outline {
-  box-shadow: inset 1px 0 #035a21, inset -1px 0 #035a21, inset 0 1px #035a21;
+/* Inset borders preserve button dimensions and leave the shared seam flush. */
+#hero-zero .hero-zero__actions .ag-button {
+  box-shadow: none;
 }
 
-#hero-zero .hero-zero__actions .ag-button--filled {
-  box-shadow: inset 1px 0 #035a21, inset -1px 0 #035a21, inset 0 -1px #035a21;
+#hero-zero .hero-zero__actions .ag-button::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    repeating-linear-gradient(to right,
+      var(--hero-zero-outline-color) 0 var(--hero-zero-outline-dash),
+      transparent var(--hero-zero-outline-dash) calc(var(--hero-zero-outline-dash) + var(--hero-zero-outline-gap)))
+      left var(--hero-zero-outline-edge, top) / 100% var(--hero-zero-outline-width) no-repeat,
+    repeating-linear-gradient(to bottom,
+      var(--hero-zero-outline-color) 0 var(--hero-zero-outline-dash),
+      transparent var(--hero-zero-outline-dash) calc(var(--hero-zero-outline-dash) + var(--hero-zero-outline-gap)))
+      left top / var(--hero-zero-outline-width) 100% no-repeat,
+    repeating-linear-gradient(to bottom,
+      var(--hero-zero-outline-color) 0 var(--hero-zero-outline-dash),
+      transparent var(--hero-zero-outline-dash) calc(var(--hero-zero-outline-dash) + var(--hero-zero-outline-gap)))
+      right top / var(--hero-zero-outline-width) 100% no-repeat;
+  pointer-events: none;
+  transition: opacity 300ms ease-in-out;
+}
+
+#hero-zero .hero-zero__actions .ag-button--filled::before {
+  --hero-zero-outline-edge: bottom;
+  opacity: 0;
+}
+
+#hero-zero .hero-zero__actions:has(.ag-button--outline:is(:hover, :focus-visible)) .ag-button--outline::before {
+  opacity: 0;
+}
+
+#hero-zero .hero-zero__actions:has(.ag-button--outline:is(:hover, :focus-visible)) .ag-button--filled::before {
+  opacity: 1;
 }
 
 /* Animate intrinsic button widths through their icon slots; no fixed/min widths. */
