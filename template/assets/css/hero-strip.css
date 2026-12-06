@@ -1,4 +1,5 @@
 #hero-strip {
+  --hero-strip-mask-size: calc(92% - 10px);
   --hero-strip-group-border: 12px;
   --hero-strip-group-label-height: 26px;
   /* Manrope adds 7px below its visible capitals inside the 26px line box. */
@@ -83,7 +84,7 @@
 .hero-strip__artwork {
   position: relative;
   top: 8px;
-  width: 92%;
+  width: var(--hero-strip-mask-size);
   aspect-ratio: 1;
 }
 
