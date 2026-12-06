@@ -3,7 +3,7 @@
   --hero-strip-group-label-height: 26px;
   /* Manrope adds 7px below its visible capitals inside the 26px line box. */
   --hero-strip-group-label-gap: calc(1.5rem - 7px);
-  --hero-strip-group-gap: 1.5rem;
+  --hero-strip-group-gap: calc(1.5rem + 4px);
   position: relative;
   overflow: clip;
   padding-block: 1.5rem 72px;
@@ -69,7 +69,7 @@
   width: 100%;
   flex-direction: column;
   align-items: center;
-  gap: 20px;
+  gap: 24px;
   color: inherit;
   text-align: center;
   text-decoration: none;
