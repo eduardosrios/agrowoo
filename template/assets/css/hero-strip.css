@@ -6,7 +6,7 @@
   --hero-strip-group-gap: calc(1.5rem + 4px);
   position: relative;
   overflow: clip;
-  padding-block: 1.5rem 72px;
+  padding-block: 1.5rem 48px;
   background: #eee;
   color: #111;
   margin-bottom: 48px;
