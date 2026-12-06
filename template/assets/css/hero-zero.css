@@ -222,12 +222,12 @@
 #hero-zero .hero-zero__title {
   position: absolute;
   z-index: 1;
-  top: 0.35%;
+  top: -0.27em;
   left: calc(var(--hero-zero-photo-column) + var(--hero-zero-copy-gutter));
   right: calc(var(--hero-zero-photo-column) + var(--hero-zero-copy-gutter));
   margin: 0;
   color: inherit;
-  font: 400 4.4cqi/1.18 Arial, Helvetica, sans-serif;
+  font: 400 4.4cqi/1.3 Arial, Helvetica, sans-serif;
   letter-spacing: 0;
 }
 
