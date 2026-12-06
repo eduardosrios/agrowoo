@@ -405,6 +405,8 @@
   width: var(--hero-zero-badge-size);
   height: auto;
   transform: translate(-50%, -50%);
+  border-radius: 50%;
+  box-shadow: 15px 15px 20px rgba(0,0,0,0.15);
   fill: #161109;
   pointer-events: none;
 }
