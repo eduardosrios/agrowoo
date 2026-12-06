@@ -65,6 +65,21 @@
   padding-bottom: var(--hero-strip-group-label-gap);
 }
 
+#hero-strip .hero-strip__group-label {
+  position: relative;
+  display: inline-block;
+  vertical-align: top;
+}
+
+#hero-strip .hero-strip__group-label::after {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  bottom: calc(-1 * (var(--hero-strip-group-label-gap) + var(--hero-strip-group-border)));
+  height: var(--hero-strip-group-border);
+  background: var(--deep-green);
+}
+
 #hero-strip .hero-strip__card {
   display: flex;
   width: 100%;
