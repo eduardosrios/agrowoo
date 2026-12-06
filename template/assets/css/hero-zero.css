@@ -206,7 +206,7 @@
 #hero-zero .hero-zero__title {
   position: absolute;
   z-index: 1;
-  top: -0.27em;
+  top: calc(-0.27em + 4px);
   left: calc(var(--hero-zero-photo-column) + var(--hero-zero-copy-gutter));
   right: calc(var(--hero-zero-photo-column) + var(--hero-zero-copy-gutter));
   margin: 0;
