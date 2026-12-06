@@ -10,7 +10,7 @@
 }
 
 /* Match H0's reference typography within the template's global font override. */
-#hero-zero :is(.hero-zero__header, .hero-zero__title) :not(i),
+#hero-zero :is(.hero-zero__header, .hero-zero__title, .hero-zero__intro) :not(i),
 #hero-zero :is(.hero-zero__header, .hero-zero__title, .hero-zero__intro) {
   font-family: Arial, Helvetica, sans-serif !important;
 }
@@ -180,6 +180,7 @@
 .hero-zero__stage {
   --hero-zero-stage-ratio: 1.9;
   --hero-zero-copy-gutter: 3%;
+  --hero-zero-step-inset: max(3cqi, calc(25cqi / var(--hero-zero-stage-ratio) - 120px));
   --hero-zero-intro-cut: 41.2%;
   /* Match the right arm's width to one 25%-height step. */
   --hero-zero-intro-end: calc(100% - 25cqi / var(--hero-zero-stage-ratio));
@@ -227,14 +228,54 @@
 .hero-zero__intro {
   position: absolute;
   z-index: 1;
-  top: calc(var(--hero-zero-photo-step) + 4.3%);
-  left: calc(var(--hero-zero-intro-cut) + var(--hero-zero-copy-gutter));
+  top: var(--hero-zero-photo-step);
+  left: calc(var(--hero-zero-intro-cut) + var(--hero-zero-step-inset));
   right: calc(100% - var(--hero-zero-badge-center) + var(--hero-zero-badge-size) / 2 + var(--hero-zero-intro-badge-gap));
+  bottom: calc(100% - var(--hero-zero-photo-step-two) + var(--hero-zero-step-inset));
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
   margin: 0;
   color: #303030;
   font-size: clamp(14px, 1.4cqi, 18px);
   line-height: 1.49;
   letter-spacing: 0;
+}
+
+.hero-zero__intro-title {
+  margin: 0 0 8px;
+  color: inherit;
+  font-size: 1.1em;
+  font-weight: 600;
+  line-height: 1.3;
+  text-box-trim: trim-start;
+  text-box-edge: cap alphabetic;
+}
+
+.hero-zero__intro-subtitle {
+  margin: 0;
+  font: inherit;
+  letter-spacing: inherit;
+}
+
+.hero-zero__intro-line {
+  display: block;
+  width: max-content;
+  white-space: nowrap;
+}
+
+.hero-zero__intro-subtitle--compact {
+  display: none;
+}
+
+@media (max-width: 1399px) {
+  .hero-zero__intro-subtitle--full {
+    display: none;
+  }
+
+  .hero-zero__intro-subtitle--compact {
+    display: block;
+  }
 }
 
 .hero-zero__actions {
@@ -243,7 +284,7 @@
   --hero-zero-outline-width: 1px;
   --hero-zero-outline-color: #111;
   /* Two 60px buttons fit between the preceding step and equal side/bottom insets. */
-  --hero-zero-actions-inset: max(3cqi, calc(25cqi / var(--hero-zero-stage-ratio) - 120px));
+  --hero-zero-actions-inset: var(--hero-zero-step-inset);
   position: absolute;
   z-index: 2;
   left: calc(var(--hero-zero-bottom-cut) + var(--hero-zero-actions-inset));
@@ -577,6 +618,7 @@
   }
 
   .hero-zero__intro {
+    display: block;
     width: auto;
     max-width: 62ch;
     font-size: 16px;
