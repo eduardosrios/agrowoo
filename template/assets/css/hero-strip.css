@@ -1,6 +1,7 @@
 #hero-strip {
   --hero-strip-group-border: 12px;
-  --hero-strip-group-gap: 60px;
+  --hero-strip-group-label-height: 26px;
+  --hero-strip-group-gap: 34px;
   position: relative;
   overflow: clip;
   padding-block: 0 48px;
@@ -22,7 +23,7 @@
 }
 
 #hero-strip .hero-strip__viewport {
-  padding-top: calc(var(--hero-strip-group-border) + var(--hero-strip-group-gap));
+  padding-top: calc(var(--hero-strip-group-border) + var(--hero-strip-group-label-height) + var(--hero-strip-group-gap));
   overflow-x: auto;
   scrollbar-width: none;
 }
@@ -38,14 +39,27 @@
   --hero-strip-group-size: 3;
 }
 
-#hero-strip .hero-strip__item--group-start::before {
-  content: "";
+#hero-strip .hero-strip__group-title {
   position: absolute;
-  top: calc(-1 * (var(--hero-strip-group-border) + var(--hero-strip-group-gap)));
+  top: calc(-1 * (var(--hero-strip-group-border) + var(--hero-strip-group-label-height) + var(--hero-strip-group-gap)));
   left: calc(.5 * var(--bs-gutter-x));
   width: calc(var(--hero-strip-group-size) * 100% - var(--bs-gutter-x));
+  margin: 0;
   border-top: var(--hero-strip-group-border) solid #C8F359;
+  color: #333;
+  font: 500 16px/var(--hero-strip-group-label-height) Manrope, sans-serif;
+  letter-spacing: 0;
   pointer-events: none;
+  text-transform: uppercase;
+  padding-top: 6px;
+}
+
+#hero-strip .hero-strip__group-title > span {
+  display: inline-block;
+  padding: 2px 4px;
+  background: #fff;
+  line-height: 1.25;
+  vertical-align: top;
 }
 
 #hero-strip .hero-strip__card {
