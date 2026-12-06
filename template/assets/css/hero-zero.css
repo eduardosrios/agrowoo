@@ -264,10 +264,11 @@
 
 #hero-zero .hero-zero__actions .ag-button--outline {
   --ag-button-background: #fff;
+  border-color: #035a21;
   border-bottom-width: 0;
   justify-content: flex-start;
   background: #fff;
-  color: #035a21;
+  color: #111;
 }
 
 .hero-zero__landscape,
