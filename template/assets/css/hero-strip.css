@@ -46,10 +46,20 @@
   width: calc(var(--hero-strip-group-size) * 100% - var(--bs-gutter-x));
   margin: 0;
   border-top: var(--hero-strip-group-border) solid #C8F359;
-  color: #111;
-  font: 600 18px/var(--hero-strip-group-label-height) Manrope, sans-serif;
+  color: #333;
+  font: 500 16px/var(--hero-strip-group-label-height) Manrope, sans-serif;
   letter-spacing: 0;
   pointer-events: none;
+  text-transform: uppercase;
+  padding-top: 6px;
+}
+
+#hero-strip .hero-strip__group-title > span {
+  display: inline-block;
+  padding: 2px 4px;
+  background: #fff;
+  line-height: 1.25;
+  vertical-align: top;
 }
 
 #hero-strip .hero-strip__card {
