@@ -345,6 +345,10 @@
   letter-spacing: 0.55px;
 }
 
+.hero-zero__badge-ring--lower {
+  letter-spacing: 1px;
+}
+
 .hero-zero__badge-rank {
   font-size: 26px;
   font-weight: 700;
