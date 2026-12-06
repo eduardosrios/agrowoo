@@ -138,14 +138,18 @@
 }
 
 #hero-strip .hero-strip__count {
+  --hero-strip-count-size: 46px;
   position: relative;
   isolation: isolate;
   display: inline-flex;
-  flex: 0 0 46px;
+  flex: 0 0 auto;
   align-items: center;
   justify-content: center;
-  width: 46px;
-  height: 46px;
+  min-width: var(--hero-strip-count-size);
+  width: auto;
+  height: var(--hero-strip-count-size);
+  padding-inline: 16px;
+  white-space: nowrap;
   background: transparent;
   color: #111;
   font: inherit;
@@ -160,10 +164,13 @@
   z-index: -1;
   inset: 0;
   background: var(--signal-green);
-  mask-image: url("../images/hero-strip/counter-mask-arrow.png");
-  mask-position: center;
-  mask-size: contain;
-  mask-repeat: no-repeat;
+  /* Keep both arrow ends intact and extend the solid middle for longer counts. */
+  mask-image: url("../images/hero-strip/counter-mask-arrow.png"),
+    url("../images/hero-strip/counter-mask-arrow.png"), linear-gradient(#000 0 0);
+  mask-position: left center, right center, center;
+  mask-size: var(--hero-strip-count-size) 100%, var(--hero-strip-count-size) 100%,
+    calc(100% - var(--hero-strip-count-size)) 80.078125%;
+  mask-repeat: no-repeat, no-repeat, no-repeat;
   content: "";
   pointer-events: none;
 }
