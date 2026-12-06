@@ -1,11 +1,11 @@
 #hero-strip {
   --hero-strip-group-border: 12px;
   --hero-strip-group-label-height: 26px;
-  --hero-strip-group-label-gap: 6px;
+  --hero-strip-group-label-gap: 1.5rem;
   --hero-strip-group-gap: 60px;
   position: relative;
   overflow: clip;
-  padding-block: 0 48px;
+  padding-block: 1.5rem 48px;
   background: #eee;
   color: #111;
   margin-bottom: 48px;
