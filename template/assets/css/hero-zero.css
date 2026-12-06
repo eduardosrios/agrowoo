@@ -252,7 +252,8 @@
 }
 
 .hero-zero__actions {
-  --hero-zero-actions-inset: 3cqi;
+  /* Two 60px buttons fit between the preceding step and equal side/bottom insets. */
+  --hero-zero-actions-inset: max(3cqi, calc(25cqi / var(--hero-zero-stage-ratio) - 120px));
   position: absolute;
   z-index: 2;
   left: calc(var(--hero-zero-bottom-cut) + var(--hero-zero-actions-inset));
