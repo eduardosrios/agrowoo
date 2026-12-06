@@ -2,6 +2,10 @@
   'use strict';
 
   const strip = document.getElementById('hero-strip');
+  strip?.querySelectorAll('.hero-strip__count').forEach(counter => {
+    const quantity = counter.textContent.trim();
+    if (/^[0-9]$/.test(quantity)) counter.textContent = quantity.padStart(2, '0');
+  });
   const track = strip?.querySelector('.hero-strip__track');
   const cards = track?.querySelectorAll('.hero-strip__card');
   if (!cards || cards.length < 2) return;
