@@ -1,7 +1,9 @@
 #hero-strip {
+  --hero-strip-group-border: 12px;
+  --hero-strip-group-gap: 34px;
   position: relative;
   overflow: clip;
-  padding-block: 34px 48px;
+  padding-block: 0 48px;
   background: #eee;
   color: #111;
   margin-bottom: 48px;
@@ -20,14 +22,33 @@
 }
 
 #hero-strip .hero-strip__viewport {
+  padding-top: calc(var(--hero-strip-group-border) + var(--hero-strip-group-gap));
   overflow-x: auto;
   scrollbar-width: none;
 }
 
 #hero-strip .hero-strip__item {
+  position: relative;
   flex: 0 0 var(--hero-strip-column);
   max-width: var(--hero-strip-column);
   margin-top: 0;
+}
+
+#hero-strip .hero-strip__item--group-start {
+  --hero-strip-group-size: 3;
+}
+
+#hero-strip .hero-strip__group-title {
+  position: absolute;
+  top: calc(-1 * (var(--hero-strip-group-border) + var(--hero-strip-group-gap)));
+  left: calc(.5 * var(--bs-gutter-x));
+  width: calc(var(--hero-strip-group-size) * 100% - var(--bs-gutter-x));
+  margin: 0;
+  border-top: var(--hero-strip-group-border) solid #C8F359;
+  color: #111;
+  font: 600 18px/var(--hero-strip-group-gap) Manrope, sans-serif;
+  letter-spacing: 0;
+  pointer-events: none;
 }
 
 #hero-strip .hero-strip__card {
