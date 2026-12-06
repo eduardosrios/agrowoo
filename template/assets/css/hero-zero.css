@@ -262,8 +262,13 @@
     gap: 0 !important;
     padding: 0 25px !important;
     border: 0 !important;
-    transition: padding-right 300ms ease-in-out, background-color 300ms ease-in-out,
+    transition: padding 300ms ease-in-out, background-color 300ms ease-in-out,
       color 300ms ease-in-out !important;
+  }
+
+  /* Center within the visible interior, excluding the one-pixel inset stroke. */
+  #hero-zero .hero-zero__actions .ag-button--outline {
+    padding-top: 1px !important;
   }
 
   #hero-zero .hero-zero__actions .ag-button--filled {
@@ -272,11 +277,13 @@
   }
 
   #hero-zero .hero-zero__actions:has(.ag-button--outline:is(:hover, :focus-visible)) .ag-button--outline {
+    padding-top: 0 !important;
     padding-right: 12px !important;
   }
 
   #hero-zero .hero-zero__actions:has(.ag-button--outline:is(:hover, :focus-visible)) .ag-button--filled {
     padding-right: 24px !important;
+    padding-bottom: 1px !important;
   }
 }
 
