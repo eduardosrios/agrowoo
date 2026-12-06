@@ -297,14 +297,26 @@
 }
 
 .hero-zero__photo::after {
+  --hero-zero-edge-width: 12px;
   content: "";
   position: absolute;
-  top: 0;
-  left: 0;
-  width: var(--hero-zero-photo-column);
-  height: var(--hero-zero-photo-step);
-  box-sizing: border-box;
-  border-right: 12px solid #C8F359;
+  inset: 0;
+  background:
+    linear-gradient(to right,
+      transparent calc(var(--hero-zero-photo-column) - var(--hero-zero-edge-width)),
+      #C8F359 0 var(--hero-zero-photo-column),
+      transparent 0 calc(100% - var(--hero-zero-edge-width)), #C8F359 0)
+      0 0 / 100% var(--hero-zero-photo-step) no-repeat,
+    linear-gradient(to right,
+      transparent calc(var(--hero-zero-intro-cut) - var(--hero-zero-edge-width)),
+      #C8F359 0 var(--hero-zero-intro-cut), transparent 0)
+      0 calc(100% / 3) / 100% var(--hero-zero-photo-step) no-repeat,
+    linear-gradient(to right,
+      transparent calc(var(--hero-zero-bottom-cut) - var(--hero-zero-edge-width)),
+      #C8F359 0 var(--hero-zero-bottom-cut), transparent 0)
+      0 calc(200% / 3) / 100% var(--hero-zero-photo-step) no-repeat,
+    linear-gradient(to left, #C8F359 calc(var(--hero-zero-photo-column) / 2), transparent 0)
+      0 0 / 100% var(--hero-zero-edge-width) no-repeat;
   pointer-events: none;
 }
 
