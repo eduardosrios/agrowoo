@@ -230,7 +230,7 @@
   right: calc(100% - var(--hero-zero-badge-center) + var(--hero-zero-badge-size) / 2 + var(--hero-zero-intro-badge-gap));
   margin: 0;
   color: #303030;
-  font-size: clamp(12px, 1.15cqi, 22px);
+  font-size: clamp(14px, 1.4cqi, 18px);
   line-height: 1.49;
   letter-spacing: 0;
 }
@@ -382,6 +382,7 @@
   }
 
   .hero-zero__intro {
+    font-size: 13px;
     line-height: 1.35;
   }
 }
@@ -450,7 +451,7 @@
   .hero-zero__intro {
     width: auto;
     max-width: 62ch;
-    font-size: 14px;
+    font-size: 16px;
   }
 
   .hero-zero__landscape {
