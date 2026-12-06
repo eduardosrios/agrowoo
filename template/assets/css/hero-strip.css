@@ -102,6 +102,7 @@
   position: absolute;
   inset: 0;
   background: #111 url("../images/hero-strip/portrait.webp") center / cover no-repeat;
+  box-shadow: 500px 0 0 inset rgba(25,25,25,0.12);
   mask-position: center;
   mask-size: contain;
   mask-repeat: no-repeat;
