@@ -30,7 +30,6 @@ body button{padding-inline:20px}
 .dronex-72{box-sizing:border-box!important;width:100%!important;max-width:none!important;margin:0!important;padding-inline:max(16px,calc((100vw - 1244px)/2))!important}
 @media(max-width:900px){.dronex-72{margin:0!important;padding-inline:16px!important}}
 a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--agrowoo-lime);outline-offset:3px}
-a:hover,button:hover{filter:brightness(.96)}
 
 html,body{overflow-x:clip}
 main>section{max-width:100%!important;overflow-x:clip}
