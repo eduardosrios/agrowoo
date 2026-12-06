@@ -82,6 +82,7 @@
 
 .hero-strip__artwork {
   position: relative;
+  top: 8px;
   width: 92%;
   aspect-ratio: 1;
 }
