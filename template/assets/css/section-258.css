@@ -1,3 +1,9 @@
+#hero-zero > #product-departments {
+  width: auto;
+  max-width: none;
+  margin-inline: calc(-1 * var(--hero-zero-outer-gutter));
+}
+
 @scope ([data-barber-import^="industrial:"]) {
     @media (max-width: 575.98px) {
   :where(:scope, :scope *)#product-departments[data-import-number="258"] .product-departments__image {

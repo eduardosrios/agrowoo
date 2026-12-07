@@ -1562,7 +1562,7 @@ function initStageFiveMotion() {
       return;
     }
 
-    const targets = Array.from(querySelectorAll("main > section, .footer-section, .footer-section-2"));
+    const targets = Array.from(querySelectorAll("main > section, #hero-zero > #product-departments, .footer-section, .footer-section-2"));
     if (!("IntersectionObserver" in window)) {
       targets.forEach(function (target) {
         target.classList.add("stage-five-reveal", "is-revealed");
