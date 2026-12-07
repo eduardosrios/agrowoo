@@ -16,14 +16,14 @@
 }
 
 .storefront-menu__top {
-  border-bottom: 1px solid rgb(255 255 255 / 16%);
+  box-shadow: inset 0 -1px rgb(255 255 255 / 16%);
 }
 
 .storefront-menu__search-row {
   display: grid;
   grid-template-columns: 26.7% 51% minmax(0, 1fr);
+  grid-auto-rows: var(--storefront-control-height);
   align-items: center;
-  padding-block: var(--bs-gutter-y);
 }
 
 .storefront-menu__brand {
@@ -352,7 +352,7 @@
 
   .storefront-menu__search-row {
     grid-template-columns: minmax(0, 1fr) auto;
-    gap: var(--bs-gutter-y) 12px;
+    gap: 0 12px;
   }
 
   .storefront-menu__search {
