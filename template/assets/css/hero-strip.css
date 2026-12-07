@@ -142,9 +142,23 @@
 
 #hero-strip .hero-strip__card--all-categories {
   width: calc(100% - var(--hero-strip-group-rule-gap) + var(--bs-gutter-x));
-  margin-block: -16px;
-  padding-block: 16px;
+  margin-block: -16px calc(-1 * var(--bs-gutter-y));
+  padding-block: 16px var(--bs-gutter-y);
   background: var(--signal-green);
+}
+
+#hero-strip .hero-strip__artwork-slot {
+  display: grid;
+  place-items: center;
+  inline-size: 100%;
+  block-size: var(--hero-strip-mask-size);
+  flex: none;
+  padding-inline: var(--bs-gutter-x);
+}
+
+#hero-strip .hero-strip__artwork-slot > .hero-strip__artwork {
+  /* Fit the artwork inside the gutter while keeping the shared label position. */
+  width: min(100%, var(--hero-strip-mask-size));
 }
 
 #hero-strip .hero-strip__item--category-buttons {
@@ -238,11 +252,15 @@
   justify-content: center;
   gap: 1.5rem;
   max-width: 100%;
-  min-height: 37px;
+  min-height: 48px;
   margin: 0;
   color: #111;
   font: 500 18px Manrope, sans-serif;
   letter-spacing: 0;
+}
+
+#hero-strip .hero-strip__card--all-categories h2 {
+  column-gap: clamp(.5rem, calc(100cqi - 12rem), 1.5rem);
 }
 
 #hero-strip :is(.hero-strip__count, .hero-strip__all-arrow) {
@@ -319,6 +337,12 @@
   #hero-strip .hero-strip__group-cards--photos h2 {
     column-gap: .5rem;
     line-height: 1.2;
+  }
+}
+
+@media (max-width: 369px) {
+  #hero-strip .hero-strip__card h2 {
+    min-height: 72px;
   }
 }
 
