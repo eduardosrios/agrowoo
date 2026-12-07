@@ -59,7 +59,7 @@
 
 .storefront-menu__search-fields {
   display: grid;
-  grid-template-columns: minmax(200px, 24%) minmax(0, 1fr) auto;
+  grid-template-columns: auto minmax(0, 1fr) auto;
   block-size: var(--storefront-control-height);
   overflow: hidden;
   background: #fff;
@@ -68,7 +68,20 @@
 
 .storefront-menu__filter {
   position: relative;
+  display: flex;
+  align-items: center;
+  column-gap: var(--bs-gutter-x);
+  padding-inline: var(--bs-gutter-x);
   border-inline-end: 1px solid #dedede;
+}
+
+.storefront-menu__filter-icon {
+  border: 1px solid #dedede;
+}
+
+.storefront-menu__filter:has(select:focus-visible) {
+  outline: 2px solid currentColor;
+  outline-offset: -4px;
 }
 
 .storefront-menu__filter select,
@@ -84,21 +97,11 @@
 }
 
 .storefront-menu__filter select {
-  width: 100%;
-  appearance: none;
-  padding-inline: var(--bs-gutter-x) calc(2 * var(--bs-gutter-x) + 12px);
-  font-size: 16px;
-  font-weight: 750;
-  text-overflow: ellipsis;
-  cursor: pointer;
-}
-
-.storefront-menu__filter i {
   position: absolute;
-  top: 50%;
-  inset-inline-end: var(--bs-gutter-x);
-  transform: translateY(-50%);
-  pointer-events: none;
+  inset: 0;
+  width: 100%;
+  opacity: 0;
+  cursor: pointer;
 }
 
 .storefront-menu__search input {
@@ -280,7 +283,8 @@
   gap: 10px;
 }
 
-.storefront-menu__department-icon {
+.storefront-menu__department-icon,
+.storefront-menu__filter-icon {
   display: grid;
   flex: none;
   place-items: center;
@@ -400,10 +404,6 @@
     grid-row: 2;
   }
 
-  .storefront-menu__filter select {
-    font-size: 12px;
-  }
-
   .storefront-menu__search input {
     font-size: 14px;
   }
@@ -430,16 +430,9 @@
 }
 
 @media (max-width: 480px) {
-  .storefront-menu__search-fields {
-    grid-template-columns: minmax(112px, 34%) minmax(0, 1fr) auto;
-  }
-
-  .storefront-menu__filter select {
-    padding-inline: 9px 24px;
-  }
-
-  .storefront-menu__filter i {
-    inset-inline-end: 8px;
+  .storefront-menu__filter {
+    column-gap: 12px;
+    padding-inline: 9px 8px;
   }
 
   .storefront-menu__search input {

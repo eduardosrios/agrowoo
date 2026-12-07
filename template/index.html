@@ -292,7 +292,7 @@
     <link rel="stylesheet" href="assets/css/section-308.css?v=native-sections-20261207">
     <link rel="stylesheet" href="assets/css/section-310.css?v=native-sections-20261207">
     <link rel="stylesheet" href="assets/css/palette-accents.css?v=native-sections-20261207">
-    <link rel="stylesheet" href="assets/css/storefront-menu.css?v=search-row-g4-padding-20261207">
+    <link rel="stylesheet" href="assets/css/storefront-menu.css?v=storefront-filter-icon-20261207">
     <script src="assets/js/storefront-menu.js?v=20261207" defer></script>
     <link rel="stylesheet" href="assets/css/promo-bar.css?v=promo-notice-icon-20261207">
     <script src="assets/js/promo-bar.js?v=promo-carousel-20261207" defer></script>
@@ -332,6 +332,10 @@
           <form class="storefront-menu__search" role="search" aria-label="Storefront search">
             <div class="storefront-menu__search-fields gx-4">
               <div class="storefront-menu__filter">
+                <span class="storefront-menu__filter-icon" aria-hidden="true">
+                  <img src="https://cdn-icons-png.flaticon.com/512/10628/10628714.png" alt="" width="24" height="24" referrerpolicy="no-referrer">
+                </span>
+                <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
                 <select name="category" aria-label="Product category">
                   <option value="">All Categories</option>
                   <option value="seeds">Seeds and Plants</option>
@@ -339,7 +343,6 @@
                   <option value="irrigation">Irrigation</option>
                   <option value="harvesting">Harvesting</option>
                 </select>
-                <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
               </div>
               <input type="search" name="query" aria-label="Search product categories" placeholder="What are you looking for today?">
               <button type="submit" aria-label="Search"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i></button>
