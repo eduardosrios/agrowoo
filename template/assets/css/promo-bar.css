@@ -1,0 +1,106 @@
+.promo-bar {
+  --promo-ink: var(--deep-green, #035a21);
+  --promo-height: 56px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  color: var(--promo-ink);
+  font: 650 clamp(14px, 0.92vw, 17px)/1.35 Manrope, sans-serif;
+}
+
+.promo-bar__ticker {
+  display: grid;
+  align-items: center;
+  overflow-x: auto;
+  scrollbar-width: none;
+  scroll-snap-type: x proximity;
+  background: var(--signal-green, #c8f359);
+}
+
+.promo-bar__notices {
+  display: flex;
+  gap: clamp(32px, 2.6vw, 50px);
+  align-items: center;
+  width: max-content;
+  min-height: var(--promo-height);
+  margin: 0;
+  padding: 0 16px;
+  list-style: none;
+  text-transform: uppercase;
+}
+
+.promo-bar__notices li {
+  display: flex;
+  align-items: center;
+  gap: clamp(16px, 2.5vw, 48px);
+  scroll-snap-align: start;
+  scroll-margin-inline-start: 16px;
+  white-space: nowrap;
+}
+
+.promo-bar__notices .fa-bolt {
+  font-size: 21px;
+}
+
+.promo-bar__offers {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr) 44px;
+  align-items: center;
+  min-height: var(--promo-height);
+  padding-inline: clamp(4px, 0.7vw, 14px);
+  background: #e9f3e4;
+}
+
+.promo-bar__current {
+  grid-column: 2;
+  grid-row: 1;
+  padding-block: 8px;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.promo-bar__current img {
+  width: 20px;
+  height: 20px;
+  margin-inline-end: 6px;
+  vertical-align: -0.28em;
+}
+
+.promo-bar__arrow {
+  grid-row: 1;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.promo-bar__arrow:first-child {
+  grid-column: 1;
+}
+
+.promo-bar__arrow:last-child {
+  grid-column: 3;
+}
+
+.promo-bar__arrow:hover {
+  background: var(--signal-green, #c8f359);
+}
+
+.promo-bar :focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: -3px;
+}
+
+@media (max-width: 760px) {
+  .promo-bar {
+    --promo-height: 48px;
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .promo-bar__notices {
+    font-size: clamp(12px, 3.2vw, 14px);
+  }
+}
