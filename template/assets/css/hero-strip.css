@@ -140,6 +140,8 @@
 #hero-strip .hero-strip__category-buttons {
   align-items: stretch;
   gap: 0;
+  /* The diamond fills 15/16 of its mask box. Center between the painted edges. */
+  translate: calc((var(--hero-strip-mask-size) * 0.9375 - 100%) / 4);
 }
 
 #hero-strip .hero-strip__category-buttons > a {
