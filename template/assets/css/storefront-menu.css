@@ -256,9 +256,10 @@
 .storefront-menu__nav summary,
 .storefront-menu__links > li > a {
   block-size: var(--storefront-control-height);
+  padding-block: var(--bs-gutter-y, 0px);
   padding-inline: clamp(11px, 1.6vw, 31px);
-  font-size: clamp(15px, 1.1vw, 19px);
-  font-weight: 800;
+  font-size: 16px;
+  font-weight: 500;
   line-height: 2rem;
   white-space: nowrap;
 }
