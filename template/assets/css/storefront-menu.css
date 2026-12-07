@@ -172,7 +172,8 @@
   place-items: center;
   min-width: 19px;
   height: 19px;
-  background: #fff;
+  border-radius: 50%;
+  background: var(--storefront-accent);
   color: var(--storefront-green);
   font-size: 12px;
   line-height: 1;
@@ -204,7 +205,6 @@
   min-width: 25px;
   height: 25px;
   padding-inline: 3px;
-  border-radius: 50%;
   box-shadow: 0 0 0 1px var(--storefront-green);
   font-weight: 600;
 }
