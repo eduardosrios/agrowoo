@@ -165,6 +165,11 @@
   aspect-ratio: 1;
 }
 
+#hero-strip .hero-strip__photo {
+  height: auto;
+  object-fit: contain;
+}
+
 #hero-strip .hero-strip__mask-shadow {
   position: absolute;
   inset: 0;
