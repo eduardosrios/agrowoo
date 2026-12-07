@@ -141,9 +141,11 @@
 }
 
 #hero-strip .hero-strip__card--all-categories {
+  /* Move the lime edge to the gutter while keeping the content on the shared row. */
+  --hero-strip-highlight-top-padding: calc(var(--hero-strip-group-gap) - var(--bs-gutter-y));
   width: calc(100% - var(--hero-strip-group-rule-gap) + var(--bs-gutter-x));
-  margin-block: -16px calc(-1 * var(--bs-gutter-y));
-  padding-block: 16px var(--bs-gutter-y);
+  margin-block: calc(-1 * var(--hero-strip-highlight-top-padding)) calc(-1 * var(--bs-gutter-y));
+  padding-block: var(--hero-strip-highlight-top-padding) var(--bs-gutter-y);
   background: var(--signal-green);
 }
 
