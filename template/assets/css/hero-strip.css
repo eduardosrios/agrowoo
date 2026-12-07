@@ -1,5 +1,5 @@
 #hero-strip {
-  --hero-strip-mask-size: calc(92% - 10px);
+  --hero-strip-mask-size: calc(92cqi - 10px);
   --hero-strip-control-size: clamp(45px, 3.9vw, 54px);
   --hero-strip-group-border: 12px;
   --hero-strip-group-rule-gap: 48px;
@@ -64,6 +64,7 @@
 }
 
 #hero-strip .hero-strip__item {
+  container-type: inline-size;
   position: relative;
   flex: 0 0 calc(100% / var(--hero-strip-group-size));
   max-width: calc(100% / var(--hero-strip-group-size));
@@ -143,7 +144,6 @@
   width: calc(100% - var(--hero-strip-group-rule-gap) + var(--bs-gutter-x));
   margin-block: -16px;
   padding-block: 16px;
-  justify-content: space-between;
   background: var(--signal-green);
 }
 
