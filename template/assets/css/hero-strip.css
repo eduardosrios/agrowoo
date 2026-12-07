@@ -195,15 +195,24 @@
 }
 
 #hero-strip .hero-strip__category-buttons > a {
-  color: var(--deep-green);
+  justify-content: flex-start;
+  gap: 6px;
+  color: #000;
+  text-align: start;
+}
+
+#hero-strip .hero-strip__category-icon {
+  flex: none;
+  width: clamp(14px, calc(100cqi - 9rem), 20px);
+  height: auto;
 }
 
 @layer agrowoo-action-buttons {
   #hero-strip .hero-strip__category-buttons > .ag-button {
-    padding-inline: 12px !important;
+    padding-inline: 12px 4px !important;
   }
 
-  @container (max-width: 160px) {
+  @container (max-width: 185px) {
     #hero-strip .hero-strip__category-buttons > .ag-button {
       font-size: 14px !important;
     }
@@ -215,9 +224,13 @@
 }
 
 #hero-strip .hero-strip__category-buttons > a:hover {
-  border-color: var(--deep-green);
-  background: var(--deep-green);
+  border-color: #000;
+  background: #000;
   color: #fff;
+}
+
+#hero-strip .hero-strip__category-buttons > a:hover .hero-strip__category-icon {
+  filter: invert(1);
 }
 
 #hero-strip .hero-strip__category-buttons > a:focus-visible {
