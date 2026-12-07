@@ -294,36 +294,32 @@
     <link rel="stylesheet" href="assets/css/palette-accents.css?v=native-sections-20261207">
     <link rel="stylesheet" href="assets/css/storefront-menu.css?v=search-row-g4-padding-20261207">
     <script src="assets/js/storefront-menu.js?v=20261207" defer></script>
-    <link rel="stylesheet" href="assets/css/promo-bar.css?v=promo-height-60-20261207">
-    <script src="assets/js/promo-bar.js?v=20261207" defer></script>
+    <link rel="stylesheet" href="assets/css/promo-bar.css?v=promo-carousel-20261207">
+    <script src="assets/js/promo-bar.js?v=promo-carousel-20261207" defer></script>
 </head>
   <body>
     <aside class="promo-bar" aria-label="Store promotions">
-      <div class="promo-bar__ticker" role="region" aria-label="Shipping and returns" tabindex="0">
-        <ul class="promo-bar__notices">
-          <li><i class="fa-solid fa-bolt" aria-hidden="true"></i>Free shipping on all orders over $20.00</li>
-          <li><i class="fa-solid fa-bolt" aria-hidden="true"></i>Returns are free within 14 days</li>
-          <li aria-hidden="true"><i class="fa-solid fa-bolt"></i>Free shipping on all orders over $20.00</li>
-          <li aria-hidden="true"><i class="fa-solid fa-bolt"></i>Returns are free within 14 days</li>
+      <button class="promo-bar__arrow" type="button" data-promo-step="-1" aria-label="Previous offer" hidden>
+        <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+      </button>
+
+      <div class="promo-bar__viewport">
+        <ul class="promo-bar__slides" aria-live="polite" aria-atomic="true">
+          <li class="promo-bar__notice">
+            <span><i class="fa-solid fa-bolt" aria-hidden="true"></i> Free shipping on all orders over $20.00</span>
+          </li>
+          <li class="promo-bar__notice">
+            <span><i class="fa-solid fa-bolt" aria-hidden="true"></i> Returns are free within 14 days</span>
+          </li>
+          <li aria-hidden="true">
+            <span><img src="https://s.w.org/images/core/emoji/17.0.2/svg/1f525.svg" alt="" width="20" height="20" referrerpolicy="no-referrer"> Flash Deal: Extra 15% Off – No Code Needed – Ends Soon</span>
+          </li>
         </ul>
       </div>
 
-      <div class="promo-bar__offers" role="region" aria-label="Featured offers">
-        <button class="promo-bar__arrow" type="button" data-promo-step="-1" aria-label="Previous offer" hidden>
-          <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
-        </button>
-
-        <div class="promo-bar__current" role="status" aria-atomic="true">
-          <img src="https://s.w.org/images/core/emoji/17.0.2/svg/1f525.svg" alt="" width="20" height="20" referrerpolicy="no-referrer">
-          <span data-promo-slide>Flash Deal: Extra 15% Off – No Code Needed – Ends Soon</span>
-          <span data-promo-slide hidden>Free Shipping on All Orders Over $20.00</span>
-          <span data-promo-slide hidden>Returns Are Free Within 14 Days</span>
-        </div>
-
-        <button class="promo-bar__arrow" type="button" data-promo-step="1" aria-label="Next offer" hidden>
-          <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
-        </button>
-      </div>
+      <button class="promo-bar__arrow" type="button" data-promo-step="1" aria-label="Next offer" hidden>
+        <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+      </button>
     </aside>
     <header class="storefront-menu" id="storefront-menu" aria-label="Agrowoo storefront">
       <div class="storefront-menu__top">

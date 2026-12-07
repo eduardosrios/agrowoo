@@ -1,34 +1,47 @@
 (() => {
   'use strict';
 
-  const bar = document.querySelector('.promo-bar');
-  if (!bar) return;
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
-  const ticker = bar.querySelector('.promo-bar__ticker');
-  ticker.addEventListener('keydown', event => {
-    const positions = {
-      ArrowLeft: ticker.scrollLeft - ticker.clientWidth,
-      ArrowRight: ticker.scrollLeft + ticker.clientWidth,
-      Home: 0,
-      End: ticker.scrollWidth,
-    };
-    const left = positions[event.key];
-    if (typeof left !== 'number') return;
-    event.preventDefault();
-    ticker.scrollTo({ left });
-  });
+  document.querySelectorAll('.promo-bar').forEach(bar => {
+    const slides = bar.querySelector('.promo-bar__slides');
+    if (!slides || slides.children.length < 3) return;
 
-  const slides = [...bar.querySelectorAll('[data-promo-slide]')];
-  if (slides.length < 2) return;
+    let finishSlide;
+    bar.querySelectorAll('[data-promo-step]').forEach(button => {
+      button.hidden = false;
+      button.addEventListener('click', () => {
+        finishSlide?.();
+        const forward = button.dataset.promoStep === '1';
+        if (!forward) slides.prepend(slides.lastElementChild);
 
-  let current = 0;
-  bar.querySelectorAll('[data-promo-step]').forEach(button => {
-    button.hidden = false;
-    button.addEventListener('click', () => {
-      const step = Number(button.dataset.promoStep);
-      slides[current].hidden = true;
-      current = (current + step + slides.length) % slides.length;
-      slides[current].hidden = false;
+        const showCurrentPair = () => {
+          if (forward) slides.append(slides.firstElementChild);
+          Array.from(slides.children).forEach((slide, index) => {
+            if (index < 2) slide.removeAttribute('aria-hidden');
+            else slide.setAttribute('aria-hidden', 'true');
+          });
+        };
+
+        if (reducedMotion.matches) {
+          showCurrentPair();
+          return;
+        }
+
+        const positions = ['translateX(0)', 'translateX(-50%)'];
+        const animation = slides.animate({ transform: forward ? positions : positions.reverse() }, {
+          duration: 240,
+          easing: 'ease-out',
+          fill: 'both',
+        });
+        finishSlide = () => {
+          animation.onfinish = null;
+          animation.cancel();
+          showCurrentPair();
+          finishSlide = undefined;
+        };
+        animation.onfinish = finishSlide;
+      });
     });
   });
 })();
