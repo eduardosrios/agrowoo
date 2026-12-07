@@ -66,6 +66,31 @@
   padding-bottom: var(--hero-strip-group-label-gap);
 }
 
+#hero-strip .hero-strip__group-title--with-description {
+  --hero-strip-divider-dash: 3px;
+  --hero-strip-divider-gap: 3px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  white-space: nowrap;
+}
+
+#hero-strip .hero-strip__group-divider {
+  flex: none;
+  inline-size: 1px;
+  block-size: calc(3 * var(--hero-strip-divider-dash) + 2 * var(--hero-strip-divider-gap));
+  background: repeating-linear-gradient(
+    to bottom,
+    currentColor 0 var(--hero-strip-divider-dash),
+    transparent var(--hero-strip-divider-dash) calc(var(--hero-strip-divider-dash) + var(--hero-strip-divider-gap))
+  );
+}
+
+#hero-strip .hero-strip__group-description {
+  font-size: 0.875em;
+  text-transform: none;
+}
+
 #hero-strip .hero-strip__group-label {
   position: relative;
   display: inline-block;
