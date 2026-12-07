@@ -292,7 +292,7 @@
     <link rel="stylesheet" href="assets/css/section-308.css?v=native-sections-20261207">
     <link rel="stylesheet" href="assets/css/section-310.css?v=native-sections-20261207">
     <link rel="stylesheet" href="assets/css/palette-accents.css?v=native-sections-20261207">
-    <link rel="stylesheet" href="assets/css/storefront-menu.css?v=white-navigation-20261207">
+    <link rel="stylesheet" href="assets/css/storefront-menu.css?v=g4-horizontal-spacing-20261207">
     <script src="assets/js/storefront-menu.js?v=20261207" defer></script>
     <link rel="stylesheet" href="assets/css/promo-bar.css?v=promo-height-60-20261207">
     <script src="assets/js/promo-bar.js?v=20261207" defer></script>
@@ -334,7 +334,7 @@
           </a>
 
           <form class="storefront-menu__search" role="search" aria-label="Storefront search">
-            <div class="storefront-menu__search-fields">
+            <div class="storefront-menu__search-fields gx-4">
               <div class="storefront-menu__filter">
                 <select name="category" aria-label="Product category">
                   <option value="">All Categories</option>
@@ -387,13 +387,16 @@
         </div>
       </div>
 
-      <nav class="storefront-menu__inner storefront-menu__nav" aria-label="Storefront navigation">
+      <nav class="storefront-menu__inner storefront-menu__nav gx-4" aria-label="Storefront navigation">
         <details name="storefront-disclosure" class="storefront-menu__categories">
           <summary>
-            <span class="storefront-menu__department-icon">
-              <img src="https://cdn-icons-png.flaticon.com/512/10035/10035015.png" alt="" width="18" height="18" referrerpolicy="no-referrer">
+            <span class="storefront-menu__department-label">
+              <span class="storefront-menu__department-icon">
+                <img src="https://cdn-icons-png.flaticon.com/512/10035/10035015.png" alt="" width="18" height="18" referrerpolicy="no-referrer">
+              </span>
+              Departments
             </span>
-            Departments <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+            <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
           </summary>
           <ul class="storefront-menu__panel">
             <li><a href="#bestsellers-150" data-category="seeds" data-search="seed plant seedlings">Seeds and Plants</a></li>
