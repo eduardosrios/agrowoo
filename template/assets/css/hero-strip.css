@@ -94,6 +94,12 @@
   text-decoration: none;
 }
 
+#hero-strip .hero-strip__card--all-categories {
+  margin-block: -16px;
+  padding-block: 16px;
+  background: var(--signal-green);
+}
+
 .hero-strip__card:focus-visible {
   outline: 2px solid #111;
   outline-offset: 6px;
@@ -198,9 +204,11 @@
 #hero-strip .hero-strip__all-arrow {
   width: var(--hero-strip-count-size);
   padding-inline: 0;
+  color: var(--deep-green);
 }
 
 #hero-strip .hero-strip__all-arrow::before {
+  background: #fff;
   transform: rotate(90deg) scale(1.1);
 }
 
