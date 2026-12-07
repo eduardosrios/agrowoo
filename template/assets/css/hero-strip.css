@@ -1,5 +1,6 @@
 #hero-strip {
   --hero-strip-mask-size: calc(92% - 10px);
+  --hero-strip-control-size: clamp(45px, 3.9vw, 54px);
   --hero-strip-group-border: 12px;
   --hero-strip-group-label-height: 26px;
   /* Manrope adds 7px below its visible capitals inside the 26px line box. */
@@ -7,7 +8,7 @@
   --hero-strip-group-gap: calc(1.5rem + 4px);
   position: relative;
   overflow: clip;
-  padding-block: 1.5rem 48px;
+  padding-block: 1.5rem calc(max(48px, var(--hero-strip-control-size)) + 22px);
   background: #fff;
   color: #111;
   margin-bottom: 48px;
@@ -155,7 +156,7 @@
   letter-spacing: 0;
 }
 
-#hero-strip .hero-strip__count {
+#hero-strip :is(.hero-strip__count, .hero-strip__all-arrow) {
   --hero-strip-count-size: 46px;
   position: relative;
   isolation: isolate;
@@ -177,7 +178,7 @@
   margin-top: 1px;
 }
 
-#hero-strip .hero-strip__count::before {
+#hero-strip :is(.hero-strip__count, .hero-strip__all-arrow)::before {
   position: absolute;
   z-index: -1;
   inset: 0;
@@ -194,8 +195,16 @@
   pointer-events: none;
 }
 
+#hero-strip .hero-strip__all-arrow {
+  width: var(--hero-strip-count-size);
+  padding-inline: 0;
+}
+
+#hero-strip .hero-strip__all-arrow::before {
+  transform: rotate(90deg) scale(1.1);
+}
+
 #hero-strip > .reference-controls {
-  --hero-strip-control-size: clamp(45px, 3.9vw, 54px);
   top: auto !important;
   right: max(16px, calc((100% - 1320px) / 2)) !important;
   bottom: 12px !important;
@@ -211,6 +220,10 @@
   font-size: 12px;
   line-height: 1;
   white-space: nowrap;
+}
+
+@media (max-width: 575px) {
+  #hero-strip .hero-strip__card h2:has(> .hero-strip__all-arrow) { column-gap: .5rem; }
 }
 
 @media (min-width: 768px) {

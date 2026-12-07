@@ -54,6 +54,10 @@
     var actions = Array.prototype.slice.call(parent.querySelectorAll(protectedSelector))
       .filter(function (node) { return !node.closest('.reference-controls') && visible(node); })
       .map(function (node) { return { box: node.getBoundingClientRect(), weight: node.matches('a, button, input, select, textarea, summary') ? 1000 : 1 }; });
+    if (parent.id === 'hero-zero') {
+      var stripControls = parent.querySelector(':scope > #hero-strip > .reference-controls');
+      if (stripControls && visible(stripControls)) actions.push({ box: stripControls.getBoundingClientRect(), weight: 1000 });
+    }
     var candidates = [];
 
     function add(x, y) {
