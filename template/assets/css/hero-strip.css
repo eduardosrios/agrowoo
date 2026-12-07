@@ -315,6 +315,11 @@
 
 @media (max-width: 575px) {
   #hero-strip .hero-strip__card h2:has(> .hero-strip__all-arrow) { column-gap: .5rem; }
+
+  #hero-strip .hero-strip__group-cards--photos h2 {
+    column-gap: .5rem;
+    line-height: 1.2;
+  }
 }
 
 @media (min-width: 768px) {
