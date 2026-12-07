@@ -292,7 +292,7 @@
     <link rel="stylesheet" href="assets/css/section-308.css?v=native-sections-20261207">
     <link rel="stylesheet" href="assets/css/section-310.css?v=native-sections-20261207">
     <link rel="stylesheet" href="assets/css/palette-accents.css?v=native-sections-20261207">
-    <link rel="stylesheet" href="assets/css/storefront-menu.css?v=square-corners-20261207">
+    <link rel="stylesheet" href="assets/css/storefront-menu.css?v=department-icons-20261207">
     <script src="assets/js/storefront-menu.js?v=20261207" defer></script>
     <link rel="stylesheet" href="assets/css/promo-bar.css?v=20261207">
     <script src="assets/js/promo-bar.js?v=20261207" defer></script>
@@ -346,7 +346,7 @@
                 <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
               </div>
               <input type="search" name="query" aria-label="Search product categories" placeholder="What are you looking for today?">
-              <button type="submit">Search</button>
+              <button type="submit" aria-label="Search"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i></button>
             </div>
             <div class="storefront-menu__panel storefront-menu__results" hidden>
               <p role="status"></p>
@@ -389,7 +389,12 @@
 
       <nav class="storefront-menu__inner storefront-menu__nav" aria-label="Storefront navigation">
         <details name="storefront-disclosure" class="storefront-menu__categories">
-          <summary>Shop By Categories <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></summary>
+          <summary>
+            <span class="storefront-menu__department-icon">
+              <img src="https://cdn-icons-png.flaticon.com/512/10035/10035015.png" alt="" width="18" height="18" referrerpolicy="no-referrer">
+            </span>
+            Departments <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+          </summary>
           <ul class="storefront-menu__panel">
             <li><a href="#bestsellers-150" data-category="seeds" data-search="seed plant seedlings">Seeds and Plants</a></li>
             <li><a href="#featured-green-202b" data-category="soil" data-search="soil compost feed nutrients fertilizer">Soil and Compost</a></li>

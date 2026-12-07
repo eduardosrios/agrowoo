@@ -106,10 +106,13 @@
 }
 
 .storefront-menu__search button {
-  padding-inline: clamp(14px, 1.35vw, 27px);
+  display: grid;
+  place-items: center;
+  inline-size: clamp(72px, 6.6vw, 104px);
+  padding: 0;
   background: var(--storefront-accent);
-  font-size: clamp(15px, 1.06vw, 19px);
-  font-weight: 800;
+  font-size: 20px;
+  cursor: pointer;
 }
 
 .storefront-menu__utilities {
@@ -181,6 +184,19 @@
   height: 100%;
   background: var(--storefront-accent);
   color: var(--storefront-ink);
+}
+
+.storefront-menu__department-icon {
+  display: grid;
+  flex: none;
+  place-items: center;
+  inline-size: 32px;
+  block-size: 32px;
+  background: #fff;
+}
+
+.storefront-menu__categories > summary > .fa-chevron-down {
+  margin-inline-start: auto;
 }
 
 .storefront-menu__links,
