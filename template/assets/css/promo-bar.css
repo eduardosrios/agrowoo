@@ -1,6 +1,6 @@
 .promo-bar {
   --promo-ink: var(--deep-green, #035a21);
-  --promo-height: 56px;
+  --promo-height: 60px;
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   color: var(--promo-ink);
@@ -53,7 +53,6 @@
 .promo-bar__current {
   grid-column: 2;
   grid-row: 1;
-  padding-block: 8px;
   text-align: center;
   text-wrap: balance;
 }
@@ -96,7 +95,6 @@
 
 @media (max-width: 760px) {
   .promo-bar {
-    --promo-height: 48px;
     grid-template-columns: minmax(0, 1fr);
   }
 
