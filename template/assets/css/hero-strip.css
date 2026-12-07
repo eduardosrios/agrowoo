@@ -2,6 +2,7 @@
   --hero-strip-mask-size: calc(92% - 10px);
   --hero-strip-control-size: clamp(45px, 3.9vw, 54px);
   --hero-strip-group-border: 12px;
+  --hero-strip-group-rule-gap: 48px;
   --hero-strip-group-label-height: 26px;
   /* Manrope adds 7px below its visible capitals inside the 26px line box. */
   --hero-strip-group-label-gap: calc(1.5rem - 7px);
@@ -55,7 +56,7 @@
 }
 
 #hero-strip .hero-strip__group-title {
-  width: calc(100% - 48px);
+  width: calc(100% - var(--hero-strip-group-rule-gap));
   margin: 0 0 var(--hero-strip-group-gap) calc(.5 * var(--bs-gutter-x));
   border-bottom: var(--hero-strip-group-border) solid #C8F359;
   color: #333;
@@ -119,9 +120,15 @@
   text-decoration: none;
 }
 
+#hero-strip .hero-strip__item:has(> .hero-strip__card--all-categories) {
+  display: flex;
+}
+
 #hero-strip .hero-strip__card--all-categories {
+  width: calc(100% - var(--hero-strip-group-rule-gap) + var(--bs-gutter-x));
   margin-block: -16px;
   padding-block: 16px;
+  justify-content: space-between;
   background: var(--signal-green);
 }
 
