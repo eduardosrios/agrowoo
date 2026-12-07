@@ -292,8 +292,131 @@
     <link rel="stylesheet" href="assets/css/section-308.css?v=native-sections-20261207">
     <link rel="stylesheet" href="assets/css/section-310.css?v=native-sections-20261207">
     <link rel="stylesheet" href="assets/css/palette-accents.css?v=native-sections-20261207">
+    <link rel="stylesheet" href="assets/css/storefront-menu.css?v=20261207">
+    <script src="assets/js/storefront-menu.js?v=20261207" defer></script>
 </head>
   <body>
+    <header class="storefront-menu" id="storefront-menu" aria-label="Agrowoo storefront">
+      <div class="storefront-menu__top">
+        <div class="storefront-menu__inner storefront-menu__search-row">
+          <a class="storefront-menu__brand" href="#storefront-menu" aria-label="Agrowoo home">
+            <img src="assets/images/agrowoo-logo.png" alt="" width="58" height="58">
+            <span>Agrowoo</span>
+          </a>
+
+          <form class="storefront-menu__search" role="search" aria-label="Storefront search">
+            <div class="storefront-menu__search-fields">
+              <div class="storefront-menu__filter">
+                <select name="category" aria-label="Product category">
+                  <option value="">All Categories</option>
+                  <option value="seeds">Seeds and Plants</option>
+                  <option value="soil">Soil and Compost</option>
+                  <option value="irrigation">Irrigation</option>
+                  <option value="harvesting">Harvesting</option>
+                </select>
+                <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+              </div>
+              <input type="search" name="query" aria-label="Search product categories" placeholder="What are you looking for today?">
+              <button type="submit">Search</button>
+            </div>
+            <div class="storefront-menu__panel storefront-menu__results" hidden>
+              <p role="status"></p>
+              <ul></ul>
+            </div>
+          </form>
+
+          <div class="storefront-menu__utilities">
+            <details name="storefront-disclosure">
+              <summary class="storefront-menu__utility" aria-label="Account">
+                <i class="fa-regular fa-user" aria-hidden="true"></i>
+              </summary>
+              <div class="storefront-menu__panel">
+                <a href="#contact-split-91">Contact Agrowoo</a>
+              </div>
+            </details>
+            <details name="storefront-disclosure">
+              <summary class="storefront-menu__utility" aria-label="Wishlist, 0 items">
+                <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                <span class="storefront-menu__count" aria-hidden="true">0</span>
+              </summary>
+              <div class="storefront-menu__panel">
+                <p>Your wishlist is empty.</p>
+                <a href="#bestsellers-150">Browse products</a>
+              </div>
+            </details>
+            <details name="storefront-disclosure">
+              <summary class="storefront-menu__utility" aria-label="Cart, 0 items">
+                <i class="fa-solid fa-cart-shopping" aria-hidden="true"></i>
+                <span class="storefront-menu__count" aria-hidden="true">0</span>
+              </summary>
+              <div class="storefront-menu__panel">
+                <p>Your cart is empty.</p>
+                <a href="#bestsellers-150">Browse products</a>
+              </div>
+            </details>
+          </div>
+        </div>
+      </div>
+
+      <nav class="storefront-menu__inner storefront-menu__nav" aria-label="Storefront navigation">
+        <details name="storefront-disclosure" class="storefront-menu__categories">
+          <summary>Shop By Categories <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></summary>
+          <ul class="storefront-menu__panel">
+            <li><a href="#bestsellers-150" data-category="seeds" data-search="seed plant seedlings">Seeds and Plants</a></li>
+            <li><a href="#featured-green-202b" data-category="soil" data-search="soil compost feed nutrients fertilizer">Soil and Compost</a></li>
+            <li><a href="#smart-solutions-163b" data-category="irrigation" data-search="irrigation water drip">Irrigation</a></li>
+            <li><a href="#service-gallery" data-category="harvesting" data-search="harvest produce crop">Harvesting</a></li>
+          </ul>
+        </details>
+        <ul class="storefront-menu__links">
+          <li>
+            <details name="storefront-disclosure">
+              <summary><span>Home</span> <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></summary>
+              <ul class="storefront-menu__panel">
+                <li><a href="#storefront-menu">Storefront</a></li>
+                <li><a href="#hero-one">Discover Agrowoo</a></li>
+              </ul>
+            </details>
+          </li>
+          <li>
+            <details name="storefront-disclosure">
+              <summary>Shop <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></summary>
+              <ul class="storefront-menu__panel">
+                <li><a href="#bestsellers-150">Best sellers</a></li>
+                <li><a href="#featured-green-202b">Featured products</a></li>
+              </ul>
+            </details>
+          </li>
+          <li>
+            <details name="storefront-disclosure">
+              <summary>Product <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></summary>
+              <ul class="storefront-menu__panel">
+                <li><a href="#featured-green-202b">Plant nutrition</a></li>
+                <li><a href="#smart-solutions-163b">Farm technology</a></li>
+              </ul>
+            </details>
+          </li>
+          <li>
+            <details name="storefront-disclosure">
+              <summary>Pages <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></summary>
+              <ul class="storefront-menu__panel">
+                <li><a href="#service-gallery">Our work</a></li>
+                <li><a href="#faq-panel-137">Frequently asked questions</a></li>
+              </ul>
+            </details>
+          </li>
+          <li>
+            <details name="storefront-disclosure">
+              <summary>Blog <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></summary>
+              <ul class="storefront-menu__panel">
+                <li><a href="#insights-192">Field notes</a></li>
+              </ul>
+            </details>
+          </li>
+          <li><a href="#contact-split-91">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
     <main>
       <section class="hero-zero" id="hero-zero" aria-labelledby="hero-zero-title">
         <div class="container template-container">
