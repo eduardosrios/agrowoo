@@ -88,7 +88,7 @@
   --hero-strip-divider-gap: 3px;
   display: flex;
   align-items: center;
-  gap: 12px;
+  column-gap: var(--bs-gutter-x);
   white-space: nowrap;
 }
 
@@ -104,8 +104,9 @@
 }
 
 #hero-strip .hero-strip__group-description {
-  font-size: 0.875em;
+  font-size: 16px;
   text-transform: none;
+  opacity: 0.75;
 }
 
 #hero-strip .hero-strip__group-label {
