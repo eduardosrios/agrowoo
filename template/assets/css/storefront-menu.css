@@ -171,6 +171,37 @@
   line-height: 1;
 }
 
+.storefront-menu .storefront-menu__cart {
+  width: 44px;
+}
+
+.storefront-menu__cart::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: #fff;
+  mask: url("https://cdn-icons-png.flaticon.com/512/17119/17119883.png") center / contain no-repeat;
+}
+
+.storefront-menu__cart-icon {
+  position: relative;
+  width: 19px;
+  height: 19px;
+  background: var(--storefront-green);
+  mask: url("https://cdn-icons-png.flaticon.com/512/709/709822.png") center / contain no-repeat;
+}
+
+.storefront-menu__cart .storefront-menu__count {
+  top: -7px;
+  right: -8px;
+  min-width: 25px;
+  height: 25px;
+  padding-inline: 3px;
+  border-radius: 50%;
+  box-shadow: 0 0 0 1px var(--storefront-green);
+  font-weight: 600;
+}
+
 .storefront-menu__nav {
   display: grid;
   grid-template-columns: minmax(204px, 20.1%) minmax(0, 1fr) auto;
