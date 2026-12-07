@@ -48,6 +48,21 @@
   margin: 0;
 }
 
+#hero-strip .hero-strip__group-cards--photos {
+  display: grid;
+  grid-template-columns: repeat(var(--hero-strip-group-size), minmax(0, 1fr));
+  width: calc(100% - var(--hero-strip-group-rule-gap));
+  margin-inline-start: calc(0.5 * var(--bs-gutter-x));
+  /* Keep the photos at the same scale as the neighboring artwork. */
+  column-gap: calc(4% + 26px);
+}
+
+#hero-strip .hero-strip__group-cards--photos > .hero-strip__item {
+  width: 100%;
+  max-width: none;
+  padding-inline: 0;
+}
+
 #hero-strip .hero-strip__item {
   position: relative;
   flex: 0 0 calc(100% / var(--hero-strip-group-size));
@@ -175,6 +190,7 @@
 }
 
 #hero-strip .hero-strip__photo {
+  width: 100%;
   height: auto;
   object-fit: contain;
 }
