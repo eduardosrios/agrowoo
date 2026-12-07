@@ -143,9 +143,13 @@
 #hero-strip .hero-strip__card--all-categories {
   /* Move the lime edge to the gutter while keeping the content on the shared row. */
   --hero-strip-highlight-top-padding: calc(var(--hero-strip-group-gap) - var(--bs-gutter-y));
+  --hero-strip-all-arrow-size: clamp(24px, calc(100cqi - 10.5rem), 46px);
+  /* The rotated arrow grows by 5% of its size on either side. */
+  --hero-strip-highlight-bottom-padding: calc(var(--bs-gutter-y) + .05 * var(--hero-strip-all-arrow-size));
   width: calc(100% - var(--hero-strip-group-rule-gap) + var(--bs-gutter-x));
-  margin-block: calc(-1 * var(--hero-strip-highlight-top-padding)) calc(-1 * var(--bs-gutter-y));
-  padding-block: var(--hero-strip-highlight-top-padding) var(--bs-gutter-y);
+  margin-block: calc(-1 * var(--hero-strip-highlight-top-padding)) calc(-1 * var(--hero-strip-highlight-bottom-padding));
+  padding-block: var(--hero-strip-highlight-top-padding) var(--hero-strip-highlight-bottom-padding);
+  padding-inline: var(--bs-gutter-x);
   background: var(--signal-green);
 }
 
@@ -155,7 +159,6 @@
   inline-size: 100%;
   block-size: var(--hero-strip-mask-size);
   flex: none;
-  padding-inline: var(--bs-gutter-x);
 }
 
 #hero-strip .hero-strip__artwork-slot > .hero-strip__artwork {
@@ -290,7 +293,9 @@
 }
 
 #hero-strip .hero-strip__card--all-categories h2 {
-  column-gap: clamp(.5rem, calc(100cqi - 12rem), 1.5rem);
+  column-gap: clamp(3px, calc(100cqi - 12rem), 8px);
+  font-size: clamp(14px, calc(6.25cqi + 3px), 18px);
+  line-height: 1.15;
 }
 
 #hero-strip :is(.hero-strip__count, .hero-strip__all-arrow) {
@@ -333,6 +338,7 @@
 }
 
 #hero-strip .hero-strip__all-arrow {
+  --hero-strip-count-size: var(--hero-strip-all-arrow-size, 46px);
   width: var(--hero-strip-count-size);
   padding-inline: 0;
   color: var(--deep-green);
@@ -362,8 +368,6 @@
 }
 
 @media (max-width: 575px) {
-  #hero-strip .hero-strip__card h2:has(> .hero-strip__all-arrow) { column-gap: .5rem; }
-
   #hero-strip .hero-strip__group-cards--photos h2 {
     column-gap: .5rem;
     line-height: 1.2;
