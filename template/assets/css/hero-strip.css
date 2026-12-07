@@ -100,6 +100,34 @@
   background: var(--signal-green);
 }
 
+#hero-strip .hero-strip__item--category-buttons {
+  display: grid;
+  align-content: center;
+}
+
+#hero-strip .hero-strip__category-buttons {
+  align-items: stretch;
+  gap: 0;
+}
+
+#hero-strip .hero-strip__category-buttons > a {
+  color: var(--deep-green);
+}
+
+#hero-strip .hero-strip__category-buttons > a + a {
+  border-block-start-width: 0;
+}
+
+#hero-strip .hero-strip__category-buttons > a:hover {
+  border-color: var(--deep-green);
+  background: var(--deep-green);
+  color: #fff;
+}
+
+#hero-strip .hero-strip__category-buttons > a:focus-visible {
+  outline-offset: -4px;
+}
+
 .hero-strip__card:focus-visible {
   outline: 2px solid #111;
   outline-offset: 6px;

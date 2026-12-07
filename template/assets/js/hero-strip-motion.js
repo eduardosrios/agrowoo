@@ -142,8 +142,10 @@
   }
 
   track.addEventListener('focusin', event => {
-    if (!motion.matches || !event.target.matches('.hero-strip__card:focus-visible')) return;
-    const { left, right } = event.target.getBoundingClientRect();
+    if (!motion.matches || !event.target.matches(':focus-visible')) return;
+    const card = event.target.closest('.hero-strip__card');
+    if (!card) return;
+    const { left, right } = card.getBoundingClientRect();
     const inset = 12;
     if (left >= inset && right <= viewportWidth - inset) return;
     stop();
