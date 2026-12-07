@@ -167,14 +167,42 @@
 }
 
 #hero-strip .hero-strip__category-buttons {
+  --hero-strip-reference-mask-fill: 1;
+  --hero-strip-adjacent-mask-fill: 1;
+  --hero-strip-reference-inset: calc((100cqi - var(--hero-strip-mask-size) * var(--hero-strip-reference-mask-fill)) / 2);
+  --hero-strip-adjacent-inset: calc((100cqi - var(--hero-strip-mask-size) * var(--hero-strip-adjacent-mask-fill)) / 2);
+  width: auto;
+  min-width: 0;
   align-items: stretch;
   gap: 0;
-  /* The diamond fills 15/16 of its mask box. Center between the painted edges. */
-  translate: calc((var(--hero-strip-mask-size) * 0.9375 - 100%) / 4);
+  margin-inline: var(--hero-strip-reference-inset) calc(var(--hero-strip-reference-inset) + var(--hero-strip-adjacent-inset));
+}
+
+/* The diamond has 16 transparent pixels on each side of its 512px mask. */
+#hero-strip .hero-strip__item:has(.hero-strip__mask[style*="category-mask-diamond.png"])
+  + .hero-strip__item + .hero-strip__item--category-buttons > .hero-strip__category-buttons {
+  --hero-strip-reference-mask-fill: 0.9375;
+}
+
+#hero-strip .hero-strip__item:has(.hero-strip__mask[style*="category-mask-diamond.png"])
+  + .hero-strip__item--category-buttons > .hero-strip__category-buttons {
+  --hero-strip-adjacent-mask-fill: 0.9375;
 }
 
 #hero-strip .hero-strip__category-buttons > a {
   color: var(--deep-green);
+}
+
+@layer agrowoo-action-buttons {
+  #hero-strip .hero-strip__category-buttons > .ag-button {
+    padding-inline: 12px !important;
+  }
+
+  @container (max-width: 160px) {
+    #hero-strip .hero-strip__category-buttons > .ag-button {
+      font-size: 14px !important;
+    }
+  }
 }
 
 #hero-strip .hero-strip__category-buttons > a + a {
