@@ -1,25 +1,26 @@
+@scope ([data-barber-import^="hospital:"]) {
 /* Numbered service summaries and the separate circular action below them. */
-#section-138[data-import-number="295"] .body-section-138-details article {
+:where(:scope, :scope *)#section-138[data-import-number="295"] .body-section-138-details article {
   display:grid;
   grid-template-columns:38px minmax(0,1fr);
   align-items:start;
   gap:24px;
 }
-#section-138[data-import-number="295"] .body-section-138-details article > span {
+:where(:scope, :scope *)#section-138[data-import-number="295"] .body-section-138-details article > span {
   margin-top:7px;
 }
-#section-138[data-import-number="295"] .body-section-138-details h3 {
+:where(:scope, :scope *)#section-138[data-import-number="295"] .body-section-138-details h3 {
   min-width:0;
   margin:0;
 }
-#section-138[data-import-number="295"] .body-section-138-details p {
+:where(:scope, :scope *)#section-138[data-import-number="295"] .body-section-138-details p {
   grid-column:1 / -1;
   margin:0 !important;
 }
-#section-138[data-import-number="295"] .body-section-138-cta {
+:where(:scope, :scope *)#section-138[data-import-number="295"] .body-section-138-cta {
   margin-top:0 !important;
 }
-#section-138[data-import-number="295"] .body-section-138-cta button {
+:where(:scope, :scope *)#section-138[data-import-number="295"] .body-section-138-cta button {
   position:static;
   box-sizing:border-box;
   display:grid;
@@ -34,4 +35,5 @@
   font-size:16px;
   font-weight:600;
   text-align:center;
+}
 }

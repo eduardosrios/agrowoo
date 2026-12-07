@@ -57,34 +57,34 @@ body {
 }
 
 /* Text follows its semantic parent; icon/vector artwork keeps its own geometry. */
-body :where(*:not(i, svg, svg *, .fa, .fas, .far, .fab, .fa-solid, .fa-regular, .fa-brands)) {
+body :where(*:not(i, svg, svg *, .fa, .fas, .far, .fab, .fa-solid, .fa-regular, .fa-brands)):not(:where([data-barber-import], [data-barber-import] *)) {
   font-size: inherit;
   line-height: inherit;
   letter-spacing: var(--type-tracking);
 }
 
-button, input, select, textarea, option, optgroup, code, kbd, pre, samp, svg text {
+button:not(:where([data-barber-import], [data-barber-import] *)), input:not(:where([data-barber-import], [data-barber-import] *)), select:not(:where([data-barber-import], [data-barber-import] *)), textarea:not(:where([data-barber-import], [data-barber-import] *)), option:not(:where([data-barber-import], [data-barber-import] *)), optgroup:not(:where([data-barber-import], [data-barber-import] *)), code:not(:where([data-barber-import], [data-barber-import] *)), kbd:not(:where([data-barber-import], [data-barber-import] *)), pre:not(:where([data-barber-import], [data-barber-import] *)), samp:not(:where([data-barber-import], [data-barber-import] *)), svg text:not(:where([data-barber-import], [data-barber-import] *)) {
   font-family: inherit;
 }
 
-p, small, label, legend, figcaption, dt, dd, th, td,
-nav, button, input, select, textarea, option, optgroup,
-.btn, [role="button"], [data-type="body"], [data-type="navigation"], [data-type="label"] {
+p:not(:where([data-barber-import], [data-barber-import] *)), small:not(:where([data-barber-import], [data-barber-import] *)), label:not(:where([data-barber-import], [data-barber-import] *)), legend:not(:where([data-barber-import], [data-barber-import] *)), figcaption:not(:where([data-barber-import], [data-barber-import] *)), dt:not(:where([data-barber-import], [data-barber-import] *)), dd:not(:where([data-barber-import], [data-barber-import] *)), th:not(:where([data-barber-import], [data-barber-import] *)), td:not(:where([data-barber-import], [data-barber-import] *)),
+nav:not(:where([data-barber-import], [data-barber-import] *)), button:not(:where([data-barber-import], [data-barber-import] *)), input:not(:where([data-barber-import], [data-barber-import] *)), select:not(:where([data-barber-import], [data-barber-import] *)), textarea:not(:where([data-barber-import], [data-barber-import] *)), option:not(:where([data-barber-import], [data-barber-import] *)), optgroup:not(:where([data-barber-import], [data-barber-import] *)),
+.btn:not(:where([data-barber-import], [data-barber-import] *)), [role="button"]:not(:where([data-barber-import], [data-barber-import] *)), [data-type="body"]:not(:where([data-barber-import], [data-barber-import] *)), [data-type="navigation"]:not(:where([data-barber-import], [data-barber-import] *)), [data-type="label"]:not(:where([data-barber-import], [data-barber-import] *)) {
   font-size: var(--type-body);
   line-height: var(--type-leading);
 }
 
-h1, .h1, [data-type="h1"] { font-size: var(--type-h1); line-height: var(--type-leading-h1); }
-h2, .h2, [data-type="h2"] { font-size: var(--type-h2); line-height: var(--type-leading-h2); }
-h3, .h3, [data-type="h3"] { font-size: var(--type-h3); line-height: var(--type-leading-h3); }
-h4, .h4, [data-type="h4"] { font-size: var(--type-h4); line-height: var(--type-leading); }
-h5, .h5, [data-type="h5"] { font-size: var(--type-h5); line-height: var(--type-leading); }
-h6, .h6, [data-type="h6"] { font-size: var(--type-h6); line-height: var(--type-leading); }
-.lead, [data-type="lead"] { font-size: var(--type-lead); line-height: var(--type-leading); }
+h1:not(:where([data-barber-import], [data-barber-import] *)), .h1:not(:where([data-barber-import], [data-barber-import] *)), [data-type="h1"]:not(:where([data-barber-import], [data-barber-import] *)) { font-size: var(--type-h1); line-height: var(--type-leading-h1); }
+h2:not(:where([data-barber-import], [data-barber-import] *)), .h2:not(:where([data-barber-import], [data-barber-import] *)), [data-type="h2"]:not(:where([data-barber-import], [data-barber-import] *)) { font-size: var(--type-h2); line-height: var(--type-leading-h2); }
+h3:not(:where([data-barber-import], [data-barber-import] *)), .h3:not(:where([data-barber-import], [data-barber-import] *)), [data-type="h3"]:not(:where([data-barber-import], [data-barber-import] *)) { font-size: var(--type-h3); line-height: var(--type-leading-h3); }
+h4:not(:where([data-barber-import], [data-barber-import] *)), .h4:not(:where([data-barber-import], [data-barber-import] *)), [data-type="h4"]:not(:where([data-barber-import], [data-barber-import] *)) { font-size: var(--type-h4); line-height: var(--type-leading); }
+h5:not(:where([data-barber-import], [data-barber-import] *)), .h5:not(:where([data-barber-import], [data-barber-import] *)), [data-type="h5"]:not(:where([data-barber-import], [data-barber-import] *)) { font-size: var(--type-h5); line-height: var(--type-leading); }
+h6:not(:where([data-barber-import], [data-barber-import] *)), .h6:not(:where([data-barber-import], [data-barber-import] *)), [data-type="h6"]:not(:where([data-barber-import], [data-barber-import] *)) { font-size: var(--type-h6); line-height: var(--type-leading); }
+.lead:not(:where([data-barber-import], [data-barber-import] *)), [data-type="lead"]:not(:where([data-barber-import], [data-barber-import] *)) { font-size: var(--type-lead); line-height: var(--type-leading); }
 [data-type="hero"] { font-size: var(--type-hero); line-height: var(--type-leading-h1); }
 
 /* The type scale stays readable inside narrow Bootstrap columns. */
-h1, h2, h3, h4, h5, h6, p, [data-type] { overflow-wrap: anywhere; }
+h1:not(:where([data-barber-import], [data-barber-import] *)), h2:not(:where([data-barber-import], [data-barber-import] *)), h3:not(:where([data-barber-import], [data-barber-import] *)), h4:not(:where([data-barber-import], [data-barber-import] *)), h5:not(:where([data-barber-import], [data-barber-import] *)), h6:not(:where([data-barber-import], [data-barber-import] *)), p:not(:where([data-barber-import], [data-barber-import] *)), [data-type]:not(:where([data-barber-import], [data-barber-import] *)) { overflow-wrap: anywhere; }
 
 /* Compact card typography within the specified sections. */
 #category-shelf-75 .category-shelf-75__copy h3 {

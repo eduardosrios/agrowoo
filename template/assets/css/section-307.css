@@ -1,16 +1,17 @@
+@scope ([data-barber-import^="barber:"]) {
 /* Section 307: heading above the two-column community pricing panel. */
-#membership-inner-circle[data-import-number="307"] {
+:where(:scope, :scope *)#membership-inner-circle[data-import-number="307"] {
   height: auto;
 }
 
-#membership-inner-circle[data-import-number="307"] > .container > .barbwoo-section-row > div:not(.barbwoo-reference-controls) {
+:where(:scope, :scope *)#membership-inner-circle[data-import-number="307"] > .container > .barbwoo-section-row > div:not(.barbwoo-reference-controls) {
   height: auto;
   min-height: 0;
   padding: 5.4vw 5.7vw 3vw;
   background: #024619;
 }
 
-#membership-inner-circle[data-import-number="307"] .barbwoo-inner-circle__heading {
+:where(:scope, :scope *)#membership-inner-circle[data-import-number="307"] .barbwoo-inner-circle__heading {
   width: 100%;
   max-width: none;
   height: auto;
@@ -22,28 +23,29 @@
   border-radius: 0;
 }
 
-#membership-inner-circle[data-import-number="307"] header > p {
+:where(:scope, :scope *)#membership-inner-circle[data-import-number="307"] header > p {
   color: #fff !important;
 }
 
-#membership-inner-circle[data-import-number="307"] h3 {
+:where(:scope, :scope *)#membership-inner-circle[data-import-number="307"] h3 {
   color: #c8f359 !important;
 }
 
-#membership-inner-circle[data-import-number="307"] h3 small {
+:where(:scope, :scope *)#membership-inner-circle[data-import-number="307"] h3 small {
   color: #fff;
 }
 
-#membership-inner-circle[data-import-number="307"] ul {
+:where(:scope, :scope *)#membership-inner-circle[data-import-number="307"] ul {
   border-top-color: #095222;
 }
 
-#membership-inner-circle[data-import-number="307"] footer {
+:where(:scope, :scope *)#membership-inner-circle[data-import-number="307"] footer {
   background: #095222;
 }
 
-#membership-inner-circle[data-import-number="307"] article > button.ag-button--filled {
+:where(:scope, :scope *)#membership-inner-circle[data-import-number="307"] article > button.ag-button--filled {
   background: #c8f359;
   border-color: #c8f359;
   color: #111;
+}
 }

@@ -1,9 +1,7 @@
 /* Advance one brand, expanding its photo/details while the neighboring card contracts. */
 (() => {
   'use strict';
-  const roots = [document, ...[...document.querySelectorAll('[data-barber-family]')]
-    .map(host => host.shadowRoot).filter(Boolean)];
-  const section = roots.map(root => root.querySelector('[data-import-number="261"]')).find(Boolean);
+  const section = document.querySelector('[data-import-number="261"]');
   const viewport = section?.querySelector('.quality-brands__viewport');
   if (!viewport) return;
   const track = viewport.querySelector('.quality-brands__track');

@@ -1,14 +1,15 @@
+@scope ([data-barber-import^="hospital:"]) {
 /* Light service cards keep the photographic header and schedule in white. */
-[data-import-number="279"] .body-section-181-cards article {
+:where(:scope, :scope *)[data-import-number="279"] .body-section-181-cards article {
   background:#fff;
   color:#111;
 }
 
-[data-import-number="279"] .body-section-181-cards :is(h3,p) {
+:where(:scope, :scope *)[data-import-number="279"] .body-section-181-cards :is(h3,p) {
   color:#111;
 }
 
-[data-import-number="279"] .body-section-181-cards .section-181-action {
+:where(:scope, :scope *)[data-import-number="279"] .body-section-181-cards .section-181-action {
   --hospmed-button-background:#c8f359;
   --hospmed-button-color:#035a21;
   --hospmed-button-icon-background:#035a21;
@@ -18,7 +19,8 @@
 }
 
 @layer shared-action-buttons {
-  [data-import-number="279"] .body-section-181-cards .section-181-action {
+  :where(:scope, :scope *)[data-import-number="279"] .body-section-181-cards .section-181-action {
     width:100% !important;
   }
+}
 }

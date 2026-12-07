@@ -1,7 +1,7 @@
 /* Complete source-specific sections. Geometry stays independent of shared grids. */
-html body main .restored-section { box-sizing: border-box; height: auto; overflow: visible; }
-html body main .restored-section :is(article, figure, div) { min-width: 0; }
-html body main .restored-section :is(p,a,span,strong,small,b,label,button):not(#restored-type) {
+html body main .restored-section:not(:where([data-barber-import], [data-barber-import] *)) { box-sizing: border-box; height: auto; overflow: visible; }
+html body main .restored-section :is(article, figure, div):not(:where([data-barber-import], [data-barber-import] *)) { min-width: 0; }
+html body main .restored-section :is(p,a,span,strong,small,b,label,button):not(#restored-type):not(:where([data-barber-import], [data-barber-import] *)) {
   font-family:'Manrope', sans-serif;
 }
 

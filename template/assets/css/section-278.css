@@ -1,13 +1,15 @@
+@scope ([data-barber-import^="industrial:"]) {
 /* Readable newsletter fields and supporting copy. */
-#new-newsletter[data-import-number="278"] input {
+:where(:scope, :scope *)#new-newsletter[data-import-number="278"] input {
   height: 60px !important;
   min-height: 60px !important;
 }
 
-#new-newsletter[data-import-number="278"] :is(input, .body-section-161__intro p, .body-section-161__result, button[type="submit"]) {
+:where(:scope, :scope *)#new-newsletter[data-import-number="278"] :is(input, .body-section-161__intro p, .body-section-161__result, button[type="submit"]) {
   font-size: 16px;
 }
 
-#new-newsletter[data-import-number="278"] .body-section-161__intro h2 {
+:where(:scope, :scope *)#new-newsletter[data-import-number="278"] .body-section-161__intro h2 {
   font-size: max(16px, calc(18 * var(--section-unit))) !important;
+}
 }

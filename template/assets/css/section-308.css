@@ -1,10 +1,11 @@
+@scope ([data-barber-import^="barber:"]) {
 /* Section 308: centered service copy and compact outlined image-icon actions. */
-#service-panels[data-import-number="308"] article p {
+:where(:scope, :scope *)#service-panels[data-import-number="308"] article p {
   max-width: 100%;
   white-space: normal;
 }
 
-#service-panels[data-import-number="308"] article a {
+:where(:scope, :scope *)#service-panels[data-import-number="308"] article a {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -18,7 +19,7 @@
   line-height: 1.8;
 }
 
-#service-panels[data-import-number="308"] article a > .barbwoo-service-panels__action-icon {
+:where(:scope, :scope *)#service-panels[data-import-number="308"] article a > .barbwoo-service-panels__action-icon {
   position: static;
   inset: auto;
   flex: none;
@@ -30,4 +31,5 @@
   opacity: 1;
   object-fit: contain;
   filter: brightness(0) invert(1);
+}
 }

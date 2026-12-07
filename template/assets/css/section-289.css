@@ -1,5 +1,6 @@
+@scope ([data-barber-import^="hospital:"]) {
 /* Larger Shorts controls retain the circular photo layout and captions. */
-#section-126b[data-import-number="289"] .video-circle-media {
+:where(:scope, :scope *)#section-126b[data-import-number="289"] .video-circle-media {
   display:block;
   width:100%;
   height:100%;
@@ -7,11 +8,11 @@
   border-radius:50%;
 }
 
-#section-126b[data-import-number="289"] .video-circle-media > img {
+:where(:scope, :scope *)#section-126b[data-import-number="289"] .video-circle-media > img {
   transition:transform 350ms ease;
 }
 
-#section-126b[data-import-number="289"] .body-section-126-videos .fa-youtube-shorts {
+:where(:scope, :scope *)#section-126b[data-import-number="289"] .body-section-126-videos .fa-youtube-shorts {
   display:grid;
   place-items:center;
   width:60px;
@@ -24,6 +25,7 @@
   line-height:1;
 }
 
-#section-126b[data-import-number="289"] .body-section-126-copy > .hospmed-btn {
+:where(:scope, :scope *)#section-126b[data-import-number="289"] .body-section-126-copy > .hospmed-btn {
   color:var(--hospmed-button-color);
+}
 }

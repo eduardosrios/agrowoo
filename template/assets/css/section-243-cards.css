@@ -1,45 +1,47 @@
+@scope ([data-barber-import^="dermatology:"]) {
 /* Product-card geometry for the existing collection carousel. */
-[data-import-number="243"] .bestsellers-track article {
+:where(:scope, :scope *)[data-import-number="243"] .bestsellers-track article {
   flex:0 0 auto;
   width:348px;
   min-width:348px;
   padding:24px;
 }
-[data-import-number="243"] .bestsellers-track h3 {
+:where(:scope, :scope *)[data-import-number="243"] .bestsellers-track h3 {
   font:600 23px/1 Manrope,sans-serif;
   letter-spacing:normal;
   white-space:nowrap;
 }
-[data-import-number="243"] .bestsellers-track span {
+:where(:scope, :scope *)[data-import-number="243"] .bestsellers-track span {
   margin-top:7px;
   font:400 16px/1 Manrope,sans-serif;
   letter-spacing:0.02em;
 }
-[data-import-number="243"] .bestsellers-track img {
+:where(:scope, :scope *)[data-import-number="243"] .bestsellers-track img {
   height:200px;
   margin-top:23px;
   object-fit:cover;
 }
-[data-import-number="243"] .bestsellers-track .bestsellers-card-discount {
+:where(:scope, :scope *)[data-import-number="243"] .bestsellers-track .bestsellers-card-discount {
   top:15px;
   font-size:16px;
   line-height:1;
 }
-[data-import-number="243"] .bestsellers-track .bestsellers-card-price {
+:where(:scope, :scope *)[data-import-number="243"] .bestsellers-track .bestsellers-card-price {
   line-height:1;
   letter-spacing:0.02em;
 }
 @media(min-width:992px) {
-  [data-import-number="243"] .bestsellers-track h3 {line-height:1.3;}
-  [data-import-number="243"] .bestsellers-track :is(span,.bestsellers-card-discount,.bestsellers-card-price) {line-height:1.8;}
+  :where(:scope, :scope *)[data-import-number="243"] .bestsellers-track h3 {line-height:1.3;}
+  :where(:scope, :scope *)[data-import-number="243"] .bestsellers-track :is(span,.bestsellers-card-discount,.bestsellers-card-price) {line-height:1.8;}
 }
 @media(min-width:1401px) {
-  [data-import-number="243"] .bestsellers-track article:has(img:is([data-import-image="2"],[data-import-image="3"])) {width:363px;}
-  [data-import-number="243"] .bestsellers-track img {height:210px;}
+  :where(:scope, :scope *)[data-import-number="243"] .bestsellers-track article:has(img:is([data-import-image="2"],[data-import-image="3"])) {width:363px;}
+  :where(:scope, :scope *)[data-import-number="243"] .bestsellers-track img {height:210px;}
 }
 @media(max-width:700px) {
-  [data-import-number="243"] .bestsellers-track article {width:250px;min-width:250px;min-height:312px;}
-  [data-import-number="243"] .bestsellers-track article:has(img:is([data-import-image="2"],[data-import-image="3"])) {width:318px;}
-  [data-import-number="243"] .bestsellers-track h3 {font-size:19px;}
-  [data-import-number="243"] .bestsellers-track img {height:180px;}
+  :where(:scope, :scope *)[data-import-number="243"] .bestsellers-track article {width:250px;min-width:250px;min-height:312px;}
+  :where(:scope, :scope *)[data-import-number="243"] .bestsellers-track article:has(img:is([data-import-image="2"],[data-import-image="3"])) {width:318px;}
+  :where(:scope, :scope *)[data-import-number="243"] .bestsellers-track h3 {font-size:19px;}
+  :where(:scope, :scope *)[data-import-number="243"] .bestsellers-track img {height:180px;}
+}
 }

@@ -1,8 +1,10 @@
+@scope ([data-barber-import^="hospital:"]) {
 /* Keep the circular action label clear of the image card's tag styling. */
-[data-import-number="283"] .body-section-53-image .body-section-53-book-circle > span {
+:where(:scope, :scope *)[data-import-number="283"] .body-section-53-image .body-section-53-book-circle > span {
   position:static;
   display:block;
   padding:0;
   border:0;
   border-radius:0;
+}
 }

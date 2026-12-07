@@ -1,12 +1,13 @@
+@scope ([data-barber-import^="barber:"]) {
 /* Section 305: image icons and vertical rhythm from the four-column value row. */
-#value-row[data-import-number="305"] article {
+:where(:scope, :scope *)#value-row[data-import-number="305"] article {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
   gap: var(--bs-gutter-y, 1.5rem);
 }
 
-#value-row[data-import-number="305"] .barbwoo-value-row__icon {
+:where(:scope, :scope *)#value-row[data-import-number="305"] .barbwoo-value-row__icon {
   display: block;
   width: 57px;
   height: 57px;
@@ -16,16 +17,17 @@
   filter: brightness(0) invert(1);
 }
 
-#value-row[data-import-number="305"] article > :is(h2, p, a) {
+:where(:scope, :scope *)#value-row[data-import-number="305"] article > :is(h2, p, a) {
   margin: 0;
 }
 
-#value-row[data-import-number="305"] article > p {
+:where(:scope, :scope *)#value-row[data-import-number="305"] article > p {
   color: #dce3dc;
 }
 
-#value-row[data-import-number="305"] article > a {
+:where(:scope, :scope *)#value-row[data-import-number="305"] article > a {
   position: relative;
   min-height: 60px;
   color: #c8f359;
+}
 }

@@ -1,8 +1,9 @@
+@scope ([data-barber-import^="dermatology:"]) {
 /* Larger category circles with the spaced quarter-arc interaction. */
-:is(#shop-category-245b,#shop-category-245c).shop-category-section {
+:where(:scope, :scope *):is(#shop-category-245b,#shop-category-245c).shop-category-section {
   padding-bottom:65px;
 }
-:is(#shop-category-245b,#shop-category-245c) .section-bootstrap-card-row {
+:where(:scope, :scope *):is(#shop-category-245b,#shop-category-245c) .section-bootstrap-card-row {
   display:grid;
   grid-template-columns:repeat(6,168px);
   gap:var(--bs-gutter-x,1.5rem);
@@ -12,7 +13,7 @@
   padding:24px;
   margin:0 auto;
 }
-:is(#shop-category-245b,#shop-category-245c) .section-bootstrap-card-row > a {
+:where(:scope, :scope *):is(#shop-category-245b,#shop-category-245c) .section-bootstrap-card-row > a {
   width:168px;
   padding:0;
   white-space:normal;
@@ -20,7 +21,7 @@
   transform:translateX(0);
   transition:transform 500ms !important;
 }
-:is([data-import-number="245b"],[data-import-number="245c"]) .shop-category-circle {
+:where(:scope, :scope *):is([data-import-number="245b"],[data-import-number="245c"]) .shop-category-circle {
   display:block;
   position:relative;
   width:168px;
@@ -28,13 +29,13 @@
   margin-bottom:40px;
   border-radius:50% !important;
 }
-:is([data-import-number="245b"],[data-import-number="245c"]).shop-category-section.shop-category-section .shop-category-circle img {
+:where(:scope, :scope *):is([data-import-number="245b"],[data-import-number="245c"]).shop-category-section.shop-category-section .shop-category-circle img {
   width:168px;
   height:168px;
   margin:0;
   border-radius:50%;
 }
-:is([data-import-number="245b"],[data-import-number="245c"]) .shop-category-circle::after {
+:where(:scope, :scope *):is([data-import-number="245b"],[data-import-number="245c"]) .shop-category-circle::after {
   content:"";
   position:absolute;
   inset:-24px;
@@ -45,31 +46,31 @@
   transition:transform 500ms !important;
   pointer-events:none;
 }
-:is([data-import-number="245b"],[data-import-number="245c"]) a:is(:hover,:focus-visible) .shop-category-circle::after {
+:where(:scope, :scope *):is([data-import-number="245b"],[data-import-number="245c"]) a:is(:hover,:focus-visible) .shop-category-circle::after {
   transform:rotate(-90deg);
 }
-:is(#shop-category-245b,#shop-category-245c) .section-bootstrap-card-row > a:has(~ a:is(:hover,:focus-visible)) {
+:where(:scope, :scope *):is(#shop-category-245b,#shop-category-245c) .section-bootstrap-card-row > a:has(~ a:is(:hover,:focus-visible)) {
   transform:translateX(-24px);
 }
-:is(#shop-category-245b,#shop-category-245c) .section-bootstrap-card-row > a:is(:hover,:focus-visible) ~ a {
+:where(:scope, :scope *):is(#shop-category-245b,#shop-category-245c) .section-bootstrap-card-row > a:is(:hover,:focus-visible) ~ a {
   transform:translateX(24px);
 }
-:is([data-import-number="245b"],[data-import-number="245c"]) .section-bootstrap-card-row > a:focus-visible {
+:where(:scope, :scope *):is([data-import-number="245b"],[data-import-number="245c"]) .section-bootstrap-card-row > a:focus-visible {
   outline:2px solid #035a21;
   outline-offset:28px;
 }
 @media(max-width:1399px) {
-  :is(#shop-category-245b,#shop-category-245c) .section-bootstrap-card-row {grid-template-columns:repeat(3,168px);}
+  :where(:scope, :scope *):is(#shop-category-245b,#shop-category-245c) .section-bootstrap-card-row {grid-template-columns:repeat(3,168px);}
 }
 @media(max-width:767px) {
-  :is(#shop-category-245b,#shop-category-245c) .section-bootstrap-card-row {grid-template-columns:repeat(2,168px);}
+  :where(:scope, :scope *):is(#shop-category-245b,#shop-category-245c) .section-bootstrap-card-row {grid-template-columns:repeat(2,168px);}
 }
 @media(max-width:479px) {
-  :is(#shop-category-245b,#shop-category-245c) .section-bootstrap-card-row {grid-template-columns:168px;}
+  :where(:scope, :scope *):is(#shop-category-245b,#shop-category-245c) .section-bootstrap-card-row {grid-template-columns:168px;}
 }
 /* The icon badge straddles the category image's top edge. */
-#shop-category-245c .section-bootstrap-card-row {padding-top:30px;}
-#shop-category-245c .shop-category-badge {
+:where(:scope, :scope *)#shop-category-245c .section-bootstrap-card-row {padding-top:30px;}
+:where(:scope, :scope *)#shop-category-245c .shop-category-badge {
   position:absolute;
   z-index:1;
   top:-30px;
@@ -85,10 +86,11 @@
   transform:translateX(-50%);
   pointer-events:none;
 }
-#shop-category-245c.shop-category-section.shop-category-section .shop-category-badge img {
+:where(:scope, :scope *)#shop-category-245c.shop-category-section.shop-category-section .shop-category-badge img {
   width:32px;
   height:32px;
   margin:0;
   border-radius:0 !important;
   object-fit:contain;
+}
 }

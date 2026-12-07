@@ -1,16 +1,17 @@
+@scope ([data-barber-import^="industrial:"]) {
 /* Section 260: overlapping circles exchange size and visual treatment on hover. */
-#layout-consultation[data-import-number="260"] > .section-container > .section-row > .section-column > .section-content {
+:where(:scope, :scope *)#layout-consultation[data-import-number="260"] > .section-container > .section-row > .section-column > .section-content {
   padding-inline: 0;
 }
 
-#layout-consultation[data-import-number="260"] .body-section-74__panel {
+:where(:scope, :scope *)#layout-consultation[data-import-number="260"] .body-section-74__panel {
   border-top: 12px solid #c8f359;
   padding: 48px 24px;
   margin-top: 0;
   --bs-gutter-y: 0;
 }
 
-#layout-consultation[data-import-number="260"] .body-section-74__circles {
+:where(:scope, :scope *)#layout-consultation[data-import-number="260"] .body-section-74__circles {
   --cta-circle-size: 200px;
   --cta-circle-small-size: calc(var(--cta-circle-size) - 30px);
   display: flex;
@@ -22,7 +23,7 @@
   margin-inline: auto;
 }
 
-#layout-consultation[data-import-number="260"] :is(.body-section-74__explore, .body-section-74__cta) {
+:where(:scope, :scope *)#layout-consultation[data-import-number="260"] :is(.body-section-74__explore, .body-section-74__cta) {
   position: relative;
   inset: auto;
   flex: 0 0 var(--cta-circle-size);
@@ -33,7 +34,7 @@
   transition: flex-basis 350ms ease, width 350ms ease, height 350ms ease, background-color 350ms ease, color 350ms ease !important;
 }
 
-#layout-consultation[data-import-number="260"] .body-section-74__explore {
+:where(:scope, :scope *)#layout-consultation[data-import-number="260"] .body-section-74__explore {
   z-index: 1;
   display: flex;
   flex-direction: column;
@@ -45,7 +46,7 @@
   height: var(--cta-circle-small-size);
 }
 
-#layout-consultation[data-import-number="260"] .body-section-74__cta {
+:where(:scope, :scope *)#layout-consultation[data-import-number="260"] .body-section-74__cta {
   z-index: 2;
   display: flex;
   flex-direction: column;
@@ -58,11 +59,11 @@
   line-height: 1.6;
 }
 
-#layout-consultation[data-import-number="260"] .body-section-74__cta span {
+:where(:scope, :scope *)#layout-consultation[data-import-number="260"] .body-section-74__cta span {
   transition: font-size 350ms ease, transform 350ms ease;
 }
 
-#layout-consultation[data-import-number="260"] :is(.body-section-74__explore, .body-section-74__cta) i {
+:where(:scope, :scope *)#layout-consultation[data-import-number="260"] :is(.body-section-74__explore, .body-section-74__cta) i {
   display: grid;
   width: 36px;
   height: 36px;
@@ -78,11 +79,11 @@
   transition: background-color 350ms ease, color 350ms ease;
 }
 
-#layout-consultation[data-import-number="260"] .body-section-74__explore i {
+:where(:scope, :scope *)#layout-consultation[data-import-number="260"] .body-section-74__explore i {
   display: none;
 }
 
-#layout-consultation[data-import-number="260"] .body-section-74__circles:has(> .body-section-74__explore:is(:hover, :focus-visible)) .body-section-74__explore {
+:where(:scope, :scope *)#layout-consultation[data-import-number="260"] .body-section-74__circles:has(> .body-section-74__explore:is(:hover, :focus-visible)) .body-section-74__explore {
   z-index: 2;
   flex-basis: var(--cta-circle-size);
   width: var(--cta-circle-size);
@@ -91,7 +92,7 @@
   color: #111;
 }
 
-#layout-consultation[data-import-number="260"] .body-section-74__circles:has(> .body-section-74__explore:is(:hover, :focus-visible)) .body-section-74__cta {
+:where(:scope, :scope *)#layout-consultation[data-import-number="260"] .body-section-74__circles:has(> .body-section-74__explore:is(:hover, :focus-visible)) .body-section-74__cta {
   z-index: 1;
   flex-basis: var(--cta-circle-small-size);
   width: var(--cta-circle-small-size);
@@ -100,48 +101,49 @@
   color: var(--agro-on-lime, #035a21);
 }
 
-#layout-consultation[data-import-number="260"] .body-section-74__circles:has(> .body-section-74__explore:is(:hover, :focus-visible)) .body-section-74__cta i {
+:where(:scope, :scope *)#layout-consultation[data-import-number="260"] .body-section-74__circles:has(> .body-section-74__explore:is(:hover, :focus-visible)) .body-section-74__cta i {
   display: none;
 }
 
-#layout-consultation[data-import-number="260"] .body-section-74__circles:has(> .body-section-74__explore:is(:hover, :focus-visible)) .body-section-74__explore i {
+:where(:scope, :scope *)#layout-consultation[data-import-number="260"] .body-section-74__circles:has(> .body-section-74__explore:is(:hover, :focus-visible)) .body-section-74__explore i {
   display: grid;
 }
 
 @media (max-width: 1399.98px) {
-  #layout-consultation[data-import-number="260"] .body-section-74__circles {
+  :where(:scope, :scope *)#layout-consultation[data-import-number="260"] .body-section-74__circles {
     --cta-circle-size: clamp(160px, calc(14vw + 10px), 200px);
   }
 
-  #layout-consultation[data-import-number="260"] :is(.body-section-74__explore, .body-section-74__cta) {
+  :where(:scope, :scope *)#layout-consultation[data-import-number="260"] :is(.body-section-74__explore, .body-section-74__cta) {
     gap: 8px;
     padding: 12px;
     line-height: 1.3;
   }
 
-  #layout-consultation[data-import-number="260"] .body-section-74__cta span {
+  :where(:scope, :scope *)#layout-consultation[data-import-number="260"] .body-section-74__cta span {
     white-space: nowrap;
   }
 
-  #layout-consultation[data-import-number="260"] .body-section-74__circles:has(> .body-section-74__explore:is(:hover, :focus-visible)) .body-section-74__cta span {
+  :where(:scope, :scope *)#layout-consultation[data-import-number="260"] .body-section-74__circles:has(> .body-section-74__explore:is(:hover, :focus-visible)) .body-section-74__cta span {
     font-size: 14px;
     transform: translateX(12px);
   }
 }
 
 @media (min-width: 992px) {
-  #layout-consultation[data-import-number="260"] .body-section-74__panel {
+  :where(:scope, :scope *)#layout-consultation[data-import-number="260"] .body-section-74__panel {
     min-height: 0;
     padding-inline: 36px;
   }
 
-  #layout-consultation[data-import-number="260"] .body-section-74__circles {
+  :where(:scope, :scope *)#layout-consultation[data-import-number="260"] .body-section-74__circles {
     margin-inline: auto 0;
   }
 }
 
 @media (max-width: 991.98px) {
-  #layout-consultation[data-import-number="260"] .body-section-74__panel {
+  :where(:scope, :scope *)#layout-consultation[data-import-number="260"] .body-section-74__panel {
     padding-inline: 12px;
   }
+}
 }

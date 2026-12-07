@@ -1,5 +1,6 @@
+@scope ([data-barber-import^="industrial:"]) {
 /* One expanded brand and two previews, with the same column geometry as 76y. */
-#floor-operations[data-import-number="261"] {
+:where(:scope, :scope *)#floor-operations[data-import-number="261"] {
   --brand-surface: #035a21;
   --brand-detail: #096329;
   --brand-accent: #c8f359;
@@ -8,34 +9,34 @@
   color: #fff;
 }
 
-#floor-operations[data-import-number="261"] .body-section-76__partners {
+:where(:scope, :scope *)#floor-operations[data-import-number="261"] .body-section-76__partners {
   border-bottom-color: var(--brand-rule);
 }
 
-#floor-operations[data-import-number="261"] .body-section-76__partner-head {
+:where(:scope, :scope *)#floor-operations[data-import-number="261"] .body-section-76__partner-head {
   align-items: flex-start;
   padding-bottom: 84px;
 }
 
-#floor-operations[data-import-number="261"] .body-section-76__partner-head h2 {
+:where(:scope, :scope *)#floor-operations[data-import-number="261"] .body-section-76__partner-head h2 {
   color: #fff;
   font: 400 48px/1.2 Manrope, sans-serif;
   letter-spacing: .02em;
 }
 
-#floor-operations[data-import-number="261"] .body-section-76__partner-head > p {
+:where(:scope, :scope *)#floor-operations[data-import-number="261"] .body-section-76__partner-head > p {
   flex-shrink: 0;
   margin-top: 2px;
   color: #fff;
   font: 400 16px/1.8 Manrope, sans-serif;
 }
 
-#floor-operations[data-import-number="261"] .body-section-76__partner-head b {
+:where(:scope, :scope *)#floor-operations[data-import-number="261"] .body-section-76__partner-head b {
   color: #fff;
   font: 600 24px/1.8 Manrope, sans-serif;
 }
 
-#floor-operations[data-import-number="261"] .body-section-76__carousel-nav button {
+:where(:scope, :scope *)#floor-operations[data-import-number="261"] .body-section-76__carousel-nav button {
   display: grid;
   place-items: center;
   width: 60px;
@@ -51,28 +52,28 @@
   transition: background-color 200ms ease, color 200ms ease;
 }
 
-#floor-operations[data-import-number="261"] .body-section-76__carousel-nav button + button {
+:where(:scope, :scope *)#floor-operations[data-import-number="261"] .body-section-76__carousel-nav button + button {
   border-left: 0;
 }
 
-#floor-operations[data-import-number="261"] .body-section-76__carousel-nav button:is(:hover, :focus-visible) {
+:where(:scope, :scope *)#floor-operations[data-import-number="261"] .body-section-76__carousel-nav button:is(:hover, :focus-visible) {
   background: var(--brand-accent);
   color: var(--brand-surface);
 }
 
-#floor-operations[data-import-number="261"] .body-section-76__carousel-nav button:focus-visible {
+:where(:scope, :scope *)#floor-operations[data-import-number="261"] .body-section-76__carousel-nav button:focus-visible {
   outline: 2px solid #fff;
   outline-offset: -4px;
 }
 
-#floor-operations[data-import-number="261"] .body-section-76__carousel-nav i {
+:where(:scope, :scope *)#floor-operations[data-import-number="261"] .body-section-76__carousel-nav i {
   display: block;
   margin: 0;
   font-size: 16px;
   line-height: 1;
 }
 
-#floor-operations[data-import-number="261"] .quality-brands__viewport {
+:where(:scope, :scope *)#floor-operations[data-import-number="261"] .quality-brands__viewport {
   --brand-step: 25%;
   --brand-expanded: 50%;
   --brand-height: 375px;
@@ -85,7 +86,7 @@
   background: var(--brand-surface);
 }
 
-#floor-operations[data-import-number="261"] .quality-brands__track {
+:where(:scope, :scope *)#floor-operations[data-import-number="261"] .quality-brands__track {
   display: flex;
   flex-wrap: nowrap;
   width: 100%;
@@ -94,11 +95,11 @@
   padding: 0;
 }
 
-#floor-operations[data-import-number="261"] [data-enhanced] .quality-brands__track {
+:where(:scope, :scope *)#floor-operations[data-import-number="261"] [data-enhanced] .quality-brands__track {
   transform: translateX(calc(-1 * var(--brand-step)));
 }
 
-#floor-operations[data-import-number="261"] .quality-brand {
+:where(:scope, :scope *)#floor-operations[data-import-number="261"] .quality-brand {
   position: relative;
   flex: 0 0 auto;
   width: var(--brand-step);
@@ -111,11 +112,11 @@
   background: var(--brand-surface);
 }
 
-#floor-operations[data-import-number="261"] .quality-brand.is-current {
+:where(:scope, :scope *)#floor-operations[data-import-number="261"] .quality-brand.is-current {
   width: var(--brand-expanded);
 }
 
-#floor-operations[data-import-number="261"] :is(.quality-brand__photo, .quality-brand__details) {
+:where(:scope, :scope *)#floor-operations[data-import-number="261"] :is(.quality-brand__photo, .quality-brand__details) {
   position: absolute;
   top: 0;
   width: var(--brand-column-px);
@@ -124,16 +125,16 @@
   opacity: 0;
 }
 
-#floor-operations[data-import-number="261"] .quality-brand__photo {left: 0;}
+:where(:scope, :scope *)#floor-operations[data-import-number="261"] .quality-brand__photo {left: 0;}
 
-#floor-operations[data-import-number="261"] .quality-brand__photo img {
+:where(:scope, :scope *)#floor-operations[data-import-number="261"] .quality-brand__photo img {
   display: block;
   width: 100%;
   height: 100%;
   object-fit: cover;
 }
 
-#floor-operations[data-import-number="261"] .quality-brand__details {
+:where(:scope, :scope *)#floor-operations[data-import-number="261"] .quality-brand__details {
   right: 0;
   padding: 24px;
   border-left: 10px solid var(--brand-accent);
@@ -141,7 +142,7 @@
   color: #fff;
 }
 
-#floor-operations[data-import-number="261"] .quality-brand__heading {
+:where(:scope, :scope *)#floor-operations[data-import-number="261"] .quality-brand__heading {
   display: flex;
   align-items: center;
   gap: 24px;
@@ -151,7 +152,7 @@
   letter-spacing: .02em;
 }
 
-#floor-operations[data-import-number="261"] .quality-brand__square {
+:where(:scope, :scope *)#floor-operations[data-import-number="261"] .quality-brand__square {
   display: grid;
   flex: 0 0 52px;
   width: 52px;
@@ -160,27 +161,27 @@
   background: var(--brand-accent);
 }
 
-#floor-operations[data-import-number="261"] .quality-brand__square img {
+:where(:scope, :scope *)#floor-operations[data-import-number="261"] .quality-brand__square img {
   display: block;
   width: 36px;
   height: 36px;
   object-fit: contain;
 }
 
-#floor-operations[data-import-number="261"] .quality-brand__content p {
+:where(:scope, :scope *)#floor-operations[data-import-number="261"] .quality-brand__content p {
   margin: 0 0 24px;
   color: #fff;
   font: 400 16px/1.8 Manrope, sans-serif;
   letter-spacing: .02em;
 }
 
-#floor-operations[data-import-number="261"] .quality-brand__content .quality-brand__category {
+:where(:scope, :scope *)#floor-operations[data-import-number="261"] .quality-brand__content .quality-brand__category {
   margin: 0;
   color: var(--brand-accent);
   text-transform: uppercase;
 }
 
-#floor-operations[data-import-number="261"] .quality-brand__compact {
+:where(:scope, :scope *)#floor-operations[data-import-number="261"] .quality-brand__compact {
   position: absolute;
   inset: 0;
   display: flex;
@@ -192,21 +193,21 @@
   color: #e8f5d0;
 }
 
-#floor-operations[data-import-number="261"] .quality-brand__compact h3 {
+:where(:scope, :scope *)#floor-operations[data-import-number="261"] .quality-brand__compact h3 {
   margin: 0;
   color: inherit;
   font: 700 24px/1.3 Manrope, sans-serif;
   letter-spacing: .02em;
 }
 
-#floor-operations[data-import-number="261"] .quality-brand__compact .quality-brand__square {
+:where(:scope, :scope *)#floor-operations[data-import-number="261"] .quality-brand__compact .quality-brand__square {
   background: rgba(200, 243, 89, .35);
 }
 
-#floor-operations[data-import-number="261"] .is-current :is(.quality-brand__photo, .quality-brand__details) {opacity: 1;}
-#floor-operations[data-import-number="261"] .is-current .quality-brand__compact {opacity: 0;}
+:where(:scope, :scope *)#floor-operations[data-import-number="261"] .is-current :is(.quality-brand__photo, .quality-brand__details) {opacity: 1;}
+:where(:scope, :scope *)#floor-operations[data-import-number="261"] .is-current .quality-brand__compact {opacity: 0;}
 
-#floor-operations[data-import-number="261"] .quality-brands__status {
+:where(:scope, :scope *)#floor-operations[data-import-number="261"] .quality-brands__status {
   position: absolute;
   width: 1px;
   height: 1px;
@@ -218,38 +219,39 @@
 }
 
 @media (min-width: 992px) and (max-width: 1399.98px) {
-  #floor-operations[data-import-number="261"] .quality-brand__heading {gap: 16px; margin-bottom: 16px;}
+  :where(:scope, :scope *)#floor-operations[data-import-number="261"] .quality-brand__heading {gap: 16px; margin-bottom: 16px;}
 }
 
 @media (max-width: 991.98px) {
-  #floor-operations[data-import-number="261"] .quality-brands__viewport {
+  :where(:scope, :scope *)#floor-operations[data-import-number="261"] .quality-brands__viewport {
     --brand-step: 50%;
     --brand-expanded: 100%;
   }
 
-  #floor-operations[data-import-number="261"] .body-section-76__partner-head h2 {
+  :where(:scope, :scope *)#floor-operations[data-import-number="261"] .body-section-76__partner-head h2 {
     font-size: clamp(28px, 5vw, 40px);
   }
 
-  #floor-operations[data-import-number="261"] .body-section-76__partner-head > p {
+  :where(:scope, :scope *)#floor-operations[data-import-number="261"] .body-section-76__partner-head > p {
     margin-top: 24px;
     max-width: 360px;
   }
 
-  #floor-operations[data-import-number="261"] .quality-brand__heading {gap: 16px; margin-bottom: 24px;}
+  :where(:scope, :scope *)#floor-operations[data-import-number="261"] .quality-brand__heading {gap: 16px; margin-bottom: 24px;}
 }
 
 @media (max-width: 575.98px) {
-  #floor-operations[data-import-number="261"] .quality-brand__photo {
+  :where(:scope, :scope *)#floor-operations[data-import-number="261"] .quality-brand__photo {
     width: calc(2 * var(--brand-column-px));
     height: 240px;
   }
 
-  #floor-operations[data-import-number="261"] .quality-brand__details {
+  :where(:scope, :scope *)#floor-operations[data-import-number="261"] .quality-brand__details {
     top: 240px;
     width: calc(2 * var(--brand-column-px));
     height: calc(100% - 240px);
     border-left: 0;
     border-top: 10px solid var(--brand-accent);
   }
+}
 }

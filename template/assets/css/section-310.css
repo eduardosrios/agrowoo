@@ -1,16 +1,17 @@
+@scope ([data-barber-import^="barber:"]) {
 /* Section 310: split consultation panel with the serrated form edge. */
-#appointment-form[data-import-number="310"] :is(input, select) {
+:where(:scope, :scope *)#appointment-form[data-import-number="310"] :is(input, select) {
   height: 60px;
   min-height: 60px;
   padding: 0 24px;
   color: #111;
 }
 
-#appointment-form[data-import-number="310"] select {
+:where(:scope, :scope *)#appointment-form[data-import-number="310"] select {
   padding-right: 42px;
 }
 
-#appointment-form[data-import-number="310"] button[type="submit"] {
+:where(:scope, :scope *)#appointment-form[data-import-number="310"] button[type="submit"] {
   display: inline-flex;
   align-items: center;
   justify-content: space-between;
@@ -30,11 +31,11 @@
   transition: background-color .2s ease;
 }
 
-#appointment-form[data-import-number="310"] button[type="submit"]::after {
+:where(:scope, :scope *)#appointment-form[data-import-number="310"] button[type="submit"]::after {
   content: none;
 }
 
-#appointment-form[data-import-number="310"] .barbwoo-consultation-action__icon {
+:where(:scope, :scope *)#appointment-form[data-import-number="310"] .barbwoo-consultation-action__icon {
   display: grid;
   flex: 0 0 32px;
   width: 32px;
@@ -43,29 +44,29 @@
   background: #c8f359;
 }
 
-#appointment-form[data-import-number="310"] .barbwoo-consultation-action__icon img {
+:where(:scope, :scope *)#appointment-form[data-import-number="310"] .barbwoo-consultation-action__icon img {
   display: block;
   width: 20px;
   height: 20px;
   object-fit: contain;
 }
 
-#appointment-form[data-import-number="310"] button[type="submit"]:hover {
+:where(:scope, :scope *)#appointment-form[data-import-number="310"] button[type="submit"]:hover {
   background: #024619;
 }
 
-#appointment-form[data-import-number="310"] button[type="submit"]:focus-visible {
+:where(:scope, :scope *)#appointment-form[data-import-number="310"] button[type="submit"]:focus-visible {
   outline: 2px solid #035a21;
   outline-offset: 4px;
 }
 
 @media (min-width: 992px) {
-  #appointment-form[data-import-number="310"] {
+  :where(:scope, :scope *)#appointment-form[data-import-number="310"] {
     height: auto;
     background: #035a21;
   }
 
-  #appointment-form[data-import-number="310"] > .container > .barbwoo-section-row {
+  :where(:scope, :scope *)#appointment-form[data-import-number="310"] > .container > .barbwoo-section-row {
     --bs-gutter-x: 0;
     --bs-gutter-y: 0;
     flex-wrap: nowrap;
@@ -73,38 +74,38 @@
     margin: 0;
   }
 
-  #appointment-form[data-import-number="310"] > .container > .barbwoo-section-row > :is(aside, form) {
+  :where(:scope, :scope *)#appointment-form[data-import-number="310"] > .container > .barbwoo-section-row > :is(aside, form) {
     padding: 0;
     margin: 0;
   }
 
-  #appointment-form[data-import-number="310"] > .container > .barbwoo-section-row > aside {
+  :where(:scope, :scope *)#appointment-form[data-import-number="310"] > .container > .barbwoo-section-row > aside {
     background: linear-gradient(#111111d9, #111111d9), url('../images/hand-wheat-unsplash.webp') center/cover;
   }
 
-  #appointment-form[data-import-number="310"] > .container > .barbwoo-section-row > aside > .barbwoo-column-content {
+  :where(:scope, :scope *)#appointment-form[data-import-number="310"] > .container > .barbwoo-section-row > aside > .barbwoo-column-content {
     padding: 34px 0 0;
     background: none;
   }
 
-  #appointment-form[data-import-number="310"] aside > .barbwoo-column-content > p:first-child {
+  :where(:scope, :scope *)#appointment-form[data-import-number="310"] aside > .barbwoo-column-content > p:first-child {
     color: #c8f359 !important;
   }
 
-  #appointment-form[data-import-number="310"] > .container > .barbwoo-section-row > form {
+  :where(:scope, :scope *)#appointment-form[data-import-number="310"] > .container > .barbwoo-section-row > form {
     position: relative;
     flex: 0 0 50vw;
     width: 50vw;
     background: #fff;
   }
 
-  #appointment-form[data-import-number="310"] > .container > .barbwoo-section-row > form > .barbwoo-column-content {
+  :where(:scope, :scope *)#appointment-form[data-import-number="310"] > .container > .barbwoo-section-row > form > .barbwoo-column-content {
     height: 100%;
     padding: 34px var(--barbwoo-edge) 34px 48px;
     background: #fff;
   }
 
-  #appointment-form[data-import-number="310"] form::before {
+  :where(:scope, :scope *)#appointment-form[data-import-number="310"] form::before {
     content: "";
     position: absolute;
     z-index: 1;
@@ -118,7 +119,8 @@
 }
 
 @media (min-width: 992px) and (max-width: 1100px) {
-  #appointment-form[data-import-number="310"] .barbwoo-appointment-form__fields > .barbwoo-column-shell {
+  :where(:scope, :scope *)#appointment-form[data-import-number="310"] .barbwoo-appointment-form__fields > .barbwoo-column-shell {
     min-height: 60px;
   }
+}
 }

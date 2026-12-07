@@ -1,6 +1,7 @@
+@scope ([data-barber-import^="dermatology:"], [data-barber-import^="hospital:"]) {
 /* Joined carousel arrows: the active side expands while its neighbor contracts. */
 @layer agrowoo-carousel-navigation {
-  .ag-carousel-navigation {
+  :where(:scope, :scope *).ag-carousel-navigation {
     display:flex;
     justify-content:center;
     gap:0;
@@ -8,7 +9,7 @@
     width:210px;
     height:60px;
   }
-  .ag-carousel-navigation > button {
+  :where(:scope, :scope *).ag-carousel-navigation > button {
     box-sizing:border-box;
     display:inline-flex !important;
     align-items:center;
@@ -26,12 +27,12 @@
     cursor:pointer;
     transition:width .36s cubic-bezier(.22,1,.36,1),background-color .25s ease,color .25s ease;
   }
-  .ag-carousel-navigation > button:last-child {
+  :where(:scope, :scope *).ag-carousel-navigation > button:last-child {
     width:150px !important;
     background:#035a21 !important;
     color:#fff !important;
   }
-  .ag-carousel-navigation__arrow {
+  :where(:scope, :scope *).ag-carousel-navigation__arrow {
     display:block;
     flex:none;
     width:max(28px,calc(100% - 48px));
@@ -43,25 +44,26 @@
     stroke-linecap:butt;
     stroke-linejoin:miter;
   }
-  .ag-carousel-navigation__arrow path {fill:none;}
-  .ag-carousel-navigation > button:first-child .ag-carousel-navigation__arrow {transform:scaleX(-1);}
-  .ag-carousel-navigation:has(button:first-child:is(:hover,:focus-visible)):not(:has(button:last-child:hover)) > button:first-child {
+  :where(:scope, :scope *).ag-carousel-navigation__arrow path {fill:none;}
+  :where(:scope, :scope *).ag-carousel-navigation > button:first-child .ag-carousel-navigation__arrow {transform:scaleX(-1);}
+  :where(:scope, :scope *).ag-carousel-navigation:has(button:first-child:is(:hover,:focus-visible)):not(:has(button:last-child:hover)) > button:first-child {
     width:150px !important;
     background:#035a21 !important;
     color:#fff !important;
   }
-  .ag-carousel-navigation:has(button:first-child:is(:hover,:focus-visible)):not(:has(button:last-child:hover)) > button:last-child {
+  :where(:scope, :scope *).ag-carousel-navigation:has(button:first-child:is(:hover,:focus-visible)):not(:has(button:last-child:hover)) > button:last-child {
     width:60px !important;
     background:#fff !important;
     color:#035a21 !important;
   }
-  .ag-carousel-navigation > button:disabled {cursor:default;}
-  .ag-carousel-navigation > button:focus-visible {outline:2px solid #035a21;outline-offset:3px;}
+  :where(:scope, :scope *).ag-carousel-navigation > button:disabled {cursor:default;}
+  :where(:scope, :scope *).ag-carousel-navigation > button:focus-visible {outline:2px solid #035a21;outline-offset:3px;}
   @media(prefers-reduced-motion:reduce) {
     /* Keep the requested hover resizing; omit the secondary color transitions. */
-    .ag-carousel-navigation > button {transition:width .36s cubic-bezier(.22,1,.36,1) !important;}
+    :where(:scope, :scope *).ag-carousel-navigation > button {transition:width .36s cubic-bezier(.22,1,.36,1) !important;}
   }
 }
-[data-import-number="244"] .transformation-actions {flex-wrap:wrap;gap:24px;}
-[data-import-number="244"] .transformation-cta {font-weight:600;}
-[data-import-number="290"] nav.ag-carousel-navigation {gap:0;margin-inline:auto;}
+:where(:scope, :scope *)[data-import-number="244"] .transformation-actions {flex-wrap:wrap;gap:24px;}
+:where(:scope, :scope *)[data-import-number="244"] .transformation-cta {font-weight:600;}
+:where(:scope, :scope *)[data-import-number="290"] nav.ag-carousel-navigation {gap:0;margin-inline:auto;}
+}

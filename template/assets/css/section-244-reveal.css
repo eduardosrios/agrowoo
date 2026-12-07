@@ -1,55 +1,56 @@
+@scope ([data-barber-import^="dermatology:"]) {
 /* Image reveal stays aligned while the divider follows the pointer. */
-:is(#transformations[data-import-number="244"], #transformations-244b[data-import-number="244b"]) {
+:where(:scope, :scope *):is(#transformations[data-import-number="244"], #transformations-244b[data-import-number="244b"]) {
   --transformation-spacing:var(--bs-gutter-x,1.5rem);
   --transformation-marker-space:0px;
 }
-:is(#transformations[data-import-number="244"], #transformations-244b[data-import-number="244b"]) .transformation-tabs {
+:where(:scope, :scope *):is(#transformations[data-import-number="244"], #transformations-244b[data-import-number="244b"]) .transformation-tabs {
   margin-bottom:calc(var(--transformation-spacing) + var(--transformation-marker-space));
 }
-:is(#transformations[data-import-number="244"], #transformations-244b[data-import-number="244b"]) .transformation-grid .transformation-track {
+:where(:scope, :scope *):is(#transformations[data-import-number="244"], #transformations-244b[data-import-number="244b"]) .transformation-grid .transformation-track {
   margin:0;
 }
-:is(#transformations[data-import-number="244"], #transformations-244b[data-import-number="244b"]) .transformation-actions {
+:where(:scope, :scope *):is(#transformations[data-import-number="244"], #transformations-244b[data-import-number="244b"]) .transformation-actions {
   margin-top:calc(var(--transformation-spacing) + var(--transformation-marker-space));
 }
-:is(#transformations[data-import-number="244"], #transformations-244b[data-import-number="244b"]) .transformation-pair {
+:where(:scope, :scope *):is(#transformations[data-import-number="244"], #transformations-244b[data-import-number="244b"]) .transformation-pair {
   display:block;
   cursor:ew-resize;
   touch-action:pan-y;
   user-select:none;
 }
-:is(#transformations[data-import-number="244"], #transformations-244b[data-import-number="244b"]) .transformation-pair > .bootstrap-column-content {
+:where(:scope, :scope *):is(#transformations[data-import-number="244"], #transformations-244b[data-import-number="244b"]) .transformation-pair > .bootstrap-column-content {
   position:relative;
   display:block;
   width:100%;
   height:100%;
 }
-:is(#transformations[data-import-number="244"], #transformations-244b[data-import-number="244b"]) .transformation-pair :is(.transformation-before,.transformation-after) {
+:where(:scope, :scope *):is(#transformations[data-import-number="244"], #transformations-244b[data-import-number="244b"]) .transformation-pair :is(.transformation-before,.transformation-after) {
   position:absolute;
   inset:0;
   width:100%;
   height:100%;
   pointer-events:none;
 }
-:is(#transformations[data-import-number="244"], #transformations-244b[data-import-number="244b"]) .transformation-pair .transformation-before {
+:where(:scope, :scope *):is(#transformations[data-import-number="244"], #transformations-244b[data-import-number="244b"]) .transformation-pair .transformation-before {
   z-index:1;
   clip-path:inset(0 calc(100% - var(--transformation-split,50%)) 0 0);
   transition:none !important;
 }
-:is(#transformations[data-import-number="244"], #transformations-244b[data-import-number="244b"]) .transformation-pair :is(.transformation-before,.transformation-after) img {
+:where(:scope, :scope *):is(#transformations[data-import-number="244"], #transformations-244b[data-import-number="244b"]) .transformation-pair :is(.transformation-before,.transformation-after) img {
   width:100%;
   height:100%;
   margin:0;
   pointer-events:none;
   -webkit-user-drag:none;
 }
-:is(#transformations[data-import-number="244"], #transformations-244b[data-import-number="244b"]) .transformation-pair > .bootstrap-column-content > span {
+:where(:scope, :scope *):is(#transformations[data-import-number="244"], #transformations-244b[data-import-number="244b"]) .transformation-pair > .bootstrap-column-content > span {
   z-index:2;
   left:var(--transformation-split,50%);
   pointer-events:none;
   transition:none !important;
 }
-:is(#transformations[data-import-number="244"], #transformations-244b[data-import-number="244b"]) .transformation-pair > .bootstrap-column-content > span i {
+:where(:scope, :scope *):is(#transformations[data-import-number="244"], #transformations-244b[data-import-number="244b"]) .transformation-pair > .bootstrap-column-content > span i {
   box-sizing:border-box;
   width:48px;
   height:48px;
@@ -59,7 +60,8 @@
   color:#fff;
   font-size:18px;
 }
-:is(#transformations[data-import-number="244"], #transformations-244b[data-import-number="244b"]) .transformation-pair:focus-visible {
+:where(:scope, :scope *):is(#transformations[data-import-number="244"], #transformations-244b[data-import-number="244b"]) .transformation-pair:focus-visible {
   outline:3px solid #035a21;
   outline-offset:4px;
+}
 }

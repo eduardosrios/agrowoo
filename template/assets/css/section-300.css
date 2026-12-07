@@ -1,4 +1,6 @@
+@scope ([data-barber-import^="hospital:"]) {
 /* Keep every portrait square, including the two decorative edge images. */
-#section-180[data-import-number="300"] .body-section-180-people img {
+:where(:scope, :scope *)#section-180[data-import-number="300"] .body-section-180-people img {
   border-radius:0;
+}
 }

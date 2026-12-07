@@ -1,18 +1,19 @@
+@scope ([data-barber-import^="dermatology:"]) {
 /* Diagonal comparison with external markers and area-dependent image zoom. */
-#transformations-244b[data-import-number="244b"] {
+:where(:scope, :scope *)#transformations-244b[data-import-number="244b"] {
   --transformation-marker-space:34px;
 }
-#transformations-244b[data-import-number="244b"] .transformation-pair {
+:where(:scope, :scope *)#transformations-244b[data-import-number="244b"] .transformation-pair {
   overflow:visible;
   cursor:ns-resize;
 }
-#transformations-244b[data-import-number="244b"] .transformation-pair > .bootstrap-column-content {
+:where(:scope, :scope *)#transformations-244b[data-import-number="244b"] .transformation-pair > .bootstrap-column-content {
   overflow:hidden;
 }
-#transformations-244b[data-import-number="244b"] .transformation-pair .transformation-before {
+:where(:scope, :scope *)#transformations-244b[data-import-number="244b"] .transformation-pair .transformation-before {
   clip-path:polygon(0 0,100% 0,100% calc(var(--transformation-split,50%) - 50%),0 calc(var(--transformation-split,50%) + 50%));
 }
-#transformations-244b[data-import-number="244b"] .transformation-pair > .bootstrap-column-content > span {
+:where(:scope, :scope *)#transformations-244b[data-import-number="244b"] .transformation-pair > .bootstrap-column-content > span {
   top:calc(var(--transformation-split,50%) + 50%);
   bottom:auto;
   left:0;
@@ -21,17 +22,17 @@
   transform:translateY(-.5px) rotate(var(--transformation-diagonal-angle));
   transform-origin:left center;
 }
-#transformations-244b[data-import-number="244b"] .transformation-pair > .bootstrap-column-content > span i {
+:where(:scope, :scope *)#transformations-244b[data-import-number="244b"] .transformation-pair > .bootstrap-column-content > span i {
   transform:translate(-50%,-50%) rotate(calc(-1 * var(--transformation-diagonal-angle)));
 }
-#transformations-244b[data-import-number="244b"] .transformation-pair[data-variant="1"] {--transformation-image-flip:-1;}
-#transformations-244b[data-import-number="244b"] .transformation-pair .transformation-before img {
+:where(:scope, :scope *)#transformations-244b[data-import-number="244b"] .transformation-pair[data-variant="1"] {--transformation-image-flip:-1;}
+:where(:scope, :scope *)#transformations-244b[data-import-number="244b"] .transformation-pair .transformation-before img {
   transform:scaleX(var(--transformation-image-flip,1)) scale(var(--transformation-before-scale,1.04));
 }
-#transformations-244b[data-import-number="244b"] .transformation-pair .transformation-after img {
+:where(:scope, :scope *)#transformations-244b[data-import-number="244b"] .transformation-pair .transformation-after img {
   transform:scaleX(var(--transformation-image-flip,1)) scale(var(--transformation-after-scale,1.04));
 }
-#transformations-244b[data-import-number="244b"] .transformation-reveal__label {
+:where(:scope, :scope *)#transformations-244b[data-import-number="244b"] .transformation-reveal__label {
   position:absolute;
   z-index:4;
   padding:5px 12px;
@@ -41,5 +42,6 @@
   line-height:24px !important;
   pointer-events:none;
 }
-#transformations-244b[data-import-number="244b"] .transformation-reveal__label--before {top:-34px;left:0;}
-#transformations-244b[data-import-number="244b"] .transformation-reveal__label--after {right:0;bottom:-34px;}
+:where(:scope, :scope *)#transformations-244b[data-import-number="244b"] .transformation-reveal__label--before {top:-34px;left:0;}
+:where(:scope, :scope *)#transformations-244b[data-import-number="244b"] .transformation-reveal__label--after {right:0;bottom:-34px;}
+}

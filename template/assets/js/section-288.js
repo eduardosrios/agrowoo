@@ -1,8 +1,7 @@
 /* Move the care gallery as one continuous rail before rotating its cards. */
 (() => {
   'use strict';
-  const section = document.querySelector('[data-barber-family="hospital"]')?.shadowRoot
-    ?.querySelector('[data-import-number="288"]');
+  const section = document.querySelector('[data-import-number="288"]');
   const gallery = section?.querySelector('.body-section-100-gallery');
   if (!gallery) return;
 

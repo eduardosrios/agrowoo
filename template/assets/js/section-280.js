@@ -1,8 +1,7 @@
 /* Measure one complete sequence; repeat enough copies for a seamless wrap. */
 (() => {
   'use strict';
-  const root = document.querySelector('[data-barber-family="hospital"]')?.shadowRoot;
-  const viewport = root?.querySelector('[data-import-number="280"] .bootstrap-row-209');
+  const viewport = document.querySelector('[data-import-number="280"] .bootstrap-row-209');
   if (!viewport) return;
 
   const group = document.createElement('div');

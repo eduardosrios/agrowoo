@@ -1,17 +1,18 @@
+@scope ([data-barber-import^="hospital:"]) {
 /* Each consultation form follows its own field and panel treatment. */
-[data-import-number="285"],
-[data-import-number="287"] { background:#fff; }
+:where(:scope, :scope *)[data-import-number="285"],
+:where(:scope, :scope *)[data-import-number="287"] { background:#fff; }
 
-[data-import-number="285"] header p { color:#111; }
+:where(:scope, :scope *)[data-import-number="285"] header p { color:#111; }
 
-#section-109[data-import-number="285"] .body-section-109-form label {
+:where(:scope, :scope *)#section-109[data-import-number="285"] .body-section-109-form label {
   height:60px;
   min-height:60px;
   border:0;
   color:#111;
 }
 
-#section-109[data-import-number="285"] .body-section-109-form :is(input,select) {
+:where(:scope, :scope *)#section-109[data-import-number="285"] .body-section-109-form :is(input,select) {
   box-sizing:border-box;
   height:60px;
   padding:0 36px 0 0;
@@ -23,18 +24,18 @@
   font-weight:500;
 }
 
-#section-109[data-import-number="285"] .body-section-109-form select {
+:where(:scope, :scope *)#section-109[data-import-number="285"] .body-section-109-form select {
   opacity:1;
   appearance:none;
   background-image:none;
   padding-right:42px;
 }
 
-#section-109[data-import-number="285"] .body-section-109-form label::after {
+:where(:scope, :scope *)#section-109[data-import-number="285"] .body-section-109-form label::after {
   content:none;
 }
 
-#section-109[data-import-number="285"] .body-section-109-form label:has(select)::after {
+:where(:scope, :scope *)#section-109[data-import-number="285"] .body-section-109-form label:has(select)::after {
   content:"";
   top:50%;
   right:12px;
@@ -46,24 +47,24 @@
   transform:translateY(-70%) rotate(45deg);
 }
 
-#section-109[data-import-number="285"] input::placeholder {
+:where(:scope, :scope *)#section-109[data-import-number="285"] input::placeholder {
   color:#111;
   opacity:1;
 }
 
-#section-130[data-import-number="286"] form {
+:where(:scope, :scope *)#section-130[data-import-number="286"] form {
   padding:45px 12px;
   border-radius:0;
 }
 
-#section-130[data-import-number="286"] :is(input,select) {
+:where(:scope, :scope *)#section-130[data-import-number="286"] :is(input,select) {
   height:60px;
   border-radius:0;
   font-size:16px;
   font-weight:500;
 }
 
-#section-130[data-import-number="286"] form label:has(select)::after {
+:where(:scope, :scope *)#section-130[data-import-number="286"] form label:has(select)::after {
   top:auto;
   bottom:30px;
   height:16px;
@@ -71,47 +72,48 @@
   transform:translateY(50%);
 }
 
-#section-165[data-import-number="287"] :is(input,select) {
+:where(:scope, :scope *)#section-165[data-import-number="287"] :is(input,select) {
   color:#111;
   font-weight:500;
 }
 
-:is([data-import-number="286"],[data-import-number="287"]) input[type="date"] {
+:where(:scope, :scope *):is([data-import-number="286"],[data-import-number="287"]) input[type="date"] {
   min-width:0;
   padding-right:16px;
 }
 
-:is([data-import-number="285"],[data-import-number="286"],[data-import-number="287"]) :is(input,select):focus-visible {
+:where(:scope, :scope *):is([data-import-number="285"],[data-import-number="286"],[data-import-number="287"]) :is(input,select):focus-visible {
   outline:3px solid #c8f359;
   outline-offset:2px;
 }
 
 @media (max-width:1100px) {
-  #section-130[data-import-number="286"] form { padding:30px; }
+  :where(:scope, :scope *)#section-130[data-import-number="286"] form { padding:30px; }
 }
 
 @media (min-width:576px) and (max-width:991px) {
-  #section-109[data-import-number="285"] form > .bootstrap-cell,
-  #section-165[data-import-number="287"] form .row > .bootstrap-cell {
+  :where(:scope, :scope *)#section-109[data-import-number="285"] form > .bootstrap-cell,
+  :where(:scope, :scope *)#section-165[data-import-number="287"] form .row > .bootstrap-cell {
     flex:0 0 auto;
     width:50%;
   }
 }
 
 @media (max-width:700px) {
-  #section-130[data-import-number="286"] form { padding:25px 20px; }
-  #section-130[data-import-number="286"] :is(input,select) { height:55px; }
-  #section-130[data-import-number="286"] input[type="date"] { padding-inline:10px; }
+  :where(:scope, :scope *)#section-130[data-import-number="286"] form { padding:25px 20px; }
+  :where(:scope, :scope *)#section-130[data-import-number="286"] :is(input,select) { height:55px; }
+  :where(:scope, :scope *)#section-130[data-import-number="286"] input[type="date"] { padding-inline:10px; }
 }
 
 @media (max-width:767px) {
-  #section-130[data-import-number="286"] { padding-bottom:83px; }
-  #section-130[data-import-number="286"] .import-reference-controls {
+  :where(:scope, :scope *)#section-130[data-import-number="286"] { padding-bottom:83px; }
+  :where(:scope, :scope *)#section-130[data-import-number="286"] .import-reference-controls {
     top:auto!important;
     bottom:10px!important;
   }
 }
 
 @media (max-width:359px) {
-  #section-130[data-import-number="286"] form > .bootstrap-cell { width:100%; }
+  :where(:scope, :scope *)#section-130[data-import-number="286"] form > .bootstrap-cell { width:100%; }
+}
 }

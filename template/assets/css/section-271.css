@@ -1,5 +1,6 @@
+@scope ([data-barber-import^="industrial:"]) {
 /* Match the assurance layout's image slots and vertically centered copy. */
-#new-relocation-assurance[data-import-number="271"] .body-section-140__benefits img {
+:where(:scope, :scope *)#new-relocation-assurance[data-import-number="271"] .body-section-140__benefits img {
   width: 49px;
   height: 49px;
   object-fit: contain;
@@ -7,8 +8,9 @@
 }
 
 @media (min-width: 1001px) {
-  #new-relocation-assurance[data-import-number="271"] .body-section-140__copy {
+  :where(:scope, :scope *)#new-relocation-assurance[data-import-number="271"] .body-section-140__copy {
     top: 50%;
     transform: translateY(-50%);
   }
+}
 }

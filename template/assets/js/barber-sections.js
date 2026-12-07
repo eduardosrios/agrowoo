@@ -1,10 +1,8 @@
 (() => {
   'use strict';
 
-  const families = [...document.querySelectorAll('[data-barber-family]')];
-  const roots = families.map(host => host.shadowRoot).filter(Boolean);
-  const sections = roots.flatMap(root => [...root.querySelectorAll('[data-barber-import]')]);
-  const queryAll = selector => [document, ...roots].flatMap(root => [...root.querySelectorAll(selector)]);
+  const sections = [...document.querySelectorAll('[data-barber-import]')];
+  const queryAll = selector => [...document.querySelectorAll(selector)];
   const find = key => sections.find(section => section.dataset.barberImport === key);
   const wrap = (index, count) => (index + count) % count;
   const rotate = (track, direction) => {
@@ -58,14 +56,10 @@
     }, 1100);
   }, true);
 
-  function go(section, hash, acrossFamilies = false) {
+  function go(hash) {
     if (!hash || !hash.startsWith('#')) return;
     const id = decodeURIComponent(hash.slice(1));
-    const root = section.getRootNode();
-    let target = root.getElementById(id);
-    if (!target && acrossFamilies) {
-      target = document.getElementById(id) || roots.map(family => family.getElementById(id)).find(Boolean);
-    }
+    let target = document.getElementById(id);
     if (!target) {
       const booking = /contact|book|appoint|consult|estimate|plan|enroll|sign|guide/i.test(id);
       const team = /team|doctor|staff|barber/i.test(id);
@@ -189,30 +183,26 @@
       item.setAttribute('aria-pressed', String(selected));
       item.textContent = selected ? `${item.dataset.membershipPlan} Farm Consultation Selected` : 'Farm Plan Consultation';
     });
-    go(booking,'#appointment-form');
+    go('#appointment-form');
   }));
 
-  // Source interactions query only their isolated family. Native DOM creation,
-  // fonts, and lifecycle events still use the owning document.
+  // Similar layouts in different families can share selectors.
   function initializeMotion(family, initialize) {
-    const root = families.find(host => host.dataset.barberFamily === family)?.shadowRoot;
-    if (!root) return;
-    const scopedDocument = new Proxy(document, {
-      get(owner, key) {
-        if (key === 'querySelector' || key === 'querySelectorAll' || key === 'getElementById') return root[key].bind(root);
-        if (key === 'body') return root;
-        const value = owner[key];
-        return typeof value === 'function' ? value.bind(owner) : value;
-      }
-    });
-    initialize(scopedDocument);
+    const inFamily = element => element?.closest('[data-barber-import]')?.dataset.barberImport.startsWith(family + ':');
+    const querySelectorAll = selector => [...document.querySelectorAll(selector)].filter(inFamily);
+    const querySelector = selector => querySelectorAll(selector)[0] ?? null;
+    const getElementById = id => {
+      const element = document.getElementById(id);
+      return inFamily(element) ? element : null;
+    };
+    initialize({ querySelector, querySelectorAll, getElementById });
   }
 
   // Measured accordion width interpolation.
-  initializeMotion('childcare', document => {
+  initializeMotion('childcare', ({ querySelector, querySelectorAll, getElementById }) => {
 (() => {
   'use strict';
-  document.querySelectorAll(':is([data-reference-section="155"], [data-reference-section="155b"]) .parent-progress__accordion').forEach(accordion => {
+  querySelectorAll(':is([data-reference-section="155"], [data-reference-section="155b"]) .parent-progress__accordion').forEach(accordion => {
   const panels = Array.from(accordion.children);
   const buttons = panels.map(panel => panel.querySelector('.parent-progress__toggle'));
   const desktopHover = window.matchMedia('(min-width: 992px) and (hover: hover)');
@@ -268,10 +258,10 @@
   });
 
   // Opposing gallery-track animation.
-  initializeMotion('childcare', document => {
+  initializeMotion('childcare', ({ querySelector, querySelectorAll, getElementById }) => {
 (() => {
   'use strict';
-  document.querySelectorAll(':is([data-reference-section="231"], [data-reference-section="231b"], [data-reference-section="231c"], [data-reference-section="231d"])').forEach(section => {
+  querySelectorAll(':is([data-reference-section="231"], [data-reference-section="231b"], [data-reference-section="231c"], [data-reference-section="231d"])').forEach(section => {
   const tracks = Array.from(section.querySelectorAll('.learning-mosaic__track'));
   const buttons = Array.from(section.querySelectorAll('[data-gallery-direction]'));
   if (tracks.length !== 2 || buttons.length !== 2) return;
@@ -314,11 +304,11 @@
   });
 
   // Curved gallery travel and counter-rotating photo masks.
-  initializeMotion('childcare', document => {
+  initializeMotion('childcare', ({ querySelector, querySelectorAll, getElementById }) => {
 (function () {
   "use strict";
 
-  const gallery = document.querySelector('[data-reference-section="58"] .party-moments__gallery');
+  const gallery = querySelector('[data-reference-section="58"] .party-moments__gallery');
   if (!gallery || !window.matchMedia("(min-width: 992px)").matches) return;
 
   const viewport = gallery.querySelector(".party-carousel__viewport");
@@ -435,8 +425,8 @@
   });
 
   // Academic panel exit and entry transitions.
-  initializeMotion('childcare', document => {
-document.querySelectorAll('#academic-path-176, #academic-path-176b').forEach(section => {
+  initializeMotion('childcare', ({ querySelector, querySelectorAll, getElementById }) => {
+querySelectorAll('#academic-path-176, #academic-path-176b').forEach(section => {
  const tabs=[...section.querySelectorAll('.academic-tabs [role="tab"]')];
  const panels=[...section.querySelectorAll('[role="tabpanel"]')];
   let visibleIndex = 2;
@@ -498,12 +488,12 @@ document.querySelectorAll('#academic-path-176, #academic-path-176b').forEach(sec
   });
 
   // Treatment hover widths, badge turns, and portrait-mask rotation.
-  initializeMotion('childcare', document => {
+  initializeMotion('childcare', ({ querySelector, querySelectorAll, getElementById }) => {
 (() => {
-  const nav = document.querySelector('#transformation-editorial-187 .transformation-editorial-187__treatments');
-  const portraitMaskRotor = document.querySelector('#transformation-editorial-187-mask-rotor');
+  const nav = querySelector('#transformation-editorial-187 .transformation-editorial-187__treatments');
+  const portraitMaskRotor = querySelector('#transformation-editorial-187-mask-rotor');
   const links = [...(nav?.querySelectorAll('a') || [])];
-  const images = [...(document.querySelectorAll('#transformation-editorial-187 .transformation-editorial-187__hero-image img'))];
+  const images = [...(querySelectorAll('#transformation-editorial-187 .transformation-editorial-187__hero-image img'))];
   if (!links.length || images.length !== links.length || !portraitMaskRotor) return;
 
   const step = parseFloat(getComputedStyle(nav).getPropertyValue('--step')) || 37;
@@ -524,7 +514,7 @@ document.querySelectorAll('#academic-path-176, #academic-path-176b').forEach(sec
     portraitMaskRotor.setAttribute('transform', `rotate(${renderedPortraitTurn} .5 .5)`);
     // The current template uses its existing external mask; rotate that mask
     // while counter-rotating the photograph, as the source SVG rotor does.
-    const mask = document.querySelector('.transformation-editorial-187__portrait-mask');
+    const mask = querySelector('.transformation-editorial-187__portrait-mask');
     mask.style.transform = `rotate(${renderedPortraitTurn}deg)`;
     images.forEach(image => { image.style.transform = `rotate(${-renderedPortraitTurn}deg)`; });
     return progress;
@@ -598,10 +588,10 @@ document.querySelectorAll('#academic-path-176, #academic-path-176b').forEach(sec
   });
 
   // Capability hover icon positioning.
-  initializeMotion('childcare', document => {
+  initializeMotion('childcare', ({ querySelector, querySelectorAll, getElementById }) => {
 (function () {
   "use strict";
-  const cards = Array.from(document.querySelectorAll(':is([data-reference-section="114b"], [data-reference-section="114c"]) article'));
+  const cards = Array.from(querySelectorAll(':is([data-reference-section="114b"], [data-reference-section="114c"]) article'));
   if (!cards.length) return;
 
   function positionIcons() {
@@ -626,9 +616,9 @@ document.querySelectorAll('#academic-path-176, #academic-path-176b').forEach(sec
   });
 
   // Hover and focus product-panel activation.
-  initializeMotion('dermatology', document => {
+  initializeMotion('dermatology', ({ querySelector, querySelectorAll, getElementById }) => {
 (function () {
-  const section = document.getElementById('featured-green-202b');
+  const section = getElementById('featured-green-202b');
   if (!section) return;
 
   const rowStates = [...section.querySelectorAll('.featured-green-202b__products')].map((row) => {
@@ -680,9 +670,9 @@ document.querySelectorAll('#academic-path-176, #academic-path-176b').forEach(sec
   });
 
   // Eased product scrolling and navigation bounds.
-  initializeMotion('dermatology', document => {
+  initializeMotion('dermatology', ({ querySelector, querySelectorAll, getElementById }) => {
 (() => {
-  const section = document.querySelector('#bestsellers-150');
+  const section = querySelector('#bestsellers-150');
   const track = section?.querySelector('.bestsellers-track');
   const previous = section?.querySelector('[aria-label="Previous products"]');
   const next = section?.querySelector('[aria-label="Next products"]');
@@ -751,8 +741,8 @@ document.querySelectorAll('#academic-path-176, #academic-path-176b').forEach(sec
   });
 
   // Transformation category fades and bounded carousel transitions.
-  initializeMotion('dermatology', document => {
-document.querySelectorAll('#transformations, #transformations-244b').forEach(section => {
+  initializeMotion('dermatology', ({ querySelector, querySelectorAll, getElementById }) => {
+querySelectorAll('#transformations, #transformations-244b').forEach(section => {
   const diagonal = section.dataset.importNumber === '244b';
   const idSuffix = diagonal ? '-244b' : '';
   const grid = section?.querySelector('.transformation-grid');
@@ -1125,9 +1115,9 @@ document.querySelectorAll('#transformations, #transformations-244b').forEach(sec
   });
 
   // Travelling testimonial identities and sequenced quote fades.
-  initializeMotion('dermatology', document => {
+  initializeMotion('dermatology', ({ querySelector, querySelectorAll, getElementById }) => {
 (() => {
-  const section = document.querySelector('.editorial-testimonial-195');
+  const section = querySelector('.editorial-testimonial-195');
   if (!section) return;
 
   const left = section.querySelector('.editorial-testimonial-195__side--left > .bootstrap-column-content');
@@ -1283,7 +1273,7 @@ document.querySelectorAll('#transformations, #transformations-244b').forEach(sec
           zIndex: '10000', pointerEvents: 'none', border: '0', background: '#035a21'
         });
         matchFlightTypography(flight, left.querySelector('.editorial-testimonial-195__identity'));
-        document.body.append(flight);
+        section.append(flight);
         node.style.visibility = 'hidden';
         spinIncomingStars(flight, node, travelDuration);
         flights.push(flight);
@@ -1326,7 +1316,7 @@ document.querySelectorAll('#transformations, #transformations-244b').forEach(sec
       zIndex: '10000', pointerEvents: 'none', border: '0', background: '#035a21'
     });
     matchFlightTypography(hold, node);
-    document.body.append(hold);
+    section.append(hold);
     return hold;
   }
 
@@ -1430,9 +1420,9 @@ document.querySelectorAll('#transformations, #transformations-244b').forEach(sec
   });
 
   // Sliding partner carousel.
-  initializeMotion('industrial', document => {
+  initializeMotion('industrial', ({ querySelector, querySelectorAll, getElementById }) => {
 function initPartnerCarousel() {
-    const section = document.querySelector(".body-section-76");
+    const section = querySelector(".body-section-76");
     const viewport = section && section.querySelector(".body-section-76__carousel");
     if (!viewport) {
       return;
@@ -1497,9 +1487,9 @@ initPartnerCarousel();
   });
 
   // Hover-driven crossfading service previews.
-  initializeMotion('industrial', document => {
+  initializeMotion('industrial', ({ querySelector, querySelectorAll, getElementById }) => {
 const previewPhotos = ['assets/images/hero-grower.jpg','assets/images/seedling-hands-unsplash.webp','assets/images/hand-wheat-unsplash.webp','assets/images/garden-plant-unsplash.webp','assets/images/farmer-field-unsplash.webp'];
-  document.querySelectorAll(".body-section-126").forEach(function (section) {
+  querySelectorAll(".body-section-126").forEach(function (section) {
     const video = section.querySelector(".body-section-126__video");
     const initial = video && video.querySelector("img");
     const links = [...section.querySelectorAll(".body-section-126__media a")];
@@ -1566,13 +1556,13 @@ const previewPhotos = ['assets/images/hero-grower.jpg','assets/images/seedling-h
   });
 
   // Source scroll-entry reveal.
-  initializeMotion('industrial', document => {
+  initializeMotion('industrial', ({ querySelector, querySelectorAll, getElementById }) => {
 function initStageFiveMotion() {
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
       return;
     }
 
-    const targets = Array.from(document.querySelectorAll("main > section, .footer-section, .footer-section-2"));
+    const targets = Array.from(querySelectorAll("main > section, .footer-section, .footer-section-2"));
     if (!("IntersectionObserver" in window)) {
       targets.forEach(function (target) {
         target.classList.add("stage-five-reveal", "is-revealed");
@@ -1602,11 +1592,11 @@ initStageFiveMotion();
   });
 
   // Continuous location carousel with animated width changes.
-  initializeMotion('hospital', document => {
+  initializeMotion('hospital', ({ querySelector, querySelectorAll, getElementById }) => {
 (function () {
   'use strict';
 
-  var section = document.getElementById('section-148');
+  var section = getElementById('section-148');
   if (!section) return;
   var viewport = section.querySelector('.location-carousel-viewport');
   var track = section.querySelector('.location-carousel-track');
@@ -1685,9 +1675,9 @@ initStageFiveMotion();
   });
 
   // Animated department navigation and smooth hover-description collapse.
-  initializeMotion('hospital', document => {
+  initializeMotion('hospital', ({ querySelector, querySelectorAll, getElementById }) => {
 (() => {
- const section = document.getElementById('section-153');
+ const section = getElementById('section-153');
  const viewport = section.querySelector('.body-section-153-viewport');
  const track = section.querySelector('.body-section-153-track');
  const container = section.querySelector('.section-container');
@@ -1809,11 +1799,11 @@ initStageFiveMotion();
   });
 
   // Card-rail entry animation.
-  initializeMotion('hospital', document => {
+  initializeMotion('hospital', ({ querySelector, querySelectorAll, getElementById }) => {
 [
  ['#section-138','.body-section-138-departments > button','.body-section-138-departments > div']
 ].forEach(([selector,controls,railSelector]) => {
- const section=document.querySelector(selector), rail=section.querySelector(railSelector);
+ const section=querySelector(selector), rail=section.querySelector(railSelector);
  section.querySelectorAll(controls).forEach((button,index) => button.addEventListener('click',() => {
   if(index) rail.append(rail.firstElementChild); else rail.prepend(rail.lastElementChild);
   rail.classList.remove('is-rotating');

@@ -1,9 +1,10 @@
+@scope ([data-barber-import^="hospital:"]) {
 @layer text-rhythm {
-  #section-179[data-import-number="302"] .skin-priority-179__line > :is(em,strong) {
+  :where(:scope, :scope *)#section-179[data-import-number="302"] .skin-priority-179__line > :is(em,strong) {
     line-height:1.2 !important;
   }
 }
-#section-179[data-import-number="302"] .skin-priority-179__line:has(.skin-priority-179__portraits){
+:where(:scope, :scope *)#section-179[data-import-number="302"] .skin-priority-179__line:has(.skin-priority-179__portraits){
   display:flex;
   align-items:center;
   justify-content:center;
@@ -13,7 +14,7 @@
   min-height:6rem;
   white-space:normal;
 }
-section[data-import-number="302"] .skin-priority-179__portraits{
+section:where(:scope, :scope *)[data-import-number="302"] .skin-priority-179__portraits{
   display:inline-flex;
   align-items:center;
   flex:0 1 auto;
@@ -22,7 +23,7 @@ section[data-import-number="302"] .skin-priority-179__portraits{
   max-width:100%;
   height:auto;
 }
-section[data-import-number="302"] .skin-priority-179__portraits > img{
+section:where(:scope, :scope *)[data-import-number="302"] .skin-priority-179__portraits > img{
   box-sizing:border-box;
   display:block;
   width:calc(6rem + 4px);
@@ -33,19 +34,20 @@ section[data-import-number="302"] .skin-priority-179__portraits > img{
   border-radius:50%;
   object-fit:cover;
 }
-section[data-import-number="302"] .skin-priority-179__portraits > img:not(:last-child){
+section:where(:scope, :scope *)[data-import-number="302"] .skin-priority-179__portraits > img:not(:last-child){
   margin-right:-1.65rem;
 }
-#section-179[data-import-number="302"] .skin-priority-179__line + .skin-priority-179__line {
+:where(:scope, :scope *)#section-179[data-import-number="302"] .skin-priority-179__line + .skin-priority-179__line {
   margin-top:24px !important;
 }
 @media (min-width:801px) {
-  #section-179[data-import-number="302"] .skin-priority-179__line {
+  :where(:scope, :scope *)#section-179[data-import-number="302"] .skin-priority-179__line {
     height:6rem;
   }
 }
 @media (max-width:800px) {
-  #section-179[data-import-number="302"] .skin-priority-179__line + .skin-priority-179__line {
+  :where(:scope, :scope *)#section-179[data-import-number="302"] .skin-priority-179__line + .skin-priority-179__line {
     margin-top:16px !important;
   }
+}
 }

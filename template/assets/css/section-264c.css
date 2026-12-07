@@ -1,17 +1,18 @@
+@scope ([data-barber-import^="industrial:"]) {
 /* Section 264c: section 216's circular action, overlapping the image edge. */
-#manufacturing-solutions-c[data-import-number="264c"] .body-section-123__intro {
+:where(:scope, :scope *)#manufacturing-solutions-c[data-import-number="264c"] .body-section-123__intro {
   height: auto;
 }
 
-#manufacturing-solutions-c[data-import-number="264c"] .body-section-123__intro > .layout-column:last-child > div {
+:where(:scope, :scope *)#manufacturing-solutions-c[data-import-number="264c"] .body-section-123__intro > .layout-column:last-child > div {
   padding-bottom: 105px;
 }
 
-#manufacturing-solutions-c[data-import-number="264c"] .body-section-123__intro p {
+:where(:scope, :scope *)#manufacturing-solutions-c[data-import-number="264c"] .body-section-123__intro p {
   margin-bottom: 24px;
 }
 
-#manufacturing-solutions-c[data-import-number="264c"] .section-264c__circle {
+:where(:scope, :scope *)#manufacturing-solutions-c[data-import-number="264c"] .section-264c__circle {
   position: absolute;
   bottom: -105px;
   z-index: 3;
@@ -35,18 +36,18 @@
   cursor: pointer;
 }
 
-#manufacturing-solutions-c[data-import-number="264c"] .section-264c__circle::before {
+:where(:scope, :scope *)#manufacturing-solutions-c[data-import-number="264c"] .section-264c__circle::before {
   position: absolute;
   inset: -24px;
   border-radius: inherit;
   content: "";
 }
 
-#manufacturing-solutions-c[data-import-number="264c"] .section-264c__circle::after {
+:where(:scope, :scope *)#manufacturing-solutions-c[data-import-number="264c"] .section-264c__circle::after {
   content: none;
 }
 
-#manufacturing-solutions-c[data-import-number="264c"] .section-264c__circle > .section-264c__arc {
+:where(:scope, :scope *)#manufacturing-solutions-c[data-import-number="264c"] .section-264c__circle > .section-264c__arc {
   position: absolute;
   inset: -24px;
   box-sizing: border-box;
@@ -63,13 +64,13 @@
   pointer-events: none;
 }
 
-#manufacturing-solutions-c[data-import-number="264c"] .section-264c__circle > span {
+:where(:scope, :scope *)#manufacturing-solutions-c[data-import-number="264c"] .section-264c__circle > span {
   display: block;
   line-height: 1.8;
   overflow-wrap: anywhere;
 }
 
-#manufacturing-solutions-c[data-import-number="264c"] .section-264c__circle > i {
+:where(:scope, :scope *)#manufacturing-solutions-c[data-import-number="264c"] .section-264c__circle > i {
   order: -1;
   display: grid;
   width: 56px;
@@ -85,25 +86,26 @@
   transition-duration: 500ms !important;
 }
 
-#manufacturing-solutions-c[data-import-number="264c"] .section-264c__circle:is(:hover, :focus-visible) > .section-264c__arc {
+:where(:scope, :scope *)#manufacturing-solutions-c[data-import-number="264c"] .section-264c__circle:is(:hover, :focus-visible) > .section-264c__arc {
   transform: translateZ(0) rotate(-90deg);
 }
 
-#manufacturing-solutions-c[data-import-number="264c"] .section-264c__circle:is(:hover, :focus-visible) > i {
+:where(:scope, :scope *)#manufacturing-solutions-c[data-import-number="264c"] .section-264c__circle:is(:hover, :focus-visible) > i {
   transform: translateY(-8px);
 }
 
 @media (max-width: 991.98px) {
-  #manufacturing-solutions-c[data-import-number="264c"] .body-section-123__intro h2 > span {
+  :where(:scope, :scope *)#manufacturing-solutions-c[data-import-number="264c"] .body-section-123__intro h2 > span {
     top: calc(100% + 129px);
   }
 
-  #manufacturing-solutions-c[data-import-number="264c"] .body-section-123__hero {
+  :where(:scope, :scope *)#manufacturing-solutions-c[data-import-number="264c"] .body-section-123__hero {
     min-height: calc(6 * 1.32 * (var(--type-h2) + 8px) + 349px);
   }
 }
 
-#manufacturing-solutions-c[data-import-number="264c"] h2,
-#manufacturing-solutions-c[data-import-number="264c"] .body-section-123__about > .layout-column:first-child p {
+:where(:scope, :scope *)#manufacturing-solutions-c[data-import-number="264c"] h2,
+:where(:scope, :scope *)#manufacturing-solutions-c[data-import-number="264c"] .body-section-123__about > .layout-column:first-child p {
   color: #111;
+}
 }

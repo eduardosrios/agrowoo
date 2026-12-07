@@ -1,9 +1,7 @@
 /* Partner carousel: one leftward step every three seconds, matching the studio motion. */
 (() => {
   'use strict';
-  const roots = [document, ...[...document.querySelectorAll('[data-barber-family]')]
-    .map(host => host.shadowRoot).filter(Boolean)];
-  const section = roots.map(root => root.querySelector('[data-import-number="249"]')).find(Boolean);
+  const section = document.querySelector('[data-import-number="249"]');
   const viewport = section?.querySelector('.partners-slate-viewport');
   const track = viewport?.querySelector('.partners-slate-logos');
   if (!track || track.children.length < 2) return;

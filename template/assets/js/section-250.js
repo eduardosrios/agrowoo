@@ -1,9 +1,7 @@
 /* Style signatures: one smooth leftward step every two seconds. */
 (() => {
   'use strict';
-  const roots = [document, ...[...document.querySelectorAll('[data-barber-family]')]
-    .map(host => host.shadowRoot).filter(Boolean)];
-  const section = roots.map(root => root.querySelector('[data-import-number="250"]')).find(Boolean);
+  const section = document.querySelector('[data-import-number="250"]');
   const viewport = section?.querySelector('.featured-press-logos');
   if (!viewport) return;
 

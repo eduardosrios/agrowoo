@@ -1,21 +1,22 @@
+@scope ([data-barber-import^="industrial:"]) {
 /* Service grid proportions, typography, and footer spacing. */
-#new-relocation-services[data-import-number="272"] .body-section-142__intro {
+:where(:scope, :scope *)#new-relocation-services[data-import-number="272"] .body-section-142__intro {
   display: flex;
   flex-direction: column;
   gap: 24px;
 }
 
-#new-relocation-services[data-import-number="272"] .body-section-142__intro > :is(p, h2) {
+:where(:scope, :scope *)#new-relocation-services[data-import-number="272"] .body-section-142__intro > :is(p, h2) {
   margin: 0;
 }
 
-#new-relocation-services[data-import-number="272"] .body-section-142__intro h2 {
+:where(:scope, :scope *)#new-relocation-services[data-import-number="272"] .body-section-142__intro h2 {
   font-size: 36px;
   line-height: 1.2;
   text-transform: none;
 }
 
-#new-relocation-services[data-import-number="272"] .body-section-142__intro .body-section-142__subtitle {
+:where(:scope, :scope *)#new-relocation-services[data-import-number="272"] .body-section-142__intro .body-section-142__subtitle {
   display: block;
   font-size: 16px;
   line-height: 1.8;
@@ -23,18 +24,18 @@
   text-transform: none;
 }
 
-#new-relocation-services[data-import-number="272"] .body-section-142__card h3 {
+:where(:scope, :scope *)#new-relocation-services[data-import-number="272"] .body-section-142__card h3 {
   left: 24px;
   bottom: 24px;
   line-height: 1.2;
 }
 
-#new-relocation-services[data-import-number="272"] .body-section-142__card i {
+:where(:scope, :scope *)#new-relocation-services[data-import-number="272"] .body-section-142__card i {
   right: 24px;
   bottom: 24px;
 }
 
-#new-relocation-services[data-import-number="272"] .body-section-142__solution {
+:where(:scope, :scope *)#new-relocation-services[data-import-number="272"] .body-section-142__solution {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
@@ -42,6 +43,7 @@
   gap: 24px;
 }
 
-#new-relocation-services[data-import-number="272"] .body-section-142__solution h3 {
+:where(:scope, :scope *)#new-relocation-services[data-import-number="272"] .body-section-142__solution h3 {
   margin: 0;
+}
 }

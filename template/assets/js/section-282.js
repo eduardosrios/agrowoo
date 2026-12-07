@@ -1,8 +1,7 @@
 /* Slide all three profile cards together, matching the featured-team motion. */
 (() => {
   'use strict';
-  const root = document.querySelector('[data-barber-family="hospital"]')?.shadowRoot;
-  const team = root?.querySelector('[data-import-number="282"]');
+  const team = document.querySelector('[data-import-number="282"]');
   if (!team) return;
   const people = [
     {name:'Mason Reid', role:'Lead agronomist for crop planning, healthy soil, and seasonal field support', years:'28 years', specialty:'Crop planning'},

@@ -11,7 +11,7 @@
 .air-agriculture header>div>i{font-size:58px!important}
 @media (max-width:510px){.air-agriculture header{min-height:205px!important;padding:31px 22px!important;align-items:flex-start!important;flex-direction:column!important}.air-agriculture header>div{gap:15px!important}.air-agriculture header>div>i{font-size:48px!important}.air-agriculture header h2{letter-spacing:0.02em;}.air-agriculture nav{gap:10px!important}.air-agriculture nav a{padding:11px 15px!important;}.air-agriculture figure{height:370px!important}.air-agriculture figcaption{right:14%!important;bottom:15%!important;letter-spacing:0.02em;}}
 
-* { box-sizing: border-box; }
+*:not(:where([data-barber-import], [data-barber-import] *)) { box-sizing: border-box; }
 
 html { scroll-behavior: smooth; }
 
@@ -24,8 +24,8 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-a { color: inherit; text-decoration: none; }
-button, input { font-family:inherit;font-weight:inherit;font-style:inherit;font-variant:inherit;font-stretch:inherit; }
+a:not(:where([data-barber-import], [data-barber-import] *)) { color: inherit; text-decoration: none; }
+button:not(:where([data-barber-import], [data-barber-import] *)), input:not(:where([data-barber-import], [data-barber-import] *)) { font-family:inherit;font-weight:inherit;font-style:inherit;font-variant:inherit;font-stretch:inherit; }
 
 .container-fluid { width: 100%; max-width: 1480px; margin: 0 auto; }
 

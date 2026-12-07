@@ -1,51 +1,52 @@
+@scope ([data-barber-import^="barber:"]) {
 /* Section 303: full-width booking composition with Agrowoo colors. */
-#grooming-booking[data-import-number="303"] {
+:where(:scope, :scope *)#grooming-booking[data-import-number="303"] {
   background: #0b2116;
 }
 
-#grooming-booking[data-import-number="303"] .repair-booking-hero {
+:where(:scope, :scope *)#grooming-booking[data-import-number="303"] .repair-booking-hero {
   filter: none;
 }
 
-#grooming-booking[data-import-number="303"] .repair-booking-hero::before {
+:where(:scope, :scope *)#grooming-booking[data-import-number="303"] .repair-booking-hero::before {
   background: linear-gradient(90deg, rgba(17,17,17,.85), rgba(17,17,17,.65)),
     url("../images/hand-wheat-unsplash.webp") center 42% / cover;
 }
 
-#grooming-booking[data-import-number="303"] h2 > span {
+:where(:scope, :scope *)#grooming-booking[data-import-number="303"] h2 > span {
   color: #c8f359 !important;
 }
 
-#grooming-booking[data-import-number="303"] .repair-service-form {
+:where(:scope, :scope *)#grooming-booking[data-import-number="303"] .repair-service-form {
   background: #10271c;
 }
 
-#grooming-booking[data-import-number="303"] .repair-service-form :is(input, select) {
+:where(:scope, :scope *)#grooming-booking[data-import-number="303"] .repair-service-form :is(input, select) {
   border-bottom-color: #ddd;
 }
 
-#grooming-booking[data-import-number="303"] .repair-service-form input::placeholder {
+:where(:scope, :scope *)#grooming-booking[data-import-number="303"] .repair-service-form input::placeholder {
   color: #fff;
   opacity: 1;
 }
 
-#grooming-booking[data-import-number="303"] .repair-service-form :is(input, select):focus {
+:where(:scope, :scope *)#grooming-booking[data-import-number="303"] .repair-service-form :is(input, select):focus {
   outline: none;
   box-shadow: none;
   border-bottom-color: #fff;
 }
 
-#grooming-booking[data-import-number="303"] .repair-service-form select {
+:where(:scope, :scope *)#grooming-booking[data-import-number="303"] .repair-service-form select {
   appearance: none;
   padding-right: 24px !important;
   background-image: none !important;
 }
 
-#grooming-booking[data-import-number="303"] .repair-service-form label:has(select) {
+:where(:scope, :scope *)#grooming-booking[data-import-number="303"] .repair-service-form label:has(select) {
   position: relative;
 }
 
-#grooming-booking[data-import-number="303"] .repair-service-form label:has(select)::after {
+:where(:scope, :scope *)#grooming-booking[data-import-number="303"] .repair-service-form label:has(select)::after {
   position: absolute;
   top: 50%;
   right: 4px;
@@ -58,19 +59,20 @@
   content: "";
 }
 
-#grooming-booking[data-import-number="303"] .repair-service-form small {
+:where(:scope, :scope *)#grooming-booking[data-import-number="303"] .repair-service-form small {
   color: #ddd !important;
 }
 
-#grooming-booking[data-import-number="303"] .repair-service-form button {
+:where(:scope, :scope *)#grooming-booking[data-import-number="303"] .repair-service-form button {
   border-color: #ddd;
   background: transparent;
   color: #fff;
 }
 
 @layer agrowoo-action-buttons {
-  #grooming-booking[data-import-number="303"] .repair-service-form button {
+  :where(:scope, :scope *)#grooming-booking[data-import-number="303"] .repair-service-form button {
     padding: 10px !important;
     line-height: 1.8 !important;
   }
+}
 }

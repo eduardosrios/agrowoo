@@ -1,19 +1,20 @@
+@scope ([data-barber-import^="dermatology:"]) {
 /* Section 254: balanced banner spacing and readable title tracking. */
-#reveal-cta[data-import-number="254"] {
+:where(:scope, :scope *)#reveal-cta[data-import-number="254"] {
   min-height: 0;
   padding-block: 1.5rem;
 }
 
-#reveal-cta[data-import-number="254"] .section-bootstrap-row {
+:where(:scope, :scope *)#reveal-cta[data-import-number="254"] .section-bootstrap-row {
   margin-top: 0;
 }
 
-#reveal-cta[data-import-number="254"] .section-bootstrap-column {
+:where(:scope, :scope *)#reveal-cta[data-import-number="254"] .section-bootstrap-column {
   min-height: 0;
   margin-top: 0;
 }
 
-#reveal-cta[data-import-number="254"] .bootstrap-column-content > .ag-button-row {
+:where(:scope, :scope *)#reveal-cta[data-import-number="254"] .bootstrap-column-content > .ag-button-row {
   align-items: center;
   gap: 1.5rem;
   margin: 0;
@@ -22,19 +23,20 @@
   width: 100%;
 }
 
-#reveal-cta[data-import-number="254"] h2 {
+:where(:scope, :scope *)#reveal-cta[data-import-number="254"] h2 {
   min-width: 0;
   letter-spacing: -0.02em;
   line-height: 1.2;
 }
 
-#reveal-cta[data-import-number="254"] .ag-button {
+:where(:scope, :scope *)#reveal-cta[data-import-number="254"] .ag-button {
   background: #c8f359;
   color: #111;
   text-transform: none;
 }
 
-#reveal-cta[data-import-number="254"] .ag-button__icon {
+:where(:scope, :scope *)#reveal-cta[data-import-number="254"] .ag-button__icon {
   background: #fff;
   color: #035a21;
+}
 }

@@ -1,8 +1,7 @@
 (() => {
   'use strict';
 
-  const root = document.querySelector('[data-barber-family="childcare"]')?.shadowRoot;
-  const section = root?.querySelector('[data-import-number="226"]');
+  const section = document.querySelector('[data-import-number="226"]');
   if (!section) return;
 
   const cards = [...section.querySelectorAll('.safe-space__grid article')];

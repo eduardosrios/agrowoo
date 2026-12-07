@@ -1,8 +1,7 @@
 /* Three fixed choices drive a continuous horizontal background rail. */
 (() => {
   'use strict';
-  const section = document.querySelector('[data-barber-family="dermatology"]')?.shadowRoot
-    ?.querySelector('[data-import-number="240"]');
+  const section = document.querySelector('[data-import-number="240"]');
   if (!section) return;
 
   const desktop = matchMedia('(min-width: 992px)');

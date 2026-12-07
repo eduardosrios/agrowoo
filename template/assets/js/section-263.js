@@ -1,9 +1,7 @@
 /* Keep half the desktop service-card row on each side of the color boundary. */
 (() => {
   'use strict';
-  const roots = [document, ...[...document.querySelectorAll('[data-barber-family]')]
-    .map(host => host.shadowRoot).filter(Boolean)];
-  const section = roots.map(root => root.querySelector('[data-import-number="263"]')).find(Boolean);
+  const section = document.querySelector('[data-import-number="263"]');
   const rail = section?.querySelector('.body-section-118__rail');
   if (!rail) return;
   const cards = [...rail.querySelectorAll('article')];
