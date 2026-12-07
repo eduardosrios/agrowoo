@@ -143,7 +143,8 @@
 #hero-strip .hero-strip__card--all-categories {
   /* Move the lime edge to the gutter while keeping the content on the shared row. */
   --hero-strip-highlight-top-padding: calc(var(--hero-strip-group-gap) - var(--bs-gutter-y));
-  --hero-strip-all-arrow-size: clamp(24px, calc(100cqi - 10.5rem), 46px);
+  /* Leave room for the caption and its gap inside the Bootstrap gutters. */
+  --hero-strip-all-arrow-size: clamp(24px, calc(100cqi - 13.5rem), 46px);
   /* The rotated arrow grows by 5% of its size on either side. */
   --hero-strip-highlight-bottom-padding: calc(var(--bs-gutter-y) + .05 * var(--hero-strip-all-arrow-size));
   width: calc(100% - var(--hero-strip-group-rule-gap) + var(--bs-gutter-x));
@@ -306,7 +307,7 @@
 }
 
 #hero-strip .hero-strip__card--all-categories h2 {
-  column-gap: clamp(3px, calc(100cqi - 12rem), 8px);
+  column-gap: clamp(3.25px, calc(50cqi - 82.875px), 1.5rem);
   font-size: clamp(14px, calc(6.25cqi + 3px), 18px);
   line-height: 1.15;
 }
