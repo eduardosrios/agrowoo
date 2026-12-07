@@ -22,7 +22,7 @@
   display: grid;
   grid-template-columns: 26.7% 51% minmax(0, 1fr);
   align-items: center;
-  min-height: 96px;
+  padding-block: var(--bs-gutter-y);
 }
 
 .storefront-menu__brand {
@@ -45,6 +45,11 @@
 .storefront-menu details {
   position: relative;
   min-width: 0;
+}
+
+.storefront-menu__search {
+  display: grid;
+  align-self: stretch;
 }
 
 .storefront-menu__search-fields {
@@ -173,10 +178,11 @@
 
 .storefront-menu__nav summary,
 .storefront-menu__links > li > a {
-  min-height: 65px;
+  padding-block: var(--bs-gutter-y);
   padding-inline: clamp(11px, 1.6vw, 31px);
   font-size: clamp(15px, 1.1vw, 19px);
   font-weight: 800;
+  line-height: 2rem;
   white-space: nowrap;
 }
 
@@ -284,8 +290,7 @@
 
   .storefront-menu__search-row {
     grid-template-columns: minmax(0, 1fr) auto;
-    gap: 8px 12px;
-    padding-block: 10px 14px;
+    gap: var(--bs-gutter-y) 12px;
   }
 
   .storefront-menu__search {
@@ -314,12 +319,6 @@
 
   .storefront-menu__nav {
     grid-template-columns: 1fr;
-    padding-top: 8px;
-  }
-
-  .storefront-menu__nav summary,
-  .storefront-menu__links > li > a {
-    min-height: 42px;
   }
 
   .storefront-menu__links {
