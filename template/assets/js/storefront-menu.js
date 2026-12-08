@@ -49,7 +49,7 @@
     priceRange.style.setProperty('--price-start', `${(low - first) / span * 100}%`);
     priceRange.style.setProperty('--price-end', `${(high - first) / span * 100}%`);
     // At the upper endpoint, keep the minimum handle available to drag back.
-    minPrice.style.zIndex = low === last ? '1' : '';
+    priceRange.classList.toggle('storefront-menu__price-range--at-maximum', low === last);
     minValue.textContent = currency.format(low);
     maxValue.textContent = currency.format(high);
     minPrice.setAttribute('aria-valuetext', minValue.textContent);

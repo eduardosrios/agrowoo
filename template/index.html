@@ -292,8 +292,8 @@
     <link rel="stylesheet" href="assets/css/section-308.css?v=native-sections-20261207">
     <link rel="stylesheet" href="assets/css/section-310.css?v=native-sections-20261207">
     <link rel="stylesheet" href="assets/css/palette-accents.css?v=native-sections-20261207">
-    <link rel="stylesheet" href="assets/css/storefront-menu.css?v=storefront-filter-panel-20261207">
-    <script src="assets/js/storefront-menu.js?v=storefront-filter-panel-20261207" defer></script>
+    <link rel="stylesheet" href="assets/css/storefront-menu.css?v=storefront-price-handles-20261207">
+    <script src="assets/js/storefront-menu.js?v=storefront-price-handles-20261207" defer></script>
     <link rel="stylesheet" href="assets/css/promo-bar.css?v=promo-divider-slash-20261207">
     <script src="assets/js/promo-bar.js?v=promo-carousel-20261207" defer></script>
 </head>
@@ -341,6 +341,10 @@
               <fieldset class="storefront-menu__filter-section">
                 <legend>Pricing</legend>
                 <div class="storefront-menu__price-range">
+                  <div class="storefront-menu__price-track" aria-hidden="true">
+                    <div class="storefront-menu__price-handle storefront-menu__price-handle--min"></div>
+                    <div class="storefront-menu__price-handle storefront-menu__price-handle--max"></div>
+                  </div>
                   <input type="range" name="min-price" aria-label="Minimum price" aria-valuetext="$0" min="0" max="5000" value="0">
                   <input type="range" name="max-price" aria-label="Maximum price" aria-valuetext="$5,000" min="0" max="5000" value="5000">
                 </div>

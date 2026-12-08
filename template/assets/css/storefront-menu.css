@@ -369,7 +369,7 @@
   block-size: 32px;
 }
 
-.storefront-menu__price-range::before {
+.storefront-menu__price-track {
   position: absolute;
   inset-inline: calc(var(--storefront-price-thumb) / 2);
   block-size: 4px;
@@ -377,7 +377,31 @@
     #dfe6df 0 var(--price-start, 0%),
     var(--storefront-green) var(--price-start, 0%) var(--price-end, 100%),
     #dfe6df var(--price-end, 100%));
-  content: "";
+  pointer-events: none;
+}
+
+.storefront-menu__price-handle {
+  position: absolute;
+  inset-block-start: 50%;
+  inline-size: var(--storefront-price-thumb);
+  block-size: var(--storefront-price-thumb);
+  margin-inline-start: calc(-.5 * var(--storefront-price-thumb));
+  border: 1px solid var(--storefront-green);
+  transform: translateY(-50%);
+}
+
+.storefront-menu__price-handle--min {
+  inset-inline-start: var(--price-start, 0%);
+  background-color: var(--storefront-accent);
+}
+
+.storefront-menu__price-handle--max {
+  inset-inline-start: var(--price-end, 100%);
+  background-color: var(--storefront-accent);
+}
+
+.storefront-menu__price-range--at-maximum :is([name="min-price"], .storefront-menu__price-handle--min) {
+  z-index: 1;
 }
 
 .storefront-menu__price-range input {
@@ -397,9 +421,8 @@
   appearance: none;
   inline-size: var(--storefront-price-thumb);
   block-size: var(--storefront-price-thumb);
-  border: 1px solid var(--storefront-green);
-  border-radius: 0;
-  background: var(--storefront-accent);
+  border: 0;
+  background: transparent;
   cursor: grab;
   pointer-events: auto;
 }
@@ -408,9 +431,8 @@
   box-sizing: border-box;
   inline-size: var(--storefront-price-thumb);
   block-size: var(--storefront-price-thumb);
-  border: 1px solid var(--storefront-green);
-  border-radius: 0;
-  background: var(--storefront-accent);
+  border: 0;
+  background: transparent;
   cursor: grab;
   pointer-events: auto;
 }
