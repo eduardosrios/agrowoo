@@ -2,6 +2,23 @@
   'use strict';
 
   const strip = document.getElementById('hero-strip');
+  const categoriesToggle = strip?.querySelector('.hero-strip__card--all-categories');
+  const departments = document.getElementById('product-departments');
+  const departmentsClose = departments?.querySelector('.product-departments__up-arrow');
+
+  if (categoriesToggle && departmentsClose) {
+    function setDepartmentsOpen(open) {
+      departments.hidden = !open;
+      categoriesToggle.setAttribute('aria-expanded', String(open));
+    }
+
+    categoriesToggle.addEventListener('click', () => setDepartmentsOpen(departments.hidden));
+    departmentsClose.addEventListener('click', () => {
+      setDepartmentsOpen(false);
+      categoriesToggle.focus();
+    });
+  }
+
   strip?.querySelectorAll('.hero-strip__count').forEach(counter => {
     const quantity = counter.textContent.trim();
     if (/^[0-9]$/.test(quantity)) counter.textContent = quantity.padStart(2, '0');

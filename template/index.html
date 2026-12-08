@@ -240,7 +240,7 @@
   <link rel="stylesheet" href="assets/css/section-2c.css?v=white-circles-20261130">
 <link rel="stylesheet" href="assets/css/section-2d.css?v=balanced-panel-gaps-20261201">
     <link rel="stylesheet" href="assets/css/hero-zero.css?v=hero-title-leading-20261208">
-<link rel="stylesheet" href="assets/css/hero-strip.css?v=hero-strip-category-border-20261208">
+<link rel="stylesheet" href="assets/css/hero-strip.css?v=hero-strip-category-toggle-20261208">
     <link rel="stylesheet" href="assets/css/barber-import-childcare.css?v=native-sections-20261207">
     <link rel="stylesheet" href="assets/css/barber-import-dermatology.css?v=native-sections-20261207">
     <link rel="stylesheet" href="assets/css/section-249.css?v=native-sections-20261207">
@@ -254,7 +254,7 @@
     <link rel="stylesheet" href="assets/css/section-245.css?v=native-sections-20261207">
     <link rel="stylesheet" href="assets/css/section-245b.css?v=native-sections-20261207">
     <link rel="stylesheet" href="assets/css/barber-import-industrial.css?v=native-sections-20261207">
-    <link rel="stylesheet" href="assets/css/section-258.css?v=section258-title-leading-20261208">
+    <link rel="stylesheet" href="assets/css/section-258.css?v=section258-category-toggle-20261208">
     <link rel="stylesheet" href="assets/css/section-259.css?v=native-sections-20261207">
     <link rel="stylesheet" href="assets/css/section-260.css?v=native-sections-20261207">
     <link rel="stylesheet" href="assets/css/section-261.css?v=native-sections-20261207">
@@ -369,9 +369,9 @@
                   <label><input type="checkbox" name="category" value="irrigation" data-target="#smart-solutions-163b" data-search="irrigation water drip"> Irrigation</label>
                   <label><input type="checkbox" name="category" value="harvesting" data-target="#service-gallery" data-search="harvest produce crop"> Harvesting</label>
                   <label><input type="checkbox" name="category" value="growing-kits" data-target="#industry-catalog" data-search="growing kit starter"> Growing Kits</label>
-                  <label><input type="checkbox" name="category" value="pruners" data-target="#product-departments" data-search="pruning shears"> Pruners</label>
-                  <label><input type="checkbox" name="category" value="garden-tools" data-target="#product-departments" data-search="garden hand equipment tools"> Garden Tools</label>
-                  <label><input type="checkbox" name="category" value="trowels" data-target="#product-departments" data-search="trowel hand shovel"> Trowels</label>
+                  <label><input type="checkbox" name="category" value="pruners" data-target="#industry-catalog" data-search="pruning shears"> Pruners</label>
+                  <label><input type="checkbox" name="category" value="garden-tools" data-target="#industry-catalog" data-search="garden hand equipment tools"> Garden Tools</label>
+                  <label><input type="checkbox" name="category" value="trowels" data-target="#industry-catalog" data-search="trowel hand shovel"> Trowels</label>
                 </div>
               </fieldset>
             </div>
@@ -614,17 +614,17 @@
                     </nav>
                   </div>
                   <div class="hero-strip__item col-6 col-md-4">
-                    <a class="hero-strip__card hero-strip__card--all-categories" href="#service-gallery">
-                      <div class="hero-strip__artwork-slot" aria-hidden="true">
-                        <div class="hero-strip__artwork">
+                    <button type="button" class="hero-strip__card hero-strip__card--all-categories" aria-controls="product-departments" aria-expanded="false">
+                      <span class="hero-strip__artwork-slot" aria-hidden="true">
+                        <span class="hero-strip__artwork">
                           <span class="hero-strip__mask-shadow">
                             <span class="hero-strip__mask" style="mask-image: url('assets/images/hero-strip/category-mask-three-circles.png')"></span>
                           </span>
                           <img class="hero-strip__icon" src="assets/images/hero-strip/category-mustache.png" alt="" width="512" height="512">
-                        </div>
-                      </div>
-                      <h2>All Categories <span class="hero-strip__all-arrow" aria-hidden="true"><i class="fa-solid fa-chevron-down"></i></span></h2>
-                    </a>
+                        </span>
+                      </span>
+                      <span class="hero-strip__card-label">All Categories <span class="hero-strip__all-arrow" aria-hidden="true"><i class="fa-solid fa-chevron-down"></i></span></span>
+                    </button>
                   </div>
                 </div>
               </div>
@@ -632,19 +632,19 @@
                 <p class="hero-strip__group-title" id="hero-strip-equipment-tools"><span class="hero-strip__group-label">Equipment &amp; Tools</span></p>
                 <div class="row g-4 hero-strip__group-cards hero-strip__group-cards--photos">
                   <div class="hero-strip__item col-6 col-md-4">
-                    <a class="hero-strip__card" href="#product-departments">
+                    <a class="hero-strip__card" href="#industry-catalog">
                       <img class="hero-strip__artwork hero-strip__photo" src="https://img.magnific.com/premium-psd/green-handled-pruning-shears_1038980-3866.jpg" alt="" width="626" height="626" loading="lazy" decoding="async">
                       <h2>Pruners <span class="hero-strip__count" aria-label="3 products">03</span></h2>
                     </a>
                   </div>
                   <div class="hero-strip__item col-6 col-md-4">
-                    <a class="hero-strip__card" href="#product-departments">
+                    <a class="hero-strip__card" href="#industry-catalog">
                       <img class="hero-strip__artwork hero-strip__photo" src="https://img.magnific.com/premium-psd/green-handled-pruning-shears_1038980-3866.jpg" alt="" width="626" height="626" loading="lazy" decoding="async">
                       <h2>Garden Tools <span class="hero-strip__count" aria-label="2 products">02</span></h2>
                     </a>
                   </div>
                   <div class="hero-strip__item col-6 col-md-4">
-                    <a class="hero-strip__card" href="#product-departments">
+                    <a class="hero-strip__card" href="#industry-catalog">
                       <img class="hero-strip__artwork hero-strip__photo" src="https://img.magnific.com/premium-psd/green-handled-pruning-shears_1038980-3866.jpg" alt="" width="626" height="626" loading="lazy" decoding="async">
                       <h2>Trowels <span class="hero-strip__count" aria-label="1 product">01</span></h2>
                     </a>
@@ -696,12 +696,12 @@
             </div>
           </div>
         </section>
-        <section data-reference-id="26a" class="product-departments layout-section imported-barber-section" id="product-departments" aria-labelledby="product-departments-title" data-barber-import="industrial:26a" data-import-number="258">
+        <section data-reference-id="26a" class="product-departments layout-section imported-barber-section" id="product-departments" aria-labelledby="product-departments-title" data-barber-import="industrial:26a" data-import-number="258" hidden>
               <div class="container product-departments__top">
-                <a class="product-departments__up-arrow" href="#hero-strip" aria-label="Back to category carousel">
+                <button type="button" class="product-departments__up-arrow" aria-label="Close Growing Essentials" aria-controls="product-departments">
                   <span class="product-departments__up-arrow-shape" aria-hidden="true"></span>
                   <i class="fa-solid fa-chevron-up" aria-hidden="true"></i>
-                </a>
+                </button>
               </div>
               <div class="container section-container">
                 <div class="row g-4 align-items-center">
@@ -3249,7 +3249,7 @@
 <script src="assets/js/comparison-groups.js?v=primary-20261128"></script>
     <script src="assets/js/reference-control-placement.js?v=hero-strip-clearance-20261207"></script>
   <script src="assets/js/hero-zero-motion.js?v=autoplay-paused-request-20261206"></script>
-  <script src="assets/js/hero-strip-motion.js?v=hero-edge-travel-20261208"></script>
+  <script src="assets/js/hero-strip-motion.js?v=hero-category-toggle-20261208"></script>
 <script src="assets/js/stage-05.js?v=category-motion-20261130"></script>
 <script src="assets/js/section-165-carousel.js?v=horizontal-20261130"></script>
 <script src="assets/js/section-193.js?v=primary-20261128"></script><script src="assets/js/section-196.js?v=primary-20261128"></script><script src="assets/js/bootstrap-layout.js?v=primary-20261128"></script>

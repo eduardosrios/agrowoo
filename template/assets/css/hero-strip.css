@@ -167,7 +167,9 @@
   margin-block: calc(-1 * var(--hero-strip-highlight-top-padding)) calc(-1 * var(--hero-strip-highlight-bottom-padding));
   padding-block: var(--hero-strip-highlight-top-padding) var(--hero-strip-highlight-bottom-padding);
   padding-inline: var(--bs-gutter-x);
+  border: 0;
   background: var(--signal-green);
+  cursor: pointer;
 }
 
 #hero-strip .hero-strip__artwork-slot {
@@ -320,7 +322,7 @@
   filter: brightness(0) invert(1);
 }
 
-#hero-strip .hero-strip__card h2 {
+#hero-strip .hero-strip__card :is(h2, .hero-strip__card-label) {
   display: flex;
   align-items: center;
   justify-content: center;
@@ -333,7 +335,7 @@
   letter-spacing: 0;
 }
 
-#hero-strip .hero-strip__card--all-categories h2 {
+#hero-strip .hero-strip__card--all-categories .hero-strip__card-label {
   inline-size: max-content;
   column-gap: clamp(3.25px, calc(50cqi - 82.875px), 1.5rem);
   font-size: clamp(14px, calc(6.25cqi + 3px), 18px);
@@ -416,7 +418,7 @@
 }
 
 @media (max-width: 369px) {
-  #hero-strip .hero-strip__card h2 {
+  #hero-strip .hero-strip__card :is(h2, .hero-strip__card-label) {
     min-height: 72px;
   }
 }

@@ -21,6 +21,10 @@
   background: linear-gradient(to bottom, #eee, #fff);
 }
 
+#product-departments[hidden] {
+  display: none;
+}
+
 #product-departments-title {
   font-size: 52px;
   line-height: var(--hero-zero-title-line-height, 1.4);
@@ -57,10 +61,14 @@
   place-items: center;
   inline-size: 40px;
   block-size: 46px;
+  padding: 0;
+  border: 0;
+  background: transparent;
   color: var(--deep-green);
   font-size: 16px;
   line-height: 1;
   text-decoration: none;
+  cursor: pointer;
   pointer-events: auto;
 }
 
