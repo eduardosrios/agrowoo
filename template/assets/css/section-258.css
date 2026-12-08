@@ -21,6 +21,11 @@
   background: linear-gradient(to bottom, #eee, #fff);
 }
 
+#product-departments .product-departments__title-accent {
+  color: #0e7933;
+  font-weight: 700;
+}
+
 #product-departments .product-departments__top {
   position: absolute;
   inset-block-start: 1.5rem;
