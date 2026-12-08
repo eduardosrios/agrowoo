@@ -76,7 +76,7 @@
   block-size: var(--promo-price-badge-size);
   translate: -50% -50%;
   background: #fff;
-  mask: url("https://cdn-icons-png.flaticon.com/512/17879/17879655.png") center / contain no-repeat;
+  mask: url("https://cdn-icons-png.flaticon.com/512/7250/7250870.png") center / contain no-repeat;
 }
 
 .promo-bar__price {
