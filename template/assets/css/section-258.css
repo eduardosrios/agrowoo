@@ -100,6 +100,19 @@
   background: var(--deep-green);
 }
 
+@media (min-width: 992px) and (any-hover: hover) and (any-pointer: fine) {
+  #product-departments[data-import-number="258"] {
+    --product-departments-top-gap: 54px;
+    padding-block-start: var(--product-departments-top-gap);
+  }
+
+  #product-departments .product-departments__top {
+    inset-block-start: 0;
+    block-size: var(--product-departments-top-gap);
+    align-items: center;
+  }
+}
+
 @media (768px <= width < 992px) {
   #product-departments .product-departments__subtitle {
     font-size: 13px;
