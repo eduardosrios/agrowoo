@@ -75,8 +75,8 @@
 }
 
 .promo-bar__price {
-  --promo-price-dash: 4px;
-  --promo-price-gap: 3px;
+  --promo-price-dash: 10px;
+  --promo-price-gap: 6px;
   --promo-price-stops: currentColor 0 var(--promo-price-dash), transparent var(--promo-price-dash) calc(var(--promo-price-dash) + var(--promo-price-gap));
   --promo-price-inline-dashes: repeating-linear-gradient(to right, var(--promo-price-stops));
   --promo-price-block-dashes: repeating-linear-gradient(to bottom, var(--promo-price-stops));
