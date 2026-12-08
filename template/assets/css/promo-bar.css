@@ -1,10 +1,12 @@
 .promo-bar {
   --promo-arrow-size: 44px;
+  --promo-inline-padding: clamp(4px, 0.7vw, 14px);
+  position: relative;
   display: grid;
-  grid-template-columns: calc(2 * var(--promo-arrow-size)) minmax(0, 1fr) repeat(2, var(--promo-arrow-size));
+  grid-template-columns: calc(2 * var(--promo-arrow-size)) minmax(0, 1fr) calc(2 * var(--promo-arrow-size));
   align-items: center;
   min-block-size: 60px;
-  padding-inline: clamp(4px, 0.7vw, 14px);
+  padding-inline: var(--promo-inline-padding);
   background: var(--signal-green, #c8f359);
   color: var(--deep-green, #0e7933);
   font: 650 clamp(14px, 0.92vw, 17px)/1.35 Manrope, sans-serif;
@@ -94,8 +96,15 @@
   vertical-align: -0.28em;
 }
 
+.promo-bar__controls {
+  position: absolute;
+  top: 50%;
+  left: var(--promo-controls-left, calc(100% - 2 * var(--promo-arrow-size) - var(--promo-inline-padding)));
+  display: flex;
+  translate: 0 -50%;
+}
+
 .promo-bar__arrow {
-  grid-row: 1;
   width: var(--promo-arrow-size);
   height: var(--promo-arrow-size);
   padding: 0;
@@ -104,14 +113,6 @@
   color: inherit;
   font-size: 15px;
   cursor: pointer;
-}
-
-.promo-bar__arrow[data-promo-step="-1"] {
-  grid-column: 3;
-}
-
-.promo-bar__arrow[data-promo-step="1"] {
-  grid-column: 4;
 }
 
 .promo-bar__arrow:hover {
@@ -140,6 +141,10 @@
 }
 
 @media (max-width: 480px) {
+  .promo-bar__arrow {
+    width: 36px;
+  }
+
   .promo-bar__notice-icon {
     inline-size: 22px;
     block-size: 22px;

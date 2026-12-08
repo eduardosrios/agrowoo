@@ -5,10 +5,21 @@
 
   document.querySelectorAll('.promo-bar').forEach(bar => {
     const slides = bar.querySelector('.promo-bar__slides');
-    if (!slides || slides.children.length < 2) return;
+    const controls = bar.querySelector('.promo-bar__controls');
+    if (!controls || !slides || slides.children.length < 2) return;
 
     let finishSlide;
-    bar.querySelectorAll('[data-promo-step]').forEach(button => {
+    const placeControls = () => {
+      if (finishSlide) return;
+      const offer = slides.firstElementChild.firstElementChild;
+      const badge = offer.querySelector('.promo-bar__price-badge-background');
+      const right = Math.max(offer.getBoundingClientRect().right, badge?.getBoundingClientRect().right ?? 0);
+      const bounds = bar.getBoundingClientRect();
+      const left = Math.min(right - bounds.left + 8, bounds.width - controls.offsetWidth - 4);
+      bar.style.setProperty('--promo-controls-left', `${left}px`);
+    };
+
+    controls.querySelectorAll('[data-promo-step]').forEach(button => {
       button.hidden = false;
       button.addEventListener('click', () => {
         finishSlide?.();
@@ -21,6 +32,7 @@
             if (index === 0) slide.removeAttribute('aria-hidden');
             else slide.setAttribute('aria-hidden', 'true');
           });
+          placeControls();
         };
 
         if (reducedMotion.matches) {
@@ -37,11 +49,16 @@
         finishSlide = () => {
           animation.onfinish = null;
           animation.cancel();
-          showCurrentOffer();
           finishSlide = undefined;
+          showCurrentOffer();
         };
         animation.onfinish = finishSlide;
       });
     });
+
+    placeControls();
+    const observer = new ResizeObserver(placeControls);
+    observer.observe(bar);
+    Array.from(slides.children).forEach(slide => observer.observe(slide.firstElementChild));
   });
 })();
