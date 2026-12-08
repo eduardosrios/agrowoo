@@ -230,7 +230,7 @@
 
 #hero-strip .hero-strip__category-buttons > a:hover {
   border-color: #000;
-  background: #000;
+  background: var(--deep-green);
   color: #fff;
 }
 
