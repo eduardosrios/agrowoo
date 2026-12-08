@@ -55,7 +55,7 @@
 
 #product-departments .product-departments__up-arrow {
   position: relative;
-  inset-inline-start: 4px;
+  inset-inline-start: -1px;
   isolation: isolate;
   display: grid;
   place-items: center;
@@ -79,7 +79,7 @@
   inset: 0 auto 0 50%;
   inline-size: 46px;
   translate: -50% 0;
-  filter: drop-shadow(3px 3px 4px rgba(0, 0, 0, 0.09));
+  filter: drop-shadow(5px 5px 5px rgba(0, 0, 0, 0.07));
 }
 
 #product-departments .product-departments__up-arrow-shape::before {
