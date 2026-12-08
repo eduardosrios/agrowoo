@@ -88,6 +88,10 @@
   border-inline-end: 1px solid #dedede;
 }
 
+.storefront-menu__search-fields > .storefront-menu__filter:focus {
+  outline: none !important;
+}
+
 .storefront-menu__search-fields > input {
   padding-inline: var(--bs-gutter-x);
   font-size: clamp(15px, 1.1vw, 20px);
