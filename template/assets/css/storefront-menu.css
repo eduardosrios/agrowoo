@@ -94,7 +94,7 @@
 
 .storefront-menu__search-fields > input {
   padding-inline: var(--bs-gutter-x);
-  font-size: clamp(17px, calc(1.1vw + 2px), 22px);
+  font-size: 16px;
 }
 
 .storefront-menu__search-fields > input::placeholder {
@@ -535,10 +535,6 @@
   .storefront-menu__search {
     grid-column: 1 / -1;
     grid-row: 2;
-  }
-
-  .storefront-menu__search-fields > input {
-    font-size: 16px;
   }
 
   .storefront-menu__nav {
