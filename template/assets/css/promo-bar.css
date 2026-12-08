@@ -39,8 +39,16 @@
 }
 
 .promo-bar__notice-icon {
-  margin-inline-end: 6px;
+  display: inline-grid;
+  place-items: center;
+  inline-size: 32px;
+  block-size: 32px;
+  margin-inline-end: 12px;
+  border-radius: 50%;
+  background: #fff;
   font-size: 1.25em;
+  line-height: 1;
+  vertical-align: middle;
 }
 
 .promo-bar__price-badge {
@@ -138,5 +146,14 @@
 
   .promo-bar__slides li {
     padding-block: 1px;
+  }
+}
+
+@media (max-width: 480px) {
+  .promo-bar__notice-icon {
+    inline-size: 22px;
+    block-size: 22px;
+    margin-inline-end: 10px;
+    font-size: 16px;
   }
 }
