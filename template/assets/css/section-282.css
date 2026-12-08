@@ -68,7 +68,7 @@
   cursor: pointer;
 }
 :where(:scope, :scope *)#section-3[data-import-number="282"] .body-section-03-side-card[role="button"]:focus-visible {
-  outline: 2px solid #035a21;
+  outline: 2px solid #0e7933;
   outline-offset: 4px;
 }
 @media (max-width: 991.98px) {

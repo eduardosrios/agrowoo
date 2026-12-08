@@ -32,7 +32,7 @@
   position:absolute; z-index:3; top:24px; right:24px;
   display:grid; place-items:center; width:60px; height:60px;
   margin:0; padding:0; border:0; border-radius:0;
-  background:#fff; color:#035a21; cursor:pointer;
+  background:#fff; color:#0e7933; cursor:pointer;
   transition:background-color .25s ease;
 }
 #innovation-rail-190.innovation-rail-190 .is-active .innovation-rail-190__icon-circle { background:#c8f359; }
@@ -71,7 +71,7 @@
   color:#f6f7f6;
 }
 #innovation-rail-190.innovation-rail-190 .innovation-rail-190__lead-copy a { margin-top:24px; background:#c8f359; color:#111; }
-#innovation-rail-190.innovation-rail-190 .innovation-rail-190__lead-copy a i { background:#035a21; color:#fff; }
+#innovation-rail-190.innovation-rail-190 .innovation-rail-190__lead-copy a i { background:#0e7933; color:#fff; }
 #innovation-rail-190.innovation-rail-190 .innovation-rail-190__lead-copy a:hover { background:#fff; }
 #innovation-rail-190.innovation-rail-190 .innovation-rail-190__vertical {
   inset:112px 24px 24px;

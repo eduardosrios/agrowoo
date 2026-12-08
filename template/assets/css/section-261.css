@@ -1,7 +1,7 @@
 @scope ([data-barber-import^="industrial:"]) {
 /* One expanded brand and two previews, with the same column geometry as 76y. */
 :where(:scope, :scope *)#floor-operations[data-import-number="261"] {
-  --brand-surface: #035a21;
+  --brand-surface: #0e7933;
   --brand-detail: #096329;
   --brand-accent: #c8f359;
   --brand-rule: rgba(200, 243, 89, .25);

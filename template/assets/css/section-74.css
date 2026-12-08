@@ -7,12 +7,12 @@
   min-height: 210px;
   margin: 0 auto;
   overflow: hidden;
-  background: #035A21;
+  background: #0e7933;
 }
 
 .harvest-split-74 figure { margin: 0; overflow: hidden; }
-.harvest-split-74 figure:first-of-type { background: #035A21; }
-.harvest-split-74 figure:last-of-type { background: #035a21; }
+.harvest-split-74 figure:first-of-type { background: #0e7933; }
+.harvest-split-74 figure:last-of-type { background: #0e7933; }
 .harvest-split-74 img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .harvest-split-74 figure:first-of-type img { object-position: center; filter: saturate(.7) brightness(.56) hue-rotate(7deg); }
 .harvest-split-74 figure:last-of-type img { object-position: center; filter: saturate(1.55) brightness(.55) hue-rotate(315deg); }

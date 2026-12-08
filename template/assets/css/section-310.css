@@ -22,7 +22,7 @@
   padding: 0 24px;
   border: 1px solid transparent;
   border-radius: 0;
-  background: #035a21;
+  background: #0e7933;
   color: #fff;
   box-shadow: none;
   font: 700 16px/1.8 Manrope, sans-serif !important;
@@ -56,14 +56,14 @@
 }
 
 :where(:scope, :scope *)#appointment-form[data-import-number="310"] button[type="submit"]:focus-visible {
-  outline: 2px solid #035a21;
+  outline: 2px solid #0e7933;
   outline-offset: 4px;
 }
 
 @media (min-width: 992px) {
   :where(:scope, :scope *)#appointment-form[data-import-number="310"] {
     height: auto;
-    background: #035a21;
+    background: #0e7933;
   }
 
   :where(:scope, :scope *)#appointment-form[data-import-number="310"] > .container > .barbwoo-section-row {

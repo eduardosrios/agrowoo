@@ -51,7 +51,7 @@
   width:176px;
   height:176px;
   padding:24px;
-  background:#035A21;
+  background:#0e7933;
   color:#fff;
   font-weight:500;
   text-decoration:none;
@@ -73,7 +73,7 @@
 #smart-solutions-163b .smart-solutions-163b__actions:has(.smart-solutions-163b__cta:hover) .smart-solutions-163b__cta:hover,
 #smart-solutions-163b .smart-solutions-163b__actions:has(.smart-solutions-163b__cta:focus-visible):not(:has(.smart-solutions-163b__cta:hover)) .smart-solutions-163b__cta:focus-visible {
   z-index:2;
-  background:#035A21;
+  background:#0e7933;
   color:#fff;
 }
 #smart-solutions-163b .smart-solutions-163b__cards { align-items:start; }
@@ -107,7 +107,7 @@
   height:44px;
   border-radius:50%;
   background:#C8F359;
-  color:#035A21;
+  color:#0e7933;
   font-size:16px;
   line-height:1;
 }
@@ -145,7 +145,7 @@
   height:44px;
   border-radius:50px;
   background:#C8F359;
-  color:#035A21;
+  color:#0e7933;
   font-size:16px;
   line-height:1;
 }

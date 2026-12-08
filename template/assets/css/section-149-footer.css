@@ -1,7 +1,7 @@
 /* Reuse the existing support circle beneath the two circular feature layouts. */
 .farm-solutions-149__footer {
   --hero-circle-size:200px;
-  --hero-circle-dark:#035a21;
+  --hero-circle-dark:#0e7933;
   position:relative;
   z-index:3;
   display:flex;

@@ -8,11 +8,11 @@ html body main :is(#innovation-panel-81, #innovation-panel-81c, #innovation-pane
 html body main :is(#innovation-panel-81, #innovation-panel-81c, #innovation-panel-81d, #innovation-panel-81e, #innovation-panel-81f).section-repair .innovation-panel-81__card p { margin:calc(var(--repair-unit) * 45) 0 0 !important;  }
 html body main :is(#innovation-panel-81, #innovation-panel-81c, #innovation-panel-81d, #innovation-panel-81e, #innovation-panel-81f).section-repair .innovation-panel-81__card ul { margin:calc(var(--repair-unit) * 20) 0 !important; padding:0 !important; list-style:none !important; }
 html body main :is(#innovation-panel-81, #innovation-panel-81c, #innovation-panel-81d, #innovation-panel-81e, #innovation-panel-81f).section-repair .innovation-panel-81__card li { margin:calc(var(--repair-unit) * 15) 0 !important; font-weight:600; }
-html body main :is(#innovation-panel-81, #innovation-panel-81c, #innovation-panel-81d, #innovation-panel-81e, #innovation-panel-81f).section-repair .innovation-panel-81__card a { display:block !important; margin-top:calc(var(--repair-unit) * 38) !important; padding:calc(var(--repair-unit) * 21) !important; border-radius:calc(var(--repair-unit) * 999) !important; color:#ffffff !important; background:#035A21 !important; text-align:center !important; font-weight:700; text-decoration:none !important; }
+html body main :is(#innovation-panel-81, #innovation-panel-81c, #innovation-panel-81d, #innovation-panel-81e, #innovation-panel-81f).section-repair .innovation-panel-81__card a { display:block !important; margin-top:calc(var(--repair-unit) * 38) !important; padding:calc(var(--repair-unit) * 21) !important; border-radius:calc(var(--repair-unit) * 999) !important; color:#ffffff !important; background:#0e7933 !important; text-align:center !important; font-weight:700; text-decoration:none !important; }
 html body main :is(#innovation-panel-81, #innovation-panel-81c, #innovation-panel-81d, #innovation-panel-81e, #innovation-panel-81f).section-repair .innovation-panel-81__content { position:relative !important; padding-top:calc(var(--repair-unit) * 116) !important; }
 html body main :is(#innovation-panel-81, #innovation-panel-81c, #innovation-panel-81d, #innovation-panel-81e, #innovation-panel-81f).section-repair .innovation-panel-81__arrows { position:absolute !important; top:0 !important; display:flex !important; gap:calc(var(--repair-unit) * 18) !important; }
-html body main :is(#innovation-panel-81, #innovation-panel-81c, #innovation-panel-81d, #innovation-panel-81e, #innovation-panel-81f).section-repair .innovation-panel-81__arrows button { width:calc(var(--repair-unit) * 86) !important; height:calc(var(--repair-unit) * 57) !important; border:1px solid #c8f359 !important; border-radius:calc(var(--repair-unit) * 999) !important; color:#035A21 !important; background:#ffffff !important;  }
-html body main :is(#innovation-panel-81, #innovation-panel-81c, #innovation-panel-81d, #innovation-panel-81e, #innovation-panel-81f).section-repair .innovation-panel-81__arrows button:last-child { border-color:#035A21 !important; }
+html body main :is(#innovation-panel-81, #innovation-panel-81c, #innovation-panel-81d, #innovation-panel-81e, #innovation-panel-81f).section-repair .innovation-panel-81__arrows button { width:calc(var(--repair-unit) * 86) !important; height:calc(var(--repair-unit) * 57) !important; border:1px solid #c8f359 !important; border-radius:calc(var(--repair-unit) * 999) !important; color:#0e7933 !important; background:#ffffff !important;  }
+html body main :is(#innovation-panel-81, #innovation-panel-81c, #innovation-panel-81d, #innovation-panel-81e, #innovation-panel-81f).section-repair .innovation-panel-81__arrows button:last-child { border-color:#0e7933 !important; }
 html body main :is(#innovation-panel-81, #innovation-panel-81c, #innovation-panel-81d, #innovation-panel-81e, #innovation-panel-81f).section-repair .innovation-panel-81__content>h2 { margin:0 !important; font-family:'Manrope', sans-serif;font-weight:600;font-style:normal;font-variant:normal; letter-spacing:0.02em; }
 html body main :is(#innovation-panel-81, #innovation-panel-81c, #innovation-panel-81d, #innovation-panel-81e, #innovation-panel-81f).section-repair .innovation-panel-81__content>p { margin:calc(var(--repair-unit) * 28) 0 0 !important; color:#f6f7f6 !important;   }
 html body main :is(#innovation-panel-81, #innovation-panel-81c, #innovation-panel-81d, #innovation-panel-81e, #innovation-panel-81f).section-repair .innovation-panel-81__stats { display:grid !important; grid-template-columns:1fr 1fr !important; gap:calc(var(--repair-unit) * 45) !important; margin-top:calc(var(--repair-unit) * 85) !important; }
@@ -81,7 +81,7 @@ html body main :is(#innovation-panel-81, #innovation-panel-81c, #innovation-pane
   width:48px;
   height:48px;
   margin-top:20px;
-  border:1px solid #035a21;
+  border:1px solid #0e7933;
   border-radius:50%;
   background:#fff;
   color:#111;
@@ -94,8 +94,8 @@ html body main :is(#innovation-panel-81, #innovation-panel-81c, #innovation-pane
   font-size:18px;
   line-height:1;
 }
-html body main :is(#innovation-panel-81, #innovation-panel-81c, #innovation-panel-81d, #innovation-panel-81e, #innovation-panel-81f).section-repair .innovation-panel-81__stat-link:hover { background:#035a21; color:#fff; }
-html body main :is(#innovation-panel-81, #innovation-panel-81c, #innovation-panel-81d, #innovation-panel-81e, #innovation-panel-81f).section-repair .innovation-panel-81__stat-link:focus-visible { outline:2px solid #035a21; outline-offset:3px; }
+html body main :is(#innovation-panel-81, #innovation-panel-81c, #innovation-panel-81d, #innovation-panel-81e, #innovation-panel-81f).section-repair .innovation-panel-81__stat-link:hover { background:#0e7933; color:#fff; }
+html body main :is(#innovation-panel-81, #innovation-panel-81c, #innovation-panel-81d, #innovation-panel-81e, #innovation-panel-81f).section-repair .innovation-panel-81__stat-link:focus-visible { outline:2px solid #0e7933; outline-offset:3px; }
 @media(prefers-reduced-motion:reduce) {
   html body main :is(#innovation-panel-81, #innovation-panel-81c, #innovation-panel-81d, #innovation-panel-81e, #innovation-panel-81f).section-repair .innovation-panel-81__stat-link { transition:none; }
 }
@@ -155,7 +155,7 @@ html body main :is(#innovation-panel-81, #innovation-panel-81c, #innovation-pane
   min-height:64px !important;
   margin:0 !important;
   padding:12px !important;
-  border:1px solid #035A21;
+  border:1px solid #0e7933;
   border-radius:4px !important;
   background:#fff !important;
   color:#111 !important;
@@ -177,7 +177,7 @@ html body main :is(#innovation-panel-81, #innovation-panel-81c, #innovation-pane
   background:#f3f8ed !important;
 }
 html body main :is(#innovation-panel-81, #innovation-panel-81c, #innovation-panel-81d, #innovation-panel-81e, #innovation-panel-81f).section-repair.innovation-panel-81 .innovation-panel-81__card a.innovation-panel-81__action:focus-visible {
-  outline:2px solid #035A21;
+  outline:2px solid #0e7933;
   outline-offset:3px;
 }
 @media(max-width:575.98px) {
@@ -239,17 +239,17 @@ html body main :is(#innovation-panel-81, #innovation-panel-81c, #innovation-pane
   height:var(--innovation-arrow-height) !important;
   min-height:0 !important;
   padding:0 !important;
-  border:1px solid #035a21 !important;
+  border:1px solid #0e7933 !important;
   border-radius:0 !important;
   box-shadow:none !important;
   background:#fff !important;
-  color:#035a21 !important;
+  color:#0e7933 !important;
   cursor:pointer;
   transition:height .36s cubic-bezier(.22,1,.36,1),background-color .25s ease,color .25s ease;
 }
 html body main :is(#innovation-panel-81, #innovation-panel-81c, #innovation-panel-81d, #innovation-panel-81e, #innovation-panel-81f).section-repair.innovation-panel-81 .innovation-panel-81__arrows button:last-child {
   --innovation-arrow-height:150px;
-  background:#035a21 !important;
+  background:#0e7933 !important;
   color:#fff !important;
 }
 html body main :is(#innovation-panel-81, #innovation-panel-81c, #innovation-panel-81d, #innovation-panel-81e, #innovation-panel-81f).section-repair.innovation-panel-81 .innovation-panel-81__nav-arrow {
@@ -270,18 +270,18 @@ html body main :is(#innovation-panel-81, #innovation-panel-81c, #innovation-pane
 }
 html body main :is(#innovation-panel-81, #innovation-panel-81c, #innovation-panel-81d, #innovation-panel-81e, #innovation-panel-81f).section-repair.innovation-panel-81 .innovation-panel-81__arrows:has(button:first-child:is(:hover,:focus-visible)):not(:has(button:last-child:hover)) button:first-child {
   --innovation-arrow-height:150px;
-  background:#035a21 !important;
+  background:#0e7933 !important;
   color:#fff !important;
 }
 html body main :is(#innovation-panel-81, #innovation-panel-81c, #innovation-panel-81d, #innovation-panel-81e, #innovation-panel-81f).section-repair.innovation-panel-81 .innovation-panel-81__arrows:has(button:first-child:is(:hover,:focus-visible)):not(:has(button:last-child:hover)) button:last-child {
   --innovation-arrow-height:60px;
   background:#fff !important;
-  color:#035a21 !important;
+  color:#0e7933 !important;
 }
 html body main :is(#innovation-panel-81, #innovation-panel-81c, #innovation-panel-81d, #innovation-panel-81e, #innovation-panel-81f).section-repair.innovation-panel-81 .innovation-panel-81__arrows button:focus-visible {
   position:relative;
   z-index:1;
-  outline:2px solid #035a21;
+  outline:2px solid #0e7933;
   outline-offset:3px;
 }
 @media(prefers-reduced-motion:reduce) {
@@ -315,7 +315,7 @@ html body main :is(#innovation-panel-81, #innovation-panel-81c, #innovation-pane
   height: auto !important;
   min-height: max(560px, calc(var(--repair-unit) * 1270)) !important;
   padding: 258px 28px 28px !important;
-  background: #035a21;
+  background: #0e7933;
 }
 html body main :is(#innovation-panel-81, #innovation-panel-81c, #innovation-panel-81d, #innovation-panel-81e, #innovation-panel-81f).section-repair.innovation-panel-81 .innovation-panel-81__images {
   position: absolute;

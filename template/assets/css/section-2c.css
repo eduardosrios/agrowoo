@@ -20,7 +20,7 @@ html body main #eco-transition-2c .eco-transition__intro :is(p, a, span, small) 
 #eco-transition-2c .eco-mission,
 #eco-transition-2c .eco-stat { min-height: 276px; padding: 34px 42px; }
 #eco-transition-2c .eco-mission { background: transparent; color: rgb(8, 45, 23); }
-#eco-transition-2c .eco-stat { background: rgb(3, 90, 33); border: 0px; border-radius: 12px; }
+#eco-transition-2c .eco-stat { background: rgb(14, 121, 51); border: 0px; border-radius: 12px; }
 html body main #eco-transition-2c .eco-stat strong { letter-spacing: 0.02em; font-weight: 400; }
 html body main #eco-transition-2c :is(.eco-mission p, .eco-stat p) {  }
 #eco-transition-2c .eco-stat i { color: rgb(200, 243, 89); }
@@ -48,11 +48,11 @@ html body main #eco-transition-2c .eco-transition__play { display: grid !importa
 }
 
 #eco-transition-2c .eco-transition__stats { overflow: visible; }
-html body main #eco-transition-2c .eco-mission__cta { display: inline-flex; align-items: center; justify-content: center; min-height: 42px; padding: 10px 16px; border: 0px; border-radius: 6px; background: rgb(3, 90, 33); color: rgb(255, 255, 255); font-weight: 600; text-decoration: none; }
-html body main #eco-transition-2c .eco-transition__next { position: absolute; z-index: 3; top: 50%; right: -24px; display: grid; place-items: center; width: 48px; height: 48px; border: 0px; border-radius: 50%; background: rgb(255, 255, 255); color: rgb(3, 90, 33); text-decoration: none; transform: translateY(-50%); }
+html body main #eco-transition-2c .eco-mission__cta { display: inline-flex; align-items: center; justify-content: center; min-height: 42px; padding: 10px 16px; border: 0px; border-radius: 6px; background: rgb(14, 121, 51); color: rgb(255, 255, 255); font-weight: 600; text-decoration: none; }
+html body main #eco-transition-2c .eco-transition__next { position: absolute; z-index: 3; top: 50%; right: -24px; display: grid; place-items: center; width: 48px; height: 48px; border: 0px; border-radius: 50%; background: rgb(255, 255, 255); color: rgb(14, 121, 51); text-decoration: none; transform: translateY(-50%); }
 #eco-transition-2c .eco-transition__next > i { color: inherit; font-size: 20px; }
-#eco-transition-2c :is(.eco-mission__cta, .eco-transition__next):hover { background: rgb(3, 90, 33); color: rgb(255, 255, 255); }
-#eco-transition-2c :is(.eco-mission__cta, .eco-transition__next):focus-visible { outline: rgb(3, 90, 33) solid 3px; outline-offset: 4px; }
+#eco-transition-2c :is(.eco-mission__cta, .eco-transition__next):hover { background: rgb(14, 121, 51); color: rgb(255, 255, 255); }
+#eco-transition-2c :is(.eco-mission__cta, .eco-transition__next):focus-visible { outline: rgb(14, 121, 51) solid 3px; outline-offset: 4px; }
 
 #eco-transition-2c .eco-transition__stats { align-items: center; padding: 30px 40px; }
 #eco-transition-2c .eco-mission { min-height: 0px; padding: 0px 30px 0px 0px; }
@@ -149,4 +149,4 @@ html body main #eco-transition-2c .eco-stat p { line-height: 1.5; margin-top: 6p
 /* White surfaces require dark text and green icon contrast. */
 html body main #eco-transition-2c .eco-stat { background: #fff; color: #111; }
 html body main #eco-transition-2c .eco-stat :is(strong, p) { color: #111; }
-html body main #eco-transition-2c .eco-stat i { color: #035a21; }
+html body main #eco-transition-2c .eco-stat i { color: #0e7933; }

@@ -117,7 +117,7 @@
 }
 @layer agrowoo-action-buttons {
 :where(.ag-button) {
-  --ag-button-background:#035a21;
+  --ag-button-background:#0e7933;
   --ag-button-color:#fff;
   --ag-button-border:transparent;
   justify-content:center;
@@ -134,7 +134,7 @@
 :where(.ag-button--filled) { background:var(--ag-button-background); }
 :where(.ag-button--outline) {
   --ag-button-background:transparent;
-  --ag-button-color:#035a21;
+  --ag-button-color:#0e7933;
   --ag-button-border:currentColor;
   border-width:1px;
 }
@@ -142,7 +142,7 @@
 :where(.ag-button--icon-plain > .ag-button__icon) { background:transparent; }
 :where(.ag-button--icon-tile > .ag-button__icon) {
   background:var(--ag-button-icon-background,#fff);
-  color:var(--ag-button-icon-color,#035a21);
+  color:var(--ag-button-icon-color,#0e7933);
 }
 :where(.ag-button__icon) { font-size:18px; }
 :where(.ag-button__icon > i) { font-size:inherit; }

@@ -17,7 +17,7 @@
   height:60px;
   padding:0 36px 0 0;
   border:0;
-  border-bottom:1px solid #035a21;
+  border-bottom:1px solid #0e7933;
   border-radius:0;
   background:#fff;
   color:#111;
@@ -42,8 +42,8 @@
   bottom:auto;
   width:9px;
   height:9px;
-  border-right:2px solid #035a21;
-  border-bottom:2px solid #035a21;
+  border-right:2px solid #0e7933;
+  border-bottom:2px solid #0e7933;
   transform:translateY(-70%) rotate(45deg);
 }
 

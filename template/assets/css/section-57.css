@@ -4,8 +4,8 @@
 .farming-process-57__faq-peek button{position:relative;display:flex;align-items:center;width:456px;height:63px;padding:0;border:0;border-top:1px solid #f6f7f6;background:transparent;color:#111;text-align:left;font-family:inherit;font-weight:700}
 .farming-process-57__faq-peek button:nth-of-type(1){top:20px}
 .farming-process-57__faq-peek button:nth-of-type(2){top:20px;border-bottom:1px solid #f6f7f6}
-.farming-process-57__faq-peek button i{display:grid;place-items:center;width:23px;height:23px;margin-right:21px;border-radius:5px;background:#035A21;color:#ffffff;font-size:16px}
-.farming-process-57__stage{position:relative;height:1242px;overflow:hidden;background:#035A21}
+.farming-process-57__faq-peek button i{display:grid;place-items:center;width:23px;height:23px;margin-right:21px;border-radius:5px;background:#0e7933;color:#ffffff;font-size:16px}
+.farming-process-57__stage{position:relative;height:1242px;overflow:hidden;background:#0e7933}
 .farming-process-57__inner{position:relative;width:1064px;margin:0 auto;padding-top:106px;z-index:2}
 .farming-process-57 h2{margin:0;font-family:'Manrope', sans-serif;font-weight:700;letter-spacing:0.02em}
 .farming-process-57__intro{display:flex;align-items:flex-start;width:707px;margin-top:34px}

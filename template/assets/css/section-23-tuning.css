@@ -1,6 +1,6 @@
 @media (min-width:821px){
   .farm-experience{height:1368px;padding:0;background:#ffffff;overflow:hidden}
-  .farm-experience__wrap{box-sizing:border-box;width:calc(100% - 194px);max-width:1726px;height:1368px;margin:0 auto;padding:140px 163px 88px;grid-template-columns:45.1% 48.7%;gap:6.2%;background:#035A21}
+  .farm-experience__wrap{box-sizing:border-box;width:calc(100% - 194px);max-width:1726px;height:1368px;margin:0 auto;padding:140px 163px 88px;grid-template-columns:45.1% 48.7%;gap:6.2%;background:#0e7933}
   .farm-experience__left figure{height:814px;border-radius:0 0 13px 13px}
   .farm-experience__left figure>img{border-radius:0 0 13px 13px}
   .farm-experience__left figcaption{right:34px;bottom:32px;width:221px;padding:38px 20px;border-radius:14px;}

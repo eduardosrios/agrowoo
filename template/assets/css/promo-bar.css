@@ -5,7 +5,7 @@
   min-block-size: 60px;
   padding-inline: clamp(4px, 0.7vw, 14px);
   background: var(--signal-green, #c8f359);
-  color: var(--deep-green, #035a21);
+  color: var(--deep-green, #0e7933);
   font: 650 clamp(14px, 0.92vw, 17px)/1.35 Manrope, sans-serif;
 }
 

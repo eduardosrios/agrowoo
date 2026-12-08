@@ -28,7 +28,7 @@ html body main #offer-grid-123.section-repair .offer-grid-123__card img { positi
 /* White surface; dimensions and icon spacing use the shared action component. */
 html body main #offer-grid-123.section-repair.offer-grid-123 .offer-grid-123__copy > .ag-button {
   --ag-button-background:#fff;
-  --ag-button-color:#035a21;
+  --ag-button-color:#0e7933;
   align-self:stretch;
   width:100% !important;
   justify-content:space-between;

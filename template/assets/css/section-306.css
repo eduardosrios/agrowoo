@@ -26,7 +26,7 @@
 
 /* Match the source's quiet list markers without adding bright plus controls. */
 :where(:scope, :scope *)#plan-gallery[data-import-number="306"] article li > i {
-  color: #035a21 !important;
+  color: #0e7933 !important;
 }
 
 :where(:scope, :scope *)#plan-gallery[data-import-number="306"] .barbwoo-native-column:last-child article li > i {

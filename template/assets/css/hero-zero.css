@@ -337,7 +337,7 @@
 }
 
 #hero-zero .hero-zero__actions .ag-button--filled {
-  background: #035a21;
+  background: #0e7933;
   color: #fff;
 }
 
@@ -404,7 +404,7 @@
 
 #hero-zero .hero-zero__action-icon .ag-button__icon {
   background: #fff;
-  color: #035a21;
+  color: #0e7933;
   font-size: 18px;
 }
 
@@ -422,7 +422,7 @@
 }
 
 #hero-zero .hero-zero__actions:has(.ag-button--outline:is(:hover, :focus-visible)) .ag-button--outline {
-  background: #035a21;
+  background: #0e7933;
   color: #fff;
 }
 

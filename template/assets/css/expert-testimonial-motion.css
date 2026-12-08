@@ -96,7 +96,7 @@
     place-items: center;
     width: 60px;
     height: 60px;
-    background: #035a21;
+    background: #0e7933;
     color: #fff;
     transform: translate(-50%, -50%);
     transition: background-color 180ms ease, color 180ms ease;
@@ -109,7 +109,7 @@
   }
   .expert-testimonial-136[data-testimonial-index] .expert-testimonial-136__thumb:is(:hover, :focus-visible) .expert-testimonial-136__thumb-arrow {
     background: #fff;
-    color: #035a21;
+    color: #0e7933;
   }
   html body main #expert-testimonial-136b.section-repair.expert-testimonial-136[data-testimonial-index] .expert-testimonial-136__rail {
     top: calc(50% - var(--repair-unit) * 190 - 36px) !important;
@@ -135,7 +135,7 @@
     height: calc(100% + 72px);
     overflow: visible;
     pointer-events: none;
-    fill: #035a21;
+    fill: #0e7933;
     font-family: inherit;
     font-size: 16px;
     font-weight: 500;

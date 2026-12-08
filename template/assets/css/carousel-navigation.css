@@ -19,17 +19,17 @@
     height:60px !important;
     min-height:60px !important;
     padding:0 !important;
-    border:1px solid #035a21 !important;
+    border:1px solid #0e7933 !important;
     border-radius:0 !important;
     background:#fff !important;
-    color:#035a21 !important;
+    color:#0e7933 !important;
     box-shadow:none;
     cursor:pointer;
     transition:width .36s cubic-bezier(.22,1,.36,1),background-color .25s ease,color .25s ease;
   }
   :where(:scope, :scope *).ag-carousel-navigation > button:last-child {
     width:150px !important;
-    background:#035a21 !important;
+    background:#0e7933 !important;
     color:#fff !important;
   }
   :where(:scope, :scope *).ag-carousel-navigation__arrow {
@@ -48,16 +48,16 @@
   :where(:scope, :scope *).ag-carousel-navigation > button:first-child .ag-carousel-navigation__arrow {transform:scaleX(-1);}
   :where(:scope, :scope *).ag-carousel-navigation:has(button:first-child:is(:hover,:focus-visible)):not(:has(button:last-child:hover)) > button:first-child {
     width:150px !important;
-    background:#035a21 !important;
+    background:#0e7933 !important;
     color:#fff !important;
   }
   :where(:scope, :scope *).ag-carousel-navigation:has(button:first-child:is(:hover,:focus-visible)):not(:has(button:last-child:hover)) > button:last-child {
     width:60px !important;
     background:#fff !important;
-    color:#035a21 !important;
+    color:#0e7933 !important;
   }
   :where(:scope, :scope *).ag-carousel-navigation > button:disabled {cursor:default;}
-  :where(:scope, :scope *).ag-carousel-navigation > button:focus-visible {outline:2px solid #035a21;outline-offset:3px;}
+  :where(:scope, :scope *).ag-carousel-navigation > button:focus-visible {outline:2px solid #0e7933;outline-offset:3px;}
   @media(prefers-reduced-motion:reduce) {
     /* Keep the requested hover resizing; omit the secondary color transitions. */
     :where(:scope, :scope *).ag-carousel-navigation > button {transition:width .36s cubic-bezier(.22,1,.36,1) !important;}

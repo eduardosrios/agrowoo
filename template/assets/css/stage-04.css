@@ -1,4 +1,4 @@
-:root{--agrowoo-ink:#035A21;--agrowoo-green:#035A21;--agrowoo-lime:#c8f359;--agrowoo-mist:#f6f7f6;--agrowoo-white:#ffffff;--agrowoo-text-sm:16px;--agrowoo-text-md:18px;--agrowoo-text-lg:20px;--agrowoo-text-xl:24px;--agrowoo-text-xxl:28px}
+:root{--agrowoo-ink:#0e7933;--agrowoo-green:#0e7933;--agrowoo-lime:#c8f359;--agrowoo-mist:#f6f7f6;--agrowoo-white:#ffffff;--agrowoo-text-sm:16px;--agrowoo-text-md:18px;--agrowoo-text-lg:20px;--agrowoo-text-xl:24px;--agrowoo-text-xxl:28px}
 
 html body main :not(i):not(svg):not(path):not(#stage-four-never):not(:where([data-barber-import], [data-barber-import] *)),html body footer :not(i):not(svg):not(path):not(#stage-four-never):not(:where([data-barber-import], [data-barber-import] *)){font-family:'Manrope', sans-serif!important}
 html body main sup:not(#stage-four-never),html body footer sup:not(#stage-four-never){}

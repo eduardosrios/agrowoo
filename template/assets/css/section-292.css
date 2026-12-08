@@ -2,7 +2,7 @@
 /* Schedule panels cast directional shadows over their adjoining neighbors. */
 :where(:scope, :scope *)#section-208[data-import-number="292"] .body-section-208-info {
   border-radius:0;
-  box-shadow:0 4px 16px rgb(3 90 33 / 12%);
+  box-shadow:0 4px 16px rgb(14 121 51 / 12%);
 }
 :where(:scope, :scope *)#section-208[data-import-number="292"] .body-section-208-info > .row {
   isolation:isolate;

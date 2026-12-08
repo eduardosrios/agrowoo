@@ -1270,7 +1270,7 @@ querySelectorAll('#transformations, #transformations-244b').forEach(section => {
         Object.assign(flight.style, {
           position: 'fixed', left: `${from.left}px`, top: `${from.top}px`,
           width: `${from.width}px`, height: `${from.height}px`, margin: '0',
-          zIndex: '10000', pointerEvents: 'none', border: '0', background: '#035a21'
+          zIndex: '10000', pointerEvents: 'none', border: '0', background: '#0e7933'
         });
         matchFlightTypography(flight, left.querySelector('.editorial-testimonial-195__identity'));
         section.append(flight);
@@ -1313,7 +1313,7 @@ querySelectorAll('#transformations, #transformations-244b').forEach(section => {
     Object.assign(hold.style, {
       position: 'fixed', left: `${rect.left}px`, top: `${rect.top}px`,
       width: `${rect.width}px`, height: `${rect.height}px`, margin: '0',
-      zIndex: '10000', pointerEvents: 'none', border: '0', background: '#035a21'
+      zIndex: '10000', pointerEvents: 'none', border: '0', background: '#0e7933'
     });
     matchFlightTypography(hold, node);
     section.append(hold);

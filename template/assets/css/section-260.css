@@ -69,7 +69,7 @@
   height: 36px;
   place-items: center;
   border-radius: 50%;
-  background: #035a21;
+  background: #0e7933;
   color: #fff;
   font-size: 16px;
   font-weight: 900;
@@ -98,7 +98,7 @@
   width: var(--cta-circle-small-size);
   height: var(--cta-circle-small-size);
   background: var(--agro-lime, #c8f359);
-  color: var(--agro-on-lime, #035a21);
+  color: var(--agro-on-lime, #0e7933);
 }
 
 :where(:scope, :scope *)#layout-consultation[data-import-number="260"] .body-section-74__circles:has(> .body-section-74__explore:is(:hover, :focus-visible)) .body-section-74__cta i {

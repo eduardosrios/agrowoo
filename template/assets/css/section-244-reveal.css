@@ -56,12 +56,12 @@
   height:48px;
   border:2px solid #fff;
   border-radius:50% !important;
-  background:#035a21;
+  background:#0e7933;
   color:#fff;
   font-size:18px;
 }
 :where(:scope, :scope *):is(#transformations[data-import-number="244"], #transformations-244b[data-import-number="244b"]) .transformation-pair:focus-visible {
-  outline:3px solid #035a21;
+  outline:3px solid #0e7933;
   outline-offset:4px;
 }
 }
