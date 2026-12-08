@@ -4,18 +4,10 @@
   const strip = document.getElementById('hero-strip');
   const categoriesToggle = strip?.querySelector('.hero-strip__card--all-categories');
   const departments = document.getElementById('product-departments');
-  const departmentsClose = departments?.querySelector('.product-departments__up-arrow');
-
-  if (categoriesToggle && departmentsClose) {
-    function setDepartmentsOpen(open) {
-      departments.hidden = !open;
-      categoriesToggle.setAttribute('aria-expanded', String(open));
-    }
-
-    categoriesToggle.addEventListener('click', () => setDepartmentsOpen(departments.hidden));
-    departmentsClose.addEventListener('click', () => {
-      setDepartmentsOpen(false);
-      categoriesToggle.focus();
+  if (categoriesToggle && departments) {
+    categoriesToggle.addEventListener('click', () => {
+      departments.hidden = !departments.hidden;
+      categoriesToggle.setAttribute('aria-expanded', String(!departments.hidden));
     });
   }
 

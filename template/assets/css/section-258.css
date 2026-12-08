@@ -44,72 +44,9 @@
   letter-spacing: 0;
 }
 
-#product-departments .product-departments__top {
-  position: absolute;
-  inset-block-start: 1.5rem;
-  inset-inline: 0;
-  display: flex;
-  justify-content: flex-end;
-  pointer-events: none;
-}
-
-#product-departments .product-departments__up-arrow {
-  position: relative;
-  inset-inline-start: -1px;
-  isolation: isolate;
-  display: grid;
-  place-items: center;
-  inline-size: 40px;
-  block-size: 46px;
-  padding: 0;
-  border: 0;
-  background: transparent;
-  color: var(--deep-green);
-  font-size: 16px;
-  line-height: 1;
-  text-decoration: none;
-  cursor: pointer;
-  pointer-events: auto;
-  transition: color 200ms ease;
-}
-
-#product-departments .product-departments__up-arrow-shape {
-  position: absolute;
-  z-index: -1;
-  inset: 0 auto 0 50%;
-  inline-size: 46px;
-  translate: -50% 0;
-  filter: drop-shadow(5px 5px 5px rgba(0, 0, 0, 0.07));
-}
-
-#product-departments .product-departments__up-arrow-shape::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: #fff;
-  mask: url("../images/hero-strip/counter-mask-arrow.png") center / contain no-repeat;
-  transform: rotate(-90deg) scale(1.1);
-  transition: background-color 200ms ease;
-}
-
-#product-departments .product-departments__up-arrow:is(:hover, :focus-visible) {
-  color: #fff;
-}
-
-#product-departments .product-departments__up-arrow:is(:hover, :focus-visible) .product-departments__up-arrow-shape::before {
-  background: var(--deep-green);
-}
-
 @media (min-width: 992px) and (any-hover: hover) and (any-pointer: fine) {
   #product-departments[data-import-number="258"] {
-    --product-departments-top-gap: 62px;
-    padding-block-start: var(--product-departments-top-gap);
-  }
-
-  #product-departments .product-departments__top {
-    inset-block-start: 0;
-    block-size: var(--product-departments-top-gap);
-    align-items: center;
+    padding-block-start: 62px;
   }
 }
 
@@ -122,10 +59,6 @@
 @media (max-width: 767px) {
   #product-departments[data-import-number="258"] {
     padding-block: 120px var(--hero-zero-section-gap, 108px);
-  }
-
-  #product-departments .product-departments__top {
-    inset-block-start: 5.5rem;
   }
 
   #product-departments > .section-container {
