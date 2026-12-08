@@ -54,7 +54,8 @@
   const first = cards[0];
   const last = cards[cards.length - 1];
   const motion = matchMedia('(any-hover: hover) and (any-pointer: fine)');
-  const edgeInset = 110;
+  const leftEdgeInset = 115;
+  const rightEdgeInset = 85;
   let pointerX = null;
   let position = 0;
   let velocity = 0;
@@ -79,8 +80,8 @@
   function measure() {
     viewportWidth = document.documentElement.clientWidth;
     // Read the card edges at their untransformed positions.
-    maximum = Math.max(0, edgeInset - first.getBoundingClientRect().left + position);
-    minimum = Math.min(0, viewportWidth - edgeInset - last.getBoundingClientRect().right + position);
+    maximum = Math.max(0, leftEdgeInset - first.getBoundingClientRect().left + position);
+    minimum = Math.min(0, viewportWidth - rightEdgeInset - last.getBoundingClientRect().right + position);
   }
 
   function destination() {
