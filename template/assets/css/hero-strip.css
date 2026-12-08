@@ -305,11 +305,14 @@
   mask-position: center;
   mask-size: contain;
   mask-repeat: no-repeat;
+}
+
+#hero-strip :is(.hero-strip__mask, .hero-strip__photo) {
   transform: scale(1);
   transition: transform 300ms ease-in-out !important;
 }
 
-#hero-strip .hero-strip__card:is(:hover, :focus-visible) .hero-strip__mask {
+#hero-strip .hero-strip__card:is(:hover, :focus-visible) :is(.hero-strip__mask, .hero-strip__photo) {
   transform: scale(1.05);
 }
 
