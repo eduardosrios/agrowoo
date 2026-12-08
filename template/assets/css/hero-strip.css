@@ -1,5 +1,7 @@
 #hero-strip {
-  --hero-strip-mask-size: calc(92cqi - 10px);
+  --hero-strip-mask-scale: .92;
+  --hero-strip-mask-trim: 10px;
+  --hero-strip-mask-size: calc(100cqi * var(--hero-strip-mask-scale) - var(--hero-strip-mask-trim));
   --hero-strip-count-size: 46px;
   --hero-strip-control-size: clamp(45px, 3.9vw, 54px);
   --hero-strip-group-border: 12px;
@@ -21,7 +23,8 @@
 }
 
 #hero-strip .hero-strip__track {
-  --hero-strip-column: 50%;
+  --hero-strip-column: 50cqi;
+  container-type: inline-size;
   flex-wrap: nowrap;
   width: calc(100% + var(--bs-gutter-x));
   margin-inline: calc(-.5 * var(--bs-gutter-x));
@@ -39,8 +42,15 @@
   flex-direction: column;
   flex: 0 0 calc(var(--hero-strip-column) * var(--hero-strip-group-size));
   max-width: calc(var(--hero-strip-column) * var(--hero-strip-group-size));
+  margin-inline-end: var(--hero-strip-highlight-extra, 0px);
   margin-top: 0;
   padding: 0;
+}
+
+#hero-strip .hero-strip__group:has(.hero-strip__card--all-categories) {
+  /* Reserve the wider card's space before the next group, keeping the other columns the same size. */
+  --hero-strip-column-mask: calc((var(--hero-strip-column) - var(--bs-gutter-x)) * var(--hero-strip-mask-scale) - var(--hero-strip-mask-trim));
+  --hero-strip-highlight-extra: calc(var(--hero-strip-column-mask) + 2 * var(--bs-gutter-x) - var(--hero-strip-column) + var(--hero-strip-group-rule-gap));
 }
 
 #hero-strip .hero-strip__group-cards {
@@ -73,7 +83,7 @@
 }
 
 #hero-strip .hero-strip__group-title {
-  width: calc(100% - var(--hero-strip-group-rule-gap));
+  width: calc(100% - var(--hero-strip-group-rule-gap) + var(--hero-strip-highlight-extra, 0px));
   margin: 0 0 var(--hero-strip-group-gap) calc(.5 * var(--bs-gutter-x));
   border-bottom: var(--hero-strip-group-border) solid #C8F359;
   color: #333;
@@ -146,7 +156,8 @@
   --hero-strip-highlight-top-padding: calc(var(--hero-strip-group-gap) - var(--bs-gutter-y));
   /* The rotated arrow grows by 5% of its size on either side. */
   --hero-strip-highlight-bottom-padding: calc(var(--bs-gutter-y) + .05 * var(--hero-strip-count-size));
-  width: calc(100% - var(--hero-strip-group-rule-gap) + var(--bs-gutter-x));
+  width: calc(var(--hero-strip-mask-size) + 2 * var(--bs-gutter-x));
+  flex-shrink: 0;
   margin-block: calc(-1 * var(--hero-strip-highlight-top-padding)) calc(-1 * var(--hero-strip-highlight-bottom-padding));
   padding-block: var(--hero-strip-highlight-top-padding) var(--hero-strip-highlight-bottom-padding);
   padding-inline: var(--bs-gutter-x);
@@ -315,7 +326,6 @@
 
 #hero-strip .hero-strip__card--all-categories h2 {
   inline-size: max-content;
-  max-width: calc(100% + 2 * var(--bs-gutter-x) - .5rem);
   column-gap: clamp(3.25px, calc(50cqi - 82.875px), 1.5rem);
   font-size: clamp(14px, calc(6.25cqi + 3px), 18px);
   line-height: 1.15;
@@ -403,11 +413,11 @@
 }
 
 @media (min-width: 768px) {
-  #hero-strip .hero-strip__track { --hero-strip-column: 33.333333%; }
+  #hero-strip .hero-strip__track { --hero-strip-column: 33.333333cqi; }
 }
 
 @media (min-width: 992px) {
-  #hero-strip .hero-strip__track { --hero-strip-column: 20%; }
+  #hero-strip .hero-strip__track { --hero-strip-column: 20cqi; }
 }
 
 @media (any-hover: hover) and (any-pointer: fine) {
