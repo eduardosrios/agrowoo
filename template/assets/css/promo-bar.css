@@ -1,9 +1,15 @@
 .promo-bar {
   --promo-arrow-size: 44px;
+  --promo-arrow-width: var(--promo-arrow-size);
+  --promo-marker-size: 8px;
+  --promo-marker-gap: 2px;
+  --promo-markers-width: calc(3 * var(--promo-marker-size) + 2 * var(--promo-marker-gap));
+  --promo-controls-width: calc(2 * var(--promo-arrow-width) + var(--promo-markers-width));
+  --promo-controls-space: calc(2 * var(--promo-arrow-size) + var(--promo-markers-width));
   --promo-inline-padding: clamp(4px, 0.7vw, 14px);
   position: relative;
   display: grid;
-  grid-template-columns: calc(2 * var(--promo-arrow-size)) minmax(0, 1fr) calc(2 * var(--promo-arrow-size));
+  grid-template-columns: var(--promo-controls-space) minmax(0, 1fr) var(--promo-controls-space);
   align-items: center;
   min-block-size: 60px;
   padding-inline: var(--promo-inline-padding);
@@ -96,16 +102,33 @@
   vertical-align: -0.28em;
 }
 
-.promo-bar__controls {
+.promo-bar__controls:not([hidden]) {
   position: absolute;
   top: 50%;
-  left: var(--promo-controls-left, calc(100% - 2 * var(--promo-arrow-size) - var(--promo-inline-padding)));
+  left: var(--promo-controls-left, calc(100% - var(--promo-controls-width) - var(--promo-inline-padding)));
   display: flex;
+  align-items: center;
   translate: 0 -50%;
 }
 
+.promo-bar__markers {
+  display: flex;
+  gap: var(--promo-marker-gap);
+}
+
+.promo-bar__marker {
+  width: var(--promo-marker-size);
+  height: var(--promo-marker-size);
+  background: currentColor;
+  scale: 0.5;
+}
+
+.promo-bar__marker[data-current] {
+  scale: 1;
+}
+
 .promo-bar__arrow {
-  width: var(--promo-arrow-size);
+  width: var(--promo-arrow-width);
   height: var(--promo-arrow-size);
   padding: 0;
   border: 0;
@@ -126,6 +149,7 @@
 
 @media (max-width: 760px) {
   .promo-bar {
+    --promo-arrow-width: 36px;
     font-size: clamp(11px, 2.8vw, 14px);
     line-height: 1.2;
   }
@@ -141,8 +165,10 @@
 }
 
 @media (max-width: 480px) {
-  .promo-bar__arrow {
-    width: 36px;
+  .promo-bar {
+    --promo-arrow-width: 24px;
+    --promo-marker-size: 6px;
+    --promo-controls-space: calc(2 * var(--promo-arrow-size));
   }
 
   .promo-bar__notice-icon {

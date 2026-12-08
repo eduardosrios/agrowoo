@@ -294,8 +294,8 @@
     <link rel="stylesheet" href="assets/css/palette-accents.css?v=native-sections-20261207">
     <link rel="stylesheet" href="assets/css/storefront-menu.css?v=storefront-text-size-20261208">
     <script src="assets/js/storefront-menu.js?v=storefront-filter-departments-20261207" defer></script>
-    <link rel="stylesheet" href="assets/css/promo-bar.css?v=promo-adjacent-controls-20261208">
-    <script src="assets/js/promo-bar.js?v=promo-adjacent-controls-20261208" defer></script>
+    <link rel="stylesheet" href="assets/css/promo-bar.css?v=promo-slide-markers-20261208">
+    <script src="assets/js/promo-bar.js?v=promo-slide-markers-20261208" defer></script>
 </head>
   <body>
     <aside class="promo-bar" aria-label="Store promotions">
@@ -319,11 +319,16 @@
         </ul>
       </div>
 
-      <div class="promo-bar__controls">
-        <button class="promo-bar__arrow" type="button" data-promo-step="-1" aria-label="Previous offer" hidden>
+      <div class="promo-bar__controls" hidden>
+        <button class="promo-bar__arrow" type="button" data-promo-step="-1" aria-label="Previous offer">
           <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
         </button>
-        <button class="promo-bar__arrow" type="button" data-promo-step="1" aria-label="Next offer" hidden>
+        <div class="promo-bar__markers" aria-hidden="true">
+          <span class="promo-bar__marker" data-current></span>
+          <span class="promo-bar__marker"></span>
+          <span class="promo-bar__marker"></span>
+        </div>
+        <button class="promo-bar__arrow" type="button" data-promo-step="1" aria-label="Next offer">
           <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
         </button>
       </div>

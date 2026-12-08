@@ -8,6 +8,9 @@
     const controls = bar.querySelector('.promo-bar__controls');
     if (!controls || !slides || slides.children.length < 2) return;
 
+    const offers = Array.from(slides.children);
+    const markers = controls.querySelectorAll('.promo-bar__marker');
+    controls.hidden = false;
     let finishSlide;
     const placeControls = () => {
       if (finishSlide) return;
@@ -20,7 +23,6 @@
     };
 
     controls.querySelectorAll('[data-promo-step]').forEach(button => {
-      button.hidden = false;
       button.addEventListener('click', () => {
         finishSlide?.();
         const forward = button.dataset.promoStep === '1';
@@ -31,6 +33,9 @@
           Array.from(slides.children).forEach((slide, index) => {
             if (index === 0) slide.removeAttribute('aria-hidden');
             else slide.setAttribute('aria-hidden', 'true');
+          });
+          markers.forEach((marker, index) => {
+            marker.toggleAttribute('data-current', offers[index] === slides.firstElementChild);
           });
           placeControls();
         };
@@ -59,6 +64,6 @@
     placeControls();
     const observer = new ResizeObserver(placeControls);
     observer.observe(bar);
-    Array.from(slides.children).forEach(slide => observer.observe(slide.firstElementChild));
+    offers.forEach(slide => observer.observe(slide.firstElementChild));
   });
 })();
