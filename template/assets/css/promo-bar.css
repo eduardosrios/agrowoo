@@ -1,6 +1,7 @@
 .promo-bar {
+  --promo-arrow-size: 44px;
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 44px 44px;
+  grid-template-columns: calc(2 * var(--promo-arrow-size)) minmax(0, 1fr) repeat(2, var(--promo-arrow-size));
   align-items: center;
   min-block-size: 60px;
   padding-inline: clamp(4px, 0.7vw, 14px);
@@ -10,21 +11,8 @@
 }
 
 .promo-bar__viewport {
-  position: relative;
-  grid-area: 1 / 1;
+  grid-area: 1 / 2;
   overflow: hidden;
-}
-
-.promo-bar__viewport::after {
-  position: absolute;
-  inset: 0;
-  margin: auto;
-  inline-size: 2px;
-  block-size: 32px;
-  border-inline-start: 2px dashed currentColor;
-  opacity: 0.3;
-  pointer-events: none;
-  content: "";
 }
 
 .promo-bar__slides {
@@ -37,7 +25,7 @@
 
 .promo-bar__slides li {
   display: grid;
-  flex: 0 0 50%;
+  flex: 0 0 100%;
   box-sizing: border-box;
   min-inline-size: 0;
   place-items: center;
@@ -64,8 +52,8 @@
 
 .promo-bar__arrow {
   grid-row: 1;
-  width: 44px;
-  height: 44px;
+  width: var(--promo-arrow-size);
+  height: var(--promo-arrow-size);
   padding: 0;
   border: 0;
   background: transparent;
@@ -75,11 +63,11 @@
 }
 
 .promo-bar__arrow[data-promo-step="-1"] {
-  grid-column: 2;
+  grid-column: 3;
 }
 
 .promo-bar__arrow[data-promo-step="1"] {
-  grid-column: 3;
+  grid-column: 4;
 }
 
 .promo-bar__arrow:hover {

@@ -5,7 +5,7 @@
 
   document.querySelectorAll('.promo-bar').forEach(bar => {
     const slides = bar.querySelector('.promo-bar__slides');
-    if (!slides || slides.children.length < 3) return;
+    if (!slides || slides.children.length < 2) return;
 
     let finishSlide;
     bar.querySelectorAll('[data-promo-step]').forEach(button => {
@@ -15,20 +15,20 @@
         const forward = button.dataset.promoStep === '1';
         if (!forward) slides.prepend(slides.lastElementChild);
 
-        const showCurrentPair = () => {
+        const showCurrentOffer = () => {
           if (forward) slides.append(slides.firstElementChild);
           Array.from(slides.children).forEach((slide, index) => {
-            if (index < 2) slide.removeAttribute('aria-hidden');
+            if (index === 0) slide.removeAttribute('aria-hidden');
             else slide.setAttribute('aria-hidden', 'true');
           });
         };
 
         if (reducedMotion.matches) {
-          showCurrentPair();
+          showCurrentOffer();
           return;
         }
 
-        const positions = ['translateX(0)', 'translateX(-50%)'];
+        const positions = ['translateX(0)', 'translateX(-100%)'];
         const animation = slides.animate({ transform: forward ? positions : positions.reverse() }, {
           duration: 240,
           easing: 'ease-out',
@@ -37,7 +37,7 @@
         finishSlide = () => {
           animation.onfinish = null;
           animation.cancel();
-          showCurrentPair();
+          showCurrentOffer();
           finishSlide = undefined;
         };
         animation.onfinish = finishSlide;
