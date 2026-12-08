@@ -5,7 +5,7 @@
   min-block-size: 60px;
   background: var(--signal-green, #c8f359);
   color: var(--deep-green, #0e7933);
-  font: 650 clamp(14px, 0.92vw, 17px)/1.35 Manrope, sans-serif;
+  font: 500 15px/1.35 Manrope, sans-serif;
 }
 
 .promo-bar__viewport {
@@ -59,13 +59,13 @@
   --promo-price-badge-size: 106px;
   position: relative;
   display: inline-grid;
+  flex: none;
   margin-inline-start: 24px;
   place-items: center;
   vertical-align: middle;
 }
 
 .promo-bar__notice-line > .promo-bar__price-badge {
-  flex: none;
   margin-inline-end: 24px;
 }
 
@@ -105,7 +105,6 @@
 
 @media (max-width: 760px) {
   .promo-bar {
-    font-size: clamp(11px, 2.8vw, 14px);
     line-height: 1.2;
   }
 
@@ -127,9 +126,14 @@
   }
 }
 
-@media (max-width: 360px) {
+@media (max-width: 420px) {
   .promo-bar__notice > div:has(> .promo-bar__price-badge:last-child) {
-    position: relative;
-    inset-inline-start: -12px;
+    display: flex;
+    align-items: center;
+    padding-inline-end: 24px;
+  }
+
+  .promo-bar__notice-icon {
+    flex: none;
   }
 }
