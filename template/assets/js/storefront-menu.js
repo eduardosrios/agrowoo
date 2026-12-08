@@ -17,12 +17,15 @@
   const results = search.querySelector('.storefront-menu__results');
   const message = results.querySelector('[role="status"]');
   const list = results.querySelector('ul');
-  const categories = [...header.querySelectorAll('.storefront-menu__categories a[data-category]')];
-  const categoryLinks = new Map(categories.map(link => [link.dataset.category, link]));
+  const categories = [...filters.querySelectorAll('input[name="category"]')].map(input => {
+    const name = input.labels[0].textContent.trim();
+    return { id: input.value, href: input.dataset.target, name, searchText: `${name} ${input.dataset.search ?? ''}` };
+  });
+  const categoryById = new Map(categories.map(category => [category.id, category]));
   const products = [...document.querySelectorAll('[data-storefront-category]')].map(card => {
     const price = card.querySelector('.bestsellers-card-price data');
     return {
-      category: card.dataset.storefrontCategory,
+      categories: card.dataset.storefrontCategory.trim().split(/\s+/),
       name: card.querySelector('h3').textContent.trim(),
       href: `#${card.id}`,
       price: Number(price.value),
@@ -77,13 +80,13 @@
     const usePricing = low > Number(minPrice.min) || high < Number(maxPrice.max);
     const matchesCategory = category => !selected.length || selected.includes(category);
     const matchesTerms = text => terms.every(term => text.toLowerCase().includes(term));
-    const categoryText = link => link ? `${link.textContent} ${link.dataset.search}` : '';
     const matches = usePricing
-      ? products.filter(product => matchesCategory(product.category) && product.price >= low && product.price <= high &&
-        matchesTerms(`${product.name} ${categoryText(categoryLinks.get(product.category))}`))
+      ? products.filter(product => product.price >= low && product.price <= high &&
+        product.categories.some(category => matchesCategory(category) &&
+          matchesTerms(`${product.name} ${categoryById.get(category)?.searchText ?? ''}`)))
         .map(product => ({ href: product.href, text: `${product.name} – ${product.priceLabel}` }))
-      : categories.filter(link => matchesCategory(link.dataset.category) && matchesTerms(categoryText(link)))
-        .map(link => ({ href: link.hash, text: link.textContent }));
+      : categories.filter(category => matchesCategory(category.id) && matchesTerms(category.searchText))
+        .map(category => ({ href: category.href, text: category.name }));
 
     disclosures.forEach(disclosure => { disclosure.open = false; });
     setFiltersOpen(false);
