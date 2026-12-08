@@ -1,3 +1,13 @@
+#hero-zero > #hero-strip:has(+ #product-departments[data-import-number="258"]) {
+  /* Leave 1.5rem below the highlighted card after its bottom padding overhang. */
+  padding-block-end: calc(3rem + .05 * var(--hero-strip-count-size));
+  margin-bottom: 0;
+}
+
+#hero-zero > #hero-strip:has(+ #product-departments[data-import-number="258"]) > .reference-controls {
+  bottom: 0 !important;
+}
+
 #hero-zero > #product-departments {
   width: auto;
   max-width: none;
