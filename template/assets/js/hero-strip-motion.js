@@ -26,17 +26,23 @@
       }
       departments.inert = !open;
 
-      if (reducedMotion.matches || typeof departments.animate !== 'function') {
+      if (typeof departments.animate !== 'function') {
         departments.hidden = !open;
         return;
       }
 
       departments.hidden = false;
+      const fadeOnly = reducedMotion.matches;
       const to = open ? departmentsFrame() : collapsed;
-      const animation = departments.animate([
+      const frames = fadeOnly ? [{ opacity: from.opacity }, { opacity: to.opacity }] : [
         { ...from, clipPath: 'inset(0)' },
         { ...to, clipPath: 'inset(0)' }
-      ], { duration: 360, easing: 'ease-in-out', fill: 'both' });
+      ];
+      const animation = departments.animate(frames, {
+        duration: fadeOnly ? 220 : 620,
+        easing: fadeOnly ? 'linear' : 'ease-in-out',
+        fill: 'both'
+      });
 
       departmentsAnimation = animation;
       animation.onfinish = () => {
