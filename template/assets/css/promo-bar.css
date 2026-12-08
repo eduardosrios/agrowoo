@@ -48,7 +48,6 @@
   --promo-price-badge-size: 100px;
   position: relative;
   display: inline-grid;
-  inline-size: var(--promo-price-badge-size);
   margin-left: 8px;
   place-items: center;
   vertical-align: middle;
