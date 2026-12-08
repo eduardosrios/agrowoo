@@ -54,7 +54,7 @@
   margin-inline-end: 12px;
   border-radius: 50%;
   background: #fff;
-  font-size: 1.25em;
+  font-size: 18px;
   line-height: 1;
   vertical-align: middle;
 }
@@ -175,6 +175,5 @@
     inline-size: 22px;
     block-size: 22px;
     margin-inline-end: 10px;
-    font-size: 16px;
   }
 }
