@@ -44,6 +44,32 @@
   letter-spacing: 0;
 }
 
+#product-departments .product-departments__card {
+  --product-departments-card-border-width: 10px;
+  border-top-width: var(--product-departments-card-border-width);
+}
+
+#product-departments .product-departments__card::before {
+  content: "";
+  position: absolute;
+  top: calc(-1 * var(--product-departments-card-border-width));
+  left: 0;
+  width: 0;
+  height: var(--product-departments-card-border-width);
+  background: var(--deep-green);
+  pointer-events: none;
+}
+
+#product-departments .product-departments__card:is(:hover, :focus-visible, :has(:focus-visible))::before {
+  width: 100%;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  #product-departments .product-departments__card::before {
+    transition: width 300ms ease-in-out;
+  }
+}
+
 @media (min-width: 992px) and (any-hover: hover) and (any-pointer: fine) {
   #product-departments[data-import-number="258"] {
     padding-block-start: 62px;
