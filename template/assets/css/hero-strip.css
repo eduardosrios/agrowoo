@@ -201,6 +201,7 @@
   align-items: stretch;
   gap: 0;
   margin-inline: var(--hero-strip-category-inset) calc(var(--hero-strip-category-inset) + var(--hero-strip-adjacent-inset));
+  border-left: 10px solid #C8F359;
 }
 
 /* The diamond has 16 transparent pixels on each side of its 512px mask. */
@@ -220,6 +221,7 @@
   justify-content: flex-start;
   column-gap: var(--hero-strip-category-button-gap);
   border-color: #ccc;
+  border-left: 1px solid transparent;
   color: #000;
   text-align: start;
 }
