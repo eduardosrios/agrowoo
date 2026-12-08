@@ -6,8 +6,8 @@
   if (categoriesToggle) {
     const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
     const collapsed = { height: '0px', paddingBlockStart: '0px', paddingBlockEnd: '0px', opacity: 0 };
+    const scrollMotion = window.jQuery?.({ position: 0 });
     let sectionAnimation = null;
-    let scrollFrame = 0;
 
     function sectionFrame(section) {
       const { height, paddingBlockStart, paddingBlockEnd, opacity } = getComputedStyle(section);
@@ -25,26 +25,25 @@
         start + section.getBoundingClientRect().top - inset,
         scrollHeight - clientHeight
       ));
-      if (reducedMotion.matches) {
-        window.scrollTo({ top: target, behavior: 'instant' });
+      if (target === start) return;
+      if (!scrollMotion) {
+        window.scrollTo({ top: target, behavior: 'smooth' });
         return;
       }
-      if (target === start) return;
 
-      const started = performance.now();
-      const duration = 560;
-      function scrollStep(now) {
-        const progress = Math.min(1, (now - started) / duration);
-        const eased = 1 - (1 - progress) ** 3;
-        window.scrollTo({ top: start + (target - start) * eased, behavior: 'instant' });
-        scrollFrame = progress < 1 ? requestAnimationFrame(scrollStep) : 0;
-      }
-      scrollFrame = requestAnimationFrame(scrollStep);
+      scrollMotion[0].position = start;
+      scrollMotion.animate({ position: target }, {
+        duration: 560,
+        easing: 'swing',
+        step(position) {
+          // jQuery supplies each position independently of the page's native smooth scrolling.
+          window.scrollTo({ top: position, behavior: 'instant' });
+        }
+      });
     }
 
     function stopSectionScroll() {
-      cancelAnimationFrame(scrollFrame);
-      scrollFrame = 0;
+      scrollMotion?.stop(true);
     }
 
     for (const type of ['wheel', 'pointerdown', 'keydown']) {
