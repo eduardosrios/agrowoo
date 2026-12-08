@@ -4,6 +4,10 @@
   margin-inline: calc(-1 * var(--hero-zero-outer-gutter));
 }
 
+#product-departments[data-import-number="258"] {
+  background: linear-gradient(to bottom, #eee, #fff);
+}
+
 @scope ([data-barber-import^="industrial:"]) {
     @media (max-width: 575.98px) {
   :where(:scope, :scope *)#product-departments[data-import-number="258"] .product-departments__image {
