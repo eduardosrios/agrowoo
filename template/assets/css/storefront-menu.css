@@ -360,6 +360,10 @@
   font-weight: 650;
 }
 
+.storefront-menu__filter-section:first-child legend {
+  margin-block-end: calc(var(--bs-gutter-y) / 2);
+}
+
 .storefront-menu__price-range {
   --storefront-price-thumb: 16px;
   position: relative;
@@ -448,7 +452,7 @@
 
 .storefront-menu__filter-columns {
   columns: 3 10rem;
-  column-gap: var(--bs-gutter-x);
+  column-gap: calc(2 * var(--bs-gutter-x) + 1px);
   column-rule: 1px solid #dfe6df;
 }
 
@@ -462,7 +466,7 @@
 }
 
 .storefront-menu__filter-columns label + label {
-  margin-block-start: 12px;
+  margin-block-start: 16px;
 }
 
 .storefront-menu__filter-columns input {
