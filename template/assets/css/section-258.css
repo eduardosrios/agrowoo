@@ -102,7 +102,7 @@
 
 @media (min-width: 992px) and (any-hover: hover) and (any-pointer: fine) {
   #product-departments[data-import-number="258"] {
-    --product-departments-top-gap: 54px;
+    --product-departments-top-gap: 62px;
     padding-block-start: var(--product-departments-top-gap);
   }
 
