@@ -16,6 +16,7 @@
 
 #product-departments[data-import-number="258"] {
   position: relative;
+  padding-block: 96px;
   border-block: 10px solid #C8F359;
   background: linear-gradient(to bottom, #eee, #fff);
 }
@@ -55,12 +56,20 @@
 }
 
 @media (max-width: 767px) {
+  #product-departments[data-import-number="258"] {
+    padding-block: 120px 108px;
+  }
+
   #product-departments .product-departments__top {
     inset-block-start: 5.5rem;
   }
 
   #product-departments > .section-container {
     padding-block-start: 1.5rem;
+  }
+
+  #product-departments > .section-container > .row {
+    --bs-gutter-y: .75rem;
   }
 }
 
