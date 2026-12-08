@@ -23,6 +23,7 @@
 
 #product-departments-title {
   font-size: 52px;
+  line-height: var(--hero-zero-title-line-height, 1.4);
 }
 
 #product-departments .product-departments__title-accent {

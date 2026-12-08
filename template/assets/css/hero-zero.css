@@ -4,6 +4,7 @@
   --hero-zero-green: #0aab1c;
   --hero-zero-outer-gutter: 10px;
   --hero-zero-section-gap: 96px;
+  --hero-zero-title-line-height: 1.4;
   padding-inline: var(--hero-zero-outer-gutter);
   background: var(--hero-zero-paper);
   color: var(--hero-zero-ink);
@@ -224,6 +225,10 @@
   font: inherit;
   letter-spacing: inherit;
   white-space: nowrap;
+}
+
+#hero-zero #hero-zero-title {
+  line-height: var(--hero-zero-title-line-height);
 }
 
 @media (min-width: 768px) {
