@@ -54,7 +54,7 @@
   --promo-price-badge-size: 100px;
   position: relative;
   display: inline-grid;
-  margin-left: 8px;
+  margin-inline-start: 24px;
   place-items: center;
   vertical-align: middle;
 }
@@ -114,5 +114,12 @@
     inline-size: 22px;
     block-size: 22px;
     margin-inline-end: 10px;
+  }
+}
+
+@media (max-width: 360px) {
+  .promo-bar__notice > div:has(> .promo-bar__price-badge) {
+    position: relative;
+    inset-inline-start: -12px;
   }
 }
