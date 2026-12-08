@@ -117,6 +117,10 @@
   cursor: pointer;
 }
 
+.promo-bar__arrow i {
+  transition: opacity 200ms ease;
+}
+
 .promo-bar__arrow[data-promo-step="-1"] i {
   translate: 2px 0;
 }
@@ -125,8 +129,8 @@
   translate: -2px 0;
 }
 
-.promo-bar__arrow:hover {
-  background: rgb(0 0 0 / 6%);
+.promo-bar__arrow:hover i {
+  opacity: 0.7;
 }
 
 .promo-bar :focus-visible {
