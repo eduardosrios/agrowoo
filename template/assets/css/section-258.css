@@ -64,9 +64,16 @@
   z-index: -1;
   inset: 0 auto 0 50%;
   inline-size: 46px;
-  background: var(--signal-green, #c8f359);
-  mask: url("../images/hero-strip/counter-mask-arrow.png") center / contain no-repeat;
   translate: -50% 0;
+  filter: drop-shadow(5px 5px 5px rgba(0, 0, 0, 0.12));
+}
+
+#product-departments .product-departments__up-arrow-shape::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: #fff;
+  mask: url("../images/hero-strip/counter-mask-arrow.png") center / contain no-repeat;
   transform: rotate(-90deg) scale(1.1);
 }
 
