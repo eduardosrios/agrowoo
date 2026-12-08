@@ -2,6 +2,7 @@
   'use strict';
 
   const rotationInterval = 4000;
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
   document.querySelectorAll('.promo-bar').forEach(bar => {
     const offers = Array.from(bar.querySelectorAll('.promo-bar__slides > li'));
@@ -30,6 +31,15 @@
       }
     }
 
+    function spinBadge(offer, from, to, duration, easing) {
+      if (reducedMotion.matches) return;
+
+      return offer.querySelector('.promo-bar__price-badge-background')?.animate(
+        { rotate: [from, to] },
+        { duration, easing }
+      );
+    }
+
     function advance() {
       if (!canRotate()) return;
       timer = window.setTimeout(advance, rotationInterval);
@@ -49,21 +59,32 @@
         opacity: [0, 1],
         transform: [`translateX(${distance}px)`, 'translateX(0)']
       }, options);
+      const exitSpin = spinBadge(outgoing, '0deg', '-360deg', options.duration, 'ease-in');
+      const enterSpin = spinBadge(incoming, '360deg', '0deg', 1000, 'ease-out');
 
-      cancelTransition = () => {
+      function finishSlideMotion() {
         enter.onfinish = null;
         exit.cancel();
         enter.cancel();
         cancelTransition = undefined;
+      }
+
+      cancelTransition = () => {
+        finishSlideMotion();
+        exitSpin?.cancel();
+        enterSpin?.cancel();
       };
 
       enter.onfinish = () => {
-        if (canRotate()) {
-          outgoing.setAttribute('aria-hidden', 'true');
-          incoming.removeAttribute('aria-hidden');
-          current = next;
+        if (!canRotate()) {
+          cancelTransition();
+          return;
         }
-        cancelTransition();
+
+        outgoing.setAttribute('aria-hidden', 'true');
+        incoming.removeAttribute('aria-hidden');
+        current = next;
+        finishSlideMotion();
       };
     }
 
