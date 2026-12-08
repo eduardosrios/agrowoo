@@ -2,7 +2,6 @@
   'use strict';
 
   const rotationInterval = 4000;
-  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
   document.querySelectorAll('.promo-bar').forEach(bar => {
     const offers = Array.from(bar.querySelectorAll('.promo-bar__slides > li'));
@@ -32,9 +31,7 @@
     }
 
     function spinBadge(offer, from, to, duration, easing) {
-      if (reducedMotion.matches) return;
-
-      return offer.querySelector('.promo-bar__price-badge-background')?.animate(
+      return offer.querySelector('.promo-bar__price-badge')?.animate(
         { rotate: [from, to] },
         { duration, easing }
       );
@@ -59,7 +56,7 @@
         opacity: [0, 1],
         transform: [`translateX(${distance}px)`, 'translateX(0)']
       }, options);
-      const exitSpin = spinBadge(outgoing, '0deg', '-360deg', options.duration, 'ease-in');
+      const exitSpin = spinBadge(outgoing, '0deg', '-360deg', options.duration, 'linear');
       const enterSpin = spinBadge(incoming, '360deg', '0deg', 1000, 'ease-out');
 
       function finishSlideMotion() {
