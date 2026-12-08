@@ -58,16 +58,12 @@
   height: var(--product-departments-card-border-width);
   background: var(--deep-green);
   pointer-events: none;
+  /* Override the imported transition-duration reset for this accent. */
+  transition: width 300ms ease-in-out !important;
 }
 
 #product-departments .product-departments__card:is(:hover, :focus-visible, :has(:focus-visible))::before {
   width: 100%;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  #product-departments .product-departments__card::before {
-    transition: width 300ms ease-in-out;
-  }
 }
 
 @media (min-width: 992px) and (any-hover: hover) and (any-pointer: fine) {
