@@ -20,10 +20,9 @@
   inset: 0;
   margin: auto;
   inline-size: 2px;
-  block-size: clamp(16px, 5vw, 68px);
-  background: currentColor;
+  block-size: 32px;
+  border-inline-start: 2px dashed currentColor;
   opacity: 0.3;
-  transform: rotate(45deg);
   pointer-events: none;
   content: "";
 }
