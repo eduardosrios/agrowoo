@@ -9,7 +9,6 @@
     if (!controls || !slides || slides.children.length < 2) return;
 
     const offers = Array.from(slides.children);
-    const markers = controls.querySelectorAll('.promo-bar__marker');
     controls.hidden = false;
     let finishSlide;
     const placeControls = () => {
@@ -33,9 +32,6 @@
           Array.from(slides.children).forEach((slide, index) => {
             if (index === 0) slide.removeAttribute('aria-hidden');
             else slide.setAttribute('aria-hidden', 'true');
-          });
-          markers.forEach((marker, index) => {
-            marker.toggleAttribute('data-current', offers[index] === slides.firstElementChild);
           });
           placeControls();
         };
