@@ -5,9 +5,46 @@
   const categoriesToggle = strip?.querySelector('.hero-strip__card--all-categories');
   const departments = document.getElementById('product-departments');
   if (categoriesToggle && departments) {
+    const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+    const collapsed = { height: '0px', paddingBlockStart: '0px', paddingBlockEnd: '0px', opacity: 0 };
+    let departmentsAnimation = null;
+
+    function departmentsFrame() {
+      const { height, paddingBlockStart, paddingBlockEnd, opacity } = getComputedStyle(departments);
+      return { height, paddingBlockStart, paddingBlockEnd, opacity };
+    }
+
     categoriesToggle.addEventListener('click', () => {
-      departments.hidden = !departments.hidden;
-      categoriesToggle.setAttribute('aria-expanded', String(!departments.hidden));
+      const open = categoriesToggle.getAttribute('aria-expanded') !== 'true';
+      const from = departments.hidden ? collapsed : departmentsFrame();
+      departmentsAnimation?.cancel();
+      departmentsAnimation = null;
+
+      categoriesToggle.setAttribute('aria-expanded', String(open));
+      if (!open && departments.contains(document.activeElement)) {
+        categoriesToggle.focus({ preventScroll: true });
+      }
+      departments.inert = !open;
+
+      if (reducedMotion.matches || typeof departments.animate !== 'function') {
+        departments.hidden = !open;
+        return;
+      }
+
+      departments.hidden = false;
+      const to = open ? departmentsFrame() : collapsed;
+      const animation = departments.animate([
+        { ...from, clipPath: 'inset(0)' },
+        { ...to, clipPath: 'inset(0)' }
+      ], { duration: 360, easing: 'ease-in-out', fill: 'both' });
+
+      departmentsAnimation = animation;
+      animation.onfinish = () => {
+        if (departmentsAnimation !== animation) return;
+        departments.hidden = !open;
+        animation.cancel();
+        departmentsAnimation = null;
+      };
     });
   }
 
