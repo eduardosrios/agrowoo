@@ -55,7 +55,7 @@
   const last = cards[cards.length - 1];
   const motion = matchMedia('(any-hover: hover) and (any-pointer: fine)');
   const leftEdgeInset = 115;
-  const rightEdgeInset = 85;
+  const rightEdgeInset = 87;
   let pointerX = null;
   let position = 0;
   let velocity = 0;
