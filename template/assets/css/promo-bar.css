@@ -7,7 +7,7 @@
   padding-inline: clamp(4px, 0.7vw, 14px);
   background: var(--signal-green, #c8f359);
   color: var(--deep-green, #0e7933);
-  font: 650 clamp(14px, 0.92vw, 17px)/1.35 Manrope, sans-serif;
+  font: 650 clamp(16px, calc(0.92vw + 2px), 19px)/1.35 Manrope, sans-serif;
 }
 
 .promo-bar__viewport {
@@ -36,7 +36,6 @@
 
 .promo-bar__notice {
   isolation: isolate;
-  text-transform: uppercase;
 }
 
 .promo-bar__notice-icon {
@@ -118,7 +117,7 @@
 
 @media (max-width: 760px) {
   .promo-bar {
-    font-size: clamp(11px, 2.8vw, 14px);
+    font-size: clamp(13px, calc(2.8vw + 2px), 16px);
     line-height: 1.2;
   }
 
@@ -129,5 +128,15 @@
   .promo-bar__slides img {
     width: 1.25em;
     height: 1.25em;
+  }
+}
+
+@media (max-width: 360px) {
+  .promo-bar {
+    line-height: 1.05;
+  }
+
+  .promo-bar__slides li {
+    padding-block: 1px;
   }
 }
