@@ -56,7 +56,7 @@
 }
 
 .promo-bar__price-badge {
-  --promo-price-badge-size: 100px;
+  --promo-price-badge-size: 106px;
   position: relative;
   display: inline-grid;
   margin-inline-start: 24px;
