@@ -392,6 +392,14 @@
   transform: rotate(90deg) scale(1.1);
 }
 
+#hero-strip .hero-strip__card:is(:hover, :focus-visible) :is(.hero-strip__count, .hero-strip__all-arrow) {
+  color: #fff;
+}
+
+#hero-strip .hero-strip__card:is(:hover, :focus-visible) :is(.hero-strip__count, .hero-strip__all-arrow)::before {
+  background: var(--deep-green);
+}
+
 #hero-strip > .reference-controls {
   top: auto !important;
   right: max(16px, calc((100% - 1320px) / 2)) !important;

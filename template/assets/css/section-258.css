@@ -91,6 +91,14 @@
   transform: rotate(-90deg) scale(1.1);
 }
 
+#product-departments .product-departments__up-arrow:is(:hover, :focus-visible) {
+  color: #fff;
+}
+
+#product-departments .product-departments__up-arrow:is(:hover, :focus-visible) .product-departments__up-arrow-shape::before {
+  background: var(--deep-green);
+}
+
 @media (768px <= width < 992px) {
   #product-departments .product-departments__subtitle {
     font-size: 13px;
