@@ -109,6 +109,7 @@
 .storefront-menu__search-fields > .storefront-menu__submit {
   inline-size: var(--storefront-control-height);
   background: var(--storefront-accent);
+  color: #0e7933;
   font-size: 20px;
 }
 

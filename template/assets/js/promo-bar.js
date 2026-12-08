@@ -1,65 +1,97 @@
 (() => {
   'use strict';
 
+  const rotationInterval = 4000;
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
   document.querySelectorAll('.promo-bar').forEach(bar => {
-    const slides = bar.querySelector('.promo-bar__slides');
-    const controls = bar.querySelector('.promo-bar__controls');
-    if (!controls || !slides || slides.children.length < 2) return;
+    const offers = Array.from(bar.querySelectorAll('.promo-bar__slides > li'));
+    if (offers.length < 2) return;
 
-    const offers = Array.from(slides.children);
-    controls.hidden = false;
-    let finishSlide;
-    const placeControls = () => {
-      if (finishSlide) return;
-      const offer = slides.firstElementChild.firstElementChild;
-      const badge = offer.querySelector('.promo-bar__price-badge-background');
-      const right = Math.max(offer.getBoundingClientRect().right, badge?.getBoundingClientRect().right ?? 0);
-      const bounds = bar.getBoundingClientRect();
-      const left = Math.min(right - bounds.left + 8, bounds.width - controls.offsetWidth - 4);
-      bar.style.setProperty('--promo-controls-left', `${left}px`);
-    };
+    let current = 0;
+    let started = false;
+    let inViewport = false;
+    let hovered = window.matchMedia('(hover: hover)').matches && bar.matches(':hover');
+    let timer;
+    let cancelTransition;
 
-    controls.querySelectorAll('[data-promo-step]').forEach(button => {
-      button.addEventListener('click', () => {
-        finishSlide?.();
-        const forward = button.dataset.promoStep === '1';
-        if (!forward) slides.prepend(slides.lastElementChild);
+    function canRotate() {
+      if (!started || !inViewport || hovered || document.hidden) return false;
 
-        const showCurrentOffer = () => {
-          if (forward) slides.append(slides.firstElementChild);
-          Array.from(slides.children).forEach((slide, index) => {
-            if (index === 0) slide.removeAttribute('aria-hidden');
-            else slide.setAttribute('aria-hidden', 'true');
-          });
-          placeControls();
-        };
+      const { top, bottom } = bar.getBoundingClientRect();
+      return bottom > 0 && top < window.innerHeight;
+    }
 
-        if (reducedMotion.matches) {
-          showCurrentOffer();
-          return;
+    function syncRotation() {
+      window.clearTimeout(timer);
+      if (canRotate()) {
+        timer = window.setTimeout(advance, rotationInterval);
+      } else {
+        cancelTransition?.();
+      }
+    }
+
+    function advance() {
+      if (!canRotate()) return;
+      timer = window.setTimeout(advance, rotationInterval);
+
+      const next = (current + 1) % offers.length;
+      const outgoing = offers[current];
+      const incoming = offers[next];
+      const distance = reducedMotion.matches ? 0 : 48;
+      const options = { duration: 400, easing: 'ease-in-out', fill: 'both' };
+
+      const exit = outgoing.animate({
+        opacity: [1, 0],
+        transform: ['translateX(0)', `translateX(-${distance}px)`]
+      }, options);
+      const enter = incoming.animate({
+        visibility: 'visible',
+        opacity: [0, 1],
+        transform: [`translateX(${distance}px)`, 'translateX(0)']
+      }, options);
+
+      cancelTransition = () => {
+        enter.onfinish = null;
+        exit.cancel();
+        enter.cancel();
+        cancelTransition = undefined;
+      };
+
+      enter.onfinish = () => {
+        if (canRotate()) {
+          outgoing.setAttribute('aria-hidden', 'true');
+          incoming.removeAttribute('aria-hidden');
+          current = next;
         }
+        cancelTransition();
+      };
+    }
 
-        const positions = ['translateX(0)', 'translateX(-100%)'];
-        const animation = slides.animate({ transform: forward ? positions : positions.reverse() }, {
-          duration: 240,
-          easing: 'ease-out',
-          fill: 'both',
-        });
-        finishSlide = () => {
-          animation.onfinish = null;
-          animation.cancel();
-          finishSlide = undefined;
-          showCurrentOffer();
-        };
-        animation.onfinish = finishSlide;
+    const firstInteraction = new AbortController();
+    for (const type of ['pointerdown', 'keydown', 'wheel', 'click']) {
+      window.addEventListener(type, event => {
+        if (!event.isTrusted) return;
+        firstInteraction.abort();
+        started = true;
+        syncRotation();
+      }, { signal: firstInteraction.signal, capture: true, passive: true });
+    }
+
+    for (const type of ['pointerenter', 'pointerleave']) {
+      bar.addEventListener(type, event => {
+        if (event.pointerType === 'touch') return;
+        hovered = type === 'pointerenter';
+        syncRotation();
       });
-    });
+    }
 
-    placeControls();
-    const observer = new ResizeObserver(placeControls);
+    document.addEventListener('visibilitychange', syncRotation);
+
+    const observer = new IntersectionObserver(([entry]) => {
+      inViewport = entry.isIntersecting;
+      syncRotation();
+    });
     observer.observe(bar);
-    offers.forEach(slide => observer.observe(slide.firstElementChild));
   });
 })();
