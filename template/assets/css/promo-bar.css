@@ -51,6 +51,7 @@
   display: inline-grid;
   inline-size: var(--promo-price-badge-width);
   min-block-size: var(--promo-price-badge-height);
+  margin-left: 8px;
   place-items: center;
   vertical-align: middle;
 }
