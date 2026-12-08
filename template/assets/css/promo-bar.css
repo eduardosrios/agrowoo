@@ -43,6 +43,22 @@
   font-size: 1.25em;
 }
 
+.promo-bar__price {
+  --promo-price-dash: 4px;
+  --promo-price-gap: 3px;
+  --promo-price-stops: currentColor 0 var(--promo-price-dash), transparent var(--promo-price-dash) calc(var(--promo-price-dash) + var(--promo-price-gap));
+  --promo-price-inline-dashes: repeating-linear-gradient(to right, var(--promo-price-stops));
+  --promo-price-block-dashes: repeating-linear-gradient(to bottom, var(--promo-price-stops));
+  display: inline-block;
+  padding: 2px 6px;
+  background:
+    var(--promo-price-inline-dashes) top left / 100% 1px no-repeat,
+    var(--promo-price-inline-dashes) bottom left / 100% 1px no-repeat,
+    var(--promo-price-block-dashes) top left / 1px 100% no-repeat,
+    var(--promo-price-block-dashes) top right / 1px 100% no-repeat;
+  white-space: nowrap;
+}
+
 .promo-bar__slides img {
   width: 20px;
   height: 20px;
