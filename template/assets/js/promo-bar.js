@@ -2,7 +2,6 @@
   'use strict';
 
   const rotationInterval = 4000;
-  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
   document.querySelectorAll('.promo-bar').forEach(bar => {
     const offers = Array.from(bar.querySelectorAll('.promo-bar__slides > li'));
@@ -38,8 +37,8 @@
       const next = (current + 1) % offers.length;
       const outgoing = offers[current];
       const incoming = offers[next];
-      const distance = reducedMotion.matches ? 0 : 48;
-      const options = { duration: 400, easing: 'ease-in-out', fill: 'both' };
+      const distance = Math.min(360, bar.clientWidth * 0.75);
+      const options = { duration: 600, easing: 'ease-in-out', fill: 'both' };
 
       const exit = outgoing.animate({
         opacity: [1, 0],
