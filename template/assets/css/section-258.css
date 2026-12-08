@@ -15,6 +15,7 @@
 }
 
 #product-departments[data-import-number="258"] {
+  border-block: 10px solid #C8F359;
   background: linear-gradient(to bottom, #eee, #fff);
 }
 
