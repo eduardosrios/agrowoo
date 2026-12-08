@@ -1,6 +1,6 @@
 .promo-bar {
   display: grid;
-  grid-template-columns: 44px minmax(0, 1fr) 44px;
+  grid-template-columns: minmax(0, 1fr) 44px 44px;
   align-items: center;
   min-block-size: 60px;
   padding-inline: clamp(4px, 0.7vw, 14px);
@@ -11,7 +11,7 @@
 
 .promo-bar__viewport {
   position: relative;
-  grid-area: 1 / 2;
+  grid-area: 1 / 1;
   overflow: hidden;
 }
 
@@ -75,11 +75,11 @@
   cursor: pointer;
 }
 
-.promo-bar__arrow:first-child {
-  grid-column: 1;
+.promo-bar__arrow[data-promo-step="-1"] {
+  grid-column: 2;
 }
 
-.promo-bar__arrow:last-child {
+.promo-bar__arrow[data-promo-step="1"] {
   grid-column: 3;
 }
 
