@@ -3,53 +3,94 @@
 
   const strip = document.getElementById('hero-strip');
   const categoriesToggle = strip?.querySelector('.hero-strip__card--all-categories');
-  const departments = document.getElementById('product-departments');
-  if (categoriesToggle && departments) {
+  if (categoriesToggle) {
     const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
     const collapsed = { height: '0px', paddingBlockStart: '0px', paddingBlockEnd: '0px', opacity: 0 };
-    let departmentsAnimation = null;
+    let sectionAnimation = null;
+    let scrollFrame = 0;
 
-    function departmentsFrame() {
-      const { height, paddingBlockStart, paddingBlockEnd, opacity } = getComputedStyle(departments);
+    function sectionFrame(section) {
+      const { height, paddingBlockStart, paddingBlockEnd, opacity } = getComputedStyle(section);
       return { height, paddingBlockStart, paddingBlockEnd, opacity };
     }
 
+    function finishSectionToggle(section, open) {
+      section.hidden = !open;
+      if (!open) return;
+
+      const start = window.scrollY;
+      const inset = Math.min(120, window.innerHeight * 0.2);
+      const { scrollHeight, clientHeight } = document.scrollingElement;
+      const target = Math.max(0, Math.min(
+        start + section.getBoundingClientRect().top - inset,
+        scrollHeight - clientHeight
+      ));
+      if (reducedMotion.matches) {
+        window.scrollTo({ top: target, behavior: 'instant' });
+        return;
+      }
+      if (target === start) return;
+
+      const started = performance.now();
+      const duration = 560;
+      function scrollStep(now) {
+        const progress = Math.min(1, (now - started) / duration);
+        const eased = 1 - (1 - progress) ** 3;
+        window.scrollTo({ top: start + (target - start) * eased, behavior: 'instant' });
+        scrollFrame = progress < 1 ? requestAnimationFrame(scrollStep) : 0;
+      }
+      scrollFrame = requestAnimationFrame(scrollStep);
+    }
+
+    function stopSectionScroll() {
+      cancelAnimationFrame(scrollFrame);
+      scrollFrame = 0;
+    }
+
+    for (const type of ['wheel', 'pointerdown', 'keydown']) {
+      window.addEventListener(type, stopSectionScroll, { passive: true });
+    }
+
     categoriesToggle.addEventListener('click', () => {
+      const section = document.getElementById(categoriesToggle.getAttribute('aria-controls'));
+      if (!section) return;
+
+      stopSectionScroll();
       const open = categoriesToggle.getAttribute('aria-expanded') !== 'true';
-      const from = departments.hidden ? collapsed : departmentsFrame();
-      departmentsAnimation?.cancel();
-      departmentsAnimation = null;
+      const from = section.hidden ? collapsed : sectionFrame(section);
+      sectionAnimation?.cancel();
+      sectionAnimation = null;
 
       categoriesToggle.setAttribute('aria-expanded', String(open));
-      if (!open && departments.contains(document.activeElement)) {
+      if (!open && section.contains(document.activeElement)) {
         categoriesToggle.focus({ preventScroll: true });
       }
-      departments.inert = !open;
+      section.inert = !open;
 
-      if (typeof departments.animate !== 'function') {
-        departments.hidden = !open;
+      if (typeof section.animate !== 'function') {
+        finishSectionToggle(section, open);
         return;
       }
 
-      departments.hidden = false;
+      section.hidden = false;
       const fadeOnly = reducedMotion.matches;
-      const to = open ? departmentsFrame() : collapsed;
+      const to = open ? sectionFrame(section) : collapsed;
       const frames = fadeOnly ? [{ opacity: from.opacity }, { opacity: to.opacity }] : [
         { ...from, clipPath: 'inset(0)' },
         { ...to, clipPath: 'inset(0)' }
       ];
-      const animation = departments.animate(frames, {
+      const animation = section.animate(frames, {
         duration: fadeOnly ? 220 : 620,
         easing: fadeOnly ? 'linear' : 'ease-in-out',
         fill: 'both'
       });
 
-      departmentsAnimation = animation;
+      sectionAnimation = animation;
       animation.onfinish = () => {
-        if (departmentsAnimation !== animation) return;
-        departments.hidden = !open;
+        if (sectionAnimation !== animation) return;
         animation.cancel();
-        departmentsAnimation = null;
+        sectionAnimation = null;
+        finishSectionToggle(section, open);
       };
     });
   }
