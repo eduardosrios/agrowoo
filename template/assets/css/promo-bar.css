@@ -2,7 +2,7 @@
   --promo-arrow-size: 44px;
   --promo-arrow-width: var(--promo-arrow-size);
   --promo-marker-size: 8px;
-  --promo-marker-gap: 2px;
+  --promo-marker-gap: 4px;
   --promo-markers-width: calc(3 * var(--promo-marker-size) + 2 * var(--promo-marker-gap));
   --promo-controls-width: calc(2 * var(--promo-arrow-width) + var(--promo-markers-width));
   --promo-controls-space: calc(2 * var(--promo-arrow-size) + var(--promo-markers-width));
@@ -119,12 +119,14 @@
 .promo-bar__marker {
   width: var(--promo-marker-size);
   height: var(--promo-marker-size);
-  background: currentColor;
+  background: #fff;
   scale: 0.5;
+  box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.6);
 }
 
 .promo-bar__marker[data-current] {
-  scale: 1;
+  background: #0E7933;
+  box-shadow: none;
 }
 
 .promo-bar__arrow {
