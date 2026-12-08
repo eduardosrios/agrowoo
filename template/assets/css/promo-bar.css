@@ -17,11 +17,13 @@
 
 .promo-bar__viewport::after {
   position: absolute;
-  inset-block: 0;
-  inset-inline-start: 50%;
-  inline-size: 1px;
+  inset: 0;
+  margin: auto;
+  inline-size: 2px;
+  block-size: clamp(16px, 5vw, 68px);
   background: currentColor;
   opacity: 0.3;
+  transform: rotate(45deg);
   pointer-events: none;
   content: "";
 }
