@@ -255,7 +255,7 @@
 
 .storefront-menu__categories {
   --storefront-department-icon-size: 36px;
-  --storefront-department-inset: calc((var(--storefront-control-height) - var(--storefront-department-icon-size)) / 2);
+  --storefront-department-inset: calc((var(--storefront-control-height) - var(--storefront-department-icon-size)) / 2 + 2px);
   justify-self: start;
 }
 
