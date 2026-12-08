@@ -3,6 +3,7 @@
   --hero-zero-paper: #fdfdfd;
   --hero-zero-green: #0aab1c;
   --hero-zero-outer-gutter: 10px;
+  --hero-zero-section-gap: 96px;
   padding-inline: var(--hero-zero-outer-gutter);
   background: var(--hero-zero-paper);
   color: var(--hero-zero-ink);
@@ -115,7 +116,7 @@
 .hero-zero__carousel {
   --hero-zero-bottom-extension: 12px;
   position: relative;
-  margin-top: 48px;
+  margin-top: var(--hero-zero-section-gap);
 }
 
 .hero-zero__footer {
@@ -558,6 +559,10 @@
 }
 
 @media (max-width: 767px) {
+  #hero-zero {
+    --hero-zero-section-gap: 108px;
+  }
+
   .hero-zero__carousel {
     --hero-zero-bottom-extension: 0px;
   }
