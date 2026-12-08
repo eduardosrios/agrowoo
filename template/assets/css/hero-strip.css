@@ -212,6 +212,7 @@
   --hero-strip-category-button-gap: clamp(4px, calc((100cqi - var(--hero-strip-category-content-width)) / 3), var(--bs-gutter-x));
   justify-content: flex-start;
   column-gap: var(--hero-strip-category-button-gap);
+  border-color: #ccc;
   color: #000;
   text-align: start;
 }
@@ -243,7 +244,6 @@
 }
 
 #hero-strip .hero-strip__category-buttons > a:hover {
-  border-color: #000;
   background: var(--deep-green);
   color: #fff;
 }
