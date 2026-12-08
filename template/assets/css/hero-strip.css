@@ -387,6 +387,7 @@
   width: var(--hero-strip-count-size);
   padding-inline: 0;
   color: var(--deep-green);
+  transition: color 200ms ease, transform 200ms ease;
 }
 
 #hero-strip .hero-strip__all-arrow::before {
@@ -399,6 +400,15 @@
 }
 
 #hero-strip .hero-strip__card:is(:hover, :focus-visible) :is(.hero-strip__count, .hero-strip__all-arrow)::before {
+  background: var(--deep-green);
+}
+
+#hero-strip .hero-strip__card--all-categories[aria-expanded="true"] .hero-strip__all-arrow {
+  color: #fff;
+  transform: rotate(180deg);
+}
+
+#hero-strip .hero-strip__card--all-categories[aria-expanded="true"] .hero-strip__all-arrow::before {
   background: var(--deep-green);
 }
 
