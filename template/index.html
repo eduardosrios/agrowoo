@@ -294,7 +294,7 @@
     <link rel="stylesheet" href="assets/css/palette-accents.css?v=native-sections-20261207">
     <link rel="stylesheet" href="assets/css/storefront-menu.css?v=promo-autoplay-20261208">
     <script src="assets/js/storefront-menu.js?v=storefront-filter-departments-20261207" defer></script>
-    <link rel="stylesheet" href="assets/css/promo-bar.css?v=promo-badge-gap-24-20261208">
+    <link rel="stylesheet" href="assets/css/promo-bar.css?v=promo-offer-badges-20261208">
     <script src="assets/js/promo-bar.js?v=promo-slide-left-20261208" defer></script>
 </head>
   <body>
@@ -311,10 +311,23 @@
             </div>
           </li>
           <li class="promo-bar__notice" aria-hidden="true">
-            <span><span class="promo-bar__notice-icon" aria-hidden="true"><i class="fa-solid fa-bolt"></i></span> Returns are free within 14 days</span>
+            <div>
+              <span class="promo-bar__notice-icon" aria-hidden="true"><i class="fa-solid fa-bolt"></i></span> Returns are free within
+              <div class="promo-bar__price-badge">
+                <div class="promo-bar__price-badge-background" aria-hidden="true"></div>
+                <span class="promo-bar__price">14 days</span>
+              </div>
+            </div>
           </li>
-          <li aria-hidden="true">
-            <span><img src="https://s.w.org/images/core/emoji/17.0.2/svg/1f525.svg" alt="" width="20" height="20" referrerpolicy="no-referrer"> Flash Deal: Extra 15% Off – No Code Needed – Ends Soon</span>
+          <li class="promo-bar__notice" aria-hidden="true">
+            <div class="promo-bar__notice-line">
+              <span><img src="https://s.w.org/images/core/emoji/17.0.2/svg/1f525.svg" alt="" width="20" height="20" referrerpolicy="no-referrer"> Flash Deal: Extra</span>
+              <div class="promo-bar__price-badge">
+                <div class="promo-bar__price-badge-background" aria-hidden="true"></div>
+                <span class="promo-bar__price">15% off</span>
+              </div>
+              <span>– No Code Needed – Ends Soon</span>
+            </div>
           </li>
         </ul>
       </div>

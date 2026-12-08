@@ -39,6 +39,11 @@
   isolation: isolate;
 }
 
+.promo-bar__notice-line {
+  display: flex;
+  align-items: center;
+}
+
 .promo-bar__notice-icon {
   display: inline-grid;
   place-items: center;
@@ -57,6 +62,11 @@
   margin-inline-start: 24px;
   place-items: center;
   vertical-align: middle;
+}
+
+.promo-bar__notice-line > .promo-bar__price-badge {
+  flex: none;
+  margin-inline-end: 24px;
 }
 
 .promo-bar__price-badge-background {
@@ -118,7 +128,7 @@
 }
 
 @media (max-width: 360px) {
-  .promo-bar__notice > div:has(> .promo-bar__price-badge) {
+  .promo-bar__notice > div:has(> .promo-bar__price-badge:last-child) {
     position: relative;
     inset-inline-start: -12px;
   }
