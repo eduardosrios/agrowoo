@@ -261,7 +261,7 @@
 
 .storefront-menu__categories > summary {
   column-gap: var(--storefront-department-inset);
-  padding-inline: var(--storefront-department-inset);
+  padding-inline: var(--storefront-department-inset) var(--bs-gutter-x, 24px);
   background: var(--storefront-accent);
   color: var(--storefront-ink);
 }
