@@ -178,12 +178,17 @@
   --hero-strip-adjacent-mask-fill: 1;
   --hero-strip-reference-inset: calc((100cqi - var(--hero-strip-mask-size) * var(--hero-strip-reference-mask-fill)) / 2);
   --hero-strip-adjacent-inset: calc((100cqi - var(--hero-strip-mask-size) * var(--hero-strip-adjacent-mask-fill)) / 2);
+  --hero-strip-category-content-width: 10rem;
+  --hero-strip-category-stack-width: calc(var(--hero-strip-category-content-width) + 3 * var(--bs-gutter-x));
+  /* Widen the buttons equally on both sides to keep the neighboring gaps balanced. */
+  --hero-strip-category-fit-inset: calc((max(0px, 100cqi - var(--hero-strip-category-stack-width)) - var(--hero-strip-adjacent-inset)) / 2);
+  --hero-strip-category-inset: min(var(--hero-strip-reference-inset), var(--hero-strip-category-fit-inset));
   container-type: inline-size;
   width: auto;
   min-width: 0;
   align-items: stretch;
   gap: 0;
-  margin-inline: var(--hero-strip-reference-inset) calc(var(--hero-strip-reference-inset) + var(--hero-strip-adjacent-inset));
+  margin-inline: var(--hero-strip-category-inset) calc(var(--hero-strip-category-inset) + var(--hero-strip-adjacent-inset));
 }
 
 /* The diamond has 16 transparent pixels on each side of its 512px mask. */
@@ -199,7 +204,7 @@
 
 #hero-strip .hero-strip__category-buttons > a {
   /* Reserve space for the icon and label before increasing the three gaps. */
-  --hero-strip-category-button-gap: clamp(4px, calc((100cqi - 106px) / 3), var(--bs-gutter-x));
+  --hero-strip-category-button-gap: clamp(4px, calc((100cqi - var(--hero-strip-category-content-width)) / 3), var(--bs-gutter-x));
   justify-content: flex-start;
   column-gap: var(--hero-strip-category-button-gap);
   color: #000;
@@ -208,7 +213,7 @@
 
 #hero-strip .hero-strip__category-icon {
   flex: none;
-  width: clamp(14px, 12cqi, 20px);
+  width: clamp(14px, 10cqi, 20px);
   height: auto;
 }
 
@@ -217,7 +222,11 @@
     padding-inline: var(--hero-strip-category-button-gap) !important;
   }
 
-  @container (max-width: 140px) {
+  #hero-strip .hero-strip__category-buttons > .ag-button > span {
+    white-space: nowrap !important;
+  }
+
+  @container (max-width: 164px) {
     #hero-strip .hero-strip__category-buttons > .ag-button {
       font-size: 14px !important;
     }
