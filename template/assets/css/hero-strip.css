@@ -79,7 +79,6 @@
   font: 500 16px/var(--hero-strip-group-label-height) Manrope, sans-serif;
   letter-spacing: 0;
   pointer-events: none;
-  text-transform: uppercase;
   padding-bottom: var(--hero-strip-group-label-gap);
 }
 
