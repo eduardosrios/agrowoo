@@ -5,7 +5,7 @@
 }
 
 :where(:scope, :scope *)#layout-consultation[data-import-number="260"] .body-section-74__panel {
-  border-top: 12px solid #c8f359;
+  border-top: 10px solid #c8f359;
   padding: 48px 24px;
   margin-top: 0;
   --bs-gutter-y: 0;

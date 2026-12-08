@@ -65,7 +65,7 @@ html body main #agri-services .agri-services__label small {  }
   width: 72%;
   aspect-ratio: 2 / 1;
   box-sizing: border-box;
-  border: 12px solid #fff;
+  border: 10px solid #fff;
   border-bottom: 0;
   border-radius: 50% 50% 0 0 / 100% 100% 0 0;
   background: transparent;

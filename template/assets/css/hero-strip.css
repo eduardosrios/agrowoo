@@ -4,7 +4,7 @@
   --hero-strip-mask-size: calc(100cqi * var(--hero-strip-mask-scale) - var(--hero-strip-mask-trim));
   --hero-strip-count-size: 46px;
   --hero-strip-control-size: clamp(45px, 3.9vw, 54px);
-  --hero-strip-group-border: 12px;
+  --hero-strip-group-border: 10px;
   --hero-strip-group-rule-gap: 48px;
   --hero-strip-group-label-height: 26px;
   /* Manrope adds 7px below its visible capitals inside the 26px line box. */
@@ -277,13 +277,13 @@
 #hero-strip .hero-strip__mask-shadow {
   position: absolute;
   inset: 0;
-  filter: drop-shadow(0 -12px 0 var(--signal-green));
+  filter: drop-shadow(0 calc(-1 * var(--hero-strip-group-border)) 0 var(--signal-green));
   /* Keep this explicitly requested interaction animated in both motion modes. */
   transition: filter 300ms ease-in-out !important;
 }
 
 #hero-strip .hero-strip__card:is(:hover, :focus-visible) .hero-strip__mask-shadow {
-  filter: drop-shadow(0 12px 0 var(--signal-green));
+  filter: drop-shadow(0 var(--hero-strip-group-border) 0 var(--signal-green));
 }
 
 #hero-strip .hero-strip__mask {

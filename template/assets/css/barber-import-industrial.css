@@ -902,7 +902,7 @@ button:where(:scope, :scope *), input:where(:scope, :scope *)[type="submit"], in
 :where(:scope, :scope *).body-section-140__cta text, :where(:scope, :scope *).body-section-140__cta textpath{fill:#ffffff;font-family:"Manrope", sans-serif;font-size:15px;font-weight:600;letter-spacing:5px;}
 :where(:scope, :scope *).body-section-140__cta-arrow{fill:none;stroke:#0e7933;stroke-width:1.5;}
 :where(:scope, :scope *).body-section-140__media{position:absolute;z-index:2;top:calc(95 * var(--section-unit));right:0px;width:50vw;height:calc(540 * var(--section-unit));}
-:where(:scope, :scope *).body-section-140__media-image{position:absolute;inset:0px;background:url("../images/farmer-field-unsplash.webp") 75% center / cover no-repeat;pointer-events:none;border-left:12px solid #c8f359;}
+:where(:scope, :scope *).body-section-140__media-image{position:absolute;inset:0px;background:url("../images/farmer-field-unsplash.webp") 75% center / cover no-repeat;pointer-events:none;border-left:10px solid #c8f359;}
 :where(:scope, :scope *).body-section-140__media > .body-section-140__cta{position:absolute;top:50%;right:auto;left:0px;margin:0px;transform:translate(-50%, -50%);}
 @media (max-width: 1000px){
 :where(:scope, :scope *).body-section-140__media{position:relative;top:auto;right:auto;width:100%;height:min(65vw, 320px);}
@@ -2538,8 +2538,8 @@ section:where(:scope, :scope *):is(*, section):is(*, section).body-section-151.l
 :where(:scope, :scope *):is(*, section).body-section-126 article h2{margin-bottom:12px;font-weight:700;font-size:42px;}
 :where(:scope, :scope *):is(*, section).body-section-126 article > p.body-section-126__subtitle{margin-bottom:16px;}
 :where(:scope, :scope *):is(*, section).body-section-126[data-reference-id="126"] .body-section-126__iso{color:#111;letter-spacing:-0.03em;overflow:visible;top:-7px;font-weight:500;}
-:where(:scope, :scope *):is(*, section).body-section-126[data-reference-id="126"] .body-section-126__video{box-sizing:border-box;border-left:12px solid #c8f359;}
-:where(:scope, :scope *):is(*, section).body-section-126[data-reference-id="126"] article{border-top:12px solid transparent;border-image:linear-gradient(to right, #c8f359 0px, #c8f359 38.75%, #f6f7f6 38.75%, #f6f7f6 100%) 1 / 1 / 0 stretch;}
+:where(:scope, :scope *):is(*, section).body-section-126[data-reference-id="126"] .body-section-126__video{box-sizing:border-box;border-left:10px solid #c8f359;}
+:where(:scope, :scope *):is(*, section).body-section-126[data-reference-id="126"] article{border-top:10px solid transparent;border-image:linear-gradient(to right, #c8f359 0px, #c8f359 38.75%, #f6f7f6 38.75%, #f6f7f6 100%) 1 / 1 / 0 stretch;}
 @media (max-width: 991.98px){
 :where(:scope, :scope *):is(*, section).body-section-126[data-reference-id="126"] article{border-image:none;border-top-color:#c8f359;}
 }
@@ -2555,10 +2555,10 @@ section:where(:scope, :scope *):is(*, section):is(*, section).body-section-151.l
 @media (max-width: 575.98px){
 :where(:scope, :scope *):is(*, section).body-section-126 .body-section-126__media{grid-template-columns:minmax(0px, 1fr);}
 }
-:where(:scope, :scope *):is(*, section).body-section-126c .body-section-126__video{box-sizing:border-box;aspect-ratio:1 / 1;padding:0px;border-width:12px;border-style:solid;border-color:#ffffff #ffffff #ffffff #c8f359;border-image:none;border-radius:50%;}
+:where(:scope, :scope *):is(*, section).body-section-126c .body-section-126__video{box-sizing:border-box;aspect-ratio:1 / 1;padding:0px;border-width:10px;border-style:solid;border-color:#ffffff #ffffff #ffffff #c8f359;border-image:none;border-radius:50%;}
 :where(:scope, :scope *):is(*, section).body-section-126c article{border-top:9px solid transparent;border-image:linear-gradient(to right, #c8f359 0px, #c8f359 50%, #0e7933 50%, #0e7933 100%) 1 / 1 / 0 stretch;}
 :where(:scope, :scope *):is(*, section).body-section-126c .body-section-126__iso{color:#111;font-weight:500;line-height:1;letter-spacing:0px;font-family:"Manrope", sans-serif!important;}
-:where(:scope, :scope *):is(*, section).body-section-126 .body-section-126__video > span{box-sizing:border-box;width:110px;height:110px;border-width:12px;border-style:solid;border-color:#ffffff #c8f359 #c8f359 #ffffff;border-image:none;background:transparent;color:#ffffff;left:50%;font-size:20px!important;}
+:where(:scope, :scope *):is(*, section).body-section-126 .body-section-126__video > span{box-sizing:border-box;width:110px;height:110px;border-width:10px;border-style:solid;border-color:#ffffff #c8f359 #c8f359 #ffffff;border-image:none;background:transparent;color:#ffffff;left:50%;font-size:20px!important;}
 :where(:scope, :scope *):is(*, section).body-section-126[data-reference-id="126"] .body-section-126__video > span{left:calc(50% - 15px);}
 :where(:scope, :scope *):is(*, section).body-section-126 .body-section-126__video i{position:relative;z-index:1;font-size:20px!important;}
 :where(:scope, :scope *):is(*, section).body-section-126 .body-section-126__video :is(img,i:where(.imported-asset-icon)).body-section-126__preview{opacity:0;transition:opacity 300ms!important;}
@@ -2578,7 +2578,7 @@ section:where(:scope, :scope *):is(*, section):is(*, section).body-section-151.l
 :where(:scope, :scope *):is(*, section).body-section-126c .body-section-126__iso{top:24px;right:0px;height:auto;font-size:60vw!important;}
 }
 :where(:scope, :scope *):is(*, section).body-section-98[data-reference-id="98"] .body-section-98__grid article{position:relative;padding-bottom:110px;}
-:where(:scope, :scope *):is(*, section).body-section-98__footer{position:absolute;inset:auto 0px 0px;box-sizing:border-box;display:flex;align-items:center;height:110px;padding:24px 32px;border-left:12px solid #c8f359;background:#0e7933;color:#ffffff;}
+:where(:scope, :scope *):is(*, section).body-section-98__footer{position:absolute;inset:auto 0px 0px;box-sizing:border-box;display:flex;align-items:center;height:110px;padding:24px 32px;border-left:10px solid #c8f359;background:#0e7933;color:#ffffff;}
 :where(:scope, :scope *):is(*, section).body-section-98__footer .body-section-98__icon{margin-top:0px;filter:invert(1);}
 :where(:scope, :scope *):is(*, section).body-section-163__layout{margin-top:0px;}
 :where(:scope, :scope *):is(*, section).body-section-163__categories{border-top:1px solid #0e7933;border-left:1px solid #0e7933;}

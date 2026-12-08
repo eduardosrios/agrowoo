@@ -1253,7 +1253,7 @@ footer:where(:scope, :scope *):is(*, section).has-reference-controls > :where(.s
 :where(:scope, :scope *).body-section-148 .location-carousel-card:not(.location-carousel-slide), :where(:scope, :scope *).body-section-148 .location-carousel-slide.is-current{flex-basis:635px;width:635px;}
 :where(:scope, :scope *).body-section-148 .location-carousel-slide > :is(img,i:where(.imported-asset-icon)), :where(:scope, :scope *).body-section-148 .location-carousel-card > :is(img,i:where(.imported-asset-icon)){display:block;width:100%;height:100%;object-fit:cover;}
 :where(:scope, :scope *).body-section-148 .location-carousel-slide > :is(img,i:where(.imported-asset-icon)){border-left:0px solid var(--agro-lime,#c8f359);transition:border-left-width 0.6s ease-in-out;}
-:where(:scope, :scope *).body-section-148 .location-carousel-slide.is-current > :is(img,i:where(.imported-asset-icon)){border-left-width:12px;}
+:where(:scope, :scope *).body-section-148 .location-carousel-slide.is-current > :is(img,i:where(.imported-asset-icon)){border-left-width:10px;}
 :where(:scope, :scope *).body-section-148 .location-carousel-card aside{position:absolute;right:28px;bottom:25px;left:40px;padding:0px;border-radius:4px;background:#ffffff;transition:opacity 0.6s ease-in-out;}
 :where(:scope, :scope *).body-section-148 .location-carousel-slide:not(.is-current) aside{opacity:0;visibility:hidden;pointer-events:none;}
 :where(:scope, :scope *).body-section-148 .location-carousel-caption-text{display:flex;flex-direction:column;gap:8px;}
@@ -1302,7 +1302,7 @@ footer:where(:scope, :scope *):is(*, section).has-reference-controls > :where(.s
 :where(:scope, :scope *)#section-186 form{height:auto;}
 @media (min-width: 1101px){
 :where(:scope, :scope *)#section-180 .body-section-180-people{--portrait-radius:min(52vw, calc(75vw - 330px));--portrait-apex:299px;}
-:where(:scope, :scope *)#section-180 .body-section-180-people :is(img,i:where(.imported-asset-icon)){position:absolute;left:calc(50% - 100px);right:auto;top:calc(var(--portrait-apex) + var(--portrait-radius) - 240px);width:200px;height:240px;margin:0px;transform-origin:center bottom;transform:rotate(var(--portrait-angle)) translateY(calc(-1 * var(--portrait-radius)));border-left:12px solid #0e7933;border-bottom:0px;border-radius:15px;box-shadow:rgba(14,121,51,0.16) 15px 15px 30px;}
+:where(:scope, :scope *)#section-180 .body-section-180-people :is(img,i:where(.imported-asset-icon)){position:absolute;left:calc(50% - 100px);right:auto;top:calc(var(--portrait-apex) + var(--portrait-radius) - 240px);width:200px;height:240px;margin:0px;transform-origin:center bottom;transform:rotate(var(--portrait-angle)) translateY(calc(-1 * var(--portrait-radius)));border-left:10px solid #0e7933;border-bottom:0px;border-radius:15px;box-shadow:rgba(14,121,51,0.16) 15px 15px 30px;}
 :where(:scope, :scope *)#section-180 .body-section-180-people .body-section-180-edge{top:calc(var(--portrait-apex) + var(--portrait-radius) - 240px - var(--bs-gutter-y));}
 :where(:scope, :scope *)#section-180 .bootstrap-col-2831{--portrait-angle:-40deg;}
 :where(:scope, :scope *)#section-180 .bootstrap-col-2832{--portrait-angle:-20deg;}
@@ -1313,8 +1313,8 @@ footer:where(:scope, :scope *):is(*, section).has-reference-controls > :where(.s
 :where(:scope, :scope *)#section-180 .bootstrap-col-2837{--portrait-angle:60deg;}
 }
 :where(:scope, :scope *)#section-164 .body-section-164-journey{isolation:isolate;display:flex;flex-wrap:wrap;justify-content:center;gap:0px;margin-inline:auto;padding:0px;}
-:where(:scope, :scope *)#section-164 .body-section-164-journey > li{flex:0 0 210px;width:210px;height:210px;border:12px solid transparent;border-radius:50%;margin-left:12px;margin-right:12px;background:#ffffff;box-shadow:rgba(14,121,51,0.1) 15px 15px 30px;}
-:where(:scope, :scope *)#section-164 .body-section-164-journey > li::before{content:"";position:absolute;z-index:1;inset:-12px;border:12px solid #0e7933;border-radius:50%;clip-path:inset(50% 0px 0px);pointer-events:none;margin-top:0px;}
+:where(:scope, :scope *)#section-164 .body-section-164-journey > li{flex:0 0 210px;width:210px;height:210px;border:10px solid transparent;border-radius:50%;margin-left:12px;margin-right:12px;background:#ffffff;box-shadow:rgba(14,121,51,0.1) 15px 15px 30px;}
+:where(:scope, :scope *)#section-164 .body-section-164-journey > li::before{content:"";position:absolute;z-index:1;inset:-12px;border:10px solid #0e7933;border-radius:50%;clip-path:inset(50% 0px 0px);pointer-events:none;margin-top:0px;}
 :where(:scope, :scope *)#section-164 .body-section-164-journey > li:nth-child(2n)::before{clip-path:inset(0px 0px 50%);}
 :where(:scope, :scope *)#section-164 .body-section-164-journey > li::after{content:none;}
 :where(:scope, :scope *)#section-164 .body-section-164-icon{display:block;width:50px;height:50px;object-fit:contain;}
@@ -1331,7 +1331,7 @@ footer:where(:scope, :scope *):is(*, section).has-reference-controls > :where(.s
 :where(:scope, :scope *)#section-158 .body-section-158-description{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;min-height:3.6em;max-height:3.6em;color:#ffffff;font-size:16px;line-height:1.8;}
 :where(:scope, :scope *)#section-158 .body-section-158-read-more{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:12px 24px;border:1px solid #ffffff;border-radius:4px;background:transparent;color:#ffffff;font-size:16px;white-space:nowrap;}
 :where(:scope, :scope *)#section-158 .body-section-158-portrait{position:absolute;z-index:2;top:50%;right:min(114px, 100% - 220px);width:220px;height:262px;margin:0px;opacity:0;visibility:hidden;pointer-events:none;transform:translate(-48px, -50%);transition:transform 0.4s, opacity 0.4s, visibility linear 0.4s;box-shadow:rgba(14,121,51,0.3) 15px 15px 30px;border:0px;}
-:where(:scope, :scope *)#section-158 .body-section-158-portrait > .column-inner{height:100%;border-left:12px solid #ffffff;}
+:where(:scope, :scope *)#section-158 .body-section-158-portrait > .column-inner{height:100%;border-left:10px solid #ffffff;}
 :where(:scope, :scope *)#section-158 .body-section-158-portrait :is(img,i:where(.imported-asset-icon)){position:static;display:block;width:100%;height:100%;margin:0px;object-fit:cover;border-radius:0px;}
 :where(:scope, :scope *)#section-158 .body-section-158-list article:hover .body-section-158-portrait{opacity:1;visibility:visible;transform:translate(0px, -50%);transition-delay:0s;}
 :where(:scope, :scope *)#section-155 .body-section-155-feedback{background:#0e7933;}
@@ -1572,7 +1572,7 @@ footer:where(:scope, :scope *):is(*, section).has-reference-controls > :where(.s
 :where(:scope, :scope *)#section-3 .section-3-control:hover, :where(:scope, :scope *)#section-3 .section-3-control:focus-visible{color:#ffffff;background:#0e7933;}
 :where(:scope, :scope *)#section-3 .section-3-control:focus-visible{outline:#0e7933 solid 2px;outline-offset:3px;}
 :where(:scope, :scope *)#section-3 .hospmed-btn{text-transform:none;}
-:where(:scope, :scope *)#section-3 .body-section-03-main-card > .column-inner > :is(img,i:where(.imported-asset-icon)), :where(:scope, :scope *)#section-3 .body-section-03-side-card > .column-inner > :is(img,i:where(.imported-asset-icon)){border-left:12px solid #0e7933;}
+:where(:scope, :scope *)#section-3 .body-section-03-main-card > .column-inner > :is(img,i:where(.imported-asset-icon)), :where(:scope, :scope *)#section-3 .body-section-03-side-card > .column-inner > :is(img,i:where(.imported-asset-icon)){border-left:10px solid #0e7933;}
 :where(:scope, :scope *)#section-3[data-bootstrap-layout] .body-section-03-side-card > .column-inner{overflow:visible;}
 :where(:scope, :scope *)#section-3 .body-section-03-side-card :is(img,i:where(.imported-asset-icon)){border-radius:4px;}
 :where(:scope, :scope *)#section-3 .body-section-03-side-caption{position:absolute;bottom:calc(100% + 12px);left:0px;right:0px;margin:0px;color:#111;}

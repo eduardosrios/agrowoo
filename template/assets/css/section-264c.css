@@ -51,7 +51,7 @@
   position: absolute;
   inset: -24px;
   box-sizing: border-box;
-  border: 12px solid transparent;
+  border: 10px solid transparent;
   border-bottom-color: #c8f359;
   border-radius: inherit;
   transform: translateZ(0) rotate(0deg);

@@ -39,7 +39,7 @@
   content:"";
   position:absolute;
   inset:-24px;
-  border:12px solid transparent;
+  border:10px solid transparent;
   border-bottom-color:#c8f359;
   border-radius:50% !important;
   transform:rotate(0deg);

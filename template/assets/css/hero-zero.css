@@ -444,7 +444,7 @@
   --hero-zero-photo-step-three: calc(3 * var(--hero-zero-photo-step));
   bottom: calc(-1 * var(--hero-zero-bottom-extension));
   overflow: hidden;
-  border-left: 12px solid #C8F359;
+  border-left: 10px solid #C8F359;
   /* The doubled edge along the top lets both cutouts share one photo. */
   clip-path: polygon(evenodd,
     0 0, var(--hero-zero-photo-column) 0, var(--hero-zero-right-photo-start) 0,
