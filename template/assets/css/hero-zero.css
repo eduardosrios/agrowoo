@@ -226,6 +226,12 @@
   white-space: nowrap;
 }
 
+@media (min-width: 768px) {
+  #hero-zero #hero-zero-title {
+    font-size: min(52px, 4.4cqi);
+  }
+}
+
 .hero-zero__intro {
   position: absolute;
   z-index: 1;

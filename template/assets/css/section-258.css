@@ -21,6 +21,10 @@
   background: linear-gradient(to bottom, #eee, #fff);
 }
 
+#product-departments-title {
+  font-size: 52px;
+}
+
 #product-departments .product-departments__title-accent {
   color: #0e7933;
   font-weight: 700;
