@@ -1,4 +1,4 @@
-(() => {
+(($) => {
   'use strict';
 
   const header = document.querySelector('.storefront-menu');
@@ -6,40 +6,109 @@
 
   const disclosures = [...header.querySelectorAll('details')];
   const search = header.querySelector('.storefront-menu__search');
+  const filterButton = search.querySelector('.storefront-menu__filter');
+  const filters = search.querySelector('.storefront-menu__filters');
+  const priceRange = filters.querySelector('.storefront-menu__price-range');
+  const minPrice = search.elements['min-price'];
+  const maxPrice = search.elements['max-price'];
+  const minValue = filters.querySelector('[data-price-value="min"]');
+  const maxValue = filters.querySelector('[data-price-value="max"]');
+  const currency = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 });
   const results = search.querySelector('.storefront-menu__results');
   const message = results.querySelector('[role="status"]');
   const list = results.querySelector('ul');
   const categories = [...header.querySelectorAll('.storefront-menu__categories a[data-category]')];
+  const categoryLinks = new Map(categories.map(link => [link.dataset.category, link]));
+  const products = [...document.querySelectorAll('[data-storefront-category]')].map(card => {
+    const price = card.querySelector('.bestsellers-card-price data');
+    return {
+      category: card.dataset.storefrontCategory,
+      name: card.querySelector('h3').textContent.trim(),
+      href: `#${card.id}`,
+      price: Number(price.value),
+      priceLabel: price.textContent.trim(),
+    };
+  });
+
+  function setFiltersOpen(open) {
+    filters.hidden = !open;
+    filterButton.setAttribute('aria-expanded', String(open));
+  }
+
+  function syncPriceRange(event) {
+    if (minPrice.valueAsNumber > maxPrice.valueAsNumber) {
+      if (event?.currentTarget === maxPrice) maxPrice.value = minPrice.value;
+      else minPrice.value = maxPrice.value;
+    }
+
+    const low = minPrice.valueAsNumber;
+    const high = maxPrice.valueAsNumber;
+    const first = Number(minPrice.min);
+    const last = Number(maxPrice.max);
+    const span = last - first;
+    priceRange.style.setProperty('--price-start', `${(low - first) / span * 100}%`);
+    priceRange.style.setProperty('--price-end', `${(high - first) / span * 100}%`);
+    // At the upper endpoint, keep the minimum handle available to drag back.
+    minPrice.style.zIndex = low === last ? '1' : '';
+    minValue.textContent = currency.format(low);
+    maxValue.textContent = currency.format(high);
+    minPrice.setAttribute('aria-valuetext', minValue.textContent);
+    maxPrice.setAttribute('aria-valuetext', maxValue.textContent);
+  }
+
+  $([minPrice, maxPrice]).on('input change', syncPriceRange);
+  syncPriceRange();
+
+  filterButton.addEventListener('click', event => {
+    const open = filters.hidden;
+    results.hidden = true;
+    setFiltersOpen(open);
+    if (open && event.detail === 0) minPrice.focus();
+  });
 
   search.addEventListener('submit', event => {
     event.preventDefault();
 
     const form = new FormData(search);
-    const category = form.get('category');
+    const selected = form.getAll('category');
     const terms = form.get('query').trim().toLowerCase().split(/\s+/).filter(Boolean);
-    const matches = categories.filter(link => {
-      const text = (link.textContent + ' ' + link.dataset.search).toLowerCase();
-      return (!category || category === link.dataset.category) && terms.every(term => text.includes(term));
-    });
+    const low = minPrice.valueAsNumber;
+    const high = maxPrice.valueAsNumber;
+    const usePricing = low > Number(minPrice.min) || high < Number(maxPrice.max);
+    const matchesCategory = category => !selected.length || selected.includes(category);
+    const matchesTerms = text => terms.every(term => text.toLowerCase().includes(term));
+    const categoryText = link => link ? `${link.textContent} ${link.dataset.search}` : '';
+    const matches = usePricing
+      ? products.filter(product => matchesCategory(product.category) && product.price >= low && product.price <= high &&
+        matchesTerms(`${product.name} ${categoryText(categoryLinks.get(product.category))}`))
+        .map(product => ({ href: product.href, text: `${product.name} – ${product.priceLabel}` }))
+      : categories.filter(link => matchesCategory(link.dataset.category) && matchesTerms(categoryText(link)))
+        .map(link => ({ href: link.hash, text: link.textContent }));
 
     disclosures.forEach(disclosure => { disclosure.open = false; });
+    setFiltersOpen(false);
     list.replaceChildren(...matches.map(link => {
       const item = document.createElement('li');
       const result = document.createElement('a');
-      result.href = link.hash;
-      result.textContent = link.textContent;
+      result.href = link.href;
+      result.textContent = link.text;
       item.append(result);
       return item;
     }));
     results.hidden = false;
+    const singular = usePricing ? 'product' : 'category';
+    const plural = usePricing ? 'products' : 'categories';
     message.textContent = matches.length
-      ? `${matches.length} matching ${matches.length === 1 ? 'category' : 'categories'}`
-      : 'No categories match your search.';
+      ? `${matches.length} matching ${matches.length === 1 ? singular : plural}`
+      : `No ${plural} match your search.`;
   });
 
   disclosures.forEach(disclosure => {
     disclosure.addEventListener('toggle', () => {
-      if (disclosure.open) results.hidden = true;
+      if (disclosure.open) {
+        results.hidden = true;
+        setFiltersOpen(false);
+      }
     });
   });
 
@@ -47,6 +116,7 @@
     disclosures.forEach(disclosure => {
       if (!disclosure.contains(event.target) || event.target.closest('a')) disclosure.open = false;
     });
+    if (!search.contains(event.target)) setFiltersOpen(false);
     if (!search.contains(event.target) || results.contains(event.target) && event.target.closest('a')) {
       results.hidden = true;
     }
@@ -59,9 +129,12 @@
     if (open) {
       open.open = false;
       open.querySelector('summary').focus();
+    } else if (!filters.hidden) {
+      setFiltersOpen(false);
+      filterButton.focus();
     } else if (!results.hidden) {
       results.hidden = true;
       search.elements.query.focus();
     }
   });
-})();
+})(window.jQuery);
