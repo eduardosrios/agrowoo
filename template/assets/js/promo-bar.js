@@ -69,14 +69,19 @@
     }
 
     const firstInteraction = new AbortController();
-    for (const type of ['pointerdown', 'keydown', 'wheel', 'click']) {
-      window.addEventListener(type, event => {
-        if (!event.isTrusted) return;
-        firstInteraction.abort();
-        started = true;
-        syncRotation();
-      }, { signal: firstInteraction.signal, capture: true, passive: true });
+    const interactionOptions = { signal: firstInteraction.signal, passive: true };
+
+    function startRotation(event) {
+      if (!event.isTrusted) return;
+      firstInteraction.abort();
+      started = true;
+      syncRotation();
     }
+
+    for (const type of ['pointermove', 'pointerdown', 'keydown', 'wheel', 'click']) {
+      window.addEventListener(type, startRotation, { ...interactionOptions, capture: true });
+    }
+    document.addEventListener('scroll', startRotation, interactionOptions);
 
     for (const type of ['pointerenter', 'pointerleave']) {
       bar.addEventListener(type, event => {
