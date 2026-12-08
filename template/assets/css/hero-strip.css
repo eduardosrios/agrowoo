@@ -362,6 +362,7 @@
   font-weight: 500;
   font-size: 16px;
   margin-top: 1px;
+  transition: color 200ms ease;
 }
 
 #hero-strip :is(.hero-strip__count, .hero-strip__all-arrow)::before {
@@ -379,6 +380,7 @@
   transform: scale(1.1);
   content: "";
   pointer-events: none;
+  transition: background-color 200ms ease;
 }
 
 #hero-strip .hero-strip__all-arrow {

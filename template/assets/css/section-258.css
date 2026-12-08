@@ -71,6 +71,7 @@
   text-decoration: none;
   cursor: pointer;
   pointer-events: auto;
+  transition: color 200ms ease;
 }
 
 #product-departments .product-departments__up-arrow-shape {
@@ -89,6 +90,7 @@
   background: #fff;
   mask: url("../images/hero-strip/counter-mask-arrow.png") center / contain no-repeat;
   transform: rotate(-90deg) scale(1.1);
+  transition: background-color 200ms ease;
 }
 
 #product-departments .product-departments__up-arrow:is(:hover, :focus-visible) {
