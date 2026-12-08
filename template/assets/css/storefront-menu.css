@@ -389,7 +389,8 @@
   inline-size: var(--storefront-price-thumb);
   block-size: var(--storefront-price-thumb);
   margin-inline-start: calc(-.5 * var(--storefront-price-thumb));
-  border: 1px solid var(--storefront-green);
+  border: 1px solid #fff;
+  outline: 3px solid #fff;
   transform: translateY(-50%);
 }
 
