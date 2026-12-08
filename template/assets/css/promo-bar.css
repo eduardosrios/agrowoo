@@ -43,6 +43,27 @@
   font-size: 1.25em;
 }
 
+.promo-bar__price-badge {
+  --promo-price-badge-width: 100px;
+  --promo-price-badge-height: 48px;
+  position: relative;
+  isolation: isolate;
+  display: inline-grid;
+  inline-size: var(--promo-price-badge-width);
+  min-block-size: var(--promo-price-badge-height);
+  place-items: center;
+  vertical-align: middle;
+}
+
+.promo-bar__price-badge::before {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: #fff;
+  mask: url("https://cdn-icons-png.flaticon.com/512/17879/17879655.png") center / 100% 100% no-repeat;
+  content: "";
+}
+
 .promo-bar__price {
   --promo-price-dash: 4px;
   --promo-price-gap: 3px;
@@ -103,6 +124,11 @@
 
   .promo-bar__slides li {
     padding: 2px 4px;
+  }
+
+  .promo-bar__price-badge {
+    --promo-price-badge-width: 72px;
+    --promo-price-badge-height: 28px;
   }
 
   .promo-bar__slides img {
