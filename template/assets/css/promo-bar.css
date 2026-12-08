@@ -53,7 +53,7 @@
   vertical-align: middle;
 }
 
-.promo-bar__price-badge::before {
+.promo-bar__price-badge-background {
   position: absolute;
   z-index: -1;
   inset: 50% auto auto 50%;
@@ -62,7 +62,6 @@
   translate: -50% -50%;
   background: #fff;
   mask: url("https://cdn-icons-png.flaticon.com/512/17879/17879655.png") center / contain no-repeat;
-  content: "";
 }
 
 .promo-bar__price {
