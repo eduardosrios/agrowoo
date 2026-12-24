@@ -2459,7 +2459,7 @@
 :is(#z-import-specificity#z-import-specificity,[data-z-family="barber"]) #z-barber-team-lineup-233d :is(.zi-barber-barbwoo-team-lineup__footer-actions, .zi-barber-barbwoo-team-lineup__navigation):not(:hover):not(:has(:focus-visible)) > :is(a, button){border-color:rgb(238, 238, 238);color:#111}
 :is(#z-import-specificity#z-import-specificity,[data-z-family="barber"]) #z-barber-team-lineup-233d :is(.zi-barber-barbwoo-team-lineup__footer-actions, .zi-barber-barbwoo-team-lineup__navigation):not(:hover):not(:has(:focus-visible)) > :is(a, button):last-child{background:rgb(238, 238, 238)}
 :is(#z-import-specificity#z-import-specificity,[data-z-family="barber"]) #z-barber-groom-section-208 .zi-barber-barbwoo-quiz-email-field{display:flex;align-items:center;gap:24px;border-bottom:1px solid rgb(255, 255, 255)}
-:is(#z-import-specificity#z-import-specificity,[data-z-family="barber"]) #z-barber-groom-section-208 .zi-barber-barbwoo-quiz-email-icon{display:block;flex:0 0 30px;width:30px;height:30px;object-fit:contain;filter:invert(1);opacity:0.65}
+:is(#z-import-specificity#z-import-specificity,[data-z-family="barber"]) #z-barber-groom-section-208 .zi-barber-barbwoo-quiz-email-icon{display:block;flex:0 0 30px;width:30px;height:30px;object-fit:contain;filter:none;color:#fff;opacity:1}
 :is(#z-import-specificity#z-import-specificity,[data-z-family="barber"]) #z-barber-groom-section-208 .zi-barber-barbwoo-quiz-email-field > input{flex:1 1 auto;min-width:0px;border-bottom:0px}
 @media (min-width: 992px){
 :is(#z-import-specificity#z-import-specificity,[data-z-family="barber"]) #z-barber-groom-section-208 .zi-barber-barbwoo-quiz-grid > form{padding-inline-start:48px}
