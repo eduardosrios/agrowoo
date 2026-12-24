@@ -97,6 +97,7 @@
 
 .hero-zero__contact-icon {
   width: var(--hero-zero-contact-size);
+  border-left: 0;
 }
 
 .hero-zero__contact-icon::before {
