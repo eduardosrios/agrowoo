@@ -17,8 +17,8 @@
     gap: 5px;
     margin: 0;
     color: #111;
-    font: 400 88px/1 "Manrope", sans-serif;
-    letter-spacing: -0.06em;
+    font: 400 clamp(64px, 7.1vw, 88px)/1 "Manrope", sans-serif;
+    letter-spacing: 0;
     white-space: nowrap;
   }
 
@@ -26,6 +26,11 @@
   #z-dermatology-signature-treatments .growing-service-price__currency {
     padding-top: 11px;
     font: 400 26px/1 "Manrope", sans-serif;
+    letter-spacing: 0;
+  }
+
+  :is(#z-import-specificity#z-import-specificity, [data-z-family="dermatology"])
+  #z-dermatology-signature-treatments .zi-dermatology-signature-treatment-prices li {
     letter-spacing: 0;
   }
 }
