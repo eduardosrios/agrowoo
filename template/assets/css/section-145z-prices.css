@@ -48,7 +48,7 @@
   #z-dermatology-signature-treatments .zi-dermatology-signature-treatment-prices li > span:last-child {
     display: inline-flex;
     align-self: stretch;
-    align-items: center;
+    align-items: flex-end;
     justify-content: flex-end;
     box-sizing: border-box;
     padding: 14px 24px;
