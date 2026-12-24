@@ -24,7 +24,7 @@
 
   :is(#z-import-specificity#z-import-specificity, [data-z-family="dermatology"])
   #z-dermatology-signature-treatments .growing-service-price__currency {
-    padding-top: 7px;
+    padding-top: 11px;
     font: 400 26px/1 "Manrope", sans-serif;
     letter-spacing: 0;
   }
