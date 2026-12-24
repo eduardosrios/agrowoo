@@ -301,11 +301,6 @@
   padding-inline-start: var(--bs-gutter-x);
 }
 
-.storefront-menu__links > li:first-child summary span {
-  text-decoration: underline;
-  text-underline-offset: 6px;
-}
-
 .storefront-menu__panel {
   position: absolute;
   z-index: 2;
