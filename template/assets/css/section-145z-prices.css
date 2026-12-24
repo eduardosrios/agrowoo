@@ -1,4 +1,4 @@
-/* Desktop service prices in the three Growing Solutions category cards. */
+/* Desktop category prices and service price tags. */
 @media (min-width: 992px) {
   :is(#z-import-specificity#z-import-specificity, [data-z-family="dermatology"])
   #z-dermatology-signature-treatments .zi-dermatology-signature-treatment-categories
@@ -32,5 +32,20 @@
   :is(#z-import-specificity#z-import-specificity, [data-z-family="dermatology"])
   #z-dermatology-signature-treatments .zi-dermatology-signature-treatment-prices li {
     letter-spacing: 0;
+  }
+
+  :is(#z-import-specificity#z-import-specificity, [data-z-family="dermatology"])
+  #z-dermatology-signature-treatments .zi-dermatology-signature-treatment-prices li > span:last-child {
+    display: inline-flex;
+    align-self: stretch;
+    align-items: center;
+    justify-content: flex-end;
+    box-sizing: border-box;
+    padding: 14px 24px;
+    background: rgba(0, 0, 0, 0.1);
+    margin-inline-end: calc(-1 * var(--bs-gutter-x, 1.5rem));
+    min-width: 68px;
+    width: var(--signature-treatment-price-tag-width, max-content);
+    text-align: right;
   }
 }
