@@ -64,7 +64,7 @@
       const booking = /contact|book|appoint|consult|estimate|plan|enroll|sign|guide/i.test(id);
       const team = /team|doctor|staff|barber/i.test(id);
       const shop = /shop|product|cart|categor|catalog|collection/i.test(id);
-      target = find(booking ? 'barber:59' : team ? 'childcare:144' : shop ? 'dermatology:150:1' : 'barber:57');
+      target = find(booking ? 'barber:59' : team ? 'childcare:144' : shop ? 'dermatology:150:1' : 'industrial:123');
     }
     target?.scrollIntoView({ block: 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
   }
