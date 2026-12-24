@@ -10622,6 +10622,15 @@
 [data-z-family="Gym"] .zi-gym-hero-title__letter-icon.z-import-icon {font-size:90px;vertical-align:baseline}
 [data-z-family="Gym"] .zi-gym-hero-feature-card .z-import-icon {font-size:48px}
 [data-z-family] .z-source-glyph {display:inline-flex;align-items:center;justify-content:center;font-size:22px;line-height:1}
+/* Product actions reuse the local icon font with the source's fine stroke and centered alignment. */
+:is(#z-import-specificity#z-import-specificity,[data-z-family="barber"]) :is(#z-barber-square-products-247b,#z-barber-discount-products-248b,#z-barber-featured-catalog-244) .zi-barber-barbwoo-square-product__add .z-source-glyph {display:inline-flex;align-items:center;justify-content:center;letter-spacing:0!important;line-height:1!important}
+:is(#z-import-specificity#z-import-specificity,[data-z-family="barber"]) :is(#z-barber-square-products-247b,#z-barber-discount-products-248b,#z-barber-featured-catalog-244) .zi-barber-barbwoo-square-product__add .fa-plus {font-size:27px;-webkit-text-stroke:2.2px #fff}
+:is(#z-import-specificity#z-import-specificity,[data-z-family="barber"]) :is(#z-barber-square-products-247b,#z-barber-discount-products-248b,#z-barber-featured-catalog-244) .zi-barber-barbwoo-square-product__add:hover .fa-plus {-webkit-text-stroke-color:#0e7933}
+:is(#z-import-specificity#z-import-specificity,[data-z-family="barber"]) :is(#z-barber-square-products-247b,#z-barber-discount-products-248b,#z-barber-featured-catalog-244) .zi-barber-barbwoo-square-product__quote .z-source-glyph {display:inline-flex;align-items:center;justify-content:center;font-size:32px;letter-spacing:0!important;line-height:1!important;-webkit-text-stroke:2.6px #f1f1f1}
+:is(#z-import-specificity#z-import-specificity,[data-z-family="barber"]) :is(#z-barber-square-products-247b,#z-barber-discount-products-248b,#z-barber-featured-catalog-244) .zi-barber-barbwoo-square-product__quote:hover .z-source-glyph {-webkit-text-stroke-color:#0e7933}
+:is(#z-import-specificity#z-import-specificity,[data-z-family="barber"]) :is(#z-barber-square-products-247b,#z-barber-discount-products-248b,#z-barber-featured-catalog-244) .zi-barber-barbwoo-square-product__quote .fa-check {-webkit-text-stroke-width:0;font-size:18px}
+:is(#z-import-specificity#z-import-specificity,[data-z-family="barber"]) :is(#z-barber-square-products-247b,#z-barber-discount-products-248b,#z-barber-featured-catalog-244) [aria-pressed="true"].zi-barber-barbwoo-square-product__add .fa-check {transform:none}
+:is(#z-import-specificity#z-import-specificity,[data-z-family="barber"]) #z-barber-featured-catalog-244 .zi-barber-barbwoo-featured-catalog__seller-photo img[src] {object-fit:cover}
 [data-z-family="Gym"] .zi-gym-hero-title__letter-icon.z-import-icon {height:105px;line-height:105px}
 [data-z-family="Gym"] .zi-gym-hero--primary>.z-reference-controls {top:auto!important;bottom:16px!important}
 [data-z-source="barber:247b"]>.z-reference-controls,
