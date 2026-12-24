@@ -1,5 +1,15 @@
-/* Desktop category prices and service price tags. */
+/* Desktop category typography, prices, and service price tags. */
 @media (min-width: 992px) {
+  :is(#z-import-specificity#z-import-specificity, [data-z-family="dermatology"])
+  #z-dermatology-signature-treatments .zi-dermatology-signature-treatment-categories
+  > a:not(.zi-dermatology-signature-treatments-shop) > .zi-dermatology-bootstrap-column-content {
+    font-family: "Manrope", sans-serif !important;
+    font-size: clamp(20px, 1.9vw, 28px) !important;
+    font-weight: 400 !important;
+    line-height: 1.15 !important;
+    letter-spacing: 0.01em;
+  }
+
   :is(#z-import-specificity#z-import-specificity, [data-z-family="dermatology"])
   #z-dermatology-signature-treatments .zi-dermatology-signature-treatment-categories
   > a:not(.zi-dermatology-signature-treatments-shop) {
