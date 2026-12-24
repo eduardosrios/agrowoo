@@ -39,6 +39,9 @@
       queryAll('.reference-controls__button--multi').forEach(control => {
         control.classList.toggle('is-enabled', multiple);
         control.setAttribute('aria-pressed', String(multiple));
+        control.style.setProperty('transition', multiple ? 'none' : '', multiple ? 'important' : '');
+        control.style.setProperty('background-color', multiple ? '#c8f359' : '', multiple ? 'important' : '');
+        control.style.setProperty('color', multiple ? '#0e7933' : '', multiple ? 'important' : '');
       });
       return;
     }
@@ -1678,6 +1681,7 @@ initStageFiveMotion();
   initializeMotion('hospital', ({ querySelector, querySelectorAll, getElementById }) => {
 (() => {
  const section = getElementById('section-153');
+ if (!section) return;
  const viewport = section.querySelector('.body-section-153-viewport');
  const track = section.querySelector('.body-section-153-track');
  const container = section.querySelector('.section-container');

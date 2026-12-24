@@ -1977,7 +1977,7 @@ bindHeroFeatureCardToggles();bindHeroFeatureCardHighlights();fitHeroTitles();
     products: nativeDocument.getElementById('z-barber-square-products-247b'),
     services: nativeDocument.getElementById('z-barber-groom-section-80'),
     team: nativeDocument.getElementById('z-barber-section-158'),
-    about: nativeDocument.getElementById('z-childcare-skin-priority-179'),
+    about: nativeDocument.getElementById('mission-mosaic-83b'),
     news: nativeDocument.getElementById('newsletter-band-92'),
     spaces: nativeDocument.querySelector('[data-z-source="Gym:78"]')
   };
