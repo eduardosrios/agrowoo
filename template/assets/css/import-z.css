@@ -2503,6 +2503,7 @@
 :is(#z-import-specificity#z-import-specificity,[data-z-family="barber"]) #z-barber-featured-catalog-244 .zi-barber-barbwoo-featured-catalog__seller-card .zi-barber-barbwoo-featured-catalog__seller-category{overflow:hidden;padding-top:2px;color:rgba(17,17,17,0.68);font-size:12px;text-overflow:ellipsis;white-space:nowrap;line-height:1.5!important}
 :is(#z-import-specificity#z-import-specificity,[data-z-family="barber"]) #z-barber-featured-catalog-244 .zi-barber-barbwoo-featured-catalog__seller-card .zi-barber-barbwoo-square-product__quote{position:absolute;inset:100% 0px auto;gap:8px;padding-inline:12px 10px;visibility:hidden;opacity:0;pointer-events:none}
 @media (min-width: 992px){
+:is(#z-import-specificity#z-import-specificity,[data-z-family="barber"]) #z-barber-featured-catalog-244 .zi-barber-barbwoo-featured-catalog__seller-card .zi-barber-barbwoo-square-product__footer{padding-left:20px}
 :is(#z-import-specificity#z-import-specificity,[data-z-family="barber"]) #z-barber-featured-catalog-244 .zi-barber-barbwoo-featured-catalog__seller-card:is(:hover,:focus-within){z-index:3}
 :is(#z-import-specificity#z-import-specificity,[data-z-family="barber"]) #z-barber-featured-catalog-244 .zi-barber-barbwoo-featured-catalog__seller-card:is(:hover,:focus-within) .zi-barber-barbwoo-square-product__quote{visibility:visible;opacity:1;pointer-events:auto}
 }
