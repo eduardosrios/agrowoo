@@ -1807,7 +1807,10 @@ initStageFiveMotion();
 [
  ['#section-138','.body-section-138-departments > button','.body-section-138-departments > div']
 ].forEach(([selector,controls,railSelector]) => {
- const section=querySelector(selector), rail=section.querySelector(railSelector);
+ const section=querySelector(selector);
+ if (!section) return;
+ const rail=section.querySelector(railSelector);
+ if (!rail) return;
  section.querySelectorAll(controls).forEach((button,index) => button.addEventListener('click',() => {
   if(index) rail.append(rail.firstElementChild); else rail.prepend(rail.lastElementChild);
   rail.classList.remove('is-rotating');
