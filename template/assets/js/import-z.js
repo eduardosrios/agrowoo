@@ -1951,8 +1951,11 @@ bindHeroFeatureCardToggles();bindHeroFeatureCardHighlights();fitHeroTitles();
     image.addEventListener('click',()=>openMedia(index,image));
     image.addEventListener('keydown',event=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();openMedia(index,image);}});
   });
-  mediaRoot.querySelector('.zi-gym-hero-video-cta').setAttribute('aria-label','Explore the Agrowoo growing gallery');
-  mediaRoot.querySelector('.zi-gym-hero-video-cta').addEventListener('click',event=>openMedia(0,event.currentTarget));
+  const heroVideoCta=mediaRoot.querySelector('.zi-gym-hero-video-cta');
+  if(heroVideoCta){
+    heroVideoCta.setAttribute('aria-label','Explore the Agrowoo growing gallery');
+    if(mediaImages.length)heroVideoCta.addEventListener('click',event=>openMedia(0,event.currentTarget));
+  }
   modal.querySelectorAll('[data-z-modal-close]').forEach(button=>button.addEventListener('click',closeMedia));
   function moveMedia(direction){mediaIndex=(mediaIndex+direction+mediaImages.length)%mediaImages.length;renderMedia();}
   modal.querySelectorAll('[data-z-modal-direction]').forEach(button=>button.addEventListener('click',()=>moveMedia(button.dataset.zModalDirection==='next'?1:-1)));
