@@ -1,0 +1,21 @@
+.promo-bar[data-section-number] {
+  position: relative;
+}
+
+.reference-controls--number-only {
+  grid-template-columns: repeat(2, 36px) !important;
+  grid-template-rows: 36px !important;
+  gap: 4px !important;
+}
+
+.reference-controls--number-only > .reference-controls__button {
+  box-sizing: border-box;
+  width: 36px !important;
+  height: 36px !important;
+  min-width: 36px !important;
+  min-height: 36px !important;
+  padding: 0;
+  border-width: 2px;
+  font-size: 11px;
+  line-height: 1;
+}
