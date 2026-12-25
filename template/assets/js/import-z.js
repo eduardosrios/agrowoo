@@ -1536,7 +1536,7 @@ document.querySelectorAll('#groom-section-110, #groom-section-110b').forEach(sec
 
 }
 
-{ const root = nativeDocument.querySelector('[data-z-family="dermatology"]');
+for (const root of nativeDocument.querySelectorAll('[data-z-family="dermatology"]')) {
 const document = scopedDocument(root,'z-dermatology-');
 
 // section-145.js
