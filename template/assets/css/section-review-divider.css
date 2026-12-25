@@ -1,0 +1,13 @@
+.section-review-divider {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 200px;
+  margin: 0;
+  padding: 0;
+  background: #d60000;
+  color: #ffffff;
+  font: 800 56px/1 Manrope, sans-serif;
+  text-align: center;
+}
