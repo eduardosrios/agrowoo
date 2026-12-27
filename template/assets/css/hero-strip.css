@@ -451,6 +451,7 @@
 }
 
 @media (min-width: 992px) {
+  #hero-strip { padding-block-start: 3rem; }
   #hero-strip .hero-strip__track { --hero-strip-column: 20cqi; }
 }
 
