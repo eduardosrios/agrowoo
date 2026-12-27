@@ -17,7 +17,7 @@
     });
   }
 
-{ const root = nativeDocument.querySelector('[data-z-family="barber"]');
+{ const root = nativeDocument.getElementById('z-barber-body');
 const document = scopedDocument(root,'z-barber-');
 
 
@@ -628,7 +628,7 @@ root.querySelectorAll('[data-square-product-add],[data-square-product-quote]').f
   });
 })();
 (() => {
-  const section = document.querySelector('#z-barber-groom-section-195');
+  const section = nativeDocument.querySelector('#z-barber-groom-section-195');
   if (!section) return;
 
   const left = section.querySelector('.zi-barber-editorial-testimonial-195__side--left > .zi-barber-bootstrap-column-content');
