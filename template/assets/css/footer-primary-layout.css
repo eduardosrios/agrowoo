@@ -60,3 +60,16 @@
   margin-top: 48px;
   padding-top: 24px;
 }
+
+.footer-section-1 .footer-section-1__legal-strip {
+  margin-top: 48px;
+  padding: 24px 30px;
+  background: #fff;
+}
+
+.footer-section-1 .footer-section-1__legal-strip .footer-section-1__legal {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  color: #0e7933;
+}
