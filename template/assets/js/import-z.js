@@ -28,10 +28,15 @@ root.querySelectorAll('[data-square-product-add],[data-square-product-quote]').f
   const name=button.closest('article').querySelector('h2').textContent;
   button.setAttribute('aria-pressed',String(added));
   button.setAttribute('aria-label',(added?'Remove ':'Add ')+name+(added?' from ':' to ')+(quote?'quote':'cart'));
-  const glyph=button.querySelector('.z-source-glyph');
-  glyph.classList.toggle(quote?'fa-grip-lines':'fa-plus',!added);
-  glyph.classList.toggle('fa-check',added);
-  button.querySelectorAll('i:not(.z-source-glyph)').forEach(i=>i.hidden=true);
+  const icon=button.querySelector('i');
+  const cartIcon=button.querySelector('svg');
+  const quotePath=button.querySelector('svg path');
+  if(quote){
+   quotePath.setAttribute('d',added?'M4 9l5 5L20 3':'M0 6h24M0 12h24');
+  }else{
+   cartIcon.toggleAttribute('hidden',added);
+   icon.hidden=!added;
+  }
  });
 });
 
