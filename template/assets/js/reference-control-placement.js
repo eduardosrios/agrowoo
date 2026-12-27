@@ -33,9 +33,12 @@
     var viewportMaxX = Math.max(viewportInset, document.documentElement.clientWidth - width - viewportInset);
     var landscape = null;
     if (parent.id === 'hero-zero') {
-      var headerBox = parent.querySelector('.hero-zero__header').getBoundingClientRect();
-      var sliderBox = parent.querySelector('.hero-zero__slider').getBoundingClientRect();
-      landscape = { left: headerBox.left, right: headerBox.right, top: sliderBox.top, height: sliderBox.height };
+      var slider = parent.querySelector('.hero-zero__slider');
+      var sliderBox = slider.getBoundingClientRect();
+      var header = parent.querySelector('.hero-zero__header');
+      var guideBox = (header || slider.querySelector('.hero-zero__track')).getBoundingClientRect();
+      var guideLeft = header ? guideBox.left : sliderBox.left + (sliderBox.width - guideBox.width) / 2;
+      landscape = { left: guideLeft, right: guideLeft + guideBox.width, top: sliderBox.top, height: sliderBox.height };
     }
     var minX = landscape ? Math.max(inset, landscape.left - parentBox.left) : inset;
     var maxX = Math.max(minX, (landscape ? landscape.right - parentBox.left : parentBox.width - inset) - width);
