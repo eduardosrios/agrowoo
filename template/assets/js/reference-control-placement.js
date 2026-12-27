@@ -32,7 +32,7 @@
     var viewportInset = window.innerWidth <= 700 ? 8 : inset;
     var viewportMaxX = Math.max(viewportInset, document.documentElement.clientWidth - width - viewportInset);
     var landscape = null;
-    if (parent.id === 'hero-zero') {
+    if (parent.matches('#hero-zero, #hero-zero-b')) {
       var slider = parent.querySelector('.hero-zero__slider');
       var sliderBox = slider.getBoundingClientRect();
       var header = parent.querySelector('.hero-zero__header');
@@ -52,12 +52,12 @@
     if (parent.classList.contains('organic-hero-122')) protectedSelector += ', .organic-hero-122__benefits';
     if (['innovation-panel-81', 'innovation-panel-81c', 'innovation-panel-81e', 'innovation-panel-81f'].includes(parent.id)) protectedSelector += ', .innovation-panel-81__stats article';
     if (parent.id === 'service-gallery') protectedSelector += ', .service-gallery__values';
-    if (parent.id === 'hero-zero') protectedSelector += ', h1, h2, p';
+    if (parent.matches('#hero-zero, #hero-zero-b')) protectedSelector += ', h1, h2, p';
     if (parent.id === 'innovation-rail-190') protectedSelector += ', .innovation-rail-190__vertical, .innovation-rail-190__lead-copy';
     var actions = Array.prototype.slice.call(parent.querySelectorAll(protectedSelector))
       .filter(function (node) { return !node.closest('.reference-controls') && visible(node); })
       .map(function (node) { return { box: node.getBoundingClientRect(), weight: node.matches('a, button, input, select, textarea, summary') ? 1000 : 1 }; });
-    if (parent.id === 'hero-zero') {
+    if (parent.matches('#hero-zero, #hero-zero-b')) {
       var stripControls = parent.querySelector(':scope > #hero-strip > .reference-controls');
       if (stripControls && visible(stripControls)) actions.push({ box: stripControls.getBoundingClientRect(), weight: 1000 });
     }

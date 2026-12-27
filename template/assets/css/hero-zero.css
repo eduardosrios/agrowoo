@@ -1,4 +1,4 @@
-#hero-zero {
+:is(#hero-zero, #hero-zero-b) {
   --hero-zero-ink: #101010;
   --hero-zero-paper: #fdfdfd;
   --hero-zero-green: #0aab1c;
@@ -12,8 +12,8 @@
 }
 
 /* Keep H0 typography consistent with the template, preserving icon fonts. */
-#hero-zero :is(.hero-zero__header, .hero-zero__title, .hero-zero__intro) :not(i),
-#hero-zero :is(.hero-zero__header, .hero-zero__title, .hero-zero__intro) {
+:is(#hero-zero, #hero-zero-b) :is(.hero-zero__header, .hero-zero__title, .hero-zero__intro) :not(i),
+:is(#hero-zero, #hero-zero-b) :is(.hero-zero__header, .hero-zero__title, .hero-zero__intro) {
   font-family: Manrope, sans-serif !important;
 }
 
@@ -131,7 +131,7 @@
   pointer-events: none;
 }
 
-#hero-zero .hero-zero__footer-bar {
+:is(#hero-zero, #hero-zero-b) .hero-zero__footer-bar {
   pointer-events: auto;
   display: flex;
   align-items: center;
@@ -207,7 +207,7 @@
   scroll-initial-target: nearest;
 }
 
-#hero-zero .hero-zero__title {
+:is(#hero-zero, #hero-zero-b) .hero-zero__title {
   position: absolute;
   z-index: 1;
   top: calc(-0.27em + 4px);
@@ -221,19 +221,19 @@
   letter-spacing: 0;
 }
 
-#hero-zero .hero-zero__title span {
+:is(#hero-zero, #hero-zero-b) .hero-zero__title span {
   display: block;
   font: inherit;
   letter-spacing: inherit;
   white-space: nowrap;
 }
 
-#hero-zero #hero-zero-title {
+:is(#hero-zero, #hero-zero-b) :is(#hero-zero-title, #hero-zero-b-title) {
   line-height: var(--hero-zero-title-line-height);
 }
 
 @media (min-width: 768px) {
-  #hero-zero #hero-zero-title {
+  :is(#hero-zero, #hero-zero-b) :is(#hero-zero-title, #hero-zero-b-title) {
     font-size: min(52px, 4.4cqi);
   }
 }
@@ -310,7 +310,7 @@
   gap: 0;
 }
 
-#hero-zero .hero-zero__actions .ag-button {
+:is(#hero-zero, #hero-zero-b) .hero-zero__actions .ag-button {
   position: relative;
   flex: 0 0 auto;
   width: auto;
@@ -318,7 +318,7 @@
 }
 
 @layer agrowoo-action-buttons {
-  #hero-zero .hero-zero__actions .ag-button {
+  :is(#hero-zero, #hero-zero-b) .hero-zero__actions .ag-button {
     min-width: 0 !important;
     justify-content: flex-start !important;
     gap: 0 !important;
@@ -329,32 +329,32 @@
   }
 
   /* Center within the visible interior, excluding the one-pixel inset stroke. */
-  #hero-zero .hero-zero__actions .ag-button--outline {
+  :is(#hero-zero, #hero-zero-b) .hero-zero__actions .ag-button--outline {
     padding-top: 1px !important;
   }
 
-  #hero-zero .hero-zero__actions .ag-button--filled {
+  :is(#hero-zero, #hero-zero-b) .hero-zero__actions .ag-button--filled {
     padding-left: 24px !important;
     padding-right: 12px !important;
   }
 
-  #hero-zero .hero-zero__actions:has(.ag-button--outline:is(:hover, :focus-visible)) .ag-button--outline {
+  :is(#hero-zero, #hero-zero-b) .hero-zero__actions:has(.ag-button--outline:is(:hover, :focus-visible)) .ag-button--outline {
     padding-top: 0 !important;
     padding-right: 12px !important;
   }
 
-  #hero-zero .hero-zero__actions:has(.ag-button--outline:is(:hover, :focus-visible)) .ag-button--filled {
+  :is(#hero-zero, #hero-zero-b) .hero-zero__actions:has(.ag-button--outline:is(:hover, :focus-visible)) .ag-button--filled {
     padding-right: 24px !important;
     padding-bottom: 1px !important;
   }
 }
 
-#hero-zero .hero-zero__actions .ag-button--filled {
+:is(#hero-zero, #hero-zero-b) .hero-zero__actions .ag-button--filled {
   background: #0e7933;
   color: #fff;
 }
 
-#hero-zero .hero-zero__actions .ag-button--outline {
+:is(#hero-zero, #hero-zero-b) .hero-zero__actions .ag-button--outline {
   --ag-button-background: #fff;
   border-color: #111;
   border-bottom-width: 0;
@@ -364,11 +364,11 @@
 }
 
 /* Inset borders preserve button dimensions and leave the shared seam flush. */
-#hero-zero .hero-zero__actions .ag-button {
+:is(#hero-zero, #hero-zero-b) .hero-zero__actions .ag-button {
   box-shadow: none;
 }
 
-#hero-zero .hero-zero__actions .ag-button::before {
+:is(#hero-zero, #hero-zero-b) .hero-zero__actions .ag-button::before {
   content: "";
   position: absolute;
   inset: 0;
@@ -389,21 +389,21 @@
   transition: opacity 300ms ease-in-out;
 }
 
-#hero-zero .hero-zero__actions .ag-button--filled::before {
+:is(#hero-zero, #hero-zero-b) .hero-zero__actions .ag-button--filled::before {
   --hero-zero-outline-edge: bottom;
   opacity: 0;
 }
 
-#hero-zero .hero-zero__actions:has(.ag-button--outline:is(:hover, :focus-visible)) .ag-button--outline::before {
+:is(#hero-zero, #hero-zero-b) .hero-zero__actions:has(.ag-button--outline:is(:hover, :focus-visible)) .ag-button--outline::before {
   opacity: 0;
 }
 
-#hero-zero .hero-zero__actions:has(.ag-button--outline:is(:hover, :focus-visible)) .ag-button--filled::before {
+:is(#hero-zero, #hero-zero-b) .hero-zero__actions:has(.ag-button--outline:is(:hover, :focus-visible)) .ag-button--filled::before {
   opacity: 1;
 }
 
 /* Animate intrinsic button widths through their icon slots; no fixed/min widths. */
-#hero-zero .hero-zero__action-icon {
+:is(#hero-zero, #hero-zero-b) .hero-zero__action-icon {
   display: block;
   flex: 0 0 auto;
   width: 0;
@@ -415,31 +415,31 @@
     opacity 300ms ease-in-out !important;
 }
 
-#hero-zero .hero-zero__action-icon .ag-button__icon {
+:is(#hero-zero, #hero-zero-b) .hero-zero__action-icon .ag-button__icon {
   background: #fff;
   color: #0e7933;
   font-size: 18px;
 }
 
-#hero-zero .ag-button--filled .hero-zero__action-icon,
-#hero-zero .hero-zero__actions:has(.ag-button--outline:is(:hover, :focus-visible)) .ag-button--outline .hero-zero__action-icon {
+:is(#hero-zero, #hero-zero-b) .ag-button--filled .hero-zero__action-icon,
+:is(#hero-zero, #hero-zero-b) .hero-zero__actions:has(.ag-button--outline:is(:hover, :focus-visible)) .ag-button--outline .hero-zero__action-icon {
   width: 36px;
   margin-left: 24px;
   opacity: 1;
 }
 
-#hero-zero .hero-zero__actions:has(.ag-button--outline:is(:hover, :focus-visible)) .ag-button--filled .hero-zero__action-icon {
+:is(#hero-zero, #hero-zero-b) .hero-zero__actions:has(.ag-button--outline:is(:hover, :focus-visible)) .ag-button--filled .hero-zero__action-icon {
   width: 0;
   margin-left: 0;
   opacity: 0;
 }
 
-#hero-zero .hero-zero__actions:has(.ag-button--outline:is(:hover, :focus-visible)) .ag-button--outline {
+:is(#hero-zero, #hero-zero-b) .hero-zero__actions:has(.ag-button--outline:is(:hover, :focus-visible)) .ag-button--outline {
   background: #0e7933;
   color: #fff;
 }
 
-#hero-zero .hero-zero__actions:has(.ag-button--outline:is(:hover, :focus-visible)) .ag-button--filled {
+:is(#hero-zero, #hero-zero-b) .hero-zero__actions:has(.ag-button--outline:is(:hover, :focus-visible)) .ag-button--filled {
   background: #fff;
   color: #111;
 }
@@ -513,8 +513,8 @@
   position: absolute;
 }
 
-#hero-zero .hero-zero__badge-defs text,
-#hero-zero .hero-zero__badge text {
+:is(#hero-zero, #hero-zero-b) .hero-zero__badge-defs text,
+:is(#hero-zero, #hero-zero-b) .hero-zero__badge text {
   font-family: Manrope, sans-serif !important;
 }
 
@@ -537,13 +537,13 @@
 .hero-zero__badge-rank--shop { font-size: 20px; }
 .hero-zero__badge-rank--explore { font-size: 14px; }
 
-#hero-zero > .reference-controls {
+:is(#hero-zero, #hero-zero-b) > .reference-controls {
   --hero-zero-control-size: clamp(48px, 3.9vw, 54px);
   grid-template-columns: repeat(4, var(--hero-zero-control-size));
   gap: 5px;
 }
 
-#hero-zero > .reference-controls > .reference-controls__button {
+:is(#hero-zero, #hero-zero-b) > .reference-controls > .reference-controls__button {
   width: var(--hero-zero-control-size);
   height: var(--hero-zero-control-size);
   min-width: var(--hero-zero-control-size);
@@ -571,7 +571,7 @@
 }
 
 @media (max-width: 767px) {
-  #hero-zero {
+  :is(#hero-zero, #hero-zero-b) {
     --hero-zero-section-gap: 108px;
   }
 
@@ -599,7 +599,7 @@
     bottom: 16px;
   }
 
-  #hero-zero .hero-zero__footer-bar {
+  :is(#hero-zero, #hero-zero-b) .hero-zero__footer-bar {
     min-height: 56px;
     margin-inline: 16px;
     padding: 12px 16px;
@@ -613,7 +613,7 @@
     aspect-ratio: auto;
   }
 
-  #hero-zero .hero-zero__title,
+  :is(#hero-zero, #hero-zero-b) .hero-zero__title,
   .hero-zero__intro,
   .hero-zero__actions,
   .hero-zero__landscape {
@@ -621,17 +621,17 @@
     inset: auto;
   }
 
-  #hero-zero .hero-zero__title,
+  :is(#hero-zero, #hero-zero-b) .hero-zero__title,
   .hero-zero__intro {
     margin-inline: 4px;
   }
 
-  #hero-zero .hero-zero__title {
+  :is(#hero-zero, #hero-zero-b) .hero-zero__title {
     font-size: clamp(27px, 8.2vw, 50px);
     line-height: 1.12;
   }
 
-  #hero-zero .hero-zero__title span {
+  :is(#hero-zero, #hero-zero-b) .hero-zero__title span {
     white-space: normal;
   }
 
@@ -667,7 +667,21 @@
 }
 
 @media (max-width: 510px) {
-  #hero-zero {
+  :is(#hero-zero, #hero-zero-b) {
     --hero-zero-outer-gutter: 6px;
+  }
+}
+
+/* H0b: a fixed white gap leaves a square at the end of the moving photo. */
+@media (min-width: 768px) {
+  #hero-zero-b .hero-zero__photo::after {
+    content: "";
+    position: absolute;
+    top: var(--hero-zero-photo-step-three);
+    bottom: 0;
+    right: calc(var(--hero-zero-photo-step) + var(--hero-zero-bottom-extension));
+    width: 32px;
+    background: var(--hero-zero-paper);
+    pointer-events: none;
   }
 }

@@ -1,7 +1,7 @@
 (() => {
   'use strict';
 
-  const hero = document.getElementById('hero-zero');
+  function initializeHero(hero) {
   const slider = hero?.querySelector('.hero-zero__slider');
   const slides = [...hero?.querySelectorAll('.hero-zero__stage') || []];
   if (!slider || !slides.length) return;
@@ -251,4 +251,7 @@
     });
   }
   selectCurrent();
+  }
+
+  document.querySelectorAll('#hero-zero, #hero-zero-b').forEach(initializeHero);
 })();
