@@ -83,6 +83,7 @@ root.querySelectorAll('[data-square-product-add],[data-square-product-quote]').f
   if (!section) return;
 
   var filters = section.querySelector('.zi-barber-barbwoo-featured-catalog__filters');
+  if (!filters) return;
   var buttons = filters.querySelectorAll('button');
   var products = section.querySelectorAll('[data-catalog-groups]');
   var status = section.querySelector('[role="status"]');
