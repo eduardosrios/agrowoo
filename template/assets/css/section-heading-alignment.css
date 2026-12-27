@@ -1,0 +1,31 @@
+@media (min-width: 1200px) {
+  #section-109 header,
+  #manufacturing-solutions-c .body-section-123__about {
+    align-items: center;
+  }
+
+  #section-109 header > .bootstrap-cell > .column-inner {
+    height: auto;
+  }
+
+  #section-109 header p,
+  #manufacturing-solutions-c .body-section-123__about > .layout-column:last-child p {
+    margin: 0;
+  }
+
+  #manufacturing-solutions-c .body-section-123__about > .layout-column:last-child > div {
+    padding-top: 0;
+  }
+
+  :is(#z-import-specificity#z-import-specificity, [data-z-family="barber"])
+    :is(#z-barber-square-products-247b, #z-barber-discount-products-248b, #z-barber-featured-catalog-244)
+    .zi-barber-barbwoo-product-section-heading > h2 {
+    transform: none;
+  }
+
+  :is(#z-import-specificity#z-import-specificity, [data-z-family="barber"])
+    :is(#z-barber-square-products-247b, #z-barber-discount-products-248b, #z-barber-featured-catalog-244)
+    .zi-barber-barbwoo-product-section-heading > p {
+    transform: translateX(-1.6rem);
+  }
+}
