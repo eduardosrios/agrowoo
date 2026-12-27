@@ -5,6 +5,14 @@
   if (!header) return;
 
   const disclosures = [...header.querySelectorAll('details')];
+  const articlesPanel = header.querySelector('.storefront-menu__articles-panel');
+  if (articlesPanel) {
+    // Keep the open menu clear of the template's floating section controls.
+    new ResizeObserver(([entry]) => {
+      const height = entry.borderBoxSize[0]?.blockSize ?? articlesPanel.getBoundingClientRect().height;
+      header.style.setProperty('--storefront-articles-height', `${height}px`);
+    }).observe(articlesPanel);
+  }
   const search = header.querySelector('.storefront-menu__search');
   const filterButton = search.querySelector('.storefront-menu__filter');
   const filters = search.querySelector('.storefront-menu__filters');

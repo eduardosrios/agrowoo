@@ -293,8 +293,8 @@
     <link rel="stylesheet" href="assets/css/section-308.css?v=native-sections-20261207">
     <link rel="stylesheet" href="assets/css/section-310.css?v=native-sections-20261207">
     <link rel="stylesheet" href="assets/css/palette-accents.css?v=native-sections-20261207">
-    <link rel="stylesheet" href="assets/css/storefront-menu.css?v=home-marker-20261224">
-    <script src="assets/js/storefront-menu.js?v=storefront-filter-departments-20261207" defer></script>
+    <link rel="stylesheet" href="assets/css/storefront-menu.css?v=articles-mega-20261227">
+    <script src="assets/js/storefront-menu.js?v=articles-mega-20261227" defer></script>
     <link rel="stylesheet" href="assets/css/promo-bar.css?v=promo-text-15-20261208">
     <script src="assets/js/promo-bar.js?v=promo-badge-full-spin-20261208" defer></script>
     <link rel="stylesheet" href="assets/css/import-z.css?v=seller-text-padding-20-20261224">
@@ -483,11 +483,61 @@
             </details>
           </li>
           <li>
-            <details name="storefront-disclosure">
-              <summary>Blog <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></summary>
-              <ul class="storefront-menu__panel">
-                <li><a href="#section-186">Field notes</a></li>
-              </ul>
+            <details class="storefront-menu__articles" name="storefront-disclosure">
+              <summary>Articles <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></summary>
+              <div class="storefront-menu__articles-panel" role="region" aria-label="Articles menu">
+                <div class="storefront-menu__article-group" aria-labelledby="articles-highlights-title">
+                  <h2 id="articles-highlights-title">Highlights</h2>
+                  <ul class="storefront-menu__highlights">
+                    <li>
+                      <a class="storefront-menu__article-link" href="#hero-zero-planting-title">
+                        <img src="assets/images/seedling-hands-unsplash.webp" alt="" width="112" height="106">
+                        <span><span class="storefront-menu__article-category">Growing</span><strong>Care in Every Row, From Seed to Field</strong></span>
+                      </a>
+                    </li>
+                    <li>
+                      <a class="storefront-menu__article-link" href="#hero-zero-growers-title">
+                        <img src="assets/images/farmer-field-unsplash.webp" alt="" width="112" height="106">
+                        <span><span class="storefront-menu__article-category">Grower Stories</span><strong>Rooted in Local Growing Knowledge</strong></span>
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+                <div class="storefront-menu__article-group" aria-labelledby="articles-recent-title">
+                  <h2 id="articles-recent-title">Recent Articles</h2>
+                  <ul class="storefront-menu__recent-articles">
+                    <li class="storefront-menu__latest-article">
+                      <a class="storefront-menu__article-link" href="#hero-zero-harvest-title">
+                        <img src="assets/images/harvest-combine.jpg" alt="" width="228" height="174">
+                        <span><span class="storefront-menu__article-category">Harvest <span class="storefront-menu__latest-label">Latest</span></span><strong>Time the Harvest, Keep the Quality</strong><span class="storefront-menu__article-excerpt">Picked at peak.<br>Harvest with care.<br>From field to your table.</span></span>
+                      </a>
+                    </li>
+                    <li>
+                      <a class="storefront-menu__article-link" href="#hero-zero-rotation-title">
+                        <img src="assets/images/hand-wheat-unsplash.webp" alt="" width="64" height="64">
+                        <span><span class="storefront-menu__article-category">Crop Planning</span><strong>After the Harvest, Plan the Next Crop</strong></span>
+                      </a>
+                    </li>
+                    <li>
+                      <a class="storefront-menu__article-link" href="#hero-zero-spring-greens-title">
+                        <img src="assets/images/hero-grower.jpg" alt="" width="64" height="64">
+                        <span><span class="storefront-menu__article-category">Seasonal Produce</span><strong>Spring Greens, Grown With Care</strong></span>
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+                <div class="storefront-menu__article-group storefront-menu__article-topics" aria-labelledby="articles-categories-title">
+                  <h2 id="articles-categories-title">Categories</h2>
+                  <ul class="storefront-menu__article-categories">
+                    <li><a href="#hero-zero-planting-title">Growing</a></li>
+                    <li><a href="#hero-zero-growers-title">Grower Stories</a></li>
+                    <li><a href="#hero-zero-harvest-title">Harvest</a></li>
+                    <li><a href="#hero-zero-rotation-title">Crop Planning</a></li>
+                    <li><a href="#hero-zero-spring-greens-title">Seasonal Produce</a></li>
+                  </ul>
+                  <a class="storefront-menu__all-articles" href="#hero-zero">All Articles <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                </div>
+              </div>
             </details>
           </li>
           <li><a href="#footer-contact">Contact</a></li>

@@ -194,6 +194,7 @@
 }
 
 .storefront-menu__nav {
+  position: relative;
   display: grid;
   grid-template-columns: max-content minmax(0, 1fr) auto;
   align-items: stretch;
@@ -500,6 +501,272 @@
 .storefront-menu :focus-visible {
   outline: 2px solid currentColor;
   outline-offset: -4px;
+}
+
+/* The Articles disclosure spans the navigation, rather than its trigger. */
+.storefront-menu:has(.storefront-menu__articles[open]) {
+  margin-block-end: var(--storefront-articles-height, 0px);
+}
+
+.storefront-menu details.storefront-menu__articles {
+  position: static;
+}
+
+.storefront-menu__articles-panel {
+  position: absolute;
+  z-index: 3;
+  inset: 100% 0 auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1.6fr) minmax(0, .8fr);
+  gap: 32px;
+  padding: 32px;
+  border: 1px solid #dfe6df;
+  border-top: 3px solid var(--storefront-green);
+  background: #fff;
+  color: var(--storefront-ink);
+  box-shadow: 0 18px 28px rgb(19 42 26 / 12%);
+}
+
+.storefront-menu__article-group {
+  min-width: 0;
+}
+
+.storefront-menu__article-group + .storefront-menu__article-group {
+  padding-inline-start: 32px;
+  border-inline-start: 1px solid #dfe6df;
+}
+
+.storefront-menu__article-group h2 {
+  margin: 0 0 24px;
+  color: var(--storefront-green);
+  font: 750 20px/1.3 Manrope, sans-serif;
+  letter-spacing: -.4px;
+}
+
+.storefront-menu__articles-panel ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.storefront-menu__highlights,
+.storefront-menu__recent-articles {
+  display: grid;
+  gap: 20px;
+}
+
+.storefront-menu__articles-panel .storefront-menu__article-link {
+  display: grid;
+  grid-template-columns: 64px minmax(0, 1fr);
+  align-items: center;
+  gap: 16px;
+  color: inherit;
+  text-decoration: none;
+}
+
+.storefront-menu__article-link img {
+  display: block;
+  width: 100%;
+  height: 64px;
+  object-fit: cover;
+}
+
+.storefront-menu__article-link strong {
+  display: block;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.45;
+  letter-spacing: -.25px;
+}
+
+.storefront-menu__article-category {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-block-end: 6px;
+  color: #57665b;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.storefront-menu__highlights .storefront-menu__article-link {
+  grid-template-columns: minmax(80px, 112px) minmax(0, 1fr);
+}
+
+.storefront-menu__highlights img {
+  height: 106px;
+}
+
+.storefront-menu__latest-article .storefront-menu__article-link {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  align-items: start;
+  gap: 20px;
+}
+
+.storefront-menu__latest-article img {
+  height: 174px;
+}
+
+.storefront-menu__latest-article strong {
+  font-size: clamp(20px, 1.4vw, 26px);
+  line-height: 1.25;
+  letter-spacing: -.7px;
+}
+
+.storefront-menu__latest-label {
+  padding: 2px 7px;
+  background: var(--storefront-accent);
+  color: var(--storefront-ink);
+  font-size: 11px;
+  font-weight: 750;
+}
+
+.storefront-menu__article-excerpt {
+  display: block;
+  margin-block-start: 12px;
+  color: #57665b;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.storefront-menu__article-topics {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.storefront-menu__article-categories {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.storefront-menu__article-categories a {
+  display: block;
+  padding: 10px 14px;
+  border: 1px solid #d5dfd3;
+  background: #f5f8f2;
+  color: var(--storefront-ink);
+  font-size: 13px;
+  line-height: 1.4;
+  text-decoration: none;
+}
+
+.storefront-menu__all-articles {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  align-self: stretch;
+  gap: 24px;
+  min-height: 52px;
+  margin-block-start: 24px;
+  padding: 14px 18px;
+  background: var(--storefront-accent);
+  color: var(--storefront-ink);
+  font-size: 14px;
+  font-weight: 750;
+  text-decoration: none;
+}
+
+.storefront-menu__article-link:is(:hover, :focus-visible) strong {
+  color: var(--storefront-green);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.storefront-menu__article-categories a:is(:hover, :focus-visible),
+.storefront-menu__all-articles:is(:hover, :focus-visible) {
+  border-color: var(--storefront-green);
+  background: var(--storefront-green);
+  color: #fff;
+}
+
+@media (max-width: 1250px) {
+  .storefront-menu__articles-panel {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr) minmax(0, .8fr);
+    gap: 24px;
+    padding: 24px;
+  }
+
+  .storefront-menu__article-group + .storefront-menu__article-group {
+    padding-inline-start: 24px;
+  }
+
+  .storefront-menu__highlights .storefront-menu__article-link {
+    grid-template-columns: 76px minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  .storefront-menu__highlights img {
+    height: 88px;
+  }
+
+  .storefront-menu__latest-article .storefront-menu__article-link {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .storefront-menu__latest-article img {
+    height: 130px;
+  }
+}
+
+@media (max-width: 860px) {
+  .storefront-menu__articles-panel {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr);
+  }
+
+  .storefront-menu__article-topics {
+    grid-column: 1 / -1;
+    gap: 20px;
+  }
+
+  .storefront-menu__article-group.storefront-menu__article-topics {
+    padding: 24px 0 0;
+    border-inline-start: 0;
+    border-block-start: 1px solid #dfe6df;
+  }
+
+  .storefront-menu__article-topics h2 {
+    margin: 0;
+  }
+
+  .storefront-menu__all-articles {
+    align-self: flex-start;
+  }
+}
+
+@media (max-width: 560px) {
+  .storefront-menu__articles-panel {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    padding: 20px;
+  }
+
+  .storefront-menu__article-group + .storefront-menu__article-group {
+    padding: 24px 0 0;
+    border-inline-start: 0;
+    border-block-start: 1px solid #dfe6df;
+  }
+
+  .storefront-menu__article-group h2 {
+    margin-block-end: 20px;
+  }
+
+  .storefront-menu__article-topics h2 {
+    margin: 0;
+  }
+
+  .storefront-menu__latest-article .storefront-menu__article-link {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+    gap: 16px;
+  }
+
+  .storefront-menu__latest-article img {
+    height: 160px;
+  }
 }
 
 @media (max-width: 1150px) {
