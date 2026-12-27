@@ -1,0 +1,31 @@
+/* Restored farm carousel: side cards navigate; the caption displays a date. */
+#section-148 .location-carousel-slide[data-carousel-direction] {
+  cursor: pointer;
+}
+
+#section-148 .location-carousel-slide[data-carousel-direction]:focus-visible {
+  outline: 3px solid #0e7933;
+  outline-offset: -3px;
+}
+
+#section-148 .location-carousel-date {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  width: 56px;
+  height: 56px;
+  background: #0e7933;
+  color: #fff;
+  text-align: center;
+}
+
+#section-148 .location-carousel-date__month {
+  font-weight: 500;
+  letter-spacing: .06em;
+}
+
+#section-148 .location-carousel-date__day {
+  font-weight: 600;
+}

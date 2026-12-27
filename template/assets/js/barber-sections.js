@@ -1627,6 +1627,22 @@ initStageFiveMotion();
       else slide.setAttribute('aria-hidden', 'true');
       if (slide === current) slide.setAttribute('aria-current', 'true');
       else slide.removeAttribute('aria-current');
+      var direction = position < index ? -1 : 1;
+      var isControl = visible && slide !== current;
+      slide.setAttribute('role', isControl ? 'button' : 'group');
+      slide.tabIndex = isControl ? 0 : -1;
+      slide.setAttribute('aria-label', isControl
+        ? (direction < 0 ? 'Previous farm: ' : 'Next farm: ') + slide.querySelector('.location-carousel-caption-text strong').textContent
+        : (Number(slide.dataset.locationIndex) + 1) + ' of 5');
+      if (isControl) {
+        slide.dataset.carouselDirection = String(direction);
+        slide.setAttribute('aria-controls', viewport.id);
+        slide.removeAttribute('aria-roledescription');
+      } else {
+        delete slide.dataset.carouselDirection;
+        slide.removeAttribute('aria-controls');
+        slide.setAttribute('aria-roledescription', 'slide');
+      }
     });
   }
 
@@ -1657,8 +1673,21 @@ initStageFiveMotion();
   track.addEventListener('transitionend', function (event) {
     if (event.target === track && event.propertyName === 'transform') settle();
   });
-  section.querySelectorAll('.location-carousel-nav button').forEach(function (button, index) {
-    button.addEventListener('click', function () { move(index === 0 ? -1 : 1); });
+  track.addEventListener('click', function (event) {
+    var card = event.target.closest('[data-carousel-direction]');
+    if (card && track.contains(card)) move(Number(card.dataset.carouselDirection));
+  });
+  viewport.addEventListener('keydown', function (event) {
+    if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+      event.preventDefault();
+      move(event.key === 'ArrowLeft' ? -1 : 1);
+      return;
+    }
+    var card = event.target.closest('[data-carousel-direction]');
+    if (card && (event.key === 'Enter' || event.key === ' ')) {
+      event.preventDefault();
+      move(Number(card.dataset.carouselDirection));
+    }
   });
   var width = 0;
   new ResizeObserver(function () {
