@@ -51,8 +51,8 @@
   line-height: 1;
 }
 
-.footer-section-1 .footer-section-1__social a:nth-child(2) i::before {
-  content: "\e61b";
+.footer-section-1 .footer-section-1__social i::before {
+  content: var(--fa) !important;
 }
 
 .footer-section-1 .footer-section-1__legal {
